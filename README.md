@@ -24,6 +24,16 @@ This repo holds Markdown only. The wiki's images are CC BY-SA as well, but they 
 
 This is a derived transcription of the wiki, kept in sync with it, not a copy of it. Every page links back to its exact source revision on tolkiengateway.net.
 
-## Status
+## Keeping the corpus current
 
-This repo is a fresh scaffold. The milestones for the extraction and publishing pipeline are tracked as issues in tolkiengateway-reader.
+The `sync` workflow compares the live wiki's reader-facing namespaces with the
+English corpus, fetches new or changed revisions, and removes pages deleted
+from the wiki. It removes Vietnamese files tied to an older English revision;
+the published site shows the English page until a current translation exists.
+
+The `translate` workflow fills missing Vietnamese files when a model route is
+configured. The `translations` collector accepts a page from another host
+only when its source identity matches the English file in the checkout.
+Translation quality is tracked separately in
+[`reports/translation-review.md`](reports/translation-review.md); no page is
+marked reviewed by an automated format check alone.

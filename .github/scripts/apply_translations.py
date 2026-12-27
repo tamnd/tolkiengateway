@@ -21,14 +21,34 @@ def front_matter(path: Path) -> bytes:
     return b""
 
 
+def source_identity(path: Path) -> tuple[tuple[bytes, bytes], ...]:
+    front = front_matter(path)
+    if not front:
+        return ()
+    keys = {b"page_id", b"namespace", b"revision_id", b"content_sha256", b"source_url"}
+    fields = []
+    for line in front.splitlines():
+        key, separator, value = line.partition(b":")
+        if separator and key in keys:
+            fields.append((key, value.strip()))
+    return tuple(sorted(fields))
+
+
+def matches_source(source: Path, translated: Path) -> bool:
+    if not source.is_file() or not translated.is_file():
+        return False
+    original = dict(source_identity(source))
+    target = dict(source_identity(translated))
+    return bool(original) and all(target.get(key) == value for key, value in original.items())
+
+
 def apply(staging: Path, english: Path, translated: Path) -> tuple[int, int, int]:
     copied = skipped = removed = 0
     translated.mkdir(parents=True, exist_ok=True)
     for candidate in staging.rglob("*.md"):
         relative = candidate.relative_to(staging)
         source = english / relative
-        source_front = front_matter(source) if source.is_file() else b""
-        if not source_front or source_front != front_matter(candidate):
+        if not matches_source(source, candidate):
             skipped += 1
             continue
         target = translated / relative
@@ -39,7 +59,7 @@ def apply(staging: Path, english: Path, translated: Path) -> tuple[int, int, int
 
     for target in translated.rglob("*.md"):
         source = english / target.relative_to(translated)
-        if not source.is_file() or front_matter(source) != front_matter(target):
+        if not matches_source(source, target):
             target.unlink()
             removed += 1
     return copied, skipped, removed

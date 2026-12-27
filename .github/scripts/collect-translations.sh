@@ -28,4 +28,4 @@ for src in $sources; do
 done
 # Keep only translations for the exact English revision currently checked out.
 # A host can lag behind a sync, and staging deliberately retains old files.
-python3 .github/scripts/apply-translations.py "$staging" "content/en" "content/$lang"
+python3 .github/scripts/apply_translations.py "$staging" "content/en" "content/$lang"

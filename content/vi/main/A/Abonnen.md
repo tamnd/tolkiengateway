@@ -15,10 +15,10 @@ categories:
 
 <i><b>abonnen</b></i> (*pl. ebœnnin*) là một từ [Sindarin](../S/Sindarin.md) có nghĩa:
 
-1. *adj.* Sinh sau, sinh sau
-2. *n.* Người đàn ông, sinh sau Tiên tộc, một con người
+1. *adj.* Được sinh ra về sau, sinh sau
+2. *n.* Người, một sinh linh ra đời sau Tiên tộc, một con người
 
-Bắt nguồn từ *[ab-](Ab-.md)* + *[onnen](../O/Onnen.md)* "sau sinh".
+Bắt nguồn từ *[ab-](Ab-.md)* + *[onnen](../O/Onnen.md)* "sinh sau".
 
 ## Tài liệu tham khảo {#References}
 

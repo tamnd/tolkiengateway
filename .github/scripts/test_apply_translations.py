@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 
-apply = runpy.run_path(str(Path(__file__).with_name("apply-translations.py")))["apply"]
+apply = runpy.run_path(str(Path(__file__).with_name("apply_translations.py")))["apply"]
 
 
 class ApplyTranslationsTest(unittest.TestCase):
@@ -13,13 +13,14 @@ class ApplyTranslationsTest(unittest.TestCase):
             root = Path(directory)
             staging, english, vietnamese = (root / name for name in ("staging", "en", "vi"))
 
-            def write(base, name, revision, body):
+            def write(base, name, revision, body, description=None):
                 path = base / "main" / "B" / name
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(f"---\nrevision_id: {revision}\n---\n\n{body}\n")
+                extra = f'short_description: "{description}"\n' if description else ""
+                path.write_text(f"---\nrevision_id: {revision}\n{extra}---\n\n{body}\n")
 
-            write(english, "Bilbo.md", 2, "English")
-            write(staging, "Bilbo.md", 2, "Tiếng Việt mới")
+            write(english, "Bilbo.md", 2, "English", "English description")
+            write(staging, "Bilbo.md", 2, "Tiếng Việt mới", "Mô tả tiếng Việt")
             write(vietnamese, "Bilbo.md", 1, "Tiếng Việt cũ")
             write(english, "Stale.md", 3, "English")
             write(staging, "Stale.md", 2, "Bản dịch cũ")
