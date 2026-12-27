@@ -1,5 +1,5 @@
 # Quality report
 
-Language: en
-Pages checked: 1
+Language: vi
+Pages checked: 46869
 Hard rule failures: 0

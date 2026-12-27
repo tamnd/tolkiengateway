@@ -17,7 +17,7 @@ langlinks:
     url: "https://kontu.wiki/Quenya_lapseparma"
 ---
 
-**Quenya lapseparma** là "*[Quenya](Quenya.md) baby-book*": bản dịch các tên Cơ đốc giáo phổ biến sang Quenya.
+**Quenya lapseparma** là một "*sách đặt tên cho trẻ em bằng [tiếng Quenya](Quenya.md)*": bản dịch các tên Cơ đốc giáo phổ biến sang Quenya.
 
 ## Liên kết ngoài {#External_links}
 

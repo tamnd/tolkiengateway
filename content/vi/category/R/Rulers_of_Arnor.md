@@ -14,8 +14,8 @@ categories:
   - "Rulers in Middle-earth"
 ---
 
-Thể loại này bao gồm các bài viết về Người cai trị Arnor:
+Thể loại này gồm các bài viết về những người trị vì Arnor:
 
 1\. [Elendil](../../main/E/Elendil.md)<br> 2. [Isildur](../../main/I/Isildur.md)<br> 3. [Valandil](<../../main/V/Valandil_(King_of_Arnor).md>)<br> 4. [Eldacar](<../../main/E/Eldacar_(King_of_Arnor).md>)<br> 5. [Arantar](../../main/A/Arantar.md)<br> 6. [Tarcil](../../main/T/Tarcil.md)<br> 7. [Tarondor](<../../main/T/Tarondor_(King_of_Arnor).md>)<br> 8. [Valandur](../../main/V/Valandur.md)<br> 9. [Elendur](<../../main/E/Elendur_(King_of_Arnor).md>)<br> 10. [Eärendur](<../../main/E/Eärendur_(King_of_Arnor).md>)<br>
 
-Sau Eärendur, [Vương quốc phương Bắc](../../main/A/Arnor.md) được chia thành ba phần, [Arthedain](../../main/A/Arthedain.md), [Rhudaur](../../main/R/Rhudaur.md) và [Cardolan](../../main/C/Cardolan.md). Chỉ có [Người cai trị của Arthedain](../../main/R/Rulers_of_Arthedain.md) và sau này là [Thủ lĩnh của Dúnedain](../../main/C/Chieftains_of_the_Dúnedain.md) duy trì dòng Isildur.
+Sau Eärendur, [Vương quốc phương Bắc](../../main/A/Arnor.md) chia thành ba xứ: [Arthedain](../../main/A/Arthedain.md), [Rhudaur](../../main/R/Rhudaur.md) và [Cardolan](../../main/C/Cardolan.md). Chỉ [những người trị vì Arthedain](../../main/R/Rulers_of_Arthedain.md), rồi đến [các thủ lĩnh của người Dúnedain](../../main/C/Chieftains_of_the_Dúnedain.md), mới tiếp nối dòng dõi Isildur.

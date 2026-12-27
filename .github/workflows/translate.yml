@@ -15,9 +15,9 @@ concurrency:
 
 jobs:
   translate:
-    # This runner owns ~/.config/tolkiengateway/routes.json and the SSH
-    # configuration for server1/2/3. Secrets stay in the runner environment.
-    runs-on: [self-hosted, linux]
+    # The tgw-translate label is granted after the runner's model route is
+    # authenticated. This avoids accepting jobs that cannot translate pages.
+    runs-on: [self-hosted, linux, tgw-translate]
     steps:
       - uses: actions/checkout@v4
 

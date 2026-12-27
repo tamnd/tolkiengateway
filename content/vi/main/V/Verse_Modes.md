@@ -14,7 +14,7 @@ categories:
 
 Đây là trang định hướng cho các thể thơ có trong tác phẩm của Tolkien.
 
-Elvish Chế độ câu thơ:
+Các thể thơ của Tiên tộc:
 
 1. **[Ann-thennath](../A/Ann-thennath.md)**
 2. **[Linnod](../L/Linnod.md)**

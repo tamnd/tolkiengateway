@@ -1,4 +1,4 @@
-# The page inventory. Written by the headed browser inventory run.
+# The page inventory. Written by tgw acquire pages.
 pages:
   - title: "\"A Far Green Country\""
     page_id: 41307
@@ -620,6 +620,10 @@ pages:
     page_id: 19058
     namespace: 0
     redirect: false
+  - title: "10 November/eventcard"
+    page_id: 75338
+    namespace: 0
+    redirect: false
   - title: "10 October"
     page_id: 18664
     namespace: 0
@@ -674,6 +678,10 @@ pages:
     redirect: false
   - title: "11 March"
     page_id: 18268
+    namespace: 0
+    redirect: false
+  - title: "11 March/eventcard"
+    page_id: 75635
     namespace: 0
     redirect: false
   - title: "11 May"
@@ -912,6 +920,10 @@ pages:
     page_id: 18525
     namespace: 0
     redirect: false
+  - title: "14 November/eventcard"
+    page_id: 75339
+    namespace: 0
+    redirect: false
   - title: "14 October"
     page_id: 19052
     namespace: 0
@@ -982,6 +994,10 @@ pages:
     redirect: false
   - title: "15 November"
     page_id: 18526
+    namespace: 0
+    redirect: false
+  - title: "15 November/eventcard"
+    page_id: 75340
     namespace: 0
     redirect: false
   - title: "15 October"
@@ -1218,6 +1234,10 @@ pages:
     redirect: false
   - title: "18 November"
     page_id: 19060
+    namespace: 0
+    redirect: false
+  - title: "18 November/eventcard"
+    page_id: 75341
     namespace: 0
     redirect: false
   - title: "18 October"
@@ -2226,6 +2246,10 @@ pages:
     redirect: false
   - title: "21 June"
     page_id: 19002
+    namespace: 0
+    redirect: false
+  - title: "21 June/eventcard"
+    page_id: 75462
     namespace: 0
     redirect: false
   - title: "21 March"
@@ -4192,6 +4216,10 @@ pages:
     page_id: 37902
     namespace: 0
     redirect: false
+  - title: "A bibliography of Tolkien studies in French & English"
+    page_id: 75370
+    namespace: 0
+    redirect: false
   - title: "A biography"
     page_id: 61785
     namespace: 0
@@ -4508,6 +4536,10 @@ pages:
     page_id: 12735
     namespace: 0
     redirect: false
+  - title: "Achrond"
+    page_id: 75606
+    namespace: 0
+    redirect: false
   - title: "Acocks Green"
     page_id: 14827
     namespace: 0
@@ -4566,6 +4598,10 @@ pages:
     redirect: false
   - title: "Adam Hornblower"
     page_id: 57820
+    namespace: 0
+    redirect: false
+  - title: "Adam Reuel Tolkien"
+    page_id: 75724
     namespace: 0
     redirect: false
   - title: "Adam Roberts"
@@ -4870,6 +4906,10 @@ pages:
     redirect: false
   - title: "Aerlinn"
     page_id: 1820
+    namespace: 0
+    redirect: false
+  - title: "Aerost"
+    page_id: 75480
     namespace: 0
     redirect: false
   - title: "Aew"
@@ -5226,6 +5266,10 @@ pages:
     redirect: false
   - title: "Ainulindalë (disambiguation)"
     page_id: 21179
+    namespace: 0
+    redirect: false
+  - title: "Ainulindalë (short film)"
+    page_id: 75399
     namespace: 0
     redirect: false
   - title: "Ainulindalë: The Music of the Ainur"
@@ -5969,7 +6013,7 @@ pages:
     namespace: 0
     redirect: false
   - title: "Amarië"
-    page_id: 1109
+    page_id: 75346
     namespace: 0
     redirect: false
   - title: "Amarth"
@@ -6172,6 +6216,10 @@ pages:
     page_id: 21962
     namespace: 0
     redirect: false
+  - title: "Amon Anlug"
+    page_id: 75609
+    namespace: 0
+    redirect: false
   - title: "Amon Anwar"
     page_id: 74508
     namespace: 0
@@ -6202,6 +6250,10 @@ pages:
     redirect: false
   - title: "Amon Ethir"
     page_id: 1120
+    namespace: 0
+    redirect: false
+  - title: "Amon Guruthos"
+    page_id: 75231
     namespace: 0
     redirect: false
   - title: "Amon Gwared"
@@ -7508,6 +7560,10 @@ pages:
     page_id: 22261
     namespace: 0
     redirect: false
+  - title: "Amroth Road"
+    page_id: 75603
+    namespace: 0
+    redirect: false
   - title: "Amroth and Nimrodel"
     page_id: 62627
     namespace: 0
@@ -7542,6 +7598,10 @@ pages:
     redirect: false
   - title: "Amy Sturgis"
     page_id: 64550
+    namespace: 0
+    redirect: false
+  - title: "Amárië"
+    page_id: 1109
     namespace: 0
     redirect: false
   - title: "Amân"
@@ -8540,6 +8600,10 @@ pages:
     page_id: 10141
     namespace: 0
     redirect: false
+  - title: "Annon Wain"
+    page_id: 75483
+    namespace: 0
+    redirect: false
   - title: "Annon-In-Gelydh"
     page_id: 22945
     namespace: 0
@@ -8570,6 +8634,10 @@ pages:
     redirect: false
   - title: "Annunaid"
     page_id: 45644
+    namespace: 0
+    redirect: false
+  - title: "Annúlond"
+    page_id: 75486
     namespace: 0
     redirect: false
   - title: "Annúminas"
@@ -9812,6 +9880,10 @@ pages:
     page_id: 57389
     namespace: 0
     redirect: false
+  - title: "Arnie Swekel"
+    page_id: 75268
+    namespace: 0
+    redirect: false
   - title: "Arnor"
     page_id: 1304
     namespace: 0
@@ -11012,6 +11084,10 @@ pages:
     page_id: 1357
     namespace: 0
     redirect: false
+  - title: "Azog the Defiler"
+    page_id: 75665
+    namespace: 0
+    redirect: false
   - title: "Azra"
     page_id: 21982
     namespace: 0
@@ -11258,6 +11334,10 @@ pages:
     redirect: false
   - title: "Balfor"
     page_id: 22067
+    namespace: 0
+    redirect: false
+  - title: "Balga"
+    page_id: 75291
     namespace: 0
     redirect: false
   - title: "Balglin"
@@ -11852,6 +11932,10 @@ pages:
     page_id: 69431
     namespace: 0
     redirect: false
+  - title: "Battle Dagorath"
+    page_id: 75289
+    namespace: 0
+    redirect: false
   - title: "Battle Fury"
     page_id: 39078
     namespace: 0
@@ -12094,6 +12178,10 @@ pages:
     redirect: false
   - title: "Battle of tasarinan"
     page_id: 61265
+    namespace: 0
+    redirect: false
+  - title: "Battle of the Black Gate"
+    page_id: 75679
     namespace: 0
     redirect: false
   - title: "Battle of the Bridge"
@@ -12362,6 +12450,10 @@ pages:
     redirect: false
   - title: "Bay of forochel"
     page_id: 54910
+    namespace: 0
+    redirect: false
+  - title: "Bay-trees"
+    page_id: 75512
     namespace: 0
     redirect: false
   - title: "Bays"
@@ -12692,6 +12784,10 @@ pages:
     page_id: 74142
     namespace: 0
     redirect: false
+  - title: "Ben Daniels"
+    page_id: 75245
+    namespace: 0
+    redirect: false
   - title: "Ben Fransham"
     page_id: 74157
     namespace: 0
@@ -13014,6 +13110,10 @@ pages:
     redirect: false
   - title: "Bernard Rebel"
     page_id: 27727
+    namespace: 0
+    redirect: false
+  - title: "Bernastath"
+    page_id: 75616
     namespace: 0
     redirect: false
   - title: "Bernie Zuber"
@@ -13546,6 +13646,10 @@ pages:
     redirect: false
   - title: "Black Chasm"
     page_id: 1505
+    namespace: 0
+    redirect: false
+  - title: "Black Demons"
+    page_id: 75556
     namespace: 0
     redirect: false
   - title: "Black Fleet"
@@ -14896,6 +15000,10 @@ pages:
     page_id: 6378
     namespace: 0
     redirect: false
+  - title: "Broceliande"
+    page_id: 75102
+    namespace: 0
+    redirect: false
   - title: "Brockenbores"
     page_id: 1611
     namespace: 0
@@ -15016,6 +15124,10 @@ pages:
     page_id: 46220
     namespace: 0
     redirect: false
+  - title: "Bruce Neidlinger"
+    page_id: 75344
+    namespace: 0
+    redirect: false
   - title: "Bruce Phillips"
     page_id: 5243
     namespace: 0
@@ -15126,6 +15238,10 @@ pages:
     redirect: false
   - title: "Buggins"
     page_id: 71152
+    namespace: 0
+    redirect: false
+  - title: "Buhr Widu"
+    page_id: 75740
     namespace: 0
     redirect: false
   - title: "Builder"
@@ -15628,6 +15744,10 @@ pages:
     page_id: 1661
     namespace: 0
     redirect: false
+  - title: "Calimehtar's child"
+    page_id: 75703
+    namespace: 0
+    redirect: false
   - title: "Calimehtar, King of Gondor"
     page_id: 20101
     namespace: 0
@@ -15738,6 +15858,10 @@ pages:
     redirect: false
   - title: "Camlost"
     page_id: 1668
+    namespace: 0
+    redirect: false
+  - title: "Camomile"
+    page_id: 75507
     namespace: 0
     redirect: false
   - title: "Can"
@@ -16168,12 +16292,36 @@ pages:
     page_id: 18746
     namespace: 0
     redirect: false
+  - title: "Castaher"
+    page_id: 75739
+    namespace: 0
+    redirect: false
+  - title: "Castamaitë"
+    page_id: 75650
+    namespace: 0
+    redirect: false
   - title: "Castamir"
     page_id: 1691
     namespace: 0
     redirect: false
   - title: "Castamir of Umbar"
     page_id: 72863
+    namespace: 0
+    redirect: false
+  - title: "Castamir's descendants"
+    page_id: 75727
+    namespace: 0
+    redirect: false
+  - title: "Castamir's grandchildren"
+    page_id: 75690
+    namespace: 0
+    redirect: false
+  - title: "Castamir's sons"
+    page_id: 75689
+    namespace: 0
+    redirect: false
+  - title: "Castamir's wife"
+    page_id: 75691
     namespace: 0
     redirect: false
   - title: "Castar"
@@ -17170,6 +17318,10 @@ pages:
     redirect: false
   - title: "Category:Annals"
     page_id: 56633
+    namespace: 14
+    redirect: false
+  - title: "Category:Annual Lord of the Rings readers"
+    page_id: 75638
     namespace: 14
     redirect: false
   - title: "Category:Apple II games"
@@ -19688,6 +19840,10 @@ pages:
     page_id: 53669
     namespace: 14
     redirect: false
+  - title: "Category:Images by Arnie Swekel"
+    page_id: 75269
+    namespace: 14
+    redirect: false
   - title: "Category:Images by Artem Demura"
     page_id: 67912
     namespace: 14
@@ -19968,12 +20124,24 @@ pages:
     page_id: 45691
     namespace: 14
     redirect: false
+  - title: "Category:Images by Dimitri Bielak"
+    page_id: 75297
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Dmitry Prosvirnin"
+    page_id: 75298
+    namespace: 14
+    redirect: false
   - title: "Category:Images by Donato Giancola"
     page_id: 7467
     namespace: 14
     redirect: false
   - title: "Category:Images by Doug Kovacs"
     page_id: 70945
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Douglas Beekman"
+    page_id: 75493
     namespace: 14
     redirect: false
   - title: "Category:Images by Douglas Carrel"
@@ -20006,6 +20174,14 @@ pages:
     redirect: false
   - title: "Category:Images by Ellie Livingston"
     page_id: 74869
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Ellisa Mitchell"
+    page_id: 75273
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Emilio Rodriguez"
+    page_id: 75302
     namespace: 14
     redirect: false
   - title: "Category:Images by Enano Akd"
@@ -20046,6 +20222,10 @@ pages:
     redirect: false
   - title: "Category:Images by Fataneh Howe"
     page_id: 72815
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Federica Costantini"
+    page_id: 75312
     namespace: 14
     redirect: false
   - title: "Category:Images by Felix Sotomayor"
@@ -20412,6 +20592,10 @@ pages:
     page_id: 72795
     namespace: 14
     redirect: false
+  - title: "Category:Images by Karl Sanders"
+    page_id: 75270
+    namespace: 14
+    redirect: false
   - title: "Category:Images by Karolina Węgrzyn"
     page_id: 20912
     namespace: 14
@@ -20536,6 +20720,10 @@ pages:
     page_id: 37736
     namespace: 14
     redirect: false
+  - title: "Category:Images by Lucas Slominski"
+    page_id: 75549
+    namespace: 14
+    redirect: false
   - title: "Category:Images by Luis Bermejo"
     page_id: 74570
     namespace: 14
@@ -20624,6 +20812,10 @@ pages:
     page_id: 29749
     namespace: 14
     redirect: false
+  - title: "Category:Images by Mark Maxwell"
+    page_id: 75505
+    namespace: 14
+    redirect: false
   - title: "Category:Images by Mark Poole"
     page_id: 28652
     namespace: 14
@@ -20678,6 +20870,10 @@ pages:
     redirect: false
   - title: "Category:Images by Maureval"
     page_id: 47385
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Maurice Sendak"
+    page_id: 75213
     namespace: 14
     redirect: false
   - title: "Category:Images by Melissa Benson"
@@ -21148,6 +21344,10 @@ pages:
     page_id: 28651
     namespace: 14
     redirect: false
+  - title: "Category:Images by Stephan Peregrine"
+    page_id: 75263
+    namespace: 14
+    redirect: false
   - title: "Category:Images by Stephen A. Daniele"
     page_id: 72686
     namespace: 14
@@ -21398,6 +21598,10 @@ pages:
     redirect: false
   - title: "Category:Images by unidentified artists"
     page_id: 24608
+    namespace: 14
+    redirect: false
+  - title: "Category:Images by Álvaro Calvo Escudero"
+    page_id: 75296
     namespace: 14
     redirect: false
   - title: "Category:Images by Álvaro Fernández González"
@@ -21744,6 +21948,10 @@ pages:
     page_id: 42098
     namespace: 14
     redirect: false
+  - title: "Category:Images from The Hobbit Card Game"
+    page_id: 75303
+    namespace: 14
+    redirect: false
   - title: "Category:Images from The Hobbit Strategy Battle Game"
     page_id: 42987
     namespace: 14
@@ -21888,6 +22096,10 @@ pages:
     page_id: 63001
     namespace: 14
     redirect: false
+  - title: "Category:Images from The Lord of the Rings: Legolas"
+    page_id: 75750
+    namespace: 14
+    redirect: false
   - title: "Category:Images from The Lord of the Rings: Realms in Exile"
     page_id: 70654
     namespace: 14
@@ -21982,6 +22194,10 @@ pages:
     redirect: false
   - title: "Category:Images from The One Ring (role-playing game)"
     page_id: 45892
+    namespace: 14
+    redirect: false
+  - title: "Category:Images from The One Ring Second Edition"
+    page_id: 75097
     namespace: 14
     redirect: false
   - title: "Category:Images from The Return of the King (1980 film)"
@@ -22253,7 +22469,7 @@ pages:
     namespace: 14
     redirect: false
   - title: "Category:Images of Amarië"
-    page_id: 8205
+    page_id: 75348
     namespace: 14
     redirect: false
   - title: "Category:Images of Amdir (Shadows of Angmar)"
@@ -22298,6 +22514,10 @@ pages:
     redirect: false
   - title: "Category:Images of Amroth"
     page_id: 12359
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of Amárië"
+    page_id: 8205
     namespace: 14
     redirect: false
   - title: "Category:Images of Anairë"
@@ -22390,6 +22610,10 @@ pages:
     redirect: false
   - title: "Category:Images of Anfauglith"
     page_id: 49344
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of Angainor"
+    page_id: 75337
     namespace: 14
     redirect: false
   - title: "Category:Images of Angamaitë"
@@ -22506,6 +22730,10 @@ pages:
     redirect: false
   - title: "Category:Images of Arathorn II"
     page_id: 23840
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of Archet"
+    page_id: 75300
     namespace: 14
     redirect: false
   - title: "Category:Images of Ard-galen"
@@ -24576,6 +24804,10 @@ pages:
     page_id: 67138
     namespace: 14
     redirect: false
+  - title: "Category:Images of Gamli"
+    page_id: 75401
+    namespace: 14
+    redirect: false
   - title: "Category:Images of Gamling"
     page_id: 9582
     namespace: 14
@@ -24646,6 +24878,10 @@ pages:
     redirect: false
   - title: "Category:Images of George R. R. Martin"
     page_id: 29717
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of Gerda"
+    page_id: 75403
     namespace: 14
     redirect: false
   - title: "Category:Images of Gerontius Took"
@@ -24942,6 +25178,10 @@ pages:
     redirect: false
   - title: "Category:Images of Guillermo del Toro"
     page_id: 18578
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of Guma"
+    page_id: 75418
     namespace: 14
     redirect: false
   - title: "Category:Images of Gundabad"
@@ -26636,6 +26876,10 @@ pages:
     page_id: 63790
     namespace: 14
     redirect: false
+  - title: "Category:Images of Nazgnagôl"
+    page_id: 75407
+    namespace: 14
+    redirect: false
   - title: "Category:Images of Nazgûl"
     page_id: 9118
     namespace: 14
@@ -28320,6 +28564,10 @@ pages:
     page_id: 59531
     namespace: 14
     redirect: false
+  - title: "Category:Images of Unferth"
+    page_id: 75413
+    namespace: 14
+    redirect: false
   - title: "Category:Images of Unfinished Tales editions"
     page_id: 62566
     namespace: 14
@@ -29048,6 +29296,10 @@ pages:
     page_id: 28661
     namespace: 14
     redirect: false
+  - title: "Category:Images of mail armour"
+    page_id: 75307
+    namespace: 14
+    redirect: false
   - title: "Category:Images of mallorn-trees"
     page_id: 73528
     namespace: 14
@@ -29140,6 +29392,10 @@ pages:
     page_id: 39850
     namespace: 14
     redirect: false
+  - title: "Category:Images of plate armour"
+    page_id: 75305
+    namespace: 14
+    redirect: false
   - title: "Category:Images of ponies"
     page_id: 17870
     namespace: 14
@@ -29180,8 +29436,16 @@ pages:
     page_id: 50824
     namespace: 14
     redirect: false
+  - title: "Category:Images of rowans"
+    page_id: 75711
+    namespace: 14
+    redirect: false
   - title: "Category:Images of runes"
     page_id: 39699
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of scale armour"
+    page_id: 75308
     namespace: 14
     redirect: false
   - title: "Category:Images of screenwriters"
@@ -29248,6 +29512,10 @@ pages:
     page_id: 13464
     namespace: 14
     redirect: false
+  - title: "Category:Images of tapestries from The Lord of the Rings Online"
+    page_id: 75551
+    namespace: 14
+    redirect: false
   - title: "Category:Images of the All-Welcome Inn"
     page_id: 70240
     namespace: 14
@@ -29288,8 +29556,8 @@ pages:
     page_id: 71451
     namespace: 14
     redirect: false
-  - title: "Category:Images of the Battle Under Trees"
-    page_id: 52930
+  - title: "Category:Images of the Barrowfield"
+    page_id: 75299
     namespace: 14
     redirect: false
   - title: "Category:Images of the Battle of Azanulbizar"
@@ -29568,6 +29836,10 @@ pages:
     page_id: 73860
     namespace: 14
     redirect: false
+  - title: "Category:Images of the First Hall"
+    page_id: 75329
+    namespace: 14
+    redirect: false
   - title: "Category:Images of the Ford of Bruinen"
     page_id: 8228
     namespace: 14
@@ -29700,6 +29972,10 @@ pages:
     page_id: 48680
     namespace: 14
     redirect: false
+  - title: "Category:Images of the Harad Nazgnagôl"
+    page_id: 75424
+    namespace: 14
+    redirect: false
   - title: "Category:Images of the Hayward family"
     page_id: 51665
     namespace: 14
@@ -29808,6 +30084,10 @@ pages:
     page_id: 12260
     namespace: 14
     redirect: false
+  - title: "Category:Images of the King of the Lossoth"
+    page_id: 75405
+    namespace: 14
+    redirect: false
   - title: "Category:Images of the Kinslaying at Alqualondë"
     page_id: 39738
     namespace: 14
@@ -29818,6 +30098,10 @@ pages:
     redirect: false
   - title: "Category:Images of the Last Bridge"
     page_id: 53187
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of the Lone-lands"
+    page_id: 75304
     namespace: 14
     redirect: false
   - title: "Category:Images of the Lonely Mountain"
@@ -29862,6 +30146,10 @@ pages:
     redirect: false
   - title: "Category:Images of the Misty Mountains"
     page_id: 9841
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of the Mithril-coat"
+    page_id: 75306
     namespace: 14
     redirect: false
   - title: "Category:Images of the Moon"
@@ -30272,6 +30560,10 @@ pages:
     page_id: 72384
     namespace: 14
     redirect: false
+  - title: "Category:Images of the battle under the trees"
+    page_id: 52930
+    namespace: 14
+    redirect: false
   - title: "Category:Images of the beacon-hills"
     page_id: 32585
     namespace: 14
@@ -30302,6 +30594,10 @@ pages:
     redirect: false
   - title: "Category:Images of the houses of the Gondothlim"
     page_id: 61506
+    namespace: 14
+    redirect: false
+  - title: "Category:Images of the huts of the raft-elves"
+    page_id: 75310
     namespace: 14
     redirect: false
   - title: "Category:Images of the orc-chieftain"
@@ -30574,6 +30870,10 @@ pages:
     redirect: false
   - title: "Category:Journals"
     page_id: 8171
+    namespace: 14
+    redirect: false
+  - title: "Category:Kenyan people"
+    page_id: 75301
     namespace: 14
     redirect: false
   - title: "Category:Khuzdul"
@@ -31472,6 +31772,14 @@ pages:
     page_id: 15330
     namespace: 14
     redirect: false
+  - title: "Category:Middle-earth Role Playing First Edition"
+    page_id: 75274
+    namespace: 14
+    redirect: false
+  - title: "Category:Middle-earth Role Playing Second Edition"
+    page_id: 75275
+    namespace: 14
+    redirect: false
   - title: "Category:Middle-earth Role Playing characters"
     page_id: 70845
     namespace: 14
@@ -32040,6 +32348,14 @@ pages:
     page_id: 69203
     namespace: 14
     redirect: false
+  - title: "Category:Pages with unknown citation codes"
+    page_id: 75782
+    namespace: 14
+    redirect: false
+  - title: "Category:Pages with unknown theme"
+    page_id: 75708
+    namespace: 14
+    redirect: false
   - title: "Category:Palantíri"
     page_id: 5142
     namespace: 14
@@ -32126,6 +32442,10 @@ pages:
     redirect: false
   - title: "Category:Plants"
     page_id: 2615
+    namespace: 14
+    redirect: false
+  - title: "Category:Plants from adaptations"
+    page_id: 75515
     namespace: 14
     redirect: false
   - title: "Category:PlayStation 2 games"
@@ -32600,6 +32920,10 @@ pages:
     page_id: 1042
     namespace: 14
     redirect: false
+  - title: "Category:Rivers from adaptations"
+    page_id: 75479
+    namespace: 14
+    redirect: false
   - title: "Category:Rivers of Beleriand"
     page_id: 56524
     namespace: 14
@@ -32642,6 +32966,10 @@ pages:
     redirect: false
   - title: "Category:Role-playing video games"
     page_id: 70070
+    namespace: 14
+    redirect: false
+  - title: "Category:Rolemaster supplements"
+    page_id: 75276
     namespace: 14
     redirect: false
   - title: "Category:Romania"
@@ -32970,6 +33298,10 @@ pages:
     redirect: false
   - title: "Category:Sites of civilisation"
     page_id: 39677
+    namespace: 14
+    redirect: false
+  - title: "Category:Slovak people"
+    page_id: 75309
     namespace: 14
     redirect: false
   - title: "Category:Smallburrow"
@@ -33452,6 +33784,10 @@ pages:
     page_id: 26818
     namespace: 14
     redirect: false
+  - title: "Category:The Hobbit: An Unexpected Journey"
+    page_id: 75353
+    namespace: 14
+    redirect: false
   - title: "Category:The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack"
     page_id: 41975
     namespace: 14
@@ -33758,6 +34094,14 @@ pages:
     redirect: false
   - title: "Category:The One Ring (role-playing game)"
     page_id: 36794
+    namespace: 14
+    redirect: false
+  - title: "Category:The One Ring characters"
+    page_id: 75234
+    namespace: 14
+    redirect: false
+  - title: "Category:The One Ring locations"
+    page_id: 75098
     namespace: 14
     redirect: false
   - title: "Category:The Peoples of Middle-earth chapters"
@@ -34492,6 +34836,10 @@ pages:
     page_id: 17062
     namespace: 14
     redirect: false
+  - title: "Category:Youtube"
+    page_id: 75688
+    namespace: 14
+    redirect: false
   - title: "Category:ZX Spectrum games"
     page_id: 21777
     namespace: 14
@@ -34590,6 +34938,10 @@ pages:
     redirect: false
   - title: "Caves of the Forgotten"
     page_id: 1693
+    namespace: 0
+    redirect: false
+  - title: "Caves of Ûlund"
+    page_id: 75612
     namespace: 0
     redirect: false
   - title: "Cecilia Barella"
@@ -34730,6 +35082,10 @@ pages:
     redirect: false
   - title: "Celepharn"
     page_id: 1708
+    namespace: 0
+    redirect: false
+  - title: "Celgalen"
+    page_id: 75481
     namespace: 0
     redirect: false
   - title: "Celibrimbor"
@@ -34894,6 +35250,10 @@ pages:
     redirect: false
   - title: "Chambers"
     page_id: 39436
+    namespace: 0
+    redirect: false
+  - title: "Chamomile"
+    page_id: 75508
     namespace: 0
     redirect: false
   - title: "Chance Thomas"
@@ -36536,6 +36896,10 @@ pages:
     page_id: 70869
     namespace: 0
     redirect: false
+  - title: "Crystal Dynamics"
+    page_id: 75752
+    namespace: 0
+    redirect: false
   - title: "Cs lewis"
     page_id: 55654
     namespace: 0
@@ -36790,6 +37154,10 @@ pages:
     redirect: false
   - title: "Cú nan Eilch"
     page_id: 61632
+    namespace: 0
+    redirect: false
+  - title: "Cúridwan"
+    page_id: 75422
     namespace: 0
     redirect: false
   - title: "Cúthalion"
@@ -37074,6 +37442,10 @@ pages:
     redirect: false
   - title: "Danbury Mint"
     page_id: 2856
+    namespace: 0
+    redirect: false
+  - title: "Dancing Spire"
+    page_id: 75615
     namespace: 0
     redirect: false
   - title: "Dancing with Hobbits"
@@ -37382,6 +37754,10 @@ pages:
     redirect: false
   - title: "David Elkan"
     page_id: 35589
+    namespace: 0
+    redirect: false
+  - title: "David Gallagher"
+    page_id: 75318
     namespace: 0
     redirect: false
   - title: "David Giraudeau"
@@ -37812,6 +38188,10 @@ pages:
     page_id: 61354
     namespace: 0
     redirect: false
+  - title: "Defending Middle-earth"
+    page_id: 75685
+    namespace: 0
+    redirect: false
   - title: "Deirdre Levinson 13 June 1955"
     page_id: 46241
     namespace: 0
@@ -37834,6 +38214,10 @@ pages:
     redirect: false
   - title: "Delin"
     page_id: 60957
+    namespace: 0
+    redirect: false
+  - title: "Delle, nandaro londello"
+    page_id: 75487
     namespace: 0
     redirect: false
   - title: "Delos"
@@ -38100,6 +38484,10 @@ pages:
     page_id: 44829
     namespace: 0
     redirect: false
+  - title: "Diarmid"
+    page_id: 75253
+    namespace: 0
+    redirect: false
   - title: "Diary of J.R.R. Tolkien"
     page_id: 27054
     namespace: 0
@@ -38306,6 +38694,10 @@ pages:
     redirect: false
   - title: "Disambiguation"
     page_id: 38498
+    namespace: 0
+    redirect: false
+  - title: "Disaster"
+    page_id: 75367
     namespace: 0
     redirect: false
   - title: "Disaster of the Gladden Fields"
@@ -38794,6 +39186,10 @@ pages:
     redirect: false
   - title: "Douglas Anderson"
     page_id: 14884
+    namespace: 0
+    redirect: false
+  - title: "Douglas Beekman"
+    page_id: 75492
     namespace: 0
     redirect: false
   - title: "Douglas C. Kane"
@@ -39916,6 +40312,10 @@ pages:
     page_id: 10671
     namespace: 0
     redirect: false
+  - title: "Dúaduin"
+    page_id: 75732
+    namespace: 0
+    redirect: false
   - title: "Dúath"
     page_id: 10378
     namespace: 0
@@ -39986,6 +40386,10 @@ pages:
     redirect: false
   - title: "Dûr"
     page_id: 30774
+    namespace: 0
+    redirect: false
+  - title: "Dûsalan"
+    page_id: 75639
     namespace: 0
     redirect: false
   - title: "Dûshera"
@@ -40616,6 +41020,10 @@ pages:
     page_id: 65309
     namespace: 0
     redirect: false
+  - title: "Edhelion (Middle-earth Role Playing)"
+    page_id: 75642
+    namespace: 0
+    redirect: false
   - title: "Edhellen"
     page_id: 24852
     namespace: 0
@@ -40856,6 +41264,10 @@ pages:
     page_id: 2064
     namespace: 0
     redirect: false
+  - title: "Eithel Morgoth"
+    page_id: 75607
+    namespace: 0
+    redirect: false
   - title: "Eithel Ninui"
     page_id: 44118
     namespace: 0
@@ -40866,6 +41278,10 @@ pages:
     redirect: false
   - title: "Eithel Sirion"
     page_id: 2065
+    namespace: 0
+    redirect: false
+  - title: "Eithel Túrin"
+    page_id: 75591
     namespace: 0
     redirect: false
   - title: "Ek"
@@ -41524,6 +41940,14 @@ pages:
     page_id: 21017
     namespace: 0
     redirect: false
+  - title: "Ellisa Martin"
+    page_id: 75272
+    namespace: 0
+    redirect: false
+  - title: "Ellisa Mitchell"
+    page_id: 75271
+    namespace: 0
+    redirect: false
   - title: "Ellor"
     page_id: 63772
     namespace: 0
@@ -41598,6 +42022,10 @@ pages:
     redirect: false
   - title: "Elrond"
     page_id: 2128
+    namespace: 0
+    redirect: false
+  - title: "Elrond Half-elven"
+    page_id: 75670
     namespace: 0
     redirect: false
   - title: "Elrond's Holy Round Table"
@@ -41746,6 +42174,10 @@ pages:
     redirect: false
   - title: "Elven Oratory III: Lay of Leithian"
     page_id: 74633
+    namespace: 0
+    redirect: false
+  - title: "Elven Rings"
+    page_id: 75680
     namespace: 0
     redirect: false
   - title: "Elven Rope"
@@ -42564,6 +42996,10 @@ pages:
     page_id: 2220
     namespace: 0
     redirect: false
+  - title: "Eorl's Hallow"
+    page_id: 75548
+    namespace: 0
+    redirect: false
   - title: "Eorlingas"
     page_id: 2224
     namespace: 0
@@ -42626,6 +43062,10 @@ pages:
     redirect: false
   - title: "Ephel"
     page_id: 20673
+    namespace: 0
+    redirect: false
+  - title: "Ephel Arnen"
+    page_id: 75474
     namespace: 0
     redirect: false
   - title: "Ephel Brandir"
@@ -42778,6 +43218,10 @@ pages:
     redirect: false
   - title: "Ered Rhívamar"
     page_id: 74196
+    namespace: 0
+    redirect: false
+  - title: "Ered Rustui"
+    page_id: 75473
     namespace: 0
     redirect: false
   - title: "Ered Wethrin"
@@ -43964,6 +44408,14 @@ pages:
     page_id: 10873
     namespace: 0
     redirect: false
+  - title: "Fall of Man"
+    page_id: 75368
+    namespace: 0
+    redirect: false
+  - title: "Fall of Men"
+    page_id: 75369
+    namespace: 0
+    redirect: false
   - title: "Fall of Minas Ithil"
     page_id: 66643
     namespace: 0
@@ -44230,6 +44682,10 @@ pages:
     redirect: false
   - title: "Fanuidhol"
     page_id: 2321
+    namespace: 0
+    redirect: false
+  - title: "Fanuilond"
+    page_id: 75592
     namespace: 0
     redirect: false
   - title: "Fanuilos"
@@ -44824,6 +45280,10 @@ pages:
     page_id: 33878
     namespace: 0
     redirect: false
+  - title: "Federica Costantini"
+    page_id: 75311
+    namespace: 0
+    redirect: false
   - title: "Fela"
     page_id: 17825
     namespace: 0
@@ -45076,6 +45536,10 @@ pages:
     page_id: 60373
     namespace: 0
     redirect: false
+  - title: "Festivals and feasts"
+    page_id: 75201
+    namespace: 0
+    redirect: false
   - title: "Feuya-"
     page_id: 12726
     namespace: 0
@@ -45302,6 +45766,10 @@ pages:
     redirect: false
   - title: "File talk:Felix Sotomayor - Elu Thingol.jpg"
     page_id: 34424
+    namespace: 7
+    redirect: false
+  - title: "File talk:FinrodShinobuTanno.jpg.jpg"
+    page_id: 75738
     namespace: 7
     redirect: false
   - title: "File talk:ForeverMedhok - Findis the First Daughter of Finwe.jpg"
@@ -46808,8 +47276,16 @@ pages:
     page_id: 53110
     namespace: 6
     redirect: false
+  - title: "File:Ainulindale (band).jpg"
+    page_id: 75133
+    namespace: 6
+    redirect: false
   - title: "File:Ainulindale.mp3"
     page_id: 5577
+    namespace: 6
+    redirect: false
+  - title: "File:Ainulindalë (band).jpg"
+    page_id: 75132
     namespace: 6
     redirect: false
   - title: "File:Ainur.mp3"
@@ -47294,6 +47770,10 @@ pages:
     redirect: false
   - title: "File:Alan Lee - Isfin and Eöl.png"
     page_id: 57788
+    namespace: 6
+    redirect: false
+  - title: "File:Alan Lee - Isildur loses the Ring.jpg"
+    page_id: 75129
     namespace: 6
     redirect: false
   - title: "File:Alan Lee - It was on May the First that the two came back at last to the brink of the valley of Rivendell....jpg"
@@ -50497,6 +50977,10 @@ pages:
     namespace: 6
     redirect: false
   - title: "File:Angelo Montanini - Gloin.jpg"
+    page_id: 75468
+    namespace: 6
+    redirect: false
+  - title: "File:Angelo Montanini - Glóin.jpg"
     page_id: 7923
     namespace: 6
     redirect: false
@@ -50642,6 +51126,10 @@ pages:
     redirect: false
   - title: "File:Angus McBride - Dol Guldur.jpg"
     page_id: 32171
+    namespace: 6
+    redirect: false
+  - title: "File:Angus McBride - Dunlendings.jpg"
+    page_id: 75452
     namespace: 6
     redirect: false
   - title: "File:Angus McBride - Dwarves.jpg"
@@ -52668,6 +53156,10 @@ pages:
     page_id: 74779
     namespace: 6
     redirect: false
+  - title: "File:Apocalypse Survivors Band Logo.jpg"
+    page_id: 75251
+    namespace: 6
+    redirect: false
   - title: "File:Apollonius tyre.gif"
     page_id: 25266
     namespace: 6
@@ -53084,6 +53576,10 @@ pages:
     page_id: 5598
     namespace: 6
     redirect: false
+  - title: "File:Archangel-Gabriele Manzini.jpg"
+    page_id: 75247
+    namespace: 6
+    redirect: false
   - title: "File:Archive.png"
     page_id: 12871
     namespace: 6
@@ -53464,6 +53960,10 @@ pages:
     page_id: 74997
     namespace: 6
     redirect: false
+  - title: "File:Audrey Corman - Challenge the Power.jpg"
+    page_id: 75278
+    namespace: 6
+    redirect: false
   - title: "File:Audrey Corman - Cram.jpg"
     page_id: 29880
     namespace: 6
@@ -53478,6 +53978,10 @@ pages:
     redirect: false
   - title: "File:Audrey Corman - Iron Crown.jpg"
     page_id: 29998
+    namespace: 6
+    redirect: false
+  - title: "File:Audrey Corman - Keys of Orthanc.jpg"
+    page_id: 75517
     namespace: 6
     redirect: false
   - title: "File:Audrey Corman - Longbottom Leaf.jpg"
@@ -53842,6 +54346,10 @@ pages:
     redirect: false
   - title: "File:Barding.jpg"
     page_id: 73233
+    namespace: 6
+    redirect: false
+  - title: "File:Barrow Wight Band.jpg"
+    page_id: 75248
     namespace: 6
     redirect: false
   - title: "File:Barrow Wights in Rings of Power.png"
@@ -54406,6 +54914,10 @@ pages:
     redirect: false
   - title: "File:Boggit1111-1-.gif"
     page_id: 25716
+    namespace: 6
+    redirect: false
+  - title: "File:Bohle Band.jpg"
+    page_id: 75249
     namespace: 6
     redirect: false
   - title: "File:Bonhams Books, Maps, Manuscripts and Historical Photographs 12 June 2012.png"
@@ -55596,6 +56108,10 @@ pages:
     page_id: 71882
     namespace: 6
     redirect: false
+  - title: "File:Celegorm.jpg"
+    page_id: 75334
+    namespace: 6
+    redirect: false
   - title: "File:Centenary sets portal.png"
     page_id: 70062
     namespace: 6
@@ -56098,6 +56614,10 @@ pages:
     redirect: false
   - title: "File:Chris Seaman - Bilbo's Birthday.jpeg"
     page_id: 74898
+    namespace: 6
+    redirect: false
+  - title: "File:Chris Seaman - Palantír of Orthanc.jpg"
+    page_id: 75131
     namespace: 6
     redirect: false
   - title: "File:Chris Trevas - Lure of the Senses.jpg"
@@ -57018,6 +57538,10 @@ pages:
     redirect: false
   - title: "File:Dagor Bragollach.mp3"
     page_id: 5644
+    namespace: 6
+    redirect: false
+  - title: "File:Dagorath Band Logo.jpg"
+    page_id: 75250
     namespace: 6
     redirect: false
   - title: "File:Dain BFMEII.png"
@@ -58708,36 +59232,108 @@ pages:
     page_id: 28340
     namespace: 6
     redirect: false
+  - title: "File:Devon Cady-Lee - Beard Falls.jpg"
+    page_id: 75203
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Caerog.jpg"
+    page_id: 75314
+    namespace: 6
+    redirect: false
   - title: "File:Devon Cady-Lee - Cave-troll.jpg"
     page_id: 74215
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Dragonet.jpg"
+    page_id: 75527
     namespace: 6
     redirect: false
   - title: "File:Devon Cady-Lee - Draigoch.jpg"
     page_id: 74219
     namespace: 6
     redirect: false
+  - title: "File:Devon Cady-Lee - Elf Costumes.jpg"
+    page_id: 75528
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Galadriel At Night.jpg"
+    page_id: 75523
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Galadriel's Court.jpg"
+    page_id: 75204
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Gauradan.jpg"
+    page_id: 75205
+    namespace: 6
+    redirect: false
   - title: "File:Devon Cady-Lee - Ghost of the Last King.jpg"
     page_id: 74217
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Glathlírel.jpg"
+    page_id: 75524
     namespace: 6
     redirect: false
   - title: "File:Devon Cady-Lee - Gollum's Cave.jpg"
     page_id: 74220
     namespace: 6
     redirect: false
+  - title: "File:Devon Cady-Lee - Grodbog Queen.jpg"
+    page_id: 75209
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Grodbog.jpg"
+    page_id: 75210
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Gwathnor.jpg"
+    page_id: 75313
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Gwiber.jpg"
+    page_id: 75526
+    namespace: 6
+    redirect: false
   - title: "File:Devon Cady-Lee - Hobbits.jpg"
     page_id: 74221
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Kergrim.jpg"
+    page_id: 75206
     namespace: 6
     redirect: false
   - title: "File:Devon Cady-Lee - Lossoth.jpg"
     page_id: 74216
     namespace: 6
     redirect: false
+  - title: "File:Devon Cady-Lee - Mazog.jpg"
+    page_id: 75525
+    namespace: 6
+    redirect: false
   - title: "File:Devon Cady-Lee - Mordrambor.jpg"
     page_id: 74222
     namespace: 6
     redirect: false
+  - title: "File:Devon Cady-Lee - Morroval Variants.jpg"
+    page_id: 75207
+    namespace: 6
+    redirect: false
   - title: "File:Devon Cady-Lee - Narmeleth.jpg"
     page_id: 74218
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Orc Defiler.jpg"
+    page_id: 75208
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - The Infected.jpg"
+    page_id: 75316
+    namespace: 6
+    redirect: false
+  - title: "File:Devon Cady-Lee - Uruk-Hai of Sauron.jpg"
+    page_id: 75315
     namespace: 6
     redirect: false
   - title: "File:Devon Cady-Lee - World-eater.jpg"
@@ -59400,6 +59996,30 @@ pages:
     page_id: 70939
     namespace: 6
     redirect: false
+  - title: "File:Doug Kovacs - Minas Morgul.jpg"
+    page_id: 75356
+    namespace: 6
+    redirect: false
+  - title: "File:Doug Kovacs - The Under-grottos.jpg"
+    page_id: 75355
+    namespace: 6
+    redirect: false
+  - title: "File:Douglas Beekman - A Merrier World.jpg"
+    page_id: 75490
+    namespace: 6
+    redirect: false
+  - title: "File:Douglas Beekman - Denethor Meets a Halfling.jpg"
+    page_id: 75496
+    namespace: 6
+    redirect: false
+  - title: "File:Douglas Beekman - The Messenger of Sauron.jpg"
+    page_id: 75494
+    namespace: 6
+    redirect: false
+  - title: "File:Douglas Beekman - The Siege of Gondor.jpg"
+    page_id: 75495
+    namespace: 6
+    redirect: false
   - title: "File:Douglas Chaffee - Framsburg.jpg"
     page_id: 29797
     namespace: 6
@@ -59510,10 +60130,6 @@ pages:
     redirect: false
   - title: "File:Dwarves.png"
     page_id: 31087
-    namespace: 6
-    redirect: false
-  - title: "File:Dúrnostjh.png"
-    page_id: 74424
     namespace: 6
     redirect: false
   - title: "File:E. Rasdall 21 March 1956.jpg"
@@ -60148,6 +60764,10 @@ pages:
     page_id: 56110
     namespace: 6
     redirect: false
+  - title: "File:Elena Kukanova - Elenwe.jpg"
+    page_id: 75326
+    namespace: 6
+    redirect: false
   - title: "File:Elena Kukanova - Elrond and Celebrían.jpg"
     page_id: 60494
     namespace: 6
@@ -60282,6 +60902,10 @@ pages:
     redirect: false
   - title: "File:Elena Kukanova - King of the Valinorian Noldor.jpg"
     page_id: 53964
+    namespace: 6
+    redirect: false
+  - title: "File:Elena Kukanova - King of the Woodland Realm.jpg"
+    page_id: 75240
     namespace: 6
     redirect: false
   - title: "File:Elena Kukanova - Lady of the Sea.jpg"
@@ -60498,6 +61122,10 @@ pages:
     redirect: false
   - title: "File:Elena Kukanova - The Light of Valinor.jpg"
     page_id: 48080
+    namespace: 6
+    redirect: false
+  - title: "File:Elena Kukanova - The Lock of Galadriel.jpg"
+    page_id: 75453
     namespace: 6
     redirect: false
   - title: "File:Elena Kukanova - The Seagull.jpg"
@@ -60918,6 +61546,10 @@ pages:
     redirect: false
   - title: "File:Eric David Anderson - Burh Widu.jpg"
     page_id: 73223
+    namespace: 6
+    redirect: false
+  - title: "File:Eric David Anderson - Gobel Mírlond.jpg"
+    page_id: 75557
     namespace: 6
     redirect: false
   - title: "File:Eric David Anderson - Men of Dale.jpg"
@@ -62028,6 +62660,10 @@ pages:
     page_id: 5688
     namespace: 6
     redirect: false
+  - title: "File:FinrodShinobuTanno.jpg.jpg"
+    page_id: 75336
+    namespace: 6
+    redirect: false
   - title: "File:Finwe Noldoran.mp3"
     page_id: 5689
     namespace: 6
@@ -62586,6 +63222,10 @@ pages:
     redirect: false
   - title: "File:G.S. Rigby Jr. 6 December 1965.jpg"
     page_id: 43755
+    namespace: 6
+    redirect: false
+  - title: "File:GC777PFP.png"
+    page_id: 75257
     namespace: 6
     redirect: false
   - title: "File:Gabrielle Portal - Hope Rekindled.jpg"
@@ -64348,8 +64988,16 @@ pages:
     page_id: 39310
     namespace: 6
     redirect: false
+  - title: "File:Harad Nazgnagôl.png"
+    page_id: 75436
+    namespace: 6
+    redirect: false
   - title: "File:Harad.png"
     page_id: 36153
+    namespace: 6
+    redirect: false
+  - title: "File:HaradNazgnagôl.png"
+    page_id: 75437
     namespace: 6
     redirect: false
   - title: "File:Haradwai-1-.png"
@@ -64880,6 +65528,10 @@ pages:
     page_id: 35631
     namespace: 6
     redirect: false
+  - title: "File:Hobbiton Movie Set - Rowan.jpeg"
+    page_id: 75712
+    namespace: 6
+    redirect: false
   - title: "File:Hobbitonian.gif"
     page_id: 25986
     namespace: 6
@@ -65366,6 +66018,10 @@ pages:
     redirect: false
   - title: "File:Individuated hobbit.jpg"
     page_id: 26105
+    namespace: 6
+    redirect: false
+  - title: "File:Information icon4.svg"
+    page_id: 75113
     namespace: 6
     redirect: false
   - title: "File:InfuseR - A Tale Of Tales label.jpg"
@@ -67476,6 +68132,10 @@ pages:
     page_id: 32524
     namespace: 6
     redirect: false
+  - title: "File:JRRTolkien Beleriand Nivrim Sample.png"
+    page_id: 75363
+    namespace: 6
+    redirect: false
   - title: "File:JRRTolkien Silmarillion cleanup.png"
     page_id: 71296
     namespace: 6
@@ -68980,6 +69640,10 @@ pages:
     page_id: 74106
     namespace: 6
     redirect: false
+  - title: "File:Jen Melnick - Sunflowers.jpg"
+    page_id: 75522
+    namespace: 6
+    redirect: false
   - title: "File:Jennifer Hale.JPG"
     page_id: 22421
     namespace: 6
@@ -69836,6 +70500,10 @@ pages:
     page_id: 72850
     namespace: 6
     redirect: false
+  - title: "File:Joan - Aegnor and Andreth.jpg"
+    page_id: 75236
+    namespace: 6
+    redirect: false
   - title: "File:Joe Hickman - Balrog of Morgoth.jpg"
     page_id: 68953
     namespace: 6
@@ -70420,6 +71088,10 @@ pages:
     page_id: 73029
     namespace: 6
     redirect: false
+  - title: "File:John Howe - Dúrnost.png"
+    page_id: 74424
+    namespace: 6
+    redirect: false
   - title: "File:John Howe - Earendil the Mariner.jpg"
     page_id: 39552
     namespace: 6
@@ -70544,12 +71216,20 @@ pages:
     page_id: 8628
     namespace: 6
     redirect: false
+  - title: "File:John Howe - First Teaser Map of Middle-earth (The Rings of Power).jpg"
+    page_id: 60858
+    namespace: 6
+    redirect: false
   - title: "File:John Howe - Flight to the Ford.jpg"
     page_id: 39555
     namespace: 6
     redirect: false
   - title: "File:John Howe - Fords of Bruinen.png"
     page_id: 72004
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Fourth Teaser Map of Middle-earth (The Rings of Power).jpg"
+    page_id: 67389
     namespace: 6
     redirect: false
   - title: "File:John Howe - Frodo Baggins.png"
@@ -70932,6 +71612,10 @@ pages:
     page_id: 39578
     namespace: 6
     redirect: false
+  - title: "File:John Howe - Map of Middle-earth and Númenor (The Rings of Power).jpg"
+    page_id: 56233
+    namespace: 6
+    redirect: false
   - title: "File:John Howe - Melkor Calls Forth Ungoliant.jpg"
     page_id: 8778
     namespace: 6
@@ -71218,6 +71902,10 @@ pages:
     redirect: false
   - title: "File:John Howe - Sauron's Forces.jpg"
     page_id: 39605
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Second Teaser Map of Middle-earth (The Rings of Power).jpg"
+    page_id: 67387
     namespace: 6
     redirect: false
   - title: "File:John Howe - Self-portrait.jpg"
@@ -71668,6 +72356,10 @@ pages:
     page_id: 39641
     namespace: 6
     redirect: false
+  - title: "File:John Howe - The helm of the Witch-king of Angmar.jpg"
+    page_id: 75223
+    namespace: 6
+    redirect: false
   - title: "File:John Howe - Theoden 01.jpg"
     page_id: 8701
     namespace: 6
@@ -71686,6 +72378,10 @@ pages:
     redirect: false
   - title: "File:John Howe - Theodén.jpg"
     page_id: 73751
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Third Teaser Map of Middle-earth (The Rings of Power).jpg"
+    page_id: 67388
     namespace: 6
     redirect: false
   - title: "File:John Howe - Thorin and Roac.jpg"
@@ -71718,6 +72414,18 @@ pages:
     redirect: false
   - title: "File:John Howe - Tom Bombadil.jpg"
     page_id: 8703
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Tom Bombadil’s utility knife.jpg"
+    page_id: 75220
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Tom's belt & buckle design.jpg"
+    page_id: 75221
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Tom's satchel.jpg"
+    page_id: 75222
     namespace: 6
     redirect: false
   - title: "File:John Howe - Trebuchets.jpg"
@@ -71858,6 +72566,10 @@ pages:
     redirect: false
   - title: "File:John Howe - Witch King 02.jpg"
     page_id: 39506
+    namespace: 6
+    redirect: false
+  - title: "File:John Howe - Witch-king signed art print.jpg"
+    page_id: 75224
     namespace: 6
     redirect: false
   - title: "File:John Howe - Wolf Riders.jpg"
@@ -74156,6 +74868,10 @@ pages:
     page_id: 32363
     namespace: 6
     redirect: false
+  - title: "File:KingoftheLossothHorse.png"
+    page_id: 75434
+    namespace: 6
+    redirect: false
   - title: "File:Kip Rasmussen - Ancalagon the Black.jpg"
     page_id: 51315
     namespace: 6
@@ -74984,6 +75700,30 @@ pages:
     page_id: 62076
     namespace: 6
     redirect: false
+  - title: "File:LOTRO Collector's Edition (German).jpg"
+    page_id: 75564
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Collector's Edition (German, back).jpg"
+    page_id: 75565
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Collector's Edition (Russian).jpg"
+    page_id: 75576
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Collector's Edition (Russian, back).jpg"
+    page_id: 75577
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Collector's Edition (back).jpg"
+    page_id: 75568
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Collector's Edition.jpg"
+    page_id: 75563
+    namespace: 6
+    redirect: false
   - title: "File:LOTRO Dol Guldur-1-.jpg"
     page_id: 25592
     namespace: 6
@@ -74992,8 +75732,60 @@ pages:
     page_id: 23904
     namespace: 6
     redirect: false
+  - title: "File:LOTRO Exclusive Special Edition (back).jpg"
+    page_id: 75566
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Exclusive Special Edition.jpg"
+    page_id: 75567
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Game Card.jpg"
+    page_id: 75582
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Gold Edition (back).jpg"
+    page_id: 75581
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Gold Edition.jpg"
+    page_id: 75580
+    namespace: 6
+    redirect: false
   - title: "File:LOTRO Kingdoms of Harad logo.png"
     page_id: 72231
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Preorder Pack (Dutch).jpg"
+    page_id: 75579
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Preorder Pack (back).jpg"
+    page_id: 75573
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Preorder Pack.jpg"
+    page_id: 75572
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Preorder Sleeve (back).jpg"
+    page_id: 75575
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Preorder Sleeve.jpg"
+    page_id: 75574
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Special Edition (back).jpg"
+    page_id: 75571
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO Special Edition.jpg"
+    page_id: 75570
+    namespace: 6
+    redirect: false
+  - title: "File:LOTRO WoM logo.png"
+    page_id: 75199
     namespace: 6
     redirect: false
   - title: "File:LOTRO logo.png"
@@ -75816,6 +76608,10 @@ pages:
     page_id: 54369
     namespace: 6
     redirect: false
+  - title: "File:Letter to Miss Sheila Paster.jpg"
+    page_id: 75502
+    namespace: 6
+    redirect: false
   - title: "File:Letter to Mr Britten.jpg"
     page_id: 53939
     namespace: 6
@@ -75978,6 +76774,10 @@ pages:
     redirect: false
   - title: "File:Liz Danforth - Bert.jpg"
     page_id: 29752
+    namespace: 6
+    redirect: false
+  - title: "File:Liz Danforth - Black Rain.jpg"
+    page_id: 75277
     namespace: 6
     redirect: false
   - title: "File:Liz Danforth - Brambles of Mordor.png"
@@ -76144,6 +76944,10 @@ pages:
     page_id: 29757
     namespace: 6
     redirect: false
+  - title: "File:Liz Danforth - Witch-king of Angmar.jpg"
+    page_id: 75283
+    namespace: 6
+    redirect: false
   - title: "File:Liz Danforth - Ûvatha the Horseman.jpeg"
     page_id: 70856
     namespace: 6
@@ -76170,6 +76974,10 @@ pages:
     redirect: false
   - title: "File:Logo FantastikA copy.jpg"
     page_id: 65378
+    namespace: 6
+    redirect: false
+  - title: "File:Logo Novo Vertical 2026 Transparente.png"
+    page_id: 75266
     namespace: 6
     redirect: false
   - title: "File:Logo STB Wiki.png"
@@ -76436,6 +77244,18 @@ pages:
     page_id: 40234
     namespace: 6
     redirect: false
+  - title: "File:LossothKing Moria.png"
+    page_id: 75450
+    namespace: 6
+    redirect: false
+  - title: "File:LossothKing TRoP.png"
+    page_id: 75358
+    namespace: 6
+    redirect: false
+  - title: "File:LossothKing in Gundabad.png"
+    page_id: 75435
+    namespace: 6
+    redirect: false
   - title: "File:Lost Chaucer.jpg"
     page_id: 56339
     namespace: 6
@@ -76676,6 +77496,10 @@ pages:
     page_id: 70020
     namespace: 6
     redirect: false
+  - title: "File:LotRCircleOfConflict Cover.webp"
+    page_id: 75237
+    namespace: 6
+    redirect: false
   - title: "File:LotRPaintingGuideTsm.png"
     page_id: 70092
     namespace: 6
@@ -76790,6 +77614,86 @@ pages:
     redirect: false
   - title: "File:Luca Bonatti - Shelob.jpg"
     page_id: 40244
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Eighth Shield.png"
+    page_id: 75537
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Fifth Shield.png"
+    page_id: 75534
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - First Shield.png"
+    page_id: 75530
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Fourth Shield.png"
+    page_id: 75533
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Ninth Shield.png"
+    page_id: 75538
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 1.png"
+    page_id: 75540
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 2.png"
+    page_id: 75541
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 3.png"
+    page_id: 75542
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 4.png"
+    page_id: 75543
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 5.png"
+    page_id: 75544
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 6.png"
+    page_id: 75545
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 7.png"
+    page_id: 75546
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Pictogram 8.png"
+    page_id: 75547
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Second Shield.png"
+    page_id: 75531
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Seventh Shield.png"
+    page_id: 75536
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Sixth Shield.png"
+    page_id: 75535
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Tenth Shield.png"
+    page_id: 75539
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow - Third Shield.png"
+    page_id: 75532
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Eorl's Hallow.jpg"
+    page_id: 75529
+    namespace: 6
+    redirect: false
+  - title: "File:Lucas Slominski - Forlaw Tapestry Triptych.png"
+    page_id: 75550
     namespace: 6
     redirect: false
   - title: "File:Lugburz.jpg"
@@ -76978,6 +77882,10 @@ pages:
     redirect: false
   - title: "File:Luis F. Bejarano - Vinyamar.jpg"
     page_id: 40432
+    namespace: 6
+    redirect: false
+  - title: "File:Luis Royo - Eloeklo.jpg"
+    page_id: 75520
     namespace: 6
     redirect: false
   - title: "File:Lukasz Jaskolski - Fastred.jpg"
@@ -78432,6 +79340,10 @@ pages:
     page_id: 72438
     namespace: 6
     redirect: false
+  - title: "File:MEQ - A Spy in Isengard (German Cover).jpg"
+    page_id: 75292
+    namespace: 6
+    redirect: false
   - title: "File:MEQ - A Spy in Isengard (Spanish Cover).jpg"
     page_id: 72425
     namespace: 6
@@ -78448,6 +79360,10 @@ pages:
     page_id: 72439
     namespace: 6
     redirect: false
+  - title: "File:MEQ - Mines of Moria (German Cover).jpg"
+    page_id: 75295
+    namespace: 6
+    redirect: false
   - title: "File:MEQ - Mines of Moria (Spanish Cover).jpg"
     page_id: 72440
     namespace: 6
@@ -78458,6 +79374,14 @@ pages:
     redirect: false
   - title: "File:MEQ - Rescue in Mirkwood.jpg"
     page_id: 31080
+    namespace: 6
+    redirect: false
+  - title: "File:MEQ - Treason at Helm's Deep (German Cover 1).jpg"
+    page_id: 75293
+    namespace: 6
+    redirect: false
+  - title: "File:MEQ - Treason at Helm's Deep (German Cover 2).jpg"
+    page_id: 75294
     namespace: 6
     redirect: false
   - title: "File:MEQ - Treason at Helm's Deep (Spanish Cover).jpg"
@@ -78496,6 +79420,14 @@ pages:
     page_id: 29228
     namespace: 6
     redirect: false
+  - title: "File:MERP - Haruze Court in Harnendor.jpg"
+    page_id: 75622
+    namespace: 6
+    redirect: false
+  - title: "File:MERP - Haruze.png"
+    page_id: 75623
+    namespace: 6
+    redirect: false
   - title: "File:MERP - Lost Realm of Cardolan.jpg"
     page_id: 26245
     namespace: 6
@@ -78506,6 +79438,10 @@ pages:
     redirect: false
   - title: "File:MERP - Mouths of the Entwash.jpg"
     page_id: 26287
+    namespace: 6
+    redirect: false
+  - title: "File:MERP - Treating with the Haruze.jpg"
+    page_id: 75624
     namespace: 6
     redirect: false
   - title: "File:MERP - Warlords of the Desert.jpg"
@@ -78640,6 +79576,10 @@ pages:
     page_id: 75073
     namespace: 6
     redirect: false
+  - title: "File:MTG The Hobbit Gift Bundle Die d20.png"
+    page_id: 75130
+    namespace: 6
+    redirect: false
   - title: "File:MTG The Hobbit Prelease Die d20 Blue.png"
     page_id: 75074
     namespace: 6
@@ -78760,6 +79700,10 @@ pages:
     page_id: 71505
     namespace: 6
     redirect: false
+  - title: "File:Magic the Gathering - Middle-earth Booster Kit.jpeg"
+    page_id: 75327
+    namespace: 6
+    redirect: false
   - title: "File:Magic the Gathering - Óin the Brave.jpg"
     page_id: 74956
     namespace: 6
@@ -78806,6 +79750,10 @@ pages:
     redirect: false
   - title: "File:Magical Tales.jpg"
     page_id: 45263
+    namespace: 6
+    redirect: false
+  - title: "File:Maglor.jpg"
+    page_id: 75319
     namespace: 6
     redirect: false
   - title: "File:Main page - Adaptations.webp"
@@ -80432,6 +81380,10 @@ pages:
     page_id: 46884
     namespace: 6
     redirect: false
+  - title: "File:Mark Maxwell - Poison.jpg"
+    page_id: 75504
+    namespace: 6
+    redirect: false
   - title: "File:Mark Poole - Anduin.jpg"
     page_id: 30039
     namespace: 6
@@ -80462,6 +81414,10 @@ pages:
     redirect: false
   - title: "File:Markella Kavenagh.jpg"
     page_id: 63742
+    namespace: 6
+    redirect: false
+  - title: "File:Marker-icon-uncertain.png"
+    page_id: 75472
     namespace: 6
     redirect: false
   - title: "File:Marta Nael - Mount Doom.jpg"
@@ -81400,6 +82356,10 @@ pages:
     page_id: 53641
     namespace: 6
     redirect: false
+  - title: "File:Matt Stewart - Belladonna Took.jpg"
+    page_id: 75410
+    namespace: 6
+    redirect: false
   - title: "File:Matt Stewart - Beneath the Dragon.jpg"
     page_id: 53646
     namespace: 6
@@ -81764,6 +82724,10 @@ pages:
     page_id: 56617
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - Buttons on the Doorstep.jpg"
+    page_id: 75444
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - Calmacil.jpg"
     page_id: 50173
     namespace: 6
@@ -81866,6 +82830,10 @@ pages:
     redirect: false
   - title: "File:Matěj Čadil - Eilenach.jpg"
     page_id: 32584
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - Elanor with a Parasol Mushroom.jpg"
+    page_id: 75560
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - Elanor.jpg"
@@ -82012,6 +82980,10 @@ pages:
     page_id: 32579
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - Heady Vintage.jpg"
+    page_id: 75441
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - Helm Hammerhand's last stand.jpg"
     page_id: 56615
     namespace: 6
@@ -82042,6 +83014,10 @@ pages:
     redirect: false
   - title: "File:Matěj Čadil - I will now risk a little real light.jpg"
     page_id: 60605
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - I'll Be an Orc no More.jpg"
+    page_id: 75439
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - In Faery.jpg"
@@ -82140,6 +83116,10 @@ pages:
     page_id: 55441
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - Mrs Maggot.jpg"
+    page_id: 75620
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - Nargothrond.jpg"
     page_id: 33422
     namespace: 6
@@ -82158,6 +83138,10 @@ pages:
     redirect: false
   - title: "File:Matěj Čadil - Night in Mirkwood.jpg"
     page_id: 67067
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - Noel.jpg"
+    page_id: 75448
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - Noirinan.jpg"
@@ -82236,6 +83220,10 @@ pages:
     page_id: 67011
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - Seeds of Learning.jpg"
+    page_id: 75446
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - Shield of Gil-galad.jpg"
     page_id: 60622
     namespace: 6
@@ -82254,6 +83242,10 @@ pages:
     redirect: false
   - title: "File:Matěj Čadil - Song of Durin.jpeg"
     page_id: 71118
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - Sting.jpg"
+    page_id: 75440
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - Stones of Pride.jpg"
@@ -82286,6 +83278,10 @@ pages:
     redirect: false
   - title: "File:Matěj Čadil - The Black Serpent of Harad.jpg"
     page_id: 57906
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - The Crown of Gondor.jpg"
+    page_id: 75445
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - The Curious Fox.jpg"
@@ -82388,6 +83384,10 @@ pages:
     page_id: 75081
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - The Last Kings Fleeting Flame.jpg"
+    page_id: 75443
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - The Light of Hope - Vingilot.png"
     page_id: 60625
     namespace: 6
@@ -82464,6 +83464,10 @@ pages:
     page_id: 60619
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - The Throne of Gondor.jpg"
+    page_id: 75447
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - The Tower of Cirith Ungol.jpg"
     page_id: 58446
     namespace: 6
@@ -82498,6 +83502,10 @@ pages:
     redirect: false
   - title: "File:Matěj Čadil - Tom and Goldberry's First Meeting.jpeg"
     page_id: 53417
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - Tower Hall of Minas Tirith.jpg"
+    page_id: 75442
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - Tower of Tar-Meneldur.jpg"
@@ -82540,12 +83548,20 @@ pages:
     page_id: 74115
     namespace: 6
     redirect: false
+  - title: "File:Matěj Čadil - Where the Sun Sails and the Moon Walks.jpg"
+    page_id: 75497
+    namespace: 6
+    redirect: false
   - title: "File:Matěj Čadil - Winter Hobbit Door.jpg"
     page_id: 71142
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil - Woodhall.jpg"
     page_id: 32590
+    namespace: 6
+    redirect: false
+  - title: "File:Matěj Čadil - Éowyn and Faramir upon the Walls.jpg"
+    page_id: 75510
     namespace: 6
     redirect: false
   - title: "File:Matěj Čadil A Fell Beast at Barad-dûr.jpg"
@@ -82704,6 +83720,14 @@ pages:
     page_id: 47405
     namespace: 6
     redirect: false
+  - title: "File:Maurice Sendak - Study of Bilbo Baggins and Gandalf.jpg"
+    page_id: 75212
+    namespace: 6
+    redirect: false
+  - title: "File:Maurice Sendak.jpeg"
+    page_id: 75214
+    namespace: 6
+    redirect: false
   - title: "File:Maxim Baldry 2019.jpg"
     page_id: 63314
     namespace: 6
@@ -82754,6 +83778,10 @@ pages:
     redirect: false
   - title: "File:Melissa Benson - Doors of Night.jpeg"
     page_id: 72758
+    namespace: 6
+    redirect: false
+  - title: "File:Melissa Benson - Dwarven Ring of Thélor's Tribe.jpg"
+    page_id: 75282
     namespace: 6
     redirect: false
   - title: "File:Melissa Benson - Gates of Morning.jpeg"
@@ -82830,6 +83858,10 @@ pages:
     redirect: false
   - title: "File:Merp 1986a.jpg"
     page_id: 25422
+    namespace: 6
+    redirect: false
+  - title: "File:Merp A Campaign 1st ed.jpg"
+    page_id: 75357
     namespace: 6
     redirect: false
   - title: "File:Merp A Campaign.jpg"
@@ -83588,10 +84620,6 @@ pages:
     page_id: 57914
     namespace: 6
     redirect: false
-  - title: "File:Middle-earth- Shadow of War .png"
-    page_id: 68988
-    namespace: 6
-    redirect: false
   - title: "File:Middle-earth.png"
     page_id: 31634
     namespace: 6
@@ -83766,6 +84794,10 @@ pages:
     redirect: false
   - title: "File:Midjourney - Ælfheah.png"
     page_id: 64973
+    namespace: 6
+    redirect: false
+  - title: "File:Miffykei.jpg"
+    page_id: 75335
     namespace: 6
     redirect: false
   - title: "File:Mikael Persbrandt.jpg"
@@ -84524,6 +85556,10 @@ pages:
     page_id: 71203
     namespace: 6
     redirect: false
+  - title: "File:Mithril Miniatures - Witch-king Shadows of Angmar Limited Edition.jpg"
+    page_id: 75569
+    namespace: 6
+    redirect: false
   - title: "File:Mithril logo.png"
     page_id: 26087
     namespace: 6
@@ -84570,6 +85606,10 @@ pages:
     redirect: false
   - title: "File:Moose Jaw Times-Herald Weekend Magazine (Vol. 18, No. 35) - Top.jpg"
     page_id: 45670
+    namespace: 6
+    redirect: false
+  - title: "File:Mop.png"
+    page_id: 75114
     namespace: 6
     redirect: false
   - title: "File:More People's Guide to J.R.R. Tolkien.jpg"
@@ -86200,6 +87240,10 @@ pages:
     page_id: 63789
     namespace: 6
     redirect: false
+  - title: "File:Nazgnagôl Theo.png"
+    page_id: 75465
+    namespace: 6
+    redirect: false
   - title: "File:Nazguls Citadel.jpg"
     page_id: 29542
     namespace: 6
@@ -87080,6 +88124,10 @@ pages:
     page_id: 70895
     namespace: 6
     redirect: false
+  - title: "File:Omar Rayyan - Bilbo and Gollum.jpg"
+    page_id: 75128
+    namespace: 6
+    redirect: false
   - title: "File:Omar Rayyan - Bûrat.png"
     page_id: 45536
     namespace: 6
@@ -87104,6 +88152,10 @@ pages:
     page_id: 29813
     namespace: 6
     redirect: false
+  - title: "File:Omar Rayyan - Mirkwood Spider.jpg"
+    page_id: 75127
+    namespace: 6
+    redirect: false
   - title: "File:Omar Rayyan - Noble Hound.jpg"
     page_id: 29812
     namespace: 6
@@ -87124,12 +88176,20 @@ pages:
     page_id: 30078
     namespace: 6
     redirect: false
+  - title: "File:Omar Rayyan - Trolls to Stone.jpg"
+    page_id: 75126
+    namespace: 6
+    redirect: false
   - title: "File:Omar Rayyan - Tûma.png"
     page_id: 45533
     namespace: 6
     redirect: false
   - title: "File:Omar Rayyan - Ufthak.jpg"
     page_id: 29992
+    namespace: 6
+    redirect: false
+  - title: "File:Omar Rayyan - We Have Come to Kill.jpg"
+    page_id: 75125
     namespace: 6
     redirect: false
   - title: "File:Omar Rayyan - Wuluag.jpg"
@@ -88056,6 +89116,10 @@ pages:
     page_id: 71126
     namespace: 6
     redirect: false
+  - title: "File:Pauline Baynes - The Company climbs the Mountain-path.jpg"
+    page_id: 75218
+    namespace: 6
+    redirect: false
   - title: "File:Pauline Baynes - The Fellowship.png"
     page_id: 39293
     namespace: 6
@@ -88426,6 +89490,10 @@ pages:
     redirect: false
   - title: "File:Pete Fenlon - Map of Middle-earth (large).jpg"
     page_id: 16743
+    namespace: 6
+    redirect: false
+  - title: "File:Pete Fenlon - Map of Middle-earth (unlabeled).jpg"
+    page_id: 75627
     namespace: 6
     redirect: false
   - title: "File:Peter Alford - The Lord of the Rings.jpg"
@@ -89780,6 +90848,10 @@ pages:
     page_id: 73197
     namespace: 6
     redirect: false
+  - title: "File:Puppeter template.svg"
+    page_id: 75110
+    namespace: 6
+    redirect: false
   - title: "File:Purtill.jpg"
     page_id: 11076
     namespace: 6
@@ -90176,7 +91248,7 @@ pages:
     page_id: 74067
     namespace: 6
     redirect: false
-  - title: "File:Quinton Hoover - Alatar.jpg"
+  - title: "File:Quinton Hoover - Alatar the Hunter.jpg"
     page_id: 5406
     namespace: 6
     redirect: false
@@ -90198,6 +91270,10 @@ pages:
     redirect: false
   - title: "File:Quinton Hoover - Halbarad.jpg"
     page_id: 26621
+    namespace: 6
+    redirect: false
+  - title: "File:Quinton Hoover - Healing Herbs.jpg"
+    page_id: 75516
     namespace: 6
     redirect: false
   - title: "File:Quinton Hoover - Orc-mounts.jpg"
@@ -90788,6 +91864,18 @@ pages:
     page_id: 37072
     namespace: 6
     redirect: false
+  - title: "File:Randy Asplund - Plague of Wights.jpg"
+    page_id: 75491
+    namespace: 6
+    redirect: false
+  - title: "File:Randy Asplund - Star-glass.jpg"
+    page_id: 75284
+    namespace: 6
+    redirect: false
+  - title: "File:Randy Asplund - Sting.jpg"
+    page_id: 75285
+    namespace: 6
+    redirect: false
   - title: "File:Randy Asplund-Faith - Arkenstone.png"
     page_id: 31736
     namespace: 6
@@ -90998,6 +92086,10 @@ pages:
     redirect: false
   - title: "File:Rebecca Guay - Galadhrim.jpg"
     page_id: 35138
+    namespace: 6
+    redirect: false
+  - title: "File:Rebecca Guay - Galadriel Light of Valinor.png"
+    page_id: 75345
     namespace: 6
     redirect: false
   - title: "File:Rebecca Knudson - Lothlórien.jpg"
@@ -91632,6 +92724,10 @@ pages:
     page_id: 12399
     namespace: 6
     redirect: false
+  - title: "File:Rob Alexander - Rohan Deco Assets - Stables and Barns.jpg"
+    page_id: 75202
+    namespace: 6
+    redirect: false
   - title: "File:Rob Alexander - Sacrifice of Form.jpg"
     page_id: 12401
     namespace: 6
@@ -91685,6 +92781,10 @@ pages:
     namespace: 6
     redirect: false
   - title: "File:Rob Alexander - The Witch King of Angmar.jpg"
+    page_id: 75279
+    namespace: 6
+    redirect: false
+  - title: "File:Rob Alexander - The Witch-king Unleashed.jpg"
     page_id: 12410
     namespace: 6
     redirect: false
@@ -92050,6 +93150,10 @@ pages:
     redirect: false
   - title: "File:Ron Chironna - Black Arrow.jpg"
     page_id: 70913
+    namespace: 6
+    redirect: false
+  - title: "File:Ron Chironna - Black Horse.jpg"
+    page_id: 75489
     namespace: 6
     redirect: false
   - title: "File:Ron Chironna - Drums.jpg"
@@ -93896,6 +95000,10 @@ pages:
     page_id: 38088
     namespace: 6
     redirect: false
+  - title: "File:SWJ - Nivrim.png"
+    page_id: 75364
+    namespace: 6
+    redirect: false
   - title: "File:SWJ Sampling Plan of Bree.png"
     page_id: 74885
     namespace: 6
@@ -94692,6 +95800,10 @@ pages:
     page_id: 68568
     namespace: 6
     redirect: false
+  - title: "File:Sergio Botero - The Fall of Fornost.jpeg"
+    page_id: 75398
+    namespace: 6
+    redirect: false
   - title: "File:Sergio-botero-tcoh-brodda-concept-old-web.jpg"
     page_id: 68746
     namespace: 6
@@ -94710,6 +95822,10 @@ pages:
     redirect: false
   - title: "File:Shadow of Mordor - Black Hand of Sauron.jpg"
     page_id: 64597
+    namespace: 6
+    redirect: false
+  - title: "File:Shadow of Mordor - Blue Wizards.png"
+    page_id: 68988
     namespace: 6
     redirect: false
   - title: "File:Shadow of Mordor - Castar.png"
@@ -94850,6 +95966,10 @@ pages:
     redirect: false
   - title: "File:Shadow of War - Minas Morgul.jpg"
     page_id: 56433
+    namespace: 6
+    redirect: false
+  - title: "File:Shadow of War - Mithril Edition Map.jpg"
+    page_id: 75725
     namespace: 6
     redirect: false
   - title: "File:Shadow of War - Nazgul.jpg"
@@ -95652,6 +96772,10 @@ pages:
     page_id: 66716
     namespace: 6
     redirect: false
+  - title: "File:Sock block.svg"
+    page_id: 75111
+    namespace: 6
+    redirect: false
   - title: "File:Solvey Corbett - Aldamir.jpg"
     page_id: 30003
     namespace: 6
@@ -95732,10 +96856,6 @@ pages:
     page_id: 62326
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Aftermath at Isengard.jpg"
-    page_id: 9684
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Annatar and Celebrimbor.jpg"
     page_id: 51629
     namespace: 6
@@ -95748,56 +96868,16 @@ pages:
     page_id: 40140
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Aragorn 3.jpg"
-    page_id: 40141
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Aragorn 4.jpg"
-    page_id: 40142
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Aragorn and the Hobbits.jpg"
-    page_id: 40143
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Aragorn hunts for Gollum.jpg"
     page_id: 62325
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Aragorn.jpg"
-    page_id: 40144
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Arwen - Flight to the Ford.jpg"
     page_id: 40145
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Arwen 2.jpg"
-    page_id: 40146
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Arwen 3.jpg"
-    page_id: 40147
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Arwen Coronation.jpg"
-    page_id: 40148
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Arwen in Rivendell 2.jpg"
-    page_id: 51345
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Arwen in Rivendell.jpg"
-    page_id: 40149
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Arwen in the Autumn.jpg"
     page_id: 40150
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Arwen.jpg"
-    page_id: 40151
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - At Aragorn's tomb.jpg"
@@ -95808,28 +96888,12 @@ pages:
     page_id: 53204
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Balrog and Gandalf in Moria.JPG"
-    page_id: 19796
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Battle Under Trees, Elves and Orca.jpeg"
     page_id: 52929
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Boromir 2.jpg"
     page_id: 40152
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Boromir 3.jpg"
-    page_id: 40153
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Boromir and Faramir 2.jpg"
-    page_id: 40154
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Boromir and Faramir.jpg"
-    page_id: 40155
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Boromir and the Shards of Narsil.jpg"
@@ -95840,36 +96904,12 @@ pages:
     page_id: 40157
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Celeborn.jpg"
-    page_id: 40158
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Coronation.jpg"
-    page_id: 40159
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Curufin.jpeg"
     page_id: 53173
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Dawn Take You All.jpg"
     page_id: 51342
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Dwalin.jpg"
-    page_id: 51340
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Elrond and Arwen.jpg"
-    page_id: 40160
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Elrond in the Second Age.jpg"
-    page_id: 40161
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Elrond.jpg"
-    page_id: 40162
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Elu Thingol.jpeg"
@@ -95882,18 +96922,6 @@ pages:
     redirect: false
   - title: "File:Soni Alcorn-Hender - Eol the Dark Elf.jpeg"
     page_id: 53172
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Fangorn.jpg"
-    page_id: 19795
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Faramir 2.jpg"
-    page_id: 40174
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Faramir.jpg"
-    page_id: 40175
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Feanor colour study.jpeg"
@@ -95920,22 +96948,6 @@ pages:
     page_id: 54134
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - For Frodo.jpg"
-    page_id: 40176
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo 2.jpg"
-    page_id: 40177
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo 3.jpg"
-    page_id: 40178
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo Baggins.jpg"
-    page_id: 40185
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Frodo and Gandalf.jpg"
     page_id: 53614
     namespace: 6
@@ -95944,32 +96956,8 @@ pages:
     page_id: 40179
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo and Sam in the Autumn.jpg"
-    page_id: 40180
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo and Sam on Mount Doom 2.jpg"
-    page_id: 40181
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo and Sam on Mount Doom.jpg"
-    page_id: 40182
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo and Sam.jpg"
-    page_id: 40183
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Frodo and Shelob.jpg"
-    page_id: 40184
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Galadriel 2.jpg"
     page_id: 40186
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Galadriel and Celeborn.jpg"
-    page_id: 40187
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Galadriel.jpg"
@@ -95980,64 +96968,12 @@ pages:
     page_id: 40189
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Gandalf and Frodo.jpg"
-    page_id: 40190
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Gandalf comes to Bag End.jpg"
-    page_id: 40192
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Gandalf in the Shire.jpg"
-    page_id: 40191
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Gandalf the Grey.jpg"
-    page_id: 40193
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Gandalf.jpg"
-    page_id: 40194
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Gil-galad at the Last Alliance.jpg"
-    page_id: 9619
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Gilded Arwen icon.jpg"
-    page_id: 54137
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Gimli and Galadriel.jpg"
     page_id: 66604
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Glorfindel.jpg"
-    page_id: 19818
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Grey Havens.jpg"
-    page_id: 19794
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Haldir 2.jpg"
-    page_id: 40195
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Haldir 3.jpg"
-    page_id: 40196
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Haldir and Legolas.jpg"
-    page_id: 40197
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Haldir's Death.jpg"
     page_id: 40199
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Haldir.jpg"
-    page_id: 40198
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Hobbits Hiding.jpg"
@@ -96048,10 +96984,6 @@ pages:
     page_id: 55263
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - It's my burden.jpg"
-    page_id: 51344
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - King of the Dead.jpg"
     page_id: 40201
     namespace: 6
@@ -96060,28 +96992,8 @@ pages:
     page_id: 55262
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Legolas.jpg"
-    page_id: 40202
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Lórien 2.jpg"
-    page_id: 40203
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Lórien Boat.jpg"
     page_id: 40204
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Lórien Flets.jpg"
-    page_id: 40205
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Lórien.jpg"
-    page_id: 40206
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Meduseld.jpg"
-    page_id: 40207
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Melkor Morgoth.jpg"
@@ -96092,52 +97004,20 @@ pages:
     page_id: 52866
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Minas Tirith.jpg"
-    page_id: 40208
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Mitheithel Bridge.jpg"
     page_id: 62327
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Moon Runes.jpg"
-    page_id: 51343
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Mordor Landscape.jpg"
-    page_id: 40210
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Morgul Vale.jpg"
-    page_id: 9617
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Moria Gate.jpg"
     page_id: 40209
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Mouth of Sauron.jpg"
-    page_id: 19793
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Nazgul in Mordor.jpg"
-    page_id: 40211
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Old Man Willow.jpg"
     page_id: 66605
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - Radagast.jpeg"
-    page_id: 53203
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Rivendell 2.jpg"
     page_id: 40212
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Rivendell 3.jpg"
-    page_id: 40213
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Rivendell in the Autumn.jpg"
@@ -96146,10 +97026,6 @@ pages:
     redirect: false
   - title: "File:Soni Alcorn-Hender - Rivendell.jpg"
     page_id: 40215
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Sam and Shelob.jpg"
-    page_id: 40216
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Sam in the Autumn.jpg"
@@ -96168,16 +97044,8 @@ pages:
     page_id: 52013
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - The Fellowship in Moria.jpg"
-    page_id: 40218
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - The Lonely Mountain.jpg"
     page_id: 54418
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - The Mirror of Galadriel.jpg"
-    page_id: 40219
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - The Old Forest.jpg"
@@ -96188,20 +97056,8 @@ pages:
     page_id: 52012
     namespace: 6
     redirect: false
-  - title: "File:Soni Alcorn-Hender - The Shire.jpg"
-    page_id: 40220
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Thorin, vengeance of dwarves.jpg"
-    page_id: 51339
-    namespace: 6
-    redirect: false
   - title: "File:Soni Alcorn-Hender - Thranduil in Winter.jpg"
     page_id: 54898
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Thranduil.jpg"
-    page_id: 51341
     namespace: 6
     redirect: false
   - title: "File:Soni Alcorn-Hender - Treebeard.jpeg"
@@ -96214,50 +97070,6 @@ pages:
     redirect: false
   - title: "File:Soni Alcorn-Hender - Witch-king Rising.jpg"
     page_id: 19792
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - You bow to no-one.jpg"
-    page_id: 52074
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éomer 2.jpg"
-    page_id: 40164
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éomer 3.jpg"
-    page_id: 40165
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éomer.jpg"
-    page_id: 40166
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn 2.jpg"
-    page_id: 40167
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn 3.jpg"
-    page_id: 40168
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn 4.jpg"
-    page_id: 40169
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn 5.jpg"
-    page_id: 40170
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn and the Nazgul.jpg"
-    page_id: 40171
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn in the Autumn.jpg"
-    page_id: 40172
-    namespace: 6
-    redirect: false
-  - title: "File:Soni Alcorn-Hender - Éowyn.jpg"
-    page_id: 40173
     namespace: 6
     redirect: false
   - title: "File:Sophia Nomvete.jpg"
@@ -97384,6 +98196,10 @@ pages:
     page_id: 30010
     namespace: 6
     redirect: false
+  - title: "File:Steven Cavallo - Corpse-candle.jpg"
+    page_id: 75488
+    namespace: 6
+    redirect: false
   - title: "File:Steven Cavallo - Plague.jpg"
     page_id: 29973
     namespace: 6
@@ -97542,6 +98358,10 @@ pages:
     redirect: false
   - title: "File:Steven White Jr. - East Road.png"
     page_id: 67607
+    namespace: 6
+    redirect: false
+  - title: "File:Steven White Jr. - Eregion.png"
+    page_id: 75454
     namespace: 6
     redirect: false
   - title: "File:Steven White Jr. - Europe.gif"
@@ -97744,6 +98564,10 @@ pages:
     page_id: 67023
     namespace: 6
     redirect: false
+  - title: "File:Summoning - Nightshade Forests.jpg"
+    page_id: 75478
+    namespace: 6
+    redirect: false
   - title: "File:Summoning Minas Morgul.jpg"
     page_id: 22184
     namespace: 6
@@ -97852,6 +98676,10 @@ pages:
     page_id: 23912
     namespace: 6
     redirect: false
+  - title: "File:System-users.svg"
+    page_id: 75109
+    namespace: 6
+    redirect: false
   - title: "File:T.M. Doran.jpg"
     page_id: 67086
     namespace: 6
@@ -97894,6 +98722,10 @@ pages:
     redirect: false
   - title: "File:TG 2010.png"
     page_id: 30150
+    namespace: 6
+    redirect: false
+  - title: "File:TG Header - Mordor 2.webp"
+    page_id: 75704
     namespace: 6
     redirect: false
   - title: "File:TG Header - Mordor.webp"
@@ -98046,6 +98878,10 @@ pages:
     redirect: false
   - title: "File:Tar-Palantir in Rings of Power (1).png"
     page_id: 70780
+    namespace: 6
+    redirect: false
+  - title: "File:Tara Rueping - Throne of Annúminas.jpg"
+    page_id: 75554
     namespace: 6
     redirect: false
   - title: "File:Tatyafinwe - Ecthelion of the Fountain.jpg"
@@ -98930,6 +99766,10 @@ pages:
     redirect: false
   - title: "File:Ted Nasmith - Rivendell 2nd.jpg"
     page_id: 39372
+    namespace: 6
+    redirect: false
+  - title: "File:Ted Nasmith - Rivendell Looking West.png"
+    page_id: 75217
     namespace: 6
     redirect: false
   - title: "File:Ted Nasmith - Rivendell.jpg"
@@ -104308,6 +105148,10 @@ pages:
     page_id: 7249
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings (film series) - Sauron & Gil-galad.png"
+    page_id: 75343
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings (film series) - Snowmane.jpg"
     page_id: 71688
     namespace: 6
@@ -104326,6 +105170,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings (film series) - Éored Warrior.jpg"
     page_id: 71753
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings (film series) - Éowyn & Faramir.jpg"
+    page_id: 75342
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings (musical) LOGO.jpg"
@@ -104734,6 +105582,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings - The Fellowship of the Ring - Bounder.png"
     page_id: 72397
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings - The Fellowship of the Ring - Bow of the Galadhrim.png"
+    page_id: 75420
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings - The Fellowship of the Ring - Bucklebury Ferry.jpg"
@@ -105270,6 +106122,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings - The Fellowship of the Rings - Frodo and the Mirror of Galadriel.png"
     page_id: 69096
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings - The Hunt for Gollum - Thranduil.png"
+    page_id: 75562
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings - The Hunt for Gollum Logo.png"
@@ -106176,6 +107032,10 @@ pages:
     page_id: 7446
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings - The Two Towers - Guma - Plains Farmer.jpg"
+    page_id: 75416
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings - The Two Towers - Haleth.jpg"
     page_id: 46480
     namespace: 6
@@ -106426,6 +107286,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings - The Two Towers - Uglúk.jpg"
     page_id: 9467
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings - The Two Towers - Unferth - Gríma's Bodyguard.jpg"
+    page_id: 75411
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings - The Two Towers - Warg.jpg"
@@ -107344,6 +108208,10 @@ pages:
     page_id: 52892
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings Musical - Watermill Theatre 2023.jpg"
+    page_id: 75470
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings OV 1968.gif"
     page_id: 62808
     namespace: 6
@@ -107658,6 +108526,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings Online - Barrowfield.jpg"
     page_id: 69840
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings Online - Battle under the trees.jpg"
+    page_id: 75350
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings Online - Bay of Belfalas.jpg"
@@ -109372,6 +110244,10 @@ pages:
     page_id: 38370
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings Online - Oathbreakers.jpg"
+    page_id: 75351
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings Online - Odovacar Bolger.jpg"
     page_id: 51663
     namespace: 6
@@ -109940,6 +110816,10 @@ pages:
     page_id: 65716
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings Online - Undergate.jpg"
+    page_id: 75349
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings Online - Underharrow.jpg"
     page_id: 59529
     namespace: 6
@@ -110472,6 +111352,10 @@ pages:
     page_id: 50413
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings Trading Card Game - Birchseed - Tall Statesman.jpg"
+    page_id: 75415
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings Trading Card Game - Brand, King of Dale.jpg"
     page_id: 50397
     namespace: 6
@@ -110586,6 +111470,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings Trading Card Game - Grimir - Dwarven Emissary.jpg"
     page_id: 73892
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings Trading Card Game - Guma - Plains Farmer.jpg"
+    page_id: 75417
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings Trading Card Game - Halbarad, Ranger of the North.jpg"
@@ -110770,6 +111658,10 @@ pages:
     redirect: false
   - title: "File:The Lord of the Rings Trading Card Game - Turgon - Man of Belfalas .jpg"
     page_id: 74280
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings Trading Card Game - Unferth - Gríma's Bodyguard.jpg"
+    page_id: 75412
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings Trading Card Game - Uruviel - Maid of Lórien.jpg"
@@ -111024,6 +111916,10 @@ pages:
     page_id: 37594
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings- Legolas - Promotional Image.jpg"
+    page_id: 75751
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings- The Battle for Middle-earth II box.jpg"
     page_id: 20544
     namespace: 6
@@ -111156,6 +112052,70 @@ pages:
     page_id: 37536
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings-The Fellowship of the Ring-Parth Galen Scene.jpg"
+    page_id: 75168
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Fellowship of the Ring-The Breaking of the Fellowship Scene.jpg"
+    page_id: 75169
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Fellowship of the Ring-The Evenstar Scene.jpg"
+    page_id: 75165
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Fellowship of the Ring-The Fighting Uruk-hai Scene.jpg"
+    page_id: 75166
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Fellowship of the Ring-The Great River Scene.jpg"
+    page_id: 75167
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Allegiance to Denethor Scene.jpg"
+    page_id: 75136
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Breaking the Gate Scene.jpg"
+    page_id: 75146
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Courage is the Best Defense.jpg"
+    page_id: 75135
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Denethor's Madness Scene.jpg"
+    page_id: 75148
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Dwimorberg-The Haunted Mountain Scene.jpg"
+    page_id: 75140
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Grond-The Hammer of the Underworld Scene.jpg"
+    page_id: 75144
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Homeward Bound Scene.jpg"
+    page_id: 75164
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-I Can't Carry It...But I Can Carry You Scene.jpg"
+    page_id: 75159
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-In the Company of Orcs Scene.jpg"
+    page_id: 75157
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Marshalling at Dunharrow Scene.jpg"
+    page_id: 75139
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Mount Doom Scene.jpg"
+    page_id: 75161
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings-The Return of the King-Oaths Fulfilled Scene.jpg"
     page_id: 75012
     namespace: 6
@@ -111164,8 +112124,200 @@ pages:
     page_id: 75010
     namespace: 6
     redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Shieldmaiden of Rohan Scene.jpg"
+    page_id: 75153
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Battle of Pelennor Fields Scene.jpg"
+    page_id: 75150
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Black Ships Scene.jpg"
+    page_id: 75152
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Choices of Master Samwise Scene.jpg"
+    page_id: 75147
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Eagles Are Coming Scene.jpg"
+    page_id: 75162
+    namespace: 6
+    redirect: false
   - title: "File:The Lord of the Rings-The Return of the King-The Fall of Osgiliath Scene.jpg"
     page_id: 75011
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Land of Shadow Scene.jpg"
+    page_id: 75158
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Last Move Scene.jpg"
+    page_id: 75160
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Muster of Rohan Scene.jpg"
+    page_id: 75141
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Nazgul and His Prey Scene.jpg"
+    page_id: 75151
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Parting of Sam and Frodo Scene.jpg"
+    page_id: 75137
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Passing of Theoden Scene.jpg"
+    page_id: 75155
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Paths of the Dead Scene.jpg"
+    page_id: 75142
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Pyre of Denethor Scene.jpg"
+    page_id: 75149
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Return of the King Scene.jpg"
+    page_id: 75163
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Sacrifice of Faramir Scene.jpg"
+    page_id: 75138
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Seige of Gondor Scene.jpg"
+    page_id: 75143
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Stairs of Cirith Ungol Scene.jpg"
+    page_id: 75134
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Tombs of the Stewards Scene.jpg"
+    page_id: 75145
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-The Tower of Cirith Ungol Scene.jpg"
+    page_id: 75156
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Return of the King-Victory at Minas Tirith Scene.jpg"
+    page_id: 75154
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Arwen's Fate Scene.jpg"
+    page_id: 75185
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Don't Be Hasty Master Meriadoc Scene.jpg"
+    page_id: 75190
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Ent Draft Scene.jpg"
+    page_id: 75180
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Entmoot Scene.jpg"
+    page_id: 75188
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Exodus from Edoras Scene.jpg"
+    page_id: 75182
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Flotsam and Jetsam Scene.jpg"
+    page_id: 75197
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Master Peregrin's Plan Scene.jpg"
+    page_id: 75194
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Night Camp at Fangorn Scene.jpg"
+    page_id: 75175
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Old Entish Scene.jpg"
+    page_id: 75192
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-On the Trail of the Uruk-Hai Scene.jpg"
+    page_id: 75174
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Banishment of Eomer Scene.jpg"
+    page_id: 75173
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Battle for Middle-earth is About to Begin Scene.jpg"
+    page_id: 75198
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Battle of the Hornburg Scene.jpg"
+    page_id: 75191
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Fate of Merry and Pippin Scene.jpg"
+    page_id: 75176
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Forests of Ithilien Scene.jpg"
+    page_id: 75183
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Glittering Caves Scene.jpg"
+    page_id: 75189
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Grace of the Valar Scene.jpg"
+    page_id: 75184
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Heir of Numenor Scene.jpg"
+    page_id: 75179
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The King's Decision Scene.jpg"
+    page_id: 75181
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Last March of the Ents Scene.jpg"
+    page_id: 75195
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Nazgul Attack Scene.jpg"
+    page_id: 75196
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Retreat of the Hornburg Scene.jpg"
+    page_id: 75193
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Story Foreseen from Lorien Scene.jpg"
+    page_id: 75186
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Taming of Smeagol Scene.jpg"
+    page_id: 75170
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Three Hunters Scene.jpg"
+    page_id: 75172
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Uruk-Hai Scene.jpg"
+    page_id: 75171
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-The Window on the West Scene.jpg"
+    page_id: 75187
+    namespace: 6
+    redirect: false
+  - title: "File:The Lord of the Rings-The Two Towers-Treebeard Scene.jpg"
+    page_id: 75178
     namespace: 6
     redirect: false
   - title: "File:The Lord of the Rings.png"
@@ -111748,6 +112900,10 @@ pages:
     page_id: 49306
     namespace: 6
     redirect: false
+  - title: "File:The Ring Goes South Scene.jpg"
+    page_id: 75354
+    namespace: 6
+    redirect: false
   - title: "File:The Ring Legends of Tolkien 2020.jpg"
     page_id: 67523
     namespace: 6
@@ -111766,6 +112922,14 @@ pages:
     redirect: false
   - title: "File:The Ring of Words.jpg"
     page_id: 10957
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV Series) - Adult Gerda.jpg"
+    page_id: 75406
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV Series) - Gerda.jpg"
+    page_id: 75404
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV Series) - Lúthien and Huan.jpg"
@@ -111792,6 +112956,10 @@ pages:
     page_id: 63641
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Adult Gamli.jpg"
+    page_id: 75402
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Aeglos.jpg"
     page_id: 73813
     namespace: 6
@@ -111800,12 +112968,20 @@ pages:
     page_id: 70755
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Anárion.jpg"
+    page_id: 75386
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Armenelos.jpg"
     page_id: 64064
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Arondir Armor.jpeg"
     page_id: 68897
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Arondir Bow.jpg"
+    page_id: 75396
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Arondir Bow.png"
@@ -111872,6 +113048,10 @@ pages:
     page_id: 68922
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Celeborn and Galadriel.jpg"
+    page_id: 75390
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Celeborn.jpeg"
     page_id: 74858
     namespace: 6
@@ -111890,6 +113070,14 @@ pages:
     redirect: false
   - title: "File:The Rings of Power (TV series) - Chancellor Pharazôn.jpg"
     page_id: 63217
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Child Gamli.png"
+    page_id: 71196
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Child Gerda.png"
+    page_id: 71080
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Círdan.jpg"
@@ -111912,6 +113100,10 @@ pages:
     page_id: 60839
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Durin and Disa on Thrones.jpg"
+    page_id: 75387
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Durin's Bane and Durin III.jpg"
     page_id: 69899
     namespace: 6
@@ -111922,6 +113114,10 @@ pages:
     redirect: false
   - title: "File:The Rings of Power (TV series) - Durin's Bane.png"
     page_id: 63812
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Durin's Family.jpg"
+    page_id: 75388
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Dwarf-mask.png"
@@ -111950,6 +113146,10 @@ pages:
     redirect: false
   - title: "File:The Rings of Power (TV series) - Elrond at Khazad-dûm.jpg"
     page_id: 64095
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Elrond in Númenor.jpg"
+    page_id: 75389
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Elrond poster.jpg"
@@ -112048,16 +113248,12 @@ pages:
     page_id: 60840
     namespace: 6
     redirect: false
-  - title: "File:The Rings of Power (TV series) - Gamli.png"
-    page_id: 71196
+  - title: "File:The Rings of Power (TV series) - Gamli.jpg"
+    page_id: 75400
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Gaudrim.png"
     page_id: 68913
-    namespace: 6
-    redirect: false
-  - title: "File:The Rings of Power (TV series) - Gerda.png"
-    page_id: 71080
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Gil-galad poster.jpg"
@@ -112152,6 +113348,10 @@ pages:
     page_id: 63635
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Lossoth Nazgnagôl on Horse.jpg"
+    page_id: 75393
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Lurka.png"
     page_id: 64344
     namespace: 6
@@ -112173,23 +113373,15 @@ pages:
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Middle-earth map 1.jpg"
-    page_id: 56233
+    page_id: 75431
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Middle-earth map 2.jpg"
-    page_id: 60858
+    page_id: 75432
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Middle-earth map 3.jpeg"
-    page_id: 67387
-    namespace: 6
-    redirect: false
-  - title: "File:The Rings of Power (TV series) - Middle-earth map 4.jpeg"
-    page_id: 67388
-    namespace: 6
-    redirect: false
-  - title: "File:The Rings of Power (TV series) - Middle-earth map 5.jpeg"
-    page_id: 67389
+    page_id: 75433
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Mordor.jpg"
@@ -112226,6 +113418,10 @@ pages:
     redirect: false
   - title: "File:The Rings of Power (TV series) - Narvi.jpeg"
     page_id: 70759
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Nazgnagôl in Khazad-dûm.jpg"
+    page_id: 75384
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Nenya.png"
@@ -112280,6 +113476,14 @@ pages:
     page_id: 73816
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Rivendell.jpg"
+    page_id: 75394
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Royal Procession.jpg"
+    page_id: 75391
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Sack of Eregion.png"
     page_id: 73814
     namespace: 6
@@ -112316,6 +113520,10 @@ pages:
     page_id: 70770
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Teen Gamli.jpg"
+    page_id: 75408
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - The Dweller.png"
     page_id: 68917
     namespace: 6
@@ -112340,6 +113548,14 @@ pages:
     page_id: 63643
     namespace: 6
     redirect: false
+  - title: "File:The Rings of Power (TV series) - Theo fighting Arondir.jpg"
+    page_id: 75409
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Theo pleads with Arondir.jpg"
+    page_id: 75385
+    namespace: 6
+    redirect: false
   - title: "File:The Rings of Power (TV series) - Theo poster.jpg"
     page_id: 60846
     namespace: 6
@@ -112350,6 +113566,10 @@ pages:
     redirect: false
   - title: "File:The Rings of Power (TV series) - Thondir.png"
     page_id: 63570
+    namespace: 6
+    redirect: false
+  - title: "File:The Rings of Power (TV series) - Thrain.jpg"
+    page_id: 75392
     namespace: 6
     redirect: false
   - title: "File:The Rings of Power (TV series) - Three Elven Rings.png"
@@ -113344,6 +114564,10 @@ pages:
     page_id: 48156
     namespace: 6
     redirect: false
+  - title: "File:Theo Rings of Power 3.png"
+    page_id: 75466
+    namespace: 6
+    redirect: false
   - title: "File:Theoden1.jpg"
     page_id: 20032
     namespace: 6
@@ -114292,6 +115516,10 @@ pages:
     page_id: 67390
     namespace: 6
     redirect: false
+  - title: "File:Tolkien Gateway admin mop.png"
+    page_id: 75115
+    namespace: 6
+    redirect: false
   - title: "File:Tolkien Gateway wordmark - no underline.svg"
     page_id: 67573
     namespace: 6
@@ -114474,6 +115702,10 @@ pages:
     redirect: false
   - title: "File:Tolkien Studies 21.jpeg"
     page_id: 71969
+    namespace: 6
+    redirect: false
+  - title: "File:Tolkien Studies 22.jpg"
+    page_id: 75260
     namespace: 6
     redirect: false
   - title: "File:Tolkien Studies banner.jpeg"
@@ -116132,6 +117364,10 @@ pages:
     page_id: 39721
     namespace: 6
     redirect: false
+  - title: "File:Unlabeled Fenlon Map - LOTRO layer.png"
+    page_id: 75628
+    namespace: 6
+    redirect: false
   - title: "File:Unque.gif"
     page_id: 8360
     namespace: 6
@@ -117088,6 +118324,10 @@ pages:
     page_id: 63714
     namespace: 6
     redirect: false
+  - title: "File:Welcome to My Worlds.jpg"
+    page_id: 75280
+    namespace: 6
+    redirect: false
   - title: "File:Wellinghall Layout.jpg"
     page_id: 71517
     namespace: 6
@@ -117106,6 +118346,10 @@ pages:
     redirect: false
   - title: "File:Were-worm.jpg"
     page_id: 73417
+    namespace: 6
+    redirect: false
+  - title: "File:Wesley Burt - Radagast.jpg"
+    page_id: 75211
     namespace: 6
     redirect: false
   - title: "File:West of the Mountains, East of the Sea.jpg"
@@ -118288,8 +119532,16 @@ pages:
     page_id: 2346
     namespace: 0
     redirect: false
+  - title: "Finrod & Andreth"
+    page_id: 75640
+    namespace: 0
+    redirect: false
   - title: "Finrod Felagund"
     page_id: 30598
+    namespace: 0
+    redirect: false
+  - title: "Finrod and Andreth (fan film)"
+    page_id: 75687
     namespace: 0
     redirect: false
   - title: "Finrun"
@@ -121596,6 +122848,10 @@ pages:
     page_id: 1377
     namespace: 0
     redirect: false
+  - title: "FotR"
+    page_id: 75658
+    namespace: 0
+    redirect: false
   - title: "Fotr"
     page_id: 18220
     namespace: 0
@@ -122180,6 +123436,10 @@ pages:
     page_id: 47605
     namespace: 0
     redirect: false
+  - title: "From Valinor"
+    page_id: 75378
+    namespace: 0
+    redirect: false
   - title: "From Weathertop to the Ford"
     page_id: 43205
     namespace: 0
@@ -122648,6 +123908,10 @@ pages:
     page_id: 2536
     namespace: 0
     redirect: false
+  - title: "Galadhrim (band)"
+    page_id: 75290
+    namespace: 0
+    redirect: false
   - title: "Galadlóriel"
     page_id: 52718
     namespace: 0
@@ -122954,6 +124218,10 @@ pages:
     redirect: false
   - title: "Gandalf Greyhame"
     page_id: 38128
+    namespace: 0
+    redirect: false
+  - title: "Gandalf Stormcrow"
+    page_id: 75669
     namespace: 0
     redirect: false
   - title: "Gandalf polystone statue"
@@ -123392,6 +124660,10 @@ pages:
     page_id: 74194
     namespace: 420
     redirect: false
+  - title: "GeoJson:Rings of Power"
+    page_id: 75430
+    namespace: 420
+    redirect: false
   - title: "GeoJson:The West of Middle-earth at the End of the Third Age"
     page_id: 67993
     namespace: 420
@@ -123726,6 +124998,10 @@ pages:
     redirect: false
   - title: "Gilbarad"
     page_id: 49661
+    namespace: 0
+    redirect: false
+  - title: "Gilda Bunce"
+    page_id: 75235
     namespace: 0
     redirect: false
   - title: "Gildis"
@@ -124096,6 +125372,10 @@ pages:
     page_id: 29737
     namespace: 0
     redirect: false
+  - title: "Glen Michael Angus"
+    page_id: 75267
+    namespace: 0
+    redirect: false
   - title: "Glend"
     page_id: 58924
     namespace: 0
@@ -124372,6 +125652,14 @@ pages:
     page_id: 10670
     namespace: 0
     redirect: false
+  - title: "Gobel Ancalimon"
+    page_id: 75709
+    namespace: 0
+    redirect: false
+  - title: "Gobel Mírlond"
+    page_id: 75558
+    namespace: 0
+    redirect: false
   - title: "Gobeth e Lam Edhellen: The Sindarin Dictionary"
     page_id: 26766
     namespace: 0
@@ -124466,6 +125754,10 @@ pages:
     redirect: false
   - title: "Gold"
     page_id: 23906
+    namespace: 0
+    redirect: false
+  - title: "Gold Hill"
+    page_id: 75613
     namespace: 0
     redirect: false
   - title: "Goldberry"
@@ -124674,6 +125966,10 @@ pages:
     redirect: false
   - title: "Gondamon"
     page_id: 65312
+    namespace: 0
+    redirect: false
+  - title: "Gondmaeglom"
+    page_id: 75610
     namespace: 0
     redirect: false
   - title: "Gondobar"
@@ -125074,6 +126370,10 @@ pages:
     redirect: false
   - title: "Graw"
     page_id: 62021
+    namespace: 0
+    redirect: false
+  - title: "Gray Havens"
+    page_id: 75677
     namespace: 0
     redirect: false
   - title: "Gray Mountains"
@@ -126016,6 +127316,10 @@ pages:
     page_id: 17500
     namespace: 0
     redirect: false
+  - title: "Guma"
+    page_id: 75419
+    namespace: 0
+    redirect: false
   - title: "Gumlin"
     page_id: 50938
     namespace: 0
@@ -126026,6 +127330,10 @@ pages:
     redirect: false
   - title: "Gundabad"
     page_id: 2843
+    namespace: 0
+    redirect: false
+  - title: "Gundabad (episode)"
+    page_id: 75376
     namespace: 0
     redirect: false
   - title: "Gundabald Bolger"
@@ -126098,6 +127406,10 @@ pages:
     redirect: false
   - title: "Guy Kay"
     page_id: 15721
+    namespace: 0
+    redirect: false
+  - title: "Guðrúnarkviða en nýja eða Dráp Niflunga"
+    page_id: 75104
     namespace: 0
     redirect: false
   - title: "Guþ Let Vaxa"
@@ -126660,6 +127972,10 @@ pages:
     page_id: 19882
     namespace: 0
     redirect: false
+  - title: "Half-elf"
+    page_id: 75671
+    namespace: 0
+    redirect: false
   - title: "Half-elven"
     page_id: 2900
     namespace: 0
@@ -126868,6 +128184,10 @@ pages:
     page_id: 2915
     namespace: 0
     redirect: false
+  - title: "Halvard"
+    page_id: 75322
+    namespace: 0
+    redirect: false
   - title: "Ham"
     page_id: 36090
     namespace: 0
@@ -127034,6 +128354,10 @@ pages:
     redirect: false
   - title: "Harad (book)"
     page_id: 36152
+    namespace: 0
+    redirect: false
+  - title: "Harad Nazgnagôl"
+    page_id: 75425
     namespace: 0
     redirect: false
   - title: "Harad Road"
@@ -127208,6 +128532,10 @@ pages:
     page_id: 2932
     namespace: 0
     redirect: false
+  - title: "Harnendor"
+    page_id: 75618
+    namespace: 0
+    redirect: false
   - title: "Harondor"
     page_id: 2933
     namespace: 0
@@ -127274,6 +128602,10 @@ pages:
     redirect: false
   - title: "Hartley Patterson"
     page_id: 42382
+    namespace: 0
+    redirect: false
+  - title: "Haruze"
+    page_id: 75625
     namespace: 0
     redirect: false
   - title: "Harvest of Sorrow"
@@ -127586,6 +128918,10 @@ pages:
     redirect: false
   - title: "Heir of Isildur"
     page_id: 2964
+    namespace: 0
+    redirect: false
+  - title: "Heirs of Castamir"
+    page_id: 75649
     namespace: 0
     redirect: false
   - title: "Hekeldamar"
@@ -128124,6 +129460,10 @@ pages:
     page_id: 3420
     namespace: 0
     redirect: false
+  - title: "Hidden King (disambiguation)"
+    page_id: 75428
+    namespace: 0
+    redirect: false
   - title: "Hidden Kingdom"
     page_id: 3421
     namespace: 0
@@ -128644,6 +129984,10 @@ pages:
     page_id: 66830
     namespace: 0
     redirect: false
+  - title: "Hither Shore 21"
+    page_id: 75456
+    namespace: 0
+    redirect: false
   - title: "Hither Shore 3"
     page_id: 66527
     namespace: 0
@@ -128780,6 +130124,10 @@ pages:
     page_id: 27941
     namespace: 0
     redirect: false
+  - title: "Hobbit Day"
+    page_id: 75630
+    namespace: 0
+    redirect: false
   - title: "Hobbit Maaltijd"
     page_id: 68059
     namespace: 0
@@ -128802,6 +130150,10 @@ pages:
     redirect: false
   - title: "Hobbit dinner"
     page_id: 53444
+    namespace: 0
+    redirect: false
+  - title: "Hobbit families"
+    page_id: 75519
     namespace: 0
     redirect: false
   - title: "Hobbit films"
@@ -129832,6 +131184,10 @@ pages:
     page_id: 14933
     namespace: 0
     redirect: false
+  - title: "Hunt for Gollum"
+    page_id: 75663
+    namespace: 0
+    redirect: false
   - title: "Hunt for gollum"
     page_id: 70508
     namespace: 0
@@ -130526,6 +131882,10 @@ pages:
     redirect: false
   - title: "Iant Iaur"
     page_id: 6402
+    namespace: 0
+    redirect: false
+  - title: "Iantras"
+    page_id: 75594
     namespace: 0
     redirect: false
   - title: "Iarwain"
@@ -131902,6 +133262,10 @@ pages:
     redirect: false
   - title: "Irensaga"
     page_id: 18178
+    namespace: 0
+    redirect: false
+  - title: "Irerock"
+    page_id: 75614
     namespace: 0
     redirect: false
   - title: "Irien"
@@ -133340,6 +134704,10 @@ pages:
     page_id: 35538
     namespace: 0
     redirect: false
+  - title: "Jared Blando"
+    page_id: 75177
+    namespace: 0
+    redirect: false
   - title: "Jared C. Lobdell"
     page_id: 21294
     namespace: 0
@@ -133580,6 +134948,10 @@ pages:
     page_id: 18624
     namespace: 0
     redirect: false
+  - title: "Johann Benjamin Tolkien"
+    page_id: 47818
+    namespace: 0
+    redirect: false
   - title: "John A. Neris"
     page_id: 71390
     namespace: 0
@@ -133601,7 +134973,7 @@ pages:
     namespace: 0
     redirect: false
   - title: "John Benjamin Tolkien (George's father)"
-    page_id: 47818
+    page_id: 75230
     namespace: 0
     redirect: false
   - title: "John Boorman"
@@ -134796,12 +136168,20 @@ pages:
     page_id: 28123
     namespace: 0
     redirect: false
+  - title: "Kevin Wallace"
+    page_id: 75471
+    namespace: 0
+    redirect: false
   - title: "Kevin Ward"
     page_id: 72710
     namespace: 0
     redirect: false
   - title: "Key of Orthanc"
     page_id: 3605
+    namespace: 0
+    redirect: false
+  - title: "Keys of Barad-dûr"
+    page_id: 75485
     namespace: 0
     redirect: false
   - title: "Khamul"
@@ -135170,6 +136550,10 @@ pages:
     redirect: false
   - title: "King of the Dead"
     page_id: 1867
+    namespace: 0
+    redirect: false
+  - title: "King of the Lossoth"
+    page_id: 75359
     namespace: 0
     redirect: false
   - title: "King of the Mark"
@@ -135546,6 +136930,10 @@ pages:
     redirect: false
   - title: "Kor"
     page_id: 34408
+    namespace: 0
+    redirect: false
+  - title: "Korb Taskral"
+    page_id: 75626
     namespace: 0
     redirect: false
   - title: "Koreldar"
@@ -140148,6 +141536,10 @@ pages:
     page_id: 40056
     namespace: 0
     redirect: false
+  - title: "Letter to Miss Sheila Paster"
+    page_id: 75503
+    namespace: 0
+    redirect: false
   - title: "Letter to Miss Stanley-Smith (19 December 1956)"
     page_id: 37432
     namespace: 0
@@ -140790,6 +142182,10 @@ pages:
     redirect: false
   - title: "Lhun"
     page_id: 6105
+    namespace: 0
+    redirect: false
+  - title: "Lhúchiril"
+    page_id: 75600
     namespace: 0
     redirect: false
   - title: "Lhûg"
@@ -141514,6 +142910,10 @@ pages:
     redirect: false
   - title: "Lond Daer Enedh"
     page_id: 3744
+    namespace: 0
+    redirect: false
+  - title: "Lond Duilin"
+    page_id: 75629
     namespace: 0
     redirect: false
   - title: "Lond Galen"
@@ -142396,6 +143796,10 @@ pages:
     page_id: 9039
     namespace: 0
     redirect: false
+  - title: "Lugarlûr"
+    page_id: 75619
+    namespace: 0
+    redirect: false
   - title: "Lugburz"
     page_id: 6118
     namespace: 0
@@ -142568,6 +143972,10 @@ pages:
     page_id: 56273
     namespace: 0
     redirect: false
+  - title: "Lyghiril"
+    page_id: 75599
+    namespace: 0
+    redirect: false
   - title: "Lynette Porter"
     page_id: 42960
     namespace: 0
@@ -142628,6 +144036,10 @@ pages:
     page_id: 59784
     namespace: 0
     redirect: false
+  - title: "Líneäron"
+    page_id: 75559
+    namespace: 0
+    redirect: false
   - title: "Lírë"
     page_id: 17551
     namespace: 0
@@ -142666,6 +144078,10 @@ pages:
     redirect: false
   - title: "Lómion"
     page_id: 3742
+    namespace: 0
+    redirect: false
+  - title: "Lómost"
+    page_id: 75595
     namespace: 0
     redirect: false
   - title: "Lómë"
@@ -144312,6 +145728,10 @@ pages:
     page_id: 36250
     namespace: 0
     redirect: false
+  - title: "Map of Middle-earth and Númenor"
+    page_id: 75469
+    namespace: 0
+    redirect: false
   - title: "Map of Rohan, Gondor, and Mordor"
     page_id: 34897
     namespace: 0
@@ -144740,6 +146160,10 @@ pages:
     page_id: 72870
     namespace: 0
     redirect: false
+  - title: "Mark Maxwell"
+    page_id: 75500
+    namespace: 0
+    redirect: false
   - title: "Mark Ordesky"
     page_id: 42195
     namespace: 0
@@ -144774,6 +146198,14 @@ pages:
     redirect: false
   - title: "Marmadoc Brandybuck"
     page_id: 2674
+    namespace: 0
+    redirect: false
+  - title: "Marnûkh"
+    page_id: 75395
+    namespace: 0
+    redirect: false
+  - title: "Marnûkh (episode)"
+    page_id: 75373
     namespace: 0
     redirect: false
   - title: "Maron"
@@ -145128,6 +146560,10 @@ pages:
     page_id: 42377
     namespace: 0
     redirect: false
+  - title: "Matthew Warchus"
+    page_id: 75460
+    namespace: 0
+    redirect: false
   - title: "Mattocks"
     page_id: 70169
     namespace: 0
@@ -145162,6 +146598,14 @@ pages:
     redirect: false
   - title: "Maurelant"
     page_id: 58626
+    namespace: 0
+    redirect: false
+  - title: "Maurice Bernard Sendak"
+    page_id: 75215
+    namespace: 0
+    redirect: false
+  - title: "Maurice Sendak"
+    page_id: 75216
     namespace: 0
     redirect: false
   - title: "Maury Laws"
@@ -145492,6 +146936,22 @@ pages:
     page_id: 22895
     namespace: 8
     redirect: false
+  - title: "MediaWiki:Gadget-Family-trees"
+    page_id: 75748
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Gadget-Family-trees-core.css"
+    page_id: 75746
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Gadget-Family-trees-core.js"
+    page_id: 75745
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Gadget-Family-trees.js"
+    page_id: 75747
+    namespace: 8
+    redirect: false
   - title: "MediaWiki:Gadget-ReferenceTooltips.css"
     page_id: 43462
     namespace: 8
@@ -145510,6 +146970,18 @@ pages:
     redirect: false
   - title: "MediaWiki:Gadget-Shortdesc-helper.js"
     page_id: 69987
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Gadget-Suggested-edits"
+    page_id: 75718
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Gadget-Suggested-edits.css"
+    page_id: 75714
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Gadget-Suggested-edits.js"
+    page_id: 75713
     namespace: 8
     redirect: false
   - title: "MediaWiki:Gadgets-definition"
@@ -145574,6 +147046,70 @@ pages:
     redirect: false
   - title: "MediaWiki:Sitenotice2"
     page_id: 31231
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-1.json"
+    page_id: 75716
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-10.json"
+    page_id: 75734
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-11.json"
+    page_id: 75735
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-12.json"
+    page_id: 75754
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-13.json"
+    page_id: 75755
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-14.json"
+    page_id: 75756
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-15.json"
+    page_id: 75757
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-2.json"
+    page_id: 75719
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-3.json"
+    page_id: 75720
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-4.json"
+    page_id: 75721
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-5.json"
+    page_id: 75722
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-6.json"
+    page_id: 75729
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-7.json"
+    page_id: 75730
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-8.json"
+    page_id: 75731
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-9.json"
+    page_id: 75733
+    namespace: 8
+    redirect: false
+  - title: "MediaWiki:Suggested-edits-config.json"
+    page_id: 75715
     namespace: 8
     redirect: false
   - title: "MediaWiki:Talkpageheader"
@@ -146204,6 +147740,10 @@ pages:
     page_id: 35820
     namespace: 0
     redirect: false
+  - title: "Methir"
+    page_id: 75590
+    namespace: 0
+    redirect: false
   - title: "Methiriad"
     page_id: 64296
     namespace: 0
@@ -146530,6 +148070,10 @@ pages:
     redirect: false
   - title: "Middle-earth Battle System"
     page_id: 73595
+    namespace: 0
+    redirect: false
+  - title: "Middle-earth Booster Kit"
+    page_id: 75328
     namespace: 0
     redirect: false
   - title: "Middle-earth CCG Maps"
@@ -146896,6 +148440,10 @@ pages:
     page_id: 10334
     namespace: 0
     redirect: false
+  - title: "Minaeglir"
+    page_id: 75475
+    namespace: 0
+    redirect: false
   - title: "Minal-zidar"
     page_id: 63776
     namespace: 0
@@ -146922,6 +148470,14 @@ pages:
     redirect: false
   - title: "Minas Anor palantír"
     page_id: 17875
+    namespace: 0
+    redirect: false
+  - title: "Minas Arthor"
+    page_id: 75604
+    namespace: 0
+    redirect: false
+  - title: "Minas Brethil"
+    page_id: 75593
     namespace: 0
     redirect: false
   - title: "Minas Ithil"
@@ -147232,6 +148788,10 @@ pages:
     page_id: 6143
     namespace: 0
     redirect: false
+  - title: "Mirdania"
+    page_id: 75254
+    namespace: 0
+    redirect: false
   - title: "Mirdautas Vras"
     page_id: 22253
     namespace: 0
@@ -147524,6 +149084,10 @@ pages:
     page_id: 62227
     namespace: 0
     redirect: false
+  - title: "Mithril shirt"
+    page_id: 75684
+    namespace: 0
+    redirect: false
   - title: "Mithril-coat"
     page_id: 62225
     namespace: 0
@@ -147567,6 +149131,18 @@ pages:
   - title: "Modern Philology 96, no. 4"
     page_id: 39224
     namespace: 0
+    redirect: false
+  - title: "Module:AdaptationTimeline"
+    page_id: 75330
+    namespace: 828
+    redirect: false
+  - title: "Module:AdaptationTimeline/data.json"
+    page_id: 75331
+    namespace: 828
+    redirect: false
+  - title: "Module:AdaptationTimeline/styles.css"
+    page_id: 75332
+    namespace: 828
     redirect: false
   - title: "Module:Arguments"
     page_id: 67410
@@ -147736,6 +149312,18 @@ pages:
     page_id: 68302
     namespace: 828
     redirect: false
+  - title: "Module:LOTRO"
+    page_id: 75099
+    namespace: 828
+    redirect: false
+  - title: "Module:LOTRO/data.json"
+    page_id: 75100
+    namespace: 828
+    redirect: false
+  - title: "Module:LOTRO/styles.css"
+    page_id: 75101
+    namespace: 828
+    redirect: false
   - title: "Module:Message box"
     page_id: 67408
     namespace: 828
@@ -147770,6 +149358,14 @@ pages:
     redirect: false
   - title: "Module:Navpills/styles.css"
     page_id: 67479
+    namespace: 828
+    redirect: false
+  - title: "Module:Page theme"
+    page_id: 75705
+    namespace: 828
+    redirect: false
+  - title: "Module:Page theme/doc"
+    page_id: 75707
     namespace: 828
     redirect: false
   - title: "Module:Pagetabs"
@@ -147830,6 +149426,10 @@ pages:
     redirect: false
   - title: "Module:TOR/doc"
     page_id: 74706
+    namespace: 828
+    redirect: false
+  - title: "Module:TOR/styles.css"
+    page_id: 75096
     namespace: 828
     redirect: false
   - title: "Module:Tabber"
@@ -148362,6 +149962,10 @@ pages:
     redirect: false
   - title: "Mortals"
     page_id: 4004
+    namespace: 0
+    redirect: false
+  - title: "Morthec Gruan"
+    page_id: 75646
     namespace: 0
     redirect: false
   - title: "Morthond"
@@ -148904,6 +150508,10 @@ pages:
     page_id: 70523
     namespace: 0
     redirect: false
+  - title: "Mt Doom"
+    page_id: 75678
+    namespace: 0
+    redirect: false
   - title: "Mt. Dolmed"
     page_id: 8382
     namespace: 0
@@ -149038,6 +150646,10 @@ pages:
     redirect: false
   - title: "Musical instruments"
     page_id: 53897
+    namespace: 0
+    redirect: false
+  - title: "Musicians"
+    page_id: 75107
     namespace: 0
     redirect: false
   - title: "Muster of Edoras"
@@ -150028,6 +151640,10 @@ pages:
     page_id: 5061
     namespace: 0
     redirect: false
+  - title: "Mírlond"
+    page_id: 75647
+    namespace: 0
+    redirect: false
   - title: "Mírë"
     page_id: 10358
     namespace: 0
@@ -150062,6 +151678,10 @@ pages:
     redirect: false
   - title: "Mûmakil"
     page_id: 4028
+    namespace: 0
+    redirect: false
+  - title: "Mûrazôr"
+    page_id: 75641
     namespace: 0
     redirect: false
   - title: "Māla"
@@ -150186,6 +151806,10 @@ pages:
     redirect: false
   - title: "Naglur-Danlo"
     page_id: 58881
+    namespace: 0
+    redirect: false
+  - title: "Nagôl"
+    page_id: 75423
     namespace: 0
     redirect: false
   - title: "Nahald"
@@ -150792,6 +152416,10 @@ pages:
     page_id: 23533
     namespace: 0
     redirect: false
+  - title: "Nazgnagôl"
+    page_id: 75383
+    namespace: 0
+    redirect: false
   - title: "Nazgul"
     page_id: 6155
     namespace: 0
@@ -150806,6 +152434,10 @@ pages:
     redirect: false
   - title: "Nazgûl"
     page_id: 4068
+    namespace: 0
+    redirect: false
+  - title: "Nazgûl Sisters"
+    page_id: 75464
     namespace: 0
     redirect: false
   - title: "Nazgûl's Citadel"
@@ -151158,6 +152790,10 @@ pages:
     redirect: false
   - title: "Nevrast (album)"
     page_id: 75093
+    namespace: 0
+    redirect: false
+  - title: "New Age"
+    page_id: 75449
     namespace: 0
     redirect: false
   - title: "New College School, Oxford: A History"
@@ -151518,6 +153154,10 @@ pages:
     redirect: false
   - title: "Nimphelos"
     page_id: 4099
+    namespace: 0
+    redirect: false
+  - title: "Nimrais Road"
+    page_id: 75601
     namespace: 0
     redirect: false
   - title: "Nimrodel"
@@ -154192,6 +155832,10 @@ pages:
     page_id: 57701
     namespace: 0
     redirect: false
+  - title: "Onions"
+    page_id: 75511
+    namespace: 0
+    redirect: false
   - title: "Onna-"
     page_id: 12732
     namespace: 0
@@ -154350,6 +155994,10 @@ pages:
     redirect: false
   - title: "Orchaldor"
     page_id: 4200
+    namespace: 0
+    redirect: false
+  - title: "Orchids"
+    page_id: 75514
     namespace: 0
     redirect: false
   - title: "Orchrist"
@@ -154588,6 +156236,10 @@ pages:
     page_id: 10048
     namespace: 0
     redirect: false
+  - title: "Orod Certhas"
+    page_id: 75608
+    namespace: 0
+    redirect: false
   - title: "Orod-na-Thôn"
     page_id: 44855
     namespace: 0
@@ -154630,6 +156282,10 @@ pages:
     redirect: false
   - title: "Orodruin"
     page_id: 4215
+    namespace: 0
+    redirect: false
+  - title: "Orodruin (episode)"
+    page_id: 75379
     namespace: 0
     redirect: false
   - title: "Orofarne"
@@ -155360,6 +157016,10 @@ pages:
     page_id: 35824
     namespace: 0
     redirect: false
+  - title: "Ovir Hollow"
+    page_id: 75611
+    namespace: 0
+    redirect: false
   - title: "Owain Arthur"
     page_id: 62312
     namespace: 0
@@ -155904,6 +157564,10 @@ pages:
     page_id: 22665
     namespace: 0
     redirect: false
+  - title: "Palms"
+    page_id: 75513
+    namespace: 0
+    redirect: false
   - title: "Palta"
     page_id: 21597
     namespace: 0
@@ -156238,6 +157902,10 @@ pages:
     redirect: false
   - title: "Pastures of Yavanna"
     page_id: 36866
+    namespace: 0
+    redirect: false
+  - title: "Pat Morrissey"
+    page_id: 75501
     namespace: 0
     redirect: false
   - title: "Pat Reynolds"
@@ -156964,6 +158632,10 @@ pages:
     page_id: 36563
     namespace: 0
     redirect: false
+  - title: "Peter Tait"
+    page_id: 75648
+    namespace: 0
+    redirect: false
   - title: "Peter Vaughan"
     page_id: 6899
     namespace: 0
@@ -157204,6 +158876,10 @@ pages:
     page_id: 4265
     namespace: 0
     redirect: false
+  - title: "Pillars of the Kings"
+    page_id: 75676
+    namespace: 0
+    redirect: false
   - title: "Pillars of the kings"
     page_id: 73039
     namespace: 0
@@ -157262,6 +158938,10 @@ pages:
     redirect: false
   - title: "Pinnath Gelin"
     page_id: 4270
+    namespace: 0
+    redirect: false
+  - title: "Pinnornost"
+    page_id: 75596
     namespace: 0
     redirect: false
   - title: "Pipe-weed"
@@ -157636,6 +159316,10 @@ pages:
     page_id: 4273
     namespace: 0
     redirect: false
+  - title: "Portal talk:Adaptations"
+    page_id: 75225
+    namespace: 105
+    redirect: false
   - title: "Portal talk:Books"
     page_id: 64362
     namespace: 105
@@ -157776,6 +159460,10 @@ pages:
     page_id: 43472
     namespace: 0
     redirect: false
+  - title: "Pott Whitfoot"
+    page_id: 75233
+    namespace: 0
+    redirect: false
   - title: "Pott the Mayor"
     page_id: 43471
     namespace: 0
@@ -157904,6 +159592,10 @@ pages:
     page_id: 69254
     namespace: 0
     redirect: false
+  - title: "Prince of Belfalas"
+    page_id: 75643
+    namespace: 0
+    redirect: false
   - title: "Prince of Dol Amroth"
     page_id: 1909
     namespace: 0
@@ -158014,6 +159706,10 @@ pages:
     redirect: false
   - title: "Prologue: One Ring to Rule Them All..."
     page_id: 35050
+    namespace: 0
+    redirect: false
+  - title: "Prologue: The Fall of Erebor"
+    page_id: 75352
     namespace: 0
     redirect: false
   - title: "Promotional MECCG cards"
@@ -158636,6 +160332,14 @@ pages:
     page_id: 21401
     namespace: 0
     redirect: false
+  - title: "ROP"
+    page_id: 75661
+    namespace: 0
+    redirect: false
+  - title: "ROTK"
+    page_id: 75662
+    namespace: 0
+    redirect: false
   - title: "RPG Dice"
     page_id: 75039
     namespace: 0
@@ -158872,6 +160576,10 @@ pages:
     page_id: 50994
     namespace: 0
     redirect: false
+  - title: "Ramlond"
+    page_id: 75617
+    namespace: 0
+    redirect: false
   - title: "Rammas"
     page_id: 17794
     namespace: 0
@@ -159020,6 +160728,10 @@ pages:
     page_id: 61301
     namespace: 0
     redirect: false
+  - title: "Rast Rhaen"
+    page_id: 75598
+    namespace: 0
+    redirect: false
   - title: "Rasta"
     page_id: 11423
     namespace: 0
@@ -159058,6 +160770,10 @@ pages:
     redirect: false
   - title: "Rathlóriel"
     page_id: 4307
+    namespace: 0
+    redirect: false
+  - title: "Rathon Gondor"
+    page_id: 75602
     namespace: 0
     redirect: false
   - title: "Rats"
@@ -159378,6 +161094,10 @@ pages:
     redirect: false
   - title: "Reklar"
     page_id: 35826
+    namespace: 0
+    redirect: false
+  - title: "Religion"
+    page_id: 75518
     namespace: 0
     redirect: false
   - title: "Remba"
@@ -159780,6 +161500,10 @@ pages:
     page_id: 48945
     namespace: 0
     redirect: false
+  - title: "Rick Britton"
+    page_id: 75265
+    namespace: 0
+    redirect: false
   - title: "Rick Porras"
     page_id: 20158
     namespace: 0
@@ -160060,6 +161784,10 @@ pages:
     page_id: 4350
     namespace: 0
     redirect: false
+  - title: "Ring-lore"
+    page_id: 75726
+    namespace: 0
+    redirect: false
   - title: "Ring-maker"
     page_id: 4360
     namespace: 0
@@ -160142,6 +161870,10 @@ pages:
     redirect: false
   - title: "Rings"
     page_id: 25185
+    namespace: 0
+    redirect: false
+  - title: "Rings of Men"
+    page_id: 75681
     namespace: 0
     redirect: false
   - title: "Rings of Power"
@@ -160282,6 +162014,10 @@ pages:
     redirect: false
   - title: "River hobbit"
     page_id: 73033
+    namespace: 0
+    redirect: false
+  - title: "River north of Lórien"
+    page_id: 75477
     namespace: 0
     redirect: false
   - title: "River of Wilderland"
@@ -160980,6 +162716,10 @@ pages:
     page_id: 47537
     namespace: 0
     redirect: false
+  - title: "RotK"
+    page_id: 75659
+    namespace: 0
+    redirect: false
   - title: "Roth"
     page_id: 10319
     namespace: 0
@@ -161044,12 +162784,20 @@ pages:
     page_id: 4391
     namespace: 0
     redirect: false
+  - title: "Rowena Morrill"
+    page_id: 75499
+    namespace: 0
+    redirect: false
   - title: "Rowlie Appledore"
     page_id: 30251
     namespace: 0
     redirect: false
   - title: "Roy Campbell"
     page_id: 47809
+    namespace: 0
+    redirect: false
+  - title: "Royal Hall of Annúminas"
+    page_id: 75553
     namespace: 0
     redirect: false
   - title: "Royal House of Gondor"
@@ -162188,6 +163936,10 @@ pages:
     page_id: 43858
     namespace: 0
     redirect: false
+  - title: "Saana Hamri"
+    page_id: 75438
+    namespace: 0
+    redirect: false
   - title: "Sabar"
     page_id: 10372
     namespace: 0
@@ -162298,6 +164050,10 @@ pages:
     redirect: false
   - title: "Saeros"
     page_id: 4412
+    namespace: 0
+    redirect: false
+  - title: "Saerthondost"
+    page_id: 75597
     namespace: 0
     redirect: false
   - title: "Saga of Hrolfr Kraki"
@@ -162540,6 +164296,10 @@ pages:
     page_id: 16126
     namespace: 0
     redirect: false
+  - title: "Sanaa Hamri"
+    page_id: 75427
+    namespace: 0
+    redirect: false
   - title: "Sancho Proudfoot"
     page_id: 4280
     namespace: 0
@@ -162586,6 +164346,10 @@ pages:
     redirect: false
   - title: "Sangahyanda"
     page_id: 35596
+    namespace: 0
+    redirect: false
+  - title: "Sangahyandion"
+    page_id: 75651
     namespace: 0
     redirect: false
   - title: "Sangahyando"
@@ -162732,6 +164496,10 @@ pages:
     page_id: 38865
     namespace: 0
     redirect: false
+  - title: "Saruman of Many Colours"
+    page_id: 75668
+    namespace: 0
+    redirect: false
   - title: "Saruman the White"
     page_id: 12890
     namespace: 0
@@ -162793,6 +164561,10 @@ pages:
     namespace: 0
     redirect: false
   - title: "Sauron (band)"
+    page_id: 75320
+    namespace: 0
+    redirect: false
+  - title: "Sauron (disambiguation)"
     page_id: 22021
     namespace: 0
     redirect: false
@@ -162970,6 +164742,10 @@ pages:
     redirect: false
   - title: "Scouring of the Shire"
     page_id: 11506
+    namespace: 0
+    redirect: false
+  - title: "Scowle Hill"
+    page_id: 75095
     namespace: 0
     redirect: false
   - title: "Scroll of Isildur"
@@ -163924,8 +165700,16 @@ pages:
     page_id: 40524
     namespace: 0
     redirect: false
+  - title: "Seeing Stone"
+    page_id: 75682
+    namespace: 0
+    redirect: false
   - title: "Seeing Stone of Emyn Beraid"
     page_id: 66384
+    namespace: 0
+    redirect: false
+  - title: "Seeing Stones"
+    page_id: 75683
     namespace: 0
     redirect: false
   - title: "Seeing-stones"
@@ -164482,6 +166266,10 @@ pages:
     redirect: false
   - title: "Shaun Gunner"
     page_id: 40018
+    namespace: 0
+    redirect: false
+  - title: "Shaun McKenna"
+    page_id: 75467
     namespace: 0
     redirect: false
   - title: "Sheaf"
@@ -165396,6 +167184,14 @@ pages:
     page_id: 4507
     namespace: 0
     redirect: false
+  - title: "Skinchanger"
+    page_id: 75673
+    namespace: 0
+    redirect: false
+  - title: "Skittles"
+    page_id: 75656
+    namespace: 0
+    redirect: false
   - title: "Skorgrím"
     page_id: 28120
     namespace: 0
@@ -165458,6 +167254,10 @@ pages:
     redirect: false
   - title: "Smaug (soundtrack)"
     page_id: 45880
+    namespace: 0
+    redirect: false
+  - title: "Smaug the Golden"
+    page_id: 75666
     namespace: 0
     redirect: false
   - title: "Smaug: Unleashing the Dragon"
@@ -165894,6 +167694,10 @@ pages:
     redirect: false
   - title: "Soronúmë"
     page_id: 4525
+    namespace: 0
+    redirect: false
+  - title: "Sorrels"
+    page_id: 75509
     namespace: 0
     redirect: false
   - title: "Sotheby's"
@@ -166512,6 +168316,10 @@ pages:
     page_id: 26536
     namespace: 0
     redirect: false
+  - title: "Stefan Schwartz"
+    page_id: 75426
+    namespace: 0
+    redirect: false
   - title: "Stefano Baldo"
     page_id: 70910
     namespace: 0
@@ -166526,6 +168334,10 @@ pages:
     redirect: false
   - title: "Stella Vespertina"
     page_id: 68594
+    namespace: 0
+    redirect: false
+  - title: "Stephan Peregrine"
+    page_id: 75264
     namespace: 0
     redirect: false
   - title: "Stephen A. Daniele"
@@ -167118,6 +168930,10 @@ pages:
     redirect: false
   - title: "Sundóma"
     page_id: 21255
+    namespace: 0
+    redirect: false
+  - title: "Sunflowers"
+    page_id: 75521
     namespace: 0
     redirect: false
   - title: "Sunlands"
@@ -168480,6 +170296,10 @@ pages:
     page_id: 64240
     namespace: 0
     redirect: false
+  - title: "TROP"
+    page_id: 75660
+    namespace: 0
+    redirect: false
   - title: "TS"
     page_id: 39150
     namespace: 0
@@ -168832,6 +170652,10 @@ pages:
     page_id: 36287
     namespace: 1
     redirect: false
+  - title: "Talk:30 February"
+    page_id: 75397
+    namespace: 1
+    redirect: false
   - title: "Talk:30 June"
     page_id: 55871
     namespace: 1
@@ -169081,7 +170905,7 @@ pages:
     namespace: 1
     redirect: false
   - title: "Talk:Amarië"
-    page_id: 17384
+    page_id: 75347
     namespace: 1
     redirect: false
   - title: "Talk:Amarthan"
@@ -169154,6 +170978,10 @@ pages:
     redirect: false
   - title: "Talk:Amrod and Amras"
     page_id: 68803
+    namespace: 1
+    redirect: false
+  - title: "Talk:Amárië"
+    page_id: 17384
     namespace: 1
     redirect: false
   - title: "Talk:An Interview with J.R.R.T."
@@ -170056,6 +171884,10 @@ pages:
     page_id: 38381
     namespace: 1
     redirect: false
+  - title: "Talk:Burned Dwarves"
+    page_id: 75461
+    namespace: 1
+    redirect: false
   - title: "Talk:Burrowes Family"
     page_id: 15688
     namespace: 1
@@ -170490,6 +172322,10 @@ pages:
     redirect: false
   - title: "Talk:Dark Lord"
     page_id: 23613
+    namespace: 1
+    redirect: false
+  - title: "Talk:Dark Wizard"
+    page_id: 75362
     namespace: 1
     redirect: false
   - title: "Talk:Darkening of Valinor"
@@ -171130,6 +172966,10 @@ pages:
     redirect: false
   - title: "Talk:Ered Luin Introduction"
     page_id: 28161
+    namespace: 1
+    redirect: false
+  - title: "Talk:Eregion"
+    page_id: 75366
     namespace: 1
     redirect: false
   - title: "Talk:Erellohar"
@@ -172340,6 +174180,10 @@ pages:
     page_id: 17373
     namespace: 1
     redirect: false
+  - title: "Talk:Hidden King"
+    page_id: 75372
+    namespace: 1
+    redirect: false
   - title: "Talk:High Hallow"
     page_id: 53227
     namespace: 1
@@ -173432,6 +175276,10 @@ pages:
     page_id: 66512
     namespace: 1
     redirect: false
+  - title: "Talk:Linnod"
+    page_id: 75256
+    namespace: 1
+    redirect: false
   - title: "Talk:Lise Myhre"
     page_id: 66676
     namespace: 1
@@ -173742,6 +175590,10 @@ pages:
     redirect: false
   - title: "Talk:May 4"
     page_id: 33811
+    namespace: 1
+    redirect: false
+  - title: "Talk:May It Be"
+    page_id: 75360
     namespace: 1
     redirect: false
   - title: "Talk:Małgorzata Pudlik"
@@ -174128,6 +175980,10 @@ pages:
     page_id: 34363
     namespace: 1
     redirect: false
+  - title: "Talk:Nagôl"
+    page_id: 75451
+    namespace: 1
+    redirect: false
   - title: "Talk:Nahar"
     page_id: 55047
     namespace: 1
@@ -174198,6 +176054,10 @@ pages:
     redirect: false
   - title: "Talk:Nazg"
     page_id: 28312
+    namespace: 1
+    redirect: false
+  - title: "Talk:Nazgnagôl"
+    page_id: 75421
     namespace: 1
     redirect: false
   - title: "Talk:Nazgûl"
@@ -174302,6 +176162,10 @@ pages:
     redirect: false
   - title: "Talk:Nirnaeth Arnoediad"
     page_id: 18866
+    namespace: 1
+    redirect: false
+  - title: "Talk:Nivrim"
+    page_id: 75365
     namespace: 1
     redirect: false
   - title: "Talk:Noakes Family"
@@ -174630,6 +176494,10 @@ pages:
     redirect: false
   - title: "Talk:Ossë"
     page_id: 58929
+    namespace: 1
+    redirect: false
+  - title: "Talk:Ost-in-Edhil"
+    page_id: 75255
     namespace: 1
     redirect: false
   - title: "Talk:Other Minds 17"
@@ -175568,6 +177436,10 @@ pages:
     page_id: 20921
     namespace: 1
     redirect: false
+  - title: "Talk:Snowmane"
+    page_id: 75484
+    namespace: 1
+    redirect: false
   - title: "Talk:Snowmen"
     page_id: 59191
     namespace: 1
@@ -175690,6 +177562,10 @@ pages:
     redirect: false
   - title: "Talk:Suffield Family"
     page_id: 74973
+    namespace: 1
+    redirect: false
+  - title: "Talk:Suladân"
+    page_id: 75463
     namespace: 1
     redirect: false
   - title: "Talk:Summoning"
@@ -176124,6 +178000,10 @@ pages:
     page_id: 48593
     namespace: 1
     redirect: false
+  - title: "Talk:The Hobbit (2003 video game)"
+    page_id: 75226
+    namespace: 1
+    redirect: false
   - title: "Talk:The Hobbit (film series)"
     page_id: 12103
     namespace: 1
@@ -176238,6 +178118,10 @@ pages:
     redirect: false
   - title: "Talk:The Lord of the Rings Appendices"
     page_id: 21379
+    namespace: 1
+    redirect: false
+  - title: "Talk:The Lord of the Rings Location Guidebook: Travel Diary"
+    page_id: 75239
     namespace: 1
     redirect: false
   - title: "Talk:The Lord of the Rings MUSH (cancelled)"
@@ -176362,6 +178246,10 @@ pages:
     redirect: false
   - title: "Talk:The Mouth of Sauron"
     page_id: 36613
+    namespace: 1
+    redirect: false
+  - title: "Talk:The Music of the Lord of the Rings Films (composition)"
+    page_id: 75459
     namespace: 1
     redirect: false
   - title: "Talk:The Mythology of Middle-earth"
@@ -179180,6 +181068,10 @@ pages:
     page_id: 29265
     namespace: 10
     redirect: false
+  - title: "Template:AB/doc"
+    page_id: 75778
+    namespace: 10
+    redirect: false
   - title: "Template:AHnav"
     page_id: 6914
     namespace: 10
@@ -179198,6 +181090,14 @@ pages:
     redirect: false
   - title: "Template:Adaptation"
     page_id: 21685
+    namespace: 10
+    redirect: false
+  - title: "Template:AdaptationTimeline"
+    page_id: 75333
+    namespace: 10
+    redirect: false
+  - title: "Template:AdaptationTimeline/doc"
+    page_id: 75632
     namespace: 10
     redirect: false
   - title: "Template:AiglosNav"
@@ -179238,6 +181138,10 @@ pages:
     redirect: false
   - title: "Template:App"
     page_id: 23561
+    namespace: 10
+    redirect: false
+  - title: "Template:App/doc"
+    page_id: 75697
     namespace: 10
     redirect: false
   - title: "Template:Appendices"
@@ -179360,6 +181264,10 @@ pages:
     page_id: 7572
     namespace: 10
     redirect: false
+  - title: "Template:Bree-landers"
+    page_id: 75652
+    namespace: 10
+    redirect: false
   - title: "Template:Breemonths"
     page_id: 43150
     namespace: 10
@@ -179464,12 +181372,24 @@ pages:
     page_id: 29665
     namespace: 10
     redirect: false
+  - title: "Template:CG/doc"
+    page_id: 75776
+    namespace: 10
+    redirect: false
   - title: "Template:CH"
     page_id: 28174
     namespace: 10
     redirect: false
+  - title: "Template:CH/doc"
+    page_id: 75777
+    namespace: 10
+    redirect: false
   - title: "Template:CP"
     page_id: 68782
+    namespace: 10
+    redirect: false
+  - title: "Template:CP/doc"
+    page_id: 75780
     namespace: 10
     redirect: false
   - title: "Template:Cal Preparation-Company"
@@ -179792,12 +181712,20 @@ pages:
     page_id: 5193
     namespace: 10
     redirect: false
+  - title: "Template:Disambig-adaptation"
+    page_id: 75728
+    namespace: 10
+    redirect: false
   - title: "Template:Disambig-more"
     page_id: 20317
     namespace: 10
     redirect: false
   - title: "Template:Disambig-two"
     page_id: 20320
+    namespace: 10
+    redirect: false
+  - title: "Template:Documentation"
+    page_id: 75694
     namespace: 10
     redirect: false
   - title: "Template:Dragon infobox"
@@ -179926,6 +181854,10 @@ pages:
     redirect: false
   - title: "Template:FR"
     page_id: 22922
+    namespace: 10
+    redirect: false
+  - title: "Template:FR/doc"
+    page_id: 75700
     namespace: 10
     redirect: false
   - title: "Template:FTD"
@@ -180120,6 +182052,10 @@ pages:
     page_id: 58461
     namespace: 10
     redirect: false
+  - title: "Template:Futhorc"
+    page_id: 75552
+    namespace: 10
+    redirect: false
   - title: "Template:GA"
     page_id: 28282
     namespace: 10
@@ -180130,6 +182066,10 @@ pages:
     redirect: false
   - title: "Template:GFDL-self"
     page_id: 35621
+    namespace: 10
+    redirect: false
+  - title: "Template:GPC"
+    page_id: 75555
     namespace: 10
     redirect: false
   - title: "Template:GPL"
@@ -180172,6 +182112,10 @@ pages:
     page_id: 23075
     namespace: 10
     redirect: false
+  - title: "Template:H/doc"
+    page_id: 75774
+    namespace: 10
+    redirect: false
   - title: "Template:HB"
     page_id: 32296
     namespace: 10
@@ -180180,8 +182124,16 @@ pages:
     page_id: 32416
     namespace: 10
     redirect: false
+  - title: "Template:HH/doc"
+    page_id: 75779
+    namespace: 10
+    redirect: false
   - title: "Template:HM"
     page_id: 21540
+    namespace: 10
+    redirect: false
+  - title: "Template:HM/doc"
+    page_id: 75770
     namespace: 10
     redirect: false
   - title: "Template:Half-elf infobox"
@@ -180416,8 +182368,16 @@ pages:
     page_id: 66963
     namespace: 10
     redirect: false
+  - title: "Template:L/doc"
+    page_id: 75773
+    namespace: 10
+    redirect: false
   - title: "Template:LB"
     page_id: 29028
+    namespace: 10
+    redirect: false
+  - title: "Template:LB/doc"
+    page_id: 75760
     namespace: 10
     redirect: false
   - title: "Template:LE"
@@ -180448,6 +182408,10 @@ pages:
     page_id: 29007
     namespace: 10
     redirect: false
+  - title: "Template:LR/doc"
+    page_id: 75762
+    namespace: 10
+    redirect: false
   - title: "Template:LSG"
     page_id: 66823
     namespace: 10
@@ -180456,8 +182420,16 @@ pages:
     page_id: 28244
     namespace: 10
     redirect: false
+  - title: "Template:LT1/doc"
+    page_id: 75758
+    namespace: 10
+    redirect: false
   - title: "Template:LT2"
     page_id: 28245
+    namespace: 10
+    redirect: false
+  - title: "Template:LT2/doc"
+    page_id: 75759
     namespace: 10
     redirect: false
   - title: "Template:LTII"
@@ -180512,6 +182484,10 @@ pages:
     page_id: 17514
     namespace: 10
     redirect: false
+  - title: "Template:Lithedays"
+    page_id: 75637
+    namespace: 10
+    redirect: false
   - title: "Template:Location"
     page_id: 54787
     namespace: 10
@@ -180556,6 +182532,10 @@ pages:
     page_id: 29002
     namespace: 10
     redirect: false
+  - title: "Template:MR/doc"
+    page_id: 75767
+    namespace: 10
+    redirect: false
   - title: "Template:MSR"
     page_id: 49934
     namespace: 10
@@ -180586,6 +182566,14 @@ pages:
     redirect: false
   - title: "Template:Main page/card/doc"
     page_id: 67708
+    namespace: 10
+    redirect: false
+  - title: "Template:Main page/coming up"
+    page_id: 75743
+    namespace: 10
+    redirect: false
+  - title: "Template:Main page/did you know"
+    page_id: 75742
     namespace: 10
     redirect: false
   - title: "Template:Main page/editing"
@@ -180638,6 +182626,10 @@ pages:
     redirect: false
   - title: "Template:Main page/navigation/styles.css"
     page_id: 67483
+    namespace: 10
+    redirect: false
+  - title: "Template:Main page/new to Tolkien"
+    page_id: 75744
     namespace: 10
     redirect: false
   - title: "Template:Main page/settings"
@@ -180780,12 +182772,20 @@ pages:
     page_id: 17324
     namespace: 10
     redirect: false
+  - title: "Template:NLCMiddle-earth"
+    page_id: 75317
+    namespace: 10
+    redirect: false
   - title: "Template:NM"
     page_id: 59806
     namespace: 10
     redirect: false
   - title: "Template:NM-chapters"
     page_id: 60071
+    namespace: 10
+    redirect: false
+  - title: "Template:NM/doc"
+    page_id: 75775
     namespace: 10
     redirect: false
   - title: "Template:Nando infobox"
@@ -180796,8 +182796,16 @@ pages:
     page_id: 16278
     namespace: 10
     redirect: false
+  - title: "Template:Navbox"
+    page_id: 75482
+    namespace: 10
+    redirect: false
   - title: "Template:Navbox cards"
     page_id: 34391
+    namespace: 10
+    redirect: false
+  - title: "Template:Navbox stacked"
+    page_id: 75476
     namespace: 10
     redirect: false
   - title: "Template:Navbox tabletop magazines"
@@ -180956,12 +182964,24 @@ pages:
     page_id: 27980
     namespace: 10
     redirect: false
+  - title: "Template:PE/doc"
+    page_id: 75771
+    namespace: 10
+    redirect: false
   - title: "Template:PEnav"
     page_id: 39161
     namespace: 10
     redirect: false
   - title: "Template:PM"
     page_id: 23200
+    namespace: 10
+    redirect: false
+  - title: "Template:PM/doc"
+    page_id: 75769
+    namespace: 10
+    redirect: false
+  - title: "Template:Page theme"
+    page_id: 75706
     namespace: 10
     redirect: false
   - title: "Template:Pagetabs"
@@ -181100,8 +183120,16 @@ pages:
     page_id: 23106
     namespace: 10
     redirect: false
+  - title: "Template:RGEO/doc"
+    page_id: 75781
+    namespace: 10
+    redirect: false
   - title: "Template:RK"
     page_id: 23554
+    namespace: 10
+    redirect: false
+  - title: "Template:RK/doc"
+    page_id: 75702
     namespace: 10
     redirect: false
   - title: "Template:RMetals"
@@ -181120,12 +183148,28 @@ pages:
     page_id: 29122
     namespace: 10
     redirect: false
+  - title: "Template:RS/doc"
+    page_id: 75763
+    namespace: 10
+    redirect: false
   - title: "Template:Race"
     page_id: 51698
     namespace: 10
     redirect: false
   - title: "Template:Race infobox"
     page_id: 12134
+    namespace: 10
+    redirect: false
+  - title: "Template:Real-world map"
+    page_id: 75693
+    namespace: 10
+    redirect: false
+  - title: "Template:Real-world map/doc"
+    page_id: 75695
+    namespace: 10
+    redirect: false
+  - title: "Template:Real-world map/styles.css"
+    page_id: 75696
     namespace: 10
     redirect: false
   - title: "Template:Redlink"
@@ -181216,12 +183260,20 @@ pages:
     page_id: 34389
     namespace: 10
     redirect: false
+  - title: "Template:RpgMERP"
+    page_id: 75361
+    namespace: 10
+    redirect: false
   - title: "Template:Rulingstewards"
     page_id: 10406
     namespace: 10
     redirect: false
   - title: "Template:S"
     page_id: 23107
+    namespace: 10
+    redirect: false
+  - title: "Template:S/doc"
+    page_id: 75698
     namespace: 10
     redirect: false
   - title: "Template:SA"
@@ -181232,6 +183284,10 @@ pages:
     page_id: 29182
     namespace: 10
     redirect: false
+  - title: "Template:SD/doc"
+    page_id: 75766
+    namespace: 10
+    redirect: false
   - title: "Template:SEVEN"
     page_id: 70795
     namespace: 10
@@ -181240,12 +183296,20 @@ pages:
     page_id: 36347
     namespace: 10
     redirect: false
+  - title: "Template:SFFA"
+    page_id: 75498
+    namespace: 10
+    redirect: false
   - title: "Template:SG"
     page_id: 56304
     namespace: 10
     redirect: false
   - title: "Template:SM"
     page_id: 29092
+    namespace: 10
+    redirect: false
+  - title: "Template:SM/doc"
+    page_id: 75761
     namespace: 10
     redirect: false
   - title: "Template:SOWM"
@@ -181364,6 +183428,38 @@ pages:
     page_id: 10312
     namespace: 10
     redirect: false
+  - title: "Template:Sock"
+    page_id: 75120
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockmaster"
+    page_id: 75123
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockpuppet"
+    page_id: 75116
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockpuppet/altmaster"
+    page_id: 75117
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockpuppet/altmaster/doc"
+    page_id: 75118
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockpuppet/doc"
+    page_id: 75119
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockpuppeteer"
+    page_id: 75121
+    namespace: 10
+    redirect: false
+  - title: "Template:Sockpuppeteer/doc"
+    page_id: 75122
+    namespace: 10
+    redirect: false
   - title: "Template:Song"
     page_id: 68242
     namespace: 10
@@ -181420,6 +183516,10 @@ pages:
     page_id: 34678
     namespace: 10
     redirect: false
+  - title: "Template:TI/doc"
+    page_id: 75764
+    namespace: 10
+    redirect: false
   - title: "Template:TOR"
     page_id: 46127
     namespace: 10
@@ -181430,6 +183530,10 @@ pages:
     redirect: false
   - title: "Template:TT"
     page_id: 23143
+    namespace: 10
+    redirect: false
+  - title: "Template:TT/doc"
+    page_id: 75701
     namespace: 10
     redirect: false
   - title: "Template:TTTEE"
@@ -181594,6 +183698,10 @@ pages:
     redirect: false
   - title: "Template:UT"
     page_id: 23105
+    namespace: 10
+    redirect: false
+  - title: "Template:UT/doc"
+    page_id: 75699
     namespace: 10
     redirect: false
   - title: "Template:Unicode"
@@ -181924,6 +184032,18 @@ pages:
     page_id: 58252
     namespace: 10
     redirect: false
+  - title: "Template:User annually"
+    page_id: 75631
+    namespace: 10
+    redirect: false
+  - title: "Template:User annually-films"
+    page_id: 75633
+    namespace: 10
+    redirect: false
+  - title: "Template:User annually-hobbit"
+    page_id: 75634
+    namespace: 10
+    redirect: false
   - title: "Template:User balrogwings"
     page_id: 16657
     namespace: 10
@@ -181950,6 +184070,18 @@ pages:
     redirect: false
   - title: "Template:User chrome"
     page_id: 29194
+    namespace: 10
+    redirect: false
+  - title: "Template:User cirth-0"
+    page_id: 75586
+    namespace: 10
+    redirect: false
+  - title: "Template:User cirth-1"
+    page_id: 75587
+    namespace: 10
+    redirect: false
+  - title: "Template:User cirth-2"
+    page_id: 75588
     namespace: 10
     redirect: false
   - title: "Template:User cz-0"
@@ -182324,6 +184456,10 @@ pages:
     page_id: 24674
     namespace: 10
     redirect: false
+  - title: "Template:User suggestededits"
+    page_id: 75737
+    namespace: 10
+    redirect: false
   - title: "Template:User sv-0"
     page_id: 36495
     namespace: 10
@@ -182346,6 +184482,18 @@ pages:
     redirect: false
   - title: "Template:User sv-N"
     page_id: 36506
+    namespace: 10
+    redirect: false
+  - title: "Template:User tengwar-0"
+    page_id: 75583
+    namespace: 10
+    redirect: false
+  - title: "Template:User tengwar-1"
+    page_id: 75584
+    namespace: 10
+    redirect: false
+  - title: "Template:User tengwar-2"
+    page_id: 75585
     namespace: 10
     redirect: false
   - title: "Template:User tom"
@@ -182404,6 +184552,10 @@ pages:
     page_id: 27981
     namespace: 10
     redirect: false
+  - title: "Template:VT/doc"
+    page_id: 75772
+    namespace: 10
+    redirect: false
   - title: "Template:VTbox"
     page_id: 36229
     namespace: 10
@@ -182460,6 +184612,10 @@ pages:
     page_id: 28987
     namespace: 10
     redirect: false
+  - title: "Template:WJ/doc"
+    page_id: 75768
+    namespace: 10
+    redirect: false
   - title: "Template:WLFC"
     page_id: 53448
     namespace: 10
@@ -182470,6 +184626,10 @@ pages:
     redirect: false
   - title: "Template:WR"
     page_id: 28250
+    namespace: 10
+    redirect: false
+  - title: "Template:WR/doc"
+    page_id: 75765
     namespace: 10
     redirect: false
   - title: "Template:War"
@@ -182536,6 +184696,10 @@ pages:
     page_id: 16120
     namespace: 10
     redirect: false
+  - title: "Template:Yuledays"
+    page_id: 75636
+    namespace: 10
+    redirect: false
   - title: "Temple"
     page_id: 13158
     namespace: 0
@@ -182570,6 +184734,10 @@ pages:
     redirect: false
   - title: "Tengwar"
     page_id: 3599
+    namespace: 0
+    redirect: false
+  - title: "Tengwar encoding"
+    page_id: 75286
     namespace: 0
     redirect: false
   - title: "Tengwar/Mode of Beleriand"
@@ -183972,6 +186140,10 @@ pages:
     page_id: 73474
     namespace: 0
     redirect: false
+  - title: "The Doom of Men"
+    page_id: 75380
+    namespace: 0
+    redirect: false
   - title: "The Doors Of Durin"
     page_id: 45931
     namespace: 0
@@ -184630,6 +186802,10 @@ pages:
     redirect: false
   - title: "The Giant"
     page_id: 19614
+    namespace: 0
+    redirect: false
+  - title: "The Gift of Men"
+    page_id: 75374
     namespace: 0
     redirect: false
   - title: "The Glittering Caves"
@@ -185388,6 +187564,10 @@ pages:
     page_id: 8460
     namespace: 0
     redirect: false
+  - title: "The Horns of the Host of Doriath"
+    page_id: 75106
+    namespace: 0
+    redirect: false
   - title: "The Host of the Eldar"
     page_id: 41222
     namespace: 0
@@ -185670,6 +187850,10 @@ pages:
     redirect: false
   - title: "The Kinslaying"
     page_id: 44865
+    namespace: 0
+    redirect: false
+  - title: "The Lady of Lórien"
+    page_id: 75377
     namespace: 0
     redirect: false
   - title: "The Lady of the Sea"
@@ -186252,8 +188436,20 @@ pages:
     page_id: 22059
     namespace: 0
     redirect: false
+  - title: "The Lord of the Rings Online: Shadows of Angmar/Prologue"
+    page_id: 75561
+    namespace: 0
+    redirect: false
+  - title: "The Lord of the Rings Online: Shadows of Angmar/Releases"
+    page_id: 75578
+    namespace: 0
+    redirect: false
   - title: "The Lord of the Rings Online: Siege of Mirkwood"
     page_id: 23799
+    namespace: 0
+    redirect: false
+  - title: "The Lord of the Rings Online: The Wolves of Mordor"
+    page_id: 75200
     namespace: 0
     redirect: false
   - title: "The Lord of the Rings Online: War of Three Peaks"
@@ -186448,6 +188644,10 @@ pages:
     page_id: 74578
     namespace: 0
     redirect: false
+  - title: "The Lord of the Rings: Circle of Conflict"
+    page_id: 75238
+    namespace: 0
+    redirect: false
   - title: "The Lord of the Rings: Conquest"
     page_id: 18813
     namespace: 0
@@ -186478,6 +188678,10 @@ pages:
     redirect: false
   - title: "The Lord of the Rings: Legends of Middle-earth"
     page_id: 56331
+    namespace: 0
+    redirect: false
+  - title: "The Lord of the Rings: Legolas"
+    page_id: 75749
     namespace: 0
     redirect: false
   - title: "The Lord of the Rings: Middle-Earth Defense"
@@ -187134,6 +189338,10 @@ pages:
     redirect: false
   - title: "The Nazgûl and His Prey"
     page_id: 41308
+    namespace: 0
+    redirect: false
+  - title: "The Necromancer"
+    page_id: 75664
     namespace: 0
     redirect: false
   - title: "The Necromancer (song)"
@@ -188060,6 +190268,10 @@ pages:
     page_id: 59456
     namespace: 0
     redirect: false
+  - title: "The Secret Fire"
+    page_id: 75375
+    namespace: 0
+    redirect: false
   - title: "The Secrets of Middle-earth"
     page_id: 23439
     namespace: 0
@@ -188354,6 +190566,10 @@ pages:
     redirect: false
   - title: "The Starlit Jewel Songbook"
     page_id: 26146
+    namespace: 0
+    redirect: false
+  - title: "The Starlit Jewel: Songs of J. R. R. Tolkien"
+    page_id: 75103
     namespace: 0
     redirect: false
   - title: "The Steadfast"
@@ -192268,6 +194484,10 @@ pages:
     page_id: 4706
     namespace: 0
     redirect: false
+  - title: "Thráin (The Rings of Power)"
+    page_id: 75429
+    namespace: 0
+    redirect: false
   - title: "Thráin (soundtrack)"
     page_id: 49590
     namespace: 0
@@ -192816,6 +195036,10 @@ pages:
     page_id: 4732
     namespace: 0
     redirect: false
+  - title: "Tol Lamfirith"
+    page_id: 75605
+    namespace: 0
+    redirect: false
   - title: "Tol Morwen"
     page_id: 4007
     namespace: 0
@@ -192906,6 +195130,10 @@ pages:
     redirect: false
   - title: "Tolkien 2019"
     page_id: 59922
+    namespace: 0
+    redirect: false
+  - title: "Tolkien 2027"
+    page_id: 75621
     namespace: 0
     redirect: false
   - title: "Tolkien Avenue"
@@ -195468,6 +197696,14 @@ pages:
     page_id: 65292
     namespace: 4
     redirect: false
+  - title: "Tolkien Gateway:Suggested edits"
+    page_id: 75717
+    namespace: 4
+    redirect: false
+  - title: "Tolkien Gateway:Suggested edits/Log 2"
+    page_id: 75723
+    namespace: 4
+    redirect: false
   - title: "Tolkien Gateway:Suppress"
     page_id: 69229
     namespace: 4
@@ -195806,6 +198042,10 @@ pages:
     redirect: false
   - title: "Tolkien Studies: Volume 21"
     page_id: 71968
+    namespace: 0
+    redirect: false
+  - title: "Tolkien Studies: Volume 22"
+    page_id: 75259
     namespace: 0
     redirect: false
   - title: "Tolkien Studies: Volume 3"
@@ -197600,6 +199840,10 @@ pages:
     page_id: 61548
     namespace: 0
     redirect: false
+  - title: "Turner Mohan"
+    page_id: 75589
+    namespace: 0
+    redirect: false
   - title: "Turnips"
     page_id: 4780
     namespace: 0
@@ -198506,6 +200750,10 @@ pages:
     redirect: false
   - title: "Unexpected party"
     page_id: 73041
+    namespace: 0
+    redirect: false
+  - title: "Unferth"
+    page_id: 75414
     namespace: 0
     redirect: false
   - title: "Unfinished Tales"
@@ -221452,6 +223700,10 @@ pages:
     page_id: 33415
     namespace: 3
     redirect: false
+  - title: "User talk:Bregalad85"
+    page_id: 75736
+    namespace: 3
+    redirect: false
   - title: "User talk:Brego"
     page_id: 24387
     namespace: 3
@@ -226240,6 +228492,10 @@ pages:
     page_id: 55913
     namespace: 3
     redirect: false
+  - title: "User talk:Erendil Lambendil"
+    page_id: 75246
+    namespace: 3
+    redirect: false
   - title: "User talk:Erendilla"
     page_id: 59399
     namespace: 3
@@ -229070,6 +231326,10 @@ pages:
     redirect: false
   - title: "User talk:Grelis"
     page_id: 68391
+    namespace: 3
+    redirect: false
+  - title: "User talk:Gremothy"
+    page_id: 75644
     namespace: 3
     redirect: false
   - title: "User talk:Greplica0q7e"
@@ -231940,6 +234200,10 @@ pages:
     page_id: 74525
     namespace: 3
     redirect: false
+  - title: "User talk:JoeNotCharles"
+    page_id: 75653
+    namespace: 3
+    redirect: false
   - title: "User talk:Joegomolski"
     page_id: 37009
     namespace: 3
@@ -234688,6 +236952,10 @@ pages:
     page_id: 36676
     namespace: 3
     redirect: false
+  - title: "User talk:Lopinchopin"
+    page_id: 75654
+    namespace: 3
+    redirect: false
   - title: "User talk:Lord Aragorn1414"
     page_id: 10803
     namespace: 3
@@ -236604,6 +238872,10 @@ pages:
     page_id: 42198
     namespace: 3
     redirect: false
+  - title: "User talk:MercZ"
+    page_id: 75655
+    namespace: 3
+    redirect: false
   - title: "User talk:MercedeMalone"
     page_id: 46624
     namespace: 3
@@ -237050,6 +239322,10 @@ pages:
     redirect: false
   - title: "User talk:Mister Que"
     page_id: 54119
+    namespace: 3
+    redirect: false
+  - title: "User talk:Misty mountain hop"
+    page_id: 75741
     namespace: 3
     redirect: false
   - title: "User talk:Misty1"
@@ -238096,6 +240372,10 @@ pages:
     page_id: 32008
     namespace: 3
     redirect: false
+  - title: "User talk:Nathanael the Wise"
+    page_id: 75686
+    namespace: 3
+    redirect: false
   - title: "User talk:NativeSonKY"
     page_id: 34218
     namespace: 3
@@ -238576,6 +240856,10 @@ pages:
     page_id: 55966
     namespace: 3
     redirect: false
+  - title: "User talk:Nirnaeth"
+    page_id: 75645
+    namespace: 3
+    redirect: false
   - title: "User talk:Nirnegil"
     page_id: 55019
     namespace: 3
@@ -238642,6 +240926,10 @@ pages:
     redirect: false
   - title: "User talk:NoellaDGYya"
     page_id: 46731
+    namespace: 3
+    redirect: false
+  - title: "User talk:Noelto"
+    page_id: 75692
     namespace: 3
     redirect: false
   - title: "User talk:Noetje"
@@ -242568,6 +244856,10 @@ pages:
     page_id: 24875
     namespace: 3
     redirect: false
+  - title: "User talk:Seftiandra"
+    page_id: 75753
+    namespace: 3
+    redirect: false
   - title: "User talk:Sega381"
     page_id: 56036
     namespace: 3
@@ -243848,6 +246140,10 @@ pages:
     page_id: 40891
     namespace: 3
     redirect: false
+  - title: "User talk:Stlhood"
+    page_id: 75124
+    namespace: 3
+    redirect: false
   - title: "User talk:Stone"
     page_id: 55974
     namespace: 3
@@ -244970,6 +247266,10 @@ pages:
     redirect: false
   - title: "User talk:ThePatchGuy"
     page_id: 57608
+    namespace: 3
+    redirect: false
+  - title: "User talk:ThePenofPengolod"
+    page_id: 75252
     namespace: 3
     redirect: false
   - title: "User talk:ThePurpleWizard"
@@ -248408,6 +250708,10 @@ pages:
     page_id: 58364
     namespace: 2
     redirect: false
+  - title: "User:Akhorahil/sandbox"
+    page_id: 75321
+    namespace: 2
+    redirect: false
   - title: "User:Alboin"
     page_id: 71585
     namespace: 2
@@ -249284,10 +251588,6 @@ pages:
     page_id: 67745
     namespace: 2
     redirect: false
-  - title: "User:Dour1234/Durthang"
-    page_id: 75057
-    namespace: 2
-    redirect: false
   - title: "User:Dour1234/Gil-galad's mother"
     page_id: 70410
     namespace: 2
@@ -249314,6 +251614,10 @@ pages:
     redirect: false
   - title: "User:Dour1234/Thuringwethil"
     page_id: 72633
+    namespace: 2
+    redirect: false
+  - title: "User:Dour1234/sandbox"
+    page_id: 75057
     namespace: 2
     redirect: false
   - title: "User:Dr Death"
@@ -249964,6 +252268,10 @@ pages:
     page_id: 66614
     namespace: 2
     redirect: false
+  - title: "User:GreenCat777"
+    page_id: 75258
+    namespace: 2
+    redirect: false
   - title: "User:Greenwizard"
     page_id: 42692
     namespace: 2
@@ -249996,8 +252304,16 @@ pages:
     page_id: 74851
     namespace: 2
     redirect: false
+  - title: "User:Grond/monobook.css"
+    page_id: 75710
+    namespace: 2
+    redirect: false
   - title: "User:Grond/sandbox"
     page_id: 20957
+    namespace: 2
+    redirect: false
+  - title: "User:Grond/sandbox/Fonts"
+    page_id: 75288
     namespace: 2
     redirect: false
   - title: "User:Grond/sandbox/MECCG"
@@ -250782,6 +253098,10 @@ pages:
     redirect: false
   - title: "User:Lkkodi"
     page_id: 55557
+    namespace: 2
+    redirect: false
+  - title: "User:Loganrobles"
+    page_id: 75219
     namespace: 2
     redirect: false
   - title: "User:Lord Aragorn1414"
@@ -251576,6 +253896,10 @@ pages:
     page_id: 55967
     namespace: 2
     redirect: false
+  - title: "User:Nirnaeth"
+    page_id: 75371
+    namespace: 2
+    redirect: false
   - title: "User:NiteCyper"
     page_id: 39287
     namespace: 2
@@ -251856,6 +254180,18 @@ pages:
     page_id: 48608
     namespace: 2
     redirect: false
+  - title: "User:PrinceAzuka134"
+    page_id: 75108
+    namespace: 2
+    redirect: false
+  - title: "User:PrinceAzuka134/sandbox"
+    page_id: 75112
+    namespace: 2
+    redirect: false
+  - title: "User:Pristinelandscapingsa"
+    page_id: 75506
+    namespace: 2
+    redirect: false
   - title: "User:ProjetoTolkien"
     page_id: 66754
     namespace: 2
@@ -251914,6 +254250,10 @@ pages:
     redirect: false
   - title: "User:Quentandil/sandbox"
     page_id: 56154
+    namespace: 2
+    redirect: false
+  - title: "User:Quentatur"
+    page_id: 75232
     namespace: 2
     redirect: false
   - title: "User:QuickbeamTheGreen"
@@ -252296,6 +254636,18 @@ pages:
     page_id: 41794
     namespace: 2
     redirect: false
+  - title: "User:Tanekaha"
+    page_id: 75455
+    namespace: 2
+    redirect: false
+  - title: "User:Tanekaha/autosig"
+    page_id: 75458
+    namespace: 2
+    redirect: false
+  - title: "User:Tanekaha/sig"
+    page_id: 75457
+    namespace: 2
+    redirect: false
   - title: "User:Tar-Amandil"
     page_id: 14867
     namespace: 2
@@ -252378,6 +254730,10 @@ pages:
     redirect: false
   - title: "User:ThePenofPengolod"
     page_id: 75086
+    namespace: 2
+    redirect: false
+  - title: "User:ThePenofPengolod/sandbox"
+    page_id: 75105
     namespace: 2
     redirect: false
   - title: "User:Theaxolotl200"
@@ -253354,6 +255710,14 @@ pages:
     redirect: false
   - title: "Vanimeldë"
     page_id: 24732
+    namespace: 0
+    redirect: false
+  - title: "Vanimo"
+    page_id: 75382
+    namespace: 0
+    redirect: false
+  - title: "Vanimor"
+    page_id: 75381
     namespace: 0
     redirect: false
   - title: "Vanua"
@@ -254588,6 +256952,10 @@ pages:
     page_id: 68997
     namespace: 0
     redirect: false
+  - title: "Warg-riders"
+    page_id: 75674
+    namespace: 0
+    redirect: false
   - title: "Wargs"
     page_id: 4914
     namespace: 0
@@ -254900,6 +257268,10 @@ pages:
     page_id: 74190
     namespace: 0
     redirect: false
+  - title: "Welcome to My Worlds"
+    page_id: 75281
+    namespace: 0
+    redirect: false
   - title: "Wellinghall"
     page_id: 4927
     namespace: 0
@@ -255176,6 +257548,10 @@ pages:
     page_id: 62193
     namespace: 0
     redirect: false
+  - title: "Weta FX"
+    page_id: 75657
+    namespace: 0
+    redirect: false
   - title: "Weta Workshop"
     page_id: 62484
     namespace: 0
@@ -255278,6 +257654,10 @@ pages:
     redirect: false
   - title: "Whispering Wood"
     page_id: 65569
+    namespace: 0
+    redirect: false
+  - title: "White City"
+    page_id: 75675
     namespace: 0
     redirect: false
   - title: "White Company"
@@ -255948,6 +258328,10 @@ pages:
     page_id: 7071
     namespace: 0
     redirect: false
+  - title: "Witch King of Angmar"
+    page_id: 75667
+    namespace: 0
+    redirect: false
   - title: "Witch-King"
     page_id: 20091
     namespace: 0
@@ -256130,6 +258514,10 @@ pages:
     redirect: false
   - title: "Wood of Greenleaves"
     page_id: 4984
+    namespace: 0
+    redirect: false
+  - title: "Wood-elf"
+    page_id: 75672
     namespace: 0
     redirect: false
   - title: "Wood-elven"

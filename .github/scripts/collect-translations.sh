@@ -26,5 +26,6 @@ for src in $sources; do
     echo "::warning::could not read $src; its pages wait for the next run"
   fi
 done
-# --checksum, because the checkout's mtimes say nothing about content.
-rsync -rc --chmod=F644,D755 "$staging/" "content/$lang/"
+# Keep only translations for the exact English revision currently checked out.
+# A host can lag behind a sync, and staging deliberately retains old files.
+python3 .github/scripts/apply_translations.py "$staging" "content/en" "content/$lang"

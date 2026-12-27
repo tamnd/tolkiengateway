@@ -15,10 +15,8 @@ concurrency:
 
 jobs:
   sync:
-    # The runner must hold a persistent Chrome profile that has been opened by
-    # a user. GitHub-hosted runners are intentionally not used: they have no
-    # durable browser session and cannot complete a site verification flow.
-    runs-on: [self-hosted, linux]
+    # Server1 has Chrome and a persistent profile for the wiki verification.
+    runs-on: [self-hosted, linux, tgw-sync]
     steps:
       - uses: actions/checkout@v4
 
@@ -31,13 +29,13 @@ jobs:
         with:
           go-version-file: .reader/go.mod
 
-      - name: refresh changed pages
+      - name: reconcile English pages with the live wiki
         working-directory: .reader
         env:
           TOLKIENGATEWAY_CORPUS: ${{ github.workspace }}
-          TOLKIENGATEWAY_BROWSER_PROFILE: ${{ vars.TOLKIENGATEWAY_BROWSER_PROFILE }}
-          TOLKIENGATEWAY_BROWSER_HEADLESS: "true"
-        run: go run ./cmd/tgw sync
+          TOLKIENGATEWAY_BROWSER_PROFILE: /home/tam/tgw-sync/browser
+          TOLKIENGATEWAY_BROWSER_HEADLESS: "false"
+        run: xvfb-run -a go run ./cmd/tgw sync --corpus "$GITHUB_WORKSPACE"
 
       - name: open corpus update pull request
         uses: peter-evans/create-pull-request@v7
@@ -45,9 +43,10 @@ jobs:
           commit-message: "Sync changed Tolkien Gateway pages"
           title: "Sync changed Tolkien Gateway pages"
           body: |
-            Automated revision sync from Tolkien Gateway.
+            Full revision comparison against Tolkien Gateway's live inventory.
 
-            The reader stores the sync high-water mark and writes only pages
-            reported by MediaWiki recentchanges.
+            New and changed English pages are refreshed from MediaWiki's
+            rendered output. Deleted pages and stale Vietnamese translations
+            are removed until the matching translation is ready.
           branch: automation/tolkiengateway-sync
           delete-branch: true

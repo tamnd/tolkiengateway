@@ -13,12 +13,12 @@ categories:
   - "Khuzdul words"
 ---
 
-**kheled** có nghĩa là "kính" trong [Khuzdul](Khuzdul.md).
+**kheled** có nghĩa là "thủy tinh" trong [Khuzdul](Khuzdul.md).
 
 ## Từ nguyên {#Etymology}
 
 [Gốc](../S/Sundocarmë.md) Kh-L-D
 
-## Công cụ phái sinh {#Derivatives}
+## Các từ phái sinh {#Derivatives}
 
 - [Sindarin](../S/Sindarin.md): <i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Heledh&amp;action=edit&amp;redlink=1" title="Heledh (page does not exist)">heledh</a></i>
