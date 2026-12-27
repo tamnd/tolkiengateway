@@ -32,8 +32,11 @@ from the wiki. It removes Vietnamese files tied to an older English revision;
 the published site shows the English page until a current translation exists.
 
 The `translate` workflow fills missing Vietnamese files when a model route is
-configured. The `translations` collector accepts a page from another host
-only when its source identity matches the English file in the checkout.
+configured and the runner has the `tgw-translate` label. Server1 currently has
+the sync runner and Codex binary, but its model route must be authenticated
+before that label is enabled. The `translations` collector accepts a page from
+another host only when its source identity matches the English file in the
+checkout.
 Translation quality is tracked separately in
 [`reports/translation-review.md`](reports/translation-review.md); no page is
 marked reviewed by an automated format check alone.

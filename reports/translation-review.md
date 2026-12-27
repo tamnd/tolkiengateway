@@ -32,6 +32,11 @@ progress; regenerate the QA findings and the ledger after it finishes. No new
 machine translations should be published as reviewed merely because they pass
 the automated checks.
 
+The live inventory at this checkpoint contains 47,197 reader pages. Compared
+with the committed corpus, 406 page IDs are new, 78 have gone, and 2,402 have
+newer revisions. These counts describe the incoming English work, not
+completed Vietnamese translations or review approvals.
+
 ## Repeatable review cycle
 
 1. Refresh English pages and remove translations for changed source revisions.
@@ -42,3 +47,11 @@ the automated checks.
    it to confirm that the source and translation hashes still match.
 5. Repeat when a source revision or a translation changes. The ledger then
    reopens that page automatically.
+
+The full audit queue is the set of `pending` ledger rows, including pages with
+no automated finding. Work through `source_changed_or_missing`, then
+`structural_error`, then `qa_finding`, then `routine`; within each group use
+path order so no page is silently skipped. A review records the reviewer,
+date, and a short note. The approval count and the remaining count are reported
+after each batch. The cycle is complete only when every current page is
+approved and the corpus audit passes.
