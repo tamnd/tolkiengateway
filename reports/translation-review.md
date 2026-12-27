@@ -27,7 +27,7 @@ paragraphs, 756 terminology findings, 78 word joins, 69 spacing findings,
 findings may be false positives, and an unflagged page may still have poor
 Vietnamese.
 
-Semantic review approvals: **8 of 46,869**. The live English refresh is in
+Semantic review approvals: **9 of 46,869**. The live English refresh is in
 progress; regenerate the QA findings and the ledger after it finishes. No new
 machine translations should be published as reviewed merely because they pass
 the automated checks.
@@ -55,3 +55,16 @@ path order so no page is silently skipped. A review records the reviewer,
 date, and a short note. The approval count and the remaining count are reported
 after each batch. The cycle is complete only when every current page is
 approved and the corpus audit passes.
+
+After comparing and correcting a page, record it with:
+
+```sh
+python3 .github/scripts/review_ledger.py --corpus . \
+  --qa reports/translation-qa.jsonl \
+  --approve main/V/Vi.md --reviewer Codex \
+  --note 'Compared all text and links with the English revision.'
+```
+
+Regenerate the QA report before approvals. Rebuilding the ledger without
+`--approve` retains valid approvals and reopens pages whose hashes or QA
+findings changed.

@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from review_ledger import build
+from review_ledger import approve, build
 
 
 class ReviewLedgerTest(unittest.TestCase):
@@ -19,11 +19,9 @@ class ReviewLedgerTest(unittest.TestCase):
             target.write_text('---\nrevision_id: 1\nshort_description: "Tiếng Việt"\n---\n\nTiếng Việt\n')
 
             self.assertEqual(build(root, output)["pending"], 1)
-            row = json.loads(output.read_text())
-            row["review"] = "approved"
-            row["reviewer"] = "Codex"
-            row["reviewed_at"] = "2026-12-27"
-            output.write_text(json.dumps(row) + "\n")
+            with self.assertRaisesRegex(ValueError, "review note"):
+                approve(output, ["main/B/Bilbo.md"], "Codex", "")
+            approve(output, ["main/B/Bilbo.md"], "Codex", "Compared both pages")
             self.assertEqual(build(root, output)["approved"], 1)
 
             target.write_text('---\nrevision_id: 1\nshort_description: "Tiếng Việt"\n---\n\nBản dịch đã sửa\n')
@@ -36,6 +34,8 @@ class ReviewLedgerTest(unittest.TestCase):
             row = json.loads(output.read_text())
             self.assertEqual(row["review"], "pending")
             self.assertEqual(row["priority"], "source_changed_or_missing")
+            with self.assertRaisesRegex(ValueError, "translation is stale"):
+                approve(output, ["main/B/Bilbo.md"], "Codex", "No longer current")
 
 
 if __name__ == "__main__":

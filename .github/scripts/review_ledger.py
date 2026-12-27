@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 from collections import Counter, defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 
 from apply_translations import matches_source
@@ -94,11 +95,40 @@ def build(corpus: Path, output: Path, qa: Path | None = None) -> Counter:
     return totals
 
 
+def approve(output: Path, paths: list[str], reviewer: str, note: str) -> None:
+    if not reviewer.strip() or not note.strip():
+        raise ValueError("an approval requires a reviewer and a review note")
+    rows = previous_reviews(output)
+    for path in paths:
+        row = rows.get(path)
+        if row is None:
+            raise ValueError(f"{path}: no review row")
+        if row["translation"] != "current":
+            raise ValueError(f"{path}: translation is {row['translation']}")
+    today = datetime.now(timezone.utc).date().isoformat()
+    for path in paths:
+        rows[path].update(review="approved", reviewer=reviewer.strip(), reviewed_at=today, review_note=note.strip())
+    temporary = output.with_suffix(output.suffix + ".tmp")
+    with temporary.open("w", encoding="utf-8") as stream:
+        for path in sorted(rows):
+            stream.write(json.dumps(rows[path], ensure_ascii=False, separators=(",", ":")) + "\n")
+    temporary.replace(output)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", type=Path, default=Path("."))
     parser.add_argument("--out", type=Path, default=Path("reports/translation-review.jsonl"))
     parser.add_argument("--qa", type=Path)
+    parser.add_argument("--approve", action="append", default=[], metavar="RELATIVE_PATH")
+    parser.add_argument("--reviewer", default="")
+    parser.add_argument("--note", default="")
     args = parser.parse_args()
+    if args.approve and (not args.qa or not args.qa.is_file()):
+        parser.error("--approve requires a current --qa report")
     totals = build(args.corpus, args.out, args.qa)
+    if args.approve:
+        approve(args.out, args.approve, args.reviewer, args.note)
+        totals["approved"] += len(args.approve)
+        totals["pending"] -= len(args.approve)
     print(", ".join(f"{key}={value}" for key, value in sorted(totals.items())))
