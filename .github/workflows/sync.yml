@@ -31,13 +31,13 @@ jobs:
         with:
           go-version-file: .reader/go.mod
 
-      - name: refresh changed pages
+      - name: reconcile English pages with the live wiki
         working-directory: .reader
         env:
           TOLKIENGATEWAY_CORPUS: ${{ github.workspace }}
           TOLKIENGATEWAY_BROWSER_PROFILE: ${{ vars.TOLKIENGATEWAY_BROWSER_PROFILE }}
           TOLKIENGATEWAY_BROWSER_HEADLESS: "true"
-        run: go run ./cmd/tgw sync
+        run: go run ./cmd/tgw sync --corpus "$GITHUB_WORKSPACE"
 
       - name: open corpus update pull request
         uses: peter-evans/create-pull-request@v7
@@ -45,9 +45,10 @@ jobs:
           commit-message: "Sync changed Tolkien Gateway pages"
           title: "Sync changed Tolkien Gateway pages"
           body: |
-            Automated revision sync from Tolkien Gateway.
+            Full revision comparison against Tolkien Gateway's live inventory.
 
-            The reader stores the sync high-water mark and writes only pages
-            reported by MediaWiki recentchanges.
+            New and changed English pages are refreshed from MediaWiki's
+            rendered output. Deleted pages and stale Vietnamese translations
+            are removed until the matching translation is ready.
           branch: automation/tolkiengateway-sync
           delete-branch: true
