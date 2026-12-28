@@ -2,148 +2,144 @@
 title: "Dominions of the Seven"
 page_id: 72300
 namespace: 0
-revision_id: 439281
-timestamp: "2026-06-11T12:54:39Z"
+revision_id: 449212
 source_url: "https://tolkiengateway.net/wiki/Dominions_of_the_Seven"
-content_sha256: 4ba910668023502e6797ed5dedb596c4604318741338374681f3cfb42e0006d2
+content_sha256: fcca52998b1bcec9e6edba184473191ca8cdb836a1adf3cc6ba3d9e0b8566f67
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "Middle-earth Role Playing locations"
-images:
-  - "CdxIconInfoFilled.svg"
-  - "Detailed_Map_of_Mirëdor_and_Pel.jpg"
-infobox:
-  - label: "Other names"
-    value: "Seven Lands, Mírenor (Q.), Zimrathâni (A.)"
-  - label: "Location"
-    value: "The Far South"
-  - label: "Type"
-    value: "Region"
-  - label: "Major Settlements"
-    value: "Ostelor, Rô-molló, Arpel"
-  - label: "Inhabitants"
-    value: "Men, Elves, Dwarves"
 ---
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/7/73/CdxIconInfoFilled.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">&#34;Dominions of the Seven&#34; is a concept which has only appeared in an  adaptation of the works of <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>.</div></div>
+categories:
+  - "Middle-earth Role Playing locations"
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-subtitle">Region</td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Dominions of the Seven</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>General Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data">Seven Lands, Mírenor (<a href="../Q/Quenya.md" title="Quenya">Q.</a>), Zimrathâni (<a class="mw-redirect" href="../A/Adunaic.md" title="Adunaic">A.</a>)</td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data">The Far South</td></tr><tr><th scope="row" class="tg-infobox-label">Type</th><td class="tg-infobox-data">Region</td></tr><tr><th scope="row" class="tg-infobox-label">Major Settlements</th><td class="tg-infobox-data">Ostelor, Rô-molló, Arpel</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>People and History</span></th></tr><tr><th scope="row" class="tg-infobox-label">Inhabitants</th><td class="tg-infobox-data">Men, Elves, Dwarves</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Map</span></th></tr><tr><td colspan="2" class="tg-infobox-data"><div id="map_leaflet_1" style="width: auto; height: 250px; background-color: #eeeeee; overflow: hidden;" class="maps-map maps-leaflet"><div class="maps-loading-message">Loading map...</div><div style="display:none" class="mapdata">{&#34;minzoom&#34;:false,&#34;maxzoom&#34;:false,&#34;mappingservice&#34;:&#34;leaflet&#34;,&#34;width&#34;:&#34;auto&#34;,&#34;height&#34;:&#34;250px&#34;,&#34;centre&#34;:{&#34;text&#34;:&#34;&#34;,&#34;title&#34;:&#34;&#34;,&#34;link&#34;:&#34;&#34;,&#34;lat&#34;:12,&#34;lon&#34;:31,&#34;icon&#34;:&#34;&#34;},&#34;title&#34;:&#34;&#34;,&#34;label&#34;:&#34;&#34;,&#34;icon&#34;:&#34;&#34;,&#34;lines&#34;:[],&#34;polygons&#34;:[],&#34;circles&#34;:[],&#34;rectangles&#34;:[],&#34;copycoords&#34;:false,&#34;static&#34;:false,&#34;zoom&#34;:4,&#34;defzoom&#34;:14,&#34;layers&#34;:[&#34;OpenStreetMap&#34;],&#34;image layers&#34;:[&#34;File:Pete Fenlon - Map of Middle-earth (large).jpg&#34;],&#34;overlays&#34;:[],&#34;resizable&#34;:false,&#34;fullscreen&#34;:true,&#34;scrollwheelzoom&#34;:false,&#34;cluster&#34;:false,&#34;clustermaxzoom&#34;:20,&#34;clusterzoomonclick&#34;:true,&#34;clustermaxradius&#34;:80,&#34;clusterspiderfy&#34;:true,&#34;geojson&#34;:{&#34;type&#34;:&#34;FeatureCollection&#34;,&#34;features&#34;:[{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Pel&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[30.197266,9.753906]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;M\u00edrenor&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[28.085938,10.011719]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Drel&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[25.886719,9.851563]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Elorna&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[29.363281,12.402344]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Mag&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[33.078125,12.007813]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Tumag&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[35.632813,13.066406]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Kh\u00e2rad\u00fbne&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[34.230469,16.453125]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;\u00dbsakan&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[37.8125,17.0625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Ciryatanor&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[36.78125,20.414063]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Tulwang&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[33.179688,20.359375]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Isra&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[45.796875,20.976563]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Chennacatt&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[43.507813,20.609375]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Kirmlesra&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[46.492188,23.351563]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;M\u00fbmakan&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[46.359375,13.914063]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Tant\u00fbrak&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[42.53125,16.882813]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Koronand\u00eb&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[44.195313,15.351563]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;D\u00fbshera&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[43.953125,16.960938]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Urd&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[60.863281,58.628906]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Avikangsdar&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[57.546875,61.246094]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Uab&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[63.378906,62.160156]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Angclax&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[63.78125,59.21875]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Uax&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[69.070313,62.308594]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;\u00d4m&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[68.804688,60.90625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Uul&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[66.25,55.265625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Sharthax&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[66.25,57.042969]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Waw&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[74.40625,22.203125]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Eithel Morgoth&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[24.31875,61.05]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Carn D\u00fbm&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[28.009375,53.582813]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Mount Gundabad&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[32.314063,53.020313]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Mount Gram&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[29.501563,52.301563]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Wind Throne&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[37.70625,52.946875]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Iron Hills&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[41.70625,51.80625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Goblin-town&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[31.790625,50.35625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Moria&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[30.95625,47.525]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Dol Guldur&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[35.284375,47.165625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Barad-d\u00fbr&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[39.775,42.535938]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Blue Mountains&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[19.94375,48.95625]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Glittering Caves&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[29.220313,43.832813]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Dunharrow&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[31.579688,43.153125]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Ud\u00fbn&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[37.689063,43.309375]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Oldest Road&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;LineString&#34;,&#34;coordinates&#34;:[[24.262501,61.44375],[28.034375,53.860938],[32.4125,53.503125],[31.85,51.034375],[31.00625,48.159375],[29.14375,44.220313]]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;\u00d4lbamarl&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[45.05,38.876563]}},{&#34;type&#34;:&#34;Feature&#34;,&#34;properties&#34;:{&#34;title&#34;:&#34;Remains of Thangorodrim?&#34;,&#34;description&#34;:&#34;&#34;},&#34;geometry&#34;:{&#34;type&#34;:&#34;Point&#34;,&#34;coordinates&#34;:[52.938281,52.871484]}}]},&#34;clicktarget&#34;:&#34;&#34;,&#34;GeoJsonSource&#34;:&#34;An Artist&#39;s Interpretation of Middle Earth&#34;,&#34;GeoJsonRevisionId&#34;:441650,&#34;imageLayers&#34;:[{&#34;name&#34;:&#34;File:Pete Fenlon - Map of Middle-earth (large).jpg&#34;,&#34;url&#34;:&#34;/w/images/c/c4/Pete_Fenlon_-_Map_of_Middle-earth_%28large%29.jpg&#34;,&#34;width&#34;:100,&#34;height&#34;:67.70012442969721}],&#34;locations&#34;:[],&#34;imageoverlays&#34;:null}</div></div>
-<figure class="mw-default-size mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/D/Detailed_Map_of_Mirëdor_and_Pel.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/e/e8/Detailed_Map_of_Mir%C3%ABdor_and_Pel.jpg/300px-Detailed_Map_of_Mir%C3%ABdor_and_Pel.jpg" decoding="async" loading="lazy" width="300" height="229" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e8/Detailed_Map_of_Mir%C3%ABdor_and_Pel.jpg/450px-Detailed_Map_of_Mir%C3%ABdor_and_Pel.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/e/e8/Detailed_Map_of_Mir%C3%ABdor_and_Pel.jpg/600px-Detailed_Map_of_Mir%C3%ABdor_and_Pel.jpg 2x" data-file-width="1600" data-file-height="1220"/></a><figcaption>“Map of the Dominions of the Seven” by Pete Fenlon, showing parts of Mírenor and Pel.</figcaption></figure></td></tr></tbody></table>
+{{Adaptation}}
 
-In [Middle-earth Role Playing](../M/Middle-earth_Role_Playing.md), the **Dominions of the Seven** or **Seven Lands** ([Q.](../Q/Quenya.md) Ostodori), often simply called the **Dominions**, were a loose union of realms in the far south of Middle-earth, in the lower half of the Metharn or Hyarnúmente peninsula. They were all coastal realms bordering the [Yellow Mountains](../Y/Yellow_Mountains.md). For a while, they were united as the **Princedom of Zimrathâni** or **Mírenor**<sup id="cite_ref-briefhistory_1-0" class="reference"><a href="#cite_note-briefhistory-1">[1]</a></sup><sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup> By the 17th century of the Third Age, the rule of these lands had become largely titular. The Valdaclian Council of the Seven claimed power over the lands and followed [Númenórean](../N/Númenor.md) traditions. Their rule was often rejected by the cities and peoples of the region, who instead set their own laws. The lords thus generally operated from the shadows out of their dominion citadels. This also meant that in practice, the Seven Lands often no longer neatly corresponded to the original Númenórean fiefs.<sup id="cite_ref-council_3-0" class="reference"><a href="#cite_note-council-3">[3]</a></sup>
+{{location infobox
 
-The Dominions are the subject of the [Shadow in the South](../S/Shadow_in_the_South.md) supplement.
+image layers=File:Pete Fenlon - Map of Middle-earth (large).jpg
 
-## History {#History}
+[thumb|center|“Map of the Dominions of the Seven” by Pete Fenlon, showing parts of Mírenor and Pel.](/wiki/File:Detailed_Map_of_Mirëdor_and_Pel.jpg)
 
-Already long inhabited by Fuina Elves and tribes of Adena, Drel and Pel, the region saw the arrival of Númenórean settlers in [S.A.](../S/Second_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Second_Age_1251&amp;action=edit&amp;redlink=1" title="Second Age 1251 (page does not exist)">1251</a>. Ardulion, Lord-captain of [Tar-Anarion](../T/Tar-Anarion.md)'s fleet, was tasked with establishing the colony of Lond Anarion at the river's delta. The colony quickly expanded inland, and though peaceful, the settlers quickly dominated the locals. From [S.A.](../S/Second_Age.md) [2386](../S/Second_Age_2386.md) to [S.A.](../S/Second_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Second_Age_3212&amp;action=edit&amp;redlink=1" title="Second Age 3212 (page does not exist)">3212</a>, the land was united as the Princedom of Mírenor or Zimrathâni, which served as a fief for younger children of the King. Er-Imrazôr, the second son of [Ar-Sakalthôr](../A/Ar-Sakalthôr.md), despised his children and instead divided the land equally among six sons and eight daughters, hoping to cause conflicts after his death. This indeed happened, but during the resulting wars, the youngest seven allied as the Valdacli and defeated their older siblings in [S.A.](../S/Second_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Second_Age_3215&amp;action=edit&amp;redlink=1" title="Second Age 3215 (page does not exist)">3215</a>. Their dominions gave the land its collective name.<sup id="cite_ref-briefhistory_1-1" class="reference"><a href="#cite_note-briefhistory-1">[1]</a></sup>
+In [Middle-earth Role Playing](/wiki/Middle-earth_Role_Playing), the **Dominions of the Seven** or **Seven Lands** ([Q.](/wiki/Quenya) Ostodori), often simply called the **Dominions**, were a loose union of realms in the far south of Middle-earth, in the lower half of the Metharn or Hyarnúmente peninsula. They were all coastal realms bordering the [Yellow Mountains](/wiki/Yellow_Mountains). For a while, they were united as the **Princedom of Zimrathâni** or **Mírenor**
 
-## Dominions {#Dominions}
+> Reference: {{ICE|3900}}, p. 6
 
-Most of the dominions are not named in the supplement, but are generally identified by the names of their respective Valdaclian lord.<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[note 1]</a></sup>
+> Reference: {{ICE|2026}}, p. 74
 
-### Dominion of Seregul {#Dominion_of_Seregul}
+By the 17th century of the Third Age, the rule of these lands had become largely titular. The Valdaclian Council of the Seven claimed power over the lands and followed [Númenórean](/wiki/Númenor) traditions. Their rule was often rejected by the cities and peoples of the region, who instead set their own laws. The lords thus generally operated from the shadows out of their dominion citadels. This also meant that in practice, the Seven Lands often no longer neatly corresponded to the original [Númenórean](/wiki/Númenóreans) fiefs.
 
-Seregul ruled as an autocratic king over his dominion in Southern Pel, advised by a council of female elders called the Concordant Circle.<sup id="cite_ref-pel_5-0" class="reference"><a href="#cite_note-pel-5">[4]</a></sup><sup id="cite_ref-council_3-1" class="reference"><a href="#cite_note-council-3">[3]</a></sup><sup id="cite_ref-council2_6-0" class="reference"><a href="#cite_note-council2-6">[5]</a></sup> Its capital was Orp Angwi, a Pel port city which was originally founded as Caras Angwi by Elves.<sup id="cite_ref-towns_7-0" class="reference"><a href="#cite_note-towns-7">[6]</a></sup>
+> Reference: {{ICE|3900}}, p. 24
 
-### Dominion of Arthrazoc {#Dominion_of_Arthrazoc}
+The Dominions are the subject of the [Shadow in the South](/wiki/Shadow_in_the_South) supplement.
 
-Arthrazoc gave much leeway to his subjects in his dominion in Pel. His capital of Arpel was largely self-ruled by the Chamber of Boughs, whose four chambers derived from the Pel clans.<sup id="cite_ref-pel_5-1" class="reference"><a href="#cite_note-pel-5">[4]</a></sup>
+## History
 
-### Dominion of Daroc {#Dominion_of_Daroc}
+Already long inhabited by Fuina Elves and tribes of Adena, Drel and Pel, the region saw the arrival of Númenórean settlers in {{SA|1251}}. Ardulion, Lord-captain of [Tar-Anarion](/wiki/Tar-Anarion)'s fleet, was tasked with establishing the colony of Lond Anarion at the river's delta. The colony quickly expanded inland, and though peaceful, the settlers quickly dominated the locals. From {{SA|2386}} to {{SA|3212}}, the land was united as the Princedom of Mírenor or Zimrathâni, which served as a fief for younger children of the King. Er-Imrazôr, the second son of [Ar-Sakalthôr](/wiki/Ar-Sakalthôr), despised his children and instead divided the land equally among six sons and eight daughters, hoping to cause conflicts after his death. This indeed happened, but during the resulting wars, the youngest seven allied as the Valdacli and defeated their older siblings in {{SA|3215}}. Their dominions gave the land its collective name.
 
-Daroc ruled over the Yellow Mountains north of Seregul's and Arthrazoc's dominions.<sup id="cite_ref-council_3-2" class="reference"><a href="#cite_note-council-3">[3]</a></sup> The dominion was allied to the dwarves who had settles the mountains.<sup id="cite_ref-council2_6-1" class="reference"><a href="#cite_note-council2-6">[5]</a></sup>
+> Reference: ==Dominions==
 
-### Dominion of Terilaen {#Dominion_of_Terilaen}
+Most of the dominions are not named in the supplement, but are generally identified by the names of their respective Valdaclian lord.<ref group="note">At the time the supplement is set, which is presumably the 17th century of the Third Age as in most supplements.
 
-Terilaen was an elf who ruled over the Forest of Valagalen in Drel, north of Daroc's dominion. Its banner was a blue tree on a grey field.<sup id="cite_ref-council_3-3" class="reference"><a href="#cite_note-council-3">[3]</a></sup><sup id="cite_ref-council2_6-2" class="reference"><a href="#cite_note-council2-6">[5]</a></sup>
+### Dominion of Seregul
 
-### Dominion of Araphor {#Dominion_of_Araphor}
+Seregul ruled as an autocratic king over his dominion in Southern Pel, advised by a council of female elders called the Concordant Circle.
 
-Araphor ruled southern Mírenor.<sup id="cite_ref-council_3-4" class="reference"><a href="#cite_note-council-3">[3]</a></sup> Her realm's banner consisted of a light green chrysanthemum on a dark blue field.<sup id="cite_ref-council2_6-3" class="reference"><a href="#cite_note-council2-6">[5]</a></sup>
+> Reference: {{ICE|3900}}, pp. 20-21
 
-### Dominion of Imrazôr III {#Dominion_of_Imrazôr_III}
+> Reference: <ref name="council2">{{ICE|3900}}, pp. 27-28
 
-Imrazôr III ruled northern Mírenor.<sup id="cite_ref-council_3-5" class="reference"><a href="#cite_note-council-3">[3]</a></sup> Its banner was a circle of seven golden seven-sided stars on a dark red field.<sup id="cite_ref-council2_6-4" class="reference"><a href="#cite_note-council2-6">[5]</a></sup>
+Its capital was Orp Angwi, a Pel port city which was originally founded as Caras Angwi by Elves.
 
-### Dominion of Phorakôn {#Dominion_of_Phorakôn}
+> Reference: {{ICE|3900}}, pp. 32-38
 
-Phorakôn's dominion was named Sûlcoron, encompassing the western part of the Elornan peninsula. He himself lived on Tol Turgul.<sup id="cite_ref-council_3-6" class="reference"><a href="#cite_note-council-3">[3]</a></sup>
+### Dominion of Arthrazoc
 
-## Regions {#Regions}
+Arthrazoc gave much leeway to his subjects in his dominion in Pel. His capital of Arpel was largely self-ruled by the Chamber of Boughs, whose four chambers derived from the Pel clans.
+
+> Reference: ===Dominion of Daroc===
+
+Daroc ruled over the Yellow Mountains north of Seregul's and Arthrazoc's dominions.<ref name="council"/> The dominion was allied to the dwarves who had settles the mountains.<ref name="council2"/>
+
+### Dominion of Terilaen
+
+Terilaen was an elf who ruled over the Forest of Valagalen in Drel, north of Daroc's dominion. Its banner was a blue tree on a grey field.<ref name="council"/><ref name="council2"/>
+
+### Dominion of Araphor
+
+Araphor ruled southern Mírenor.<ref name="council"/> Her realm's banner consisted of a light green chrysanthemum on a dark blue field.<ref name="council2"/>
+
+### Dominion of Imrazôr III
+
+Imrazôr III ruled northern Mírenor.<ref name="council"/> Its banner was a circle of seven golden seven-sided stars on a dark red field.<ref name="council2"/>
+
+### Dominion of Phorakôn
+
+Phorakôn's dominion was named Sûlcoron, encompassing the western part of the Elornan peninsula. He himself lived on Tol Turgul.<ref name="council"/>
+
+## Regions
 
 The various regions, as previously mentioned, do not strictly correspond to the dominions.
 
-### Elorna {#Elorna}
+### Elorna
 
-**Elorna** was a coastal wetlands region north of the Yellow Mountains. Not fit for farming or herding, most of it remained dense and wild.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[7]</a></sup> Between [T.A.](../T/Third_Age.md) [602](../T/Third_Age_602.md) and [T.A.](../T/Third_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Third_Age_674&amp;action=edit&amp;redlink=1" title="Third Age 674 (page does not exist)">674</a>, it was an independent kingdom with the city of Mispír as its capital.<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[8]</a></sup> The Black Númenóreans of Elorna were probably referred to as Elornans.<sup id="cite_ref-Mannish_10-0" class="reference"><a href="#cite_note-Mannish-10">[9]</a></sup>
+**Elorna** was a coastal wetlands region north of the Yellow Mountains. Not fit for farming or herding, most of it remained dense and wild.<ref>{{EndorMap|Elorna}}
 
-### Mírenor {#Mírenor}
+Between {{TA|602}} and {{TA|674}}, it was an independent kingdom with the city of Mispír as its capital.
 
-**Mírenor**<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[note 2]</a></sup> (Jewel-land) or *Zimrathâni*<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[10]</a></sup> was a coastal plateau north of the Yellow Mountains.<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[11]</a></sup> Its name was once also used to refer to the entire Seven Dominions during the Second Age.<sup id="cite_ref-briefhistory_1-2" class="reference"><a href="#cite_note-briefhistory-1">[1]</a></sup> The Black Númenóreans of Mírenor were probably referred to as Mirëdorians.<sup id="cite_ref-Mannish_10-1" class="reference"><a href="#cite_note-Mannish-10">[9]</a></sup>
+> Reference: {{ICE|3900}}, p. 35
 
-Its chief city was Alsarias, a port founded in [T.A.](../T/Third_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Third_Age_1022&amp;action=edit&amp;redlink=1" title="Third Age 1022 (page does not exist)">1022</a> and mostly inhabited by Adena.<sup id="cite_ref-towns_7-1" class="reference"><a href="#cite_note-towns-7">[6]</a></sup>
+The Black Númenóreans of Elorna were probably referred to as Elornans.
 
-### Drel {#Drel}
+> Reference: {{ICE|8003}}, table THE KINDREDS OF MEN, p. 11
 
-**Drel** was a region at the southwestern end of Middle-earth, named after the Apysan tribes who lived there. They were related to the Pel and Adena. The region was dominated by the Forest of Valagalen.<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[12]</a></sup>
+### Mírenor
 
-Ostelor was a fortified port city in the region. Originally founded in [S.A.](../S/Second_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Second_Age_2222&amp;action=edit&amp;redlink=1" title="Second Age 2222 (page does not exist)">2222</a> by Cameär, a captain of Tar-Ancalimon, the Númenórean haven was later razed in [S.A.](../S/Second_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Second_Age_3263&amp;action=edit&amp;redlink=1" title="Second Age 3263 (page does not exist)">3263</a> by [Ar-Pharazôn](../A/Ar-Pharazôn.md) as a penalty for unpaid tribute. The city was rebuilt in [T.A.](../T/Third_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Third_Age_984&amp;action=edit&amp;redlink=1" title="Third Age 984 (page does not exist)">984</a> by Elorion the Elf-friend and grew into one of the Dominions' largest cities. It was governed by the Makutano, an oligarchic council of fourteen members known as Carashiri who elect a High-lord, or Malana, to rule for life. The city's banner followed that of Elorion: a white demonic skull on a red field, for Elorion's ancestor Olorakhor who had allegedly defeated [Lungorthin](../L/Lungorthin.md). In [T.A.](../T/Third_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Third_Age_1440&amp;action=edit&amp;redlink=1" title="Third Age 1440 (page does not exist)">1440</a>, to placate their neighbours, the Makutano added a black Drel rune meaning prosperity, as well as a purple ribbon to honour the Fuina.<sup id="cite_ref-towns_7-2" class="reference"><a href="#cite_note-towns-7">[6]</a></sup>
+**Mírenor**
 
-Rô-molló was an island city and the primary cultural center of the Drel people, situated atop a volcanic plug in the Bay of Drel. It was originally the site of Unulló, a Second Age monastery built by the mystic Arvarien (who named Mírenor) in [S.A.](../S/Second_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Second_Age_1666&amp;action=edit&amp;redlink=1" title="Second Age 1666 (page does not exist)">1666</a> and later razed by Ar-Pharazôn. The current city was founded in [T.A.](../T/Third_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Third_Age_349&amp;action=edit&amp;redlink=1" title="Third Age 349 (page does not exist)">349</a> by the Drel Lord Hembur Smep. It too was governed by a Makutano, which met at the Headman’s Hallow to elect four tribal Headmen to rule the Drel. The city's flag represented showed a white orb over a field divided in four. Each field was coloured to represent a tribe, but because two of the tribes were originally one, those two shared a colour.<sup id="cite_ref-towns_7-3" class="reference"><a href="#cite_note-towns-7">[6]</a></sup>
+> Reference: The name Mirëdor was used in earlier MERP publications (see [linguistic revision](/wiki/Linguistic_revision_in_Middle-earth_Role_Playing)), such as Shadow in the South, or on the continental map of Middle-earth
 
-### Pel {#Pel}
+or *Zimrathâni*
 
-**Pel** was a humid region named after the four Apysan tribes who lived there. They initially welcomed the Númenórean settlers, who helped develop their society and economy. The region encompassed two forests, Tathom and Taur Galen.<sup id="cite_ref-pel_5-2" class="reference"><a href="#cite_note-pel-5">[4]</a></sup><sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[13]</a></sup>
+> Reference: {{ICE|2026}}, section 3.10 p. 74
 
-Arpel was the largest city in the Dominions, situated on the western bank of the River Usira in central Pel. Built upon the site of the abandoned Númenórean port Lond Hithir (S. "Misty-river Haven"), the modern city was founded in [T.A.](../T/Third_Age.md) <a class="new" href="https://tolkiengateway.net/w/index.php?title=Third_Age_1203&amp;action=edit&amp;redlink=1" title="Third Age 1203 (page does not exist)">1203</a> and was further expanded over two centuries. The city became the political center of the Pel, ruled by the Chamber of Boughs whose Benches corresponded to the four Pel clans. Its banner was the Pel war-banner, a a blue and yellow eight-petaled flower over a field divided diagonally in red and purple. The flower was the Flower of Unity, calling back to the old confederation of Drel and Pel, while the divided field denoted the division of the two peoples. A black rune meaning prosperity was added in the red bottom corner of the flag.<sup id="cite_ref-towns_7-4" class="reference"><a href="#cite_note-towns-7">[6]</a></sup>
+was a coastal plateau north of the Yellow Mountains.
 
-## Notes {#Notes}
+> Reference: {{EndorMap|Miredor}}
 
-<span><div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text">At the time the supplement is set, which is presumably the 17th century of the Third Age as in most supplements.</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text">The name Mirëdor was used in earlier MERP publications (see <a href="../L/Linguistic_revision_in_Middle-earth_Role_Playing.md" title="Linguistic revision in Middle-earth Role Playing">linguistic revision</a>), such as Shadow in the South, or on the continental map of Middle-earth</span>
-</li>
-</ol></div></span>
+Its name was once also used to refer to the entire Seven Dominions during the Second Age.
 
-## References {#References}
+> Reference: The Black Númenóreans of Mírenor were probably referred to as Mirëdorians.<ref name="Mannish"/>
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-briefhistory-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-briefhistory_1-0">1.0</a></sup> <sup><a href="#cite_ref-briefhistory_1-1">1.1</a></sup> <sup><a href="#cite_ref-briefhistory_1-2">1.2</a></sup></span> <span class="reference-text">Chris Stone, <a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a>, <i><a href="../S/Shadow_in_the_South.md" title="Shadow in the South">Shadow in the South</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #3900, 1988)
-, p. 6</span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text">Mark R. Feil, <i><a href="../H/Hands_of_the_Healer.md" title="Hands of the Healer">Hands of the Healer</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #2026, 1997)
-, p. 74</span>
-</li>
-<li id="cite_note-council-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-council_3-0">3.0</a></sup> <sup><a href="#cite_ref-council_3-1">3.1</a></sup> <sup><a href="#cite_ref-council_3-2">3.2</a></sup> <sup><a href="#cite_ref-council_3-3">3.3</a></sup> <sup><a href="#cite_ref-council_3-4">3.4</a></sup> <sup><a href="#cite_ref-council_3-5">3.5</a></sup> <sup><a href="#cite_ref-council_3-6">3.6</a></sup></span> <span class="reference-text">Chris Stone, <a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a>, <i><a href="../S/Shadow_in_the_South.md" title="Shadow in the South">Shadow in the South</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #3900, 1988)
-, p. 24</span>
-</li>
-<li id="cite_note-pel-5"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-pel_5-0">4.0</a></sup> <sup><a href="#cite_ref-pel_5-1">4.1</a></sup> <sup><a href="#cite_ref-pel_5-2">4.2</a></sup></span> <span class="reference-text">Chris Stone, <a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a>, <i><a href="../S/Shadow_in_the_South.md" title="Shadow in the South">Shadow in the South</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #3900, 1988)
-, pp. 20-21</span>
-</li>
-<li id="cite_note-council2-6"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-council2_6-0">5.0</a></sup> <sup><a href="#cite_ref-council2_6-1">5.1</a></sup> <sup><a href="#cite_ref-council2_6-2">5.2</a></sup> <sup><a href="#cite_ref-council2_6-3">5.3</a></sup> <sup><a href="#cite_ref-council2_6-4">5.4</a></sup></span> <span class="reference-text">Chris Stone, <a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a>, <i><a href="../S/Shadow_in_the_South.md" title="Shadow in the South">Shadow in the South</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #3900, 1988)
-, pp. 27-28</span>
-</li>
-<li id="cite_note-towns-7"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-towns_7-0">6.0</a></sup> <sup><a href="#cite_ref-towns_7-1">6.1</a></sup> <sup><a href="#cite_ref-towns_7-2">6.2</a></sup> <sup><a href="#cite_ref-towns_7-3">6.3</a></sup> <sup><a href="#cite_ref-towns_7-4">6.4</a></sup></span> <span class="reference-text">Chris Stone, <a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a>, <i><a href="../S/Shadow_in_the_South.md" title="Shadow in the South">Shadow in the South</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #3900, 1988)
-, pp. 32-38</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a> (1995)</span>. <span class="cite-web-article"><a class="external text" href="https://web.archive.org/web/1996/http://ironcrown.com/ICESite/MERP/Continent/Graphics/Elorna.html" rel="noreferrer noopener" target="_blank">&#34;Elorna&#34;</a></span>. <span class="cite-web-website"><a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a></span></cite></span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text">Chris Stone, <a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a>, <i><a href="../S/Shadow_in_the_South.md" title="Shadow in the South">Shadow in the South</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #3900, 1988)
-, p. 35</span>
-</li>
-<li id="cite_note-Mannish-10"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Mannish_10-0">9.0</a></sup> <sup><a href="#cite_ref-Mannish_10-1">9.1</a></sup></span> <span class="reference-text"><a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Peter C. Fenlon, Jr.</a> et al., <i><a href="../L/Lords_of_Middle-earth%253A_Vol._II.md" title="Lords of Middle-earth: Vol. II">Lords of Middle-earth Vol II: The Mannish Races</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #8003, 1987)
-, table THE KINDREDS OF MEN, p. 11</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text">Mark R. Feil, <i><a href="../H/Hands_of_the_Healer.md" title="Hands of the Healer">Hands of the Healer</a></i> (<a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a> #2026, 1997)
-, section 3.10 p. 74</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a> (1995)</span>. <span class="cite-web-article"><a class="external text" href="https://web.archive.org/web/1996/http://ironcrown.com/ICESite/MERP/Continent/Graphics/Miredor.html" rel="noreferrer noopener" target="_blank">&#34;Mirëdor&#34;</a></span>. <span class="cite-web-website"><a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a></span></cite></span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a> (1995)</span>. <span class="cite-web-article"><a class="external text" href="https://web.archive.org/web/1996/http://ironcrown.com/ICESite/MERP/Continent/Graphics/Drel.html" rel="noreferrer noopener" target="_blank">&#34;Drel&#34;</a></span>. <span class="cite-web-website"><a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a></span></cite></span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Pete_Fenlon.md" title="Pete Fenlon">Pete Fenlon</a> (1995)</span>. <span class="cite-web-article"><a class="external text" href="https://web.archive.org/web/1996/http://ironcrown.com/ICESite/MERP/Continent/Graphics/Pel.html" rel="noreferrer noopener" target="_blank">&#34;Pel&#34;</a></span>. <span class="cite-web-website"><a href="../I/Iron_Crown_Enterprises.md" title="Iron Crown Enterprises">Iron Crown Enterprises</a></span></cite></span>
-</li>
-</ol></div>
+Its chief city was Alsarias, a port founded in {{TA|1022}} and mostly inhabited by Adena.<ref name="towns"/>
+
+### Drel
+
+**Drel** was a region at the southwestern end of Middle-earth, named after the Apysan tribes who lived there. They were related to the Pel and Adena. The region was dominated by the Forest of Valagalen.<ref>{{EndorMap|Drel}}
+
+Ostelor was a fortified port city in the region. Originally founded in {{SA|2222}} by Cameär, a captain of Tar-Ancalimon, the Númenórean haven was later razed in {{SA|3263}} by [Ar-Pharazôn](/wiki/Ar-Pharazôn) as a penalty for unpaid tribute. The city was rebuilt in {{TA|984}} by Elorion the Elf-friend and grew into one of the Dominions' largest cities. It was governed by the Makutano, an oligarchic council of fourteen members known as Carashiri who elect a High-lord, or Malana, to rule for life. The city's banner followed that of Elorion: a white demonic skull on a red field, for Elorion's ancestor Olorakhor who had allegedly defeated [Lungorthin](/wiki/Lungorthin). In {{TA|1440}}, to placate their neighbours, the Makutano added a black Drel rune meaning prosperity, as well as a purple ribbon to honour the Fuina.
+
+> Reference: Rô-molló was an island city and the primary cultural center of the Drel people, situated atop a volcanic plug in the Bay of Drel. It was originally the site of Unulló, a Second Age monastery built by the mystic Arvarien (who named Mírenor) in {{SA|1666}} and later razed by Ar-Pharazôn. The current city was founded in {{TA|349}} by the Drel Lord Hembur Smep. It too was governed by a Makutano, which met at the Headman’s Hallow to elect four tribal Headmen to rule the Drel. The city's flag represented showed a white orb over a field divided in four. Each field was coloured to represent a tribe, but because two of the tribes were originally one, those two shared a colour.<ref name="towns"/>
+
+### Pel
+
+**Pel** was a humid region named after the four Apysan tribes who lived there. They initially welcomed the Númenórean settlers, who helped develop their society and economy. The region encompassed two forests, Tathom and Taur Galen.<ref name="pel"/><ref>{{EndorMap|Pel}}
+
+Arpel was the largest city in the Dominions, situated on the western bank of the River Usira in central Pel. Built upon the site of the abandoned Númenórean port Lond Hithir (S. "Misty-river Haven"), the modern city was founded in {{TA|1203}} and was further expanded over two centuries. The city became the political center of the Pel, ruled by the Chamber of Boughs whose Benches corresponded to the four Pel clans. Its banner was the Pel war-banner, a blue and yellow eight-petaled flower over a field divided diagonally in red and purple. The flower was the Flower of Unity, calling back to the old confederation of Drel and Pel, while the divided field denoted the division of the two peoples. A black rune meaning prosperity was added in the red bottom corner of the flag.
+
+> Reference: ==Etymology==
+
+The [Adûnaic](/wiki/Adûnaic) form *Zimrathâni* comes from *[zimra](/wiki/zimra)* (jewel)<ref>{{webcite|author=Paul Strack|articleurl=https://www.eldamo.org/content/words/word-2544284245.html|articlename=Ad. *Zimraphel* f.|website=Eldamo}}
+
+and *[thâni](/wiki/thâni)* (land)
+
+> Reference: {{webcite|author=Paul Strack|articleurl=https://www.eldamo.org/content/words/word-94848529.html|articlename=Ad. *thâni* n.|website=Eldamo}}
+
+, and the [Quenya](/wiki/Quenya) form *Mírenor* is similarly derived from *[mírë](/wiki/mírë)* (jewel)
+
+> Reference: {{webcite|author=Paul Strack|articleurl=https://www.eldamo.org/content/words/word-2932147137.html|articlename=Q. *Míriel* f.|website=Eldamo}}
+
+and *[nórë](/wiki/nórë)* (land).
+
+> Reference: {{L|227}}
+
+{{references|notes}}

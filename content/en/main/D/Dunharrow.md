@@ -2,225 +2,177 @@
 title: "Dunharrow"
 page_id: 1972
 namespace: 0
-revision_id: 439627
-timestamp: "2026-06-21T17:46:17Z"
+revision_id: 449125
 source_url: "https://tolkiengateway.net/wiki/Dunharrow"
-content_sha256: f8f783694188c3b7e3e7581dbfa7d3154bd4d7c0140d4964f4fd9330b7d84818
+content_sha256: af48522e962a4e8ae4deeae3db85c99d1c6f7a7ac75efff92a6a7f09169633be
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
   - "Fortresses"
   - "Rohan"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Dunharg"
-    url: "https://www.ardapedia.org/wiki/Dunharg"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo:geographie:villes tours et forteresses:rohan:dunharrow"
-    url: "https://www.tolkiendil.com/encyclo:geographie:villes_tours_et_forteresses:rohan:dunharrow"
-  - lang: "fi"
-    name: "suomi"
-    title: "Dunharg"
-    url: "https://kontu.wiki/Dunharg"
-images:
-  - "The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png"
-  - "The_Lord_of_the_Rings_Online_-_Dunharrow.jpg"
-  - "Ted_Nasmith_-_Dunharrow.jpg"
-  - "Roger_Garland_-_Theoden's_army_on_the_road_to_Dunharrow.JPG"
-  - "J.R.R._Tolkien_-_Dunharrow.jpg"
----
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Dunharrow.jpg.md"><img src="https://tolkiengateway.net/w/images/8/8d/Ted_Nasmith_-_Dunharrow.jpg" decoding="async" loading="lazy" width="288" height="245" class="mw-file-element" data-file-width="288" data-file-height="245"/></a><figcaption><i>Dunharrow</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|*Dunharrow* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Dunharrow.jpg)]]
 
-**Dunharrow** or the **Hold of Dunharrow** was a fortified refuge of the [Rohirrim](../R/Rohirrim.md) in the [White Mountains](../W/White_Mountains.md)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> south of [Edoras](../E/Edoras.md).<sup id="cite_ref-Map_2-0" class="reference"><a href="#cite_note-Map-2">[2]</a></sup>
+**Dunharrow** or the **Hold of Dunharrow** was a fortified refuge of the [Rohirrim](/wiki/Rohirrim) in the [White Mountains](/wiki/White_Mountains)
 
-## Appearance {#Appearance}
+> Reference: {{HM|UI}}, entry **Hold of Dunharrow**, p. 407
 
-Dunharrow was a level upland on the top of a high cliff on the eastern side of the [Harrowdale](../H/Harrowdale.md) hundreds of feet above the floor of the valley. On the other sides the upland was surrounded by three mountains, the [Írensaga](../_/Írensaga.md) to the north, the [Starkhorn](../S/Starkhorn.md) to the south and the [Dwimorberg](Dwimorberg.md) to the east.<sup id="cite_ref-Map_2-1" class="reference"><a href="#cite_note-Map-2">[2]</a></sup><sup id="cite_ref-Muster_3-0" class="reference"><a href="#cite_note-Muster-3">[3]</a></sup>
+south of [Edoras](/wiki/Edoras).
 
-In order to reach the refuge, a steep winding road known as the [Stair of the Hold](../S/Stair_of_the_Hold.md) had to be climbed up a cliff on the eastern side of the Harrowdale, which led through a cutting between walls of rock at the top to the "[Firienfeld](../F/Firienfeld.md)", a large grassy area for the encampment of soldiers and refuge-seekers.<sup id="cite_ref-Muster_3-1" class="reference"><a href="#cite_note-Muster-3">[3]</a></sup>
+> Reference: {{RK|Map}}
 
-A double row of unshaped standing stones ran over the centre of the Firienfeld from its western side near the top of the road to the east to the [Dimholt](Dimholt.md),<sup id="cite_ref-Muster_3-2" class="reference"><a href="#cite_note-Muster-3">[3]</a></sup> a wood of dark trees with a hollow place near the entrance to the [Paths of the Dead](../P/Paths_of_the_Dead.md) below the Dwimorberg.<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[4]</a></sup>
+## Appearance
 
-## History {#History}
+Dunharrow was a level upland on the top of a high cliff on the eastern side of the [Harrowdale](/wiki/Harrowdale) hundreds of feet above the floor of the valley. On the other sides the upland was surrounded by three mountains, the [Írensaga](/wiki/Írensaga) to the north, the [Starkhorn](/wiki/Starkhorn) to the south and the [Dwimorberg](/wiki/Dwimorberg) to the east.
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/R/Roger_Garland_-_Theoden&#39;s_army_on_the_road_to_Dunharrow.JPG.md"><img src="https://tolkiengateway.net/w/images/thumb/0/0a/Roger_Garland_-_Theoden%27s_army_on_the_road_to_Dunharrow.JPG/300px-Roger_Garland_-_Theoden%27s_army_on_the_road_to_Dunharrow.JPG" decoding="async" loading="lazy" width="300" height="492" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/0a/Roger_Garland_-_Theoden%27s_army_on_the_road_to_Dunharrow.JPG/450px-Roger_Garland_-_Theoden%27s_army_on_the_road_to_Dunharrow.JPG 1.5x, https://tolkiengateway.net/w/images/thumb/0/0a/Roger_Garland_-_Theoden%27s_army_on_the_road_to_Dunharrow.JPG/600px-Roger_Garland_-_Theoden%27s_army_on_the_road_to_Dunharrow.JPG 2x" data-file-width="739" data-file-height="1211"/></a><figcaption>&#34;Theoden&#39;s army on the road to Dunharrow&#34; by <a href="../R/Roger_Garland.md" title="Roger Garland">Roger Garland</a></figcaption></figure>
+> Reference: <ref name="Muster">{{RK|Muster}}, p. 794
 
-Dunharrow was built in the [Second Age](../S/Second_Age.md) during in the [Dark Years](Dark_Years.md) before a ship came to the western shores of [Middle-earth](../M/Middle-earth.md) and before the [Dúnedain](Dúnedain.md) established the realm of [Gondor](../G/Gondor.md) by long-forgotten men whose name was lost and not remembered in legends or songs. Later no one in [Rohan](../R/Rohan.md) knew if it had been built as a town, a secret temple or a tomb of kings or for some other purpose.<sup id="cite_ref-Muster_3-3" class="reference"><a href="#cite_note-Muster-3">[3]</a></sup>
+In order to reach the refuge, a steep winding road known as the [Stair of the Hold](/wiki/Stair_of_the_Hold) had to be climbed up a cliff on the eastern side of the Harrowdale, which led through a cutting between walls of rock at the top to the "[Firienfeld](/wiki/Firienfeld)", a large grassy area for the encampment of soldiers and refuge-seekers.
 
-The [Drúedain](Drúedain.md) are known to have carved statues in their own likeness, which could watch over places and could be animated by their crafter to attack invaders in [Beleriand](../B/Beleriand.md) in the [First Age](../F/First_Age.md).<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup> It is mentioned that "no power or terror" was left in the Púkel-men on the winding road up to Dunharrow.<sup id="cite_ref-Muster_3-4" class="reference"><a href="#cite_note-Muster-3">[3]</a></sup> At the end of the First Age most of the Drúedain had remained in the White Mountains where they were persecuted by Men who had arrived later from the East who had fallen back into the service of the Dark and the Drúedain were ultimately driven from the White Mountains to the [mountains](Drúwaith_Iaur.md) of [Andrast](../A/Andrast.md) and to [woods](Drúadan_Forest.md) in [Anórien](../A/Anórien.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup> As a consequence, it is possible that Dunharrow was built by the Drúedain and that they were driven from there or that they carved the Púkel-men in Dunharrow and that the standing stones and the Paths of the Dead were built by those later arrived Men in the service of the Dark.
+> Reference: A double row of unshaped standing stones ran over the centre of the Firienfeld from its western side near the top of the road to the east to the [Dimholt](/wiki/Dimholt),<ref name="Muster" /> a wood of dark trees with a hollow place near the entrance to the [Paths of the Dead](/wiki/Paths_of_the_Dead) below the Dwimorberg.<ref>{{RK|Company}}, p. 786
 
-When the [Rohirrim](../R/Rohirrim.md) came to the region to search for strong places where they could take refuge in times of dangers, king [Brego](../B/Brego.md) and his son [Baldor](../B/Baldor.md) went up the Stair of the Hold to Dunharrow and talked to an old man who sat on the threshold of the [Dark Door](Dark_Door.md) who told them that the way was made by those who are [Dead](../O/Oathbreakers.md), that is shut and kept by them until the time comes.<sup id="cite_ref-Baldor_7-0" class="reference"><a href="#cite_note-Baldor-7">[7]</a></sup> In [T.A.](../T/Third_Age.md) [2569](../T/Third_Age_2569.md) finished the building of [Meduseld](../M/Meduseld.md), the Golden Hall, in [Edoras](../E/Edoras.md). At the opening feast for the new hall<sup id="cite_ref-Baldor_7-1" class="reference"><a href="#cite_note-Baldor-7">[7]</a></sup> Baldor vowed that he would walk the Paths of the Dead.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup> In [T.A.](../T/Third_Age.md) [2570](../T/Third_Age_2570.md), Baldor went to Dunharrow, entered the Dark Door and did not return.<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup> It is possible that the Rohirrim assumed that Dunharrow could have been a temple, because they called it *Dúnharg* in their own language,<sup id="cite_ref-AppE_10-0" class="reference"><a href="#cite_note-AppE-10">[10]</a></sup> which means temple on the hillside.<sup id="cite_ref-Nomen_11-0" class="reference"><a href="#cite_note-Nomen-11">[11]</a></sup>
+## History
 
-When Rohan was invaded by the [Dunlendings](Dunlendings.md) in [T.A.](../T/Third_Age.md) [2758](../T/Third_Age_2758.md) some Rohirrim, including [Fréaláf](../F/Fréaláf.md), took refuge in Dunharrow. Soon after the end of the [Long Winter](../L/Long_Winter.md) in [2759](../T/Third_Age_2759.md) Fréaláf and a small company of men led a daring surprise raid from Dunharrow against the Dunlendings in spring during which they recaptured [Edoras](../E/Edoras.md) and killed [Wulf](../W/Wulf.md), the leader of the Dunlendings, in [Meduseld](../M/Meduseld.md).<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup>
+[left|thumb|"Theoden's army on the road to Dunharrow" by [[Roger Garland](/wiki/File:Roger_Garland_-_Theoden's_army_on_the_road_to_Dunharrow.JPG)]]
 
-Some [Orcs](../O/Orcs.md) who were driven from the north in the [War of the Dwarves and Orcs](../W/War_of_the_Dwarves_and_Orcs.md) traversed Rohan and sought refuge in the [White Mountains](../W/White_Mountains.md).<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[13]</a></sup> Those invaders were hunted down by [Brytta Léofa](../B/Brytta_Léofa.md). However some were seen still lingering near Dunharrow and killed King [Walda](../W/Walda.md) and his companions when they rode by mountain paths from Dunharrow in [T.A.](../T/Third_Age.md) [2851](../T/Third_Age_2851.md).<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup>
+Dunharrow was built in the [Second Age](/wiki/Second_Age) during in the [Dark Years](/wiki/Dark_Years) before a ship came to the western shores of [Middle-earth](/wiki/Middle-earth) and before the [Dúnedain](/wiki/Dúnedain) established the realm of [Gondor](/wiki/Gondor) by long-forgotten men whose name was lost and not remembered in legends or songs. Later no one in [Rohan](/wiki/Rohan) knew if it had been built as a town, a secret temple or a tomb of kings or for some other purpose.
 
-[Aragorn](../A/Aragorn.md), [Gimli](../G/Gimli.md), [Legolas](../L/Legolas.md), and the [Grey Company](../G/Grey_Company.md) arrived at Dunharrow on [7 March](../_/7_March.md) [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md) and then left at dawn the next day to take the Paths of the Dead. [Théoden](../T/Théoden.md) came to Dunharrow with his riders and [Merry](../M/Meriadoc_Brandybuck.md) on [9 March](../_/9_March.md) and rode out for [Gondor](../G/Gondor.md) on [the 10th](../_/10_March.md).<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup>
+> Reference: The [Drúedain](/wiki/Drúedain) are known to have carved statues in their own likeness, which could watch over places and could be animated by their crafter to attack invaders in [Beleriand](/wiki/Beleriand) in the [First Age](/wiki/First_Age).<ref>{{UT|Stone}}
 
-## Etymology {#Etymology}
+It is mentioned that "no power or terror" was left in the [Púkel-men](/wiki/Púkel-men) on the winding road up to Dunharrow.
 
-*Dunharrow* is the modernized form of [Rohanese](../R/Rohanese.md) ([Old English](../O/Old_English.md)) *Dúnharg*<sup id="cite_ref-AppE_10-1" class="reference"><a href="#cite_note-AppE-10">[10]</a></sup> (or *Dūnhaerg*), which means "the heathen fane on the hillside".<sup id="cite_ref-Nomen_11-1" class="reference"><a href="#cite_note-Nomen-11">[11]</a></sup> A fane is an archaic word meaning temple.<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[16]</a></sup>
+> Reference: At the end of the First Age most of the Drúedain had remained in the White Mountains where they were persecuted by Men who had arrived later from the East who had fallen back into the service of the Dark and the Drúedain were ultimately driven from the White Mountains to the [mountains](/wiki/Drúwaith_Iaur) of [Andrast](/wiki/Andrast) and to [woods](/wiki/Drúadan_Forest) in [Anórien](/wiki/Anórien).<ref>{{UT|12b}}
 
-The first element of the name is probably *dún* ("mountain", "hill").<sup id="cite_ref-17" class="reference"><a href="#cite_note-17">[17]</a></sup> The second element of the name is *haerg* ("temple"<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[18]</a></sup>), which was modernized as *harrow*, because it exists as an element in English place-names, such as *Harrow (on the Hill)*.<sup id="cite_ref-Nomen_11-2" class="reference"><a href="#cite_note-Nomen-11">[11]</a></sup>
+As a consequence, it is possible that Dunharrow was built by the Drúedain and that they were driven from there or that they carved the Púkel-men in Dunharrow and that the standing stones and the Paths of the Dead were built by those later arrived Men in the service of the Dark.
 
-## Other versions of the legendarium {#Other_versions_of_the_legendarium}
+When the [Rohirrim](/wiki/Rohirrim) came to the region to search for strong places where they could take refuge in times of dangers, king [Brego](/wiki/Brego) and his son [Baldor](/wiki/Baldor) went up the Stair of the Hold to Dunharrow and talked to an old man who sat on the threshold of the [Dark Door](/wiki/Dark_Door) who told them that the way was made by those who are [Dead](/wiki/Oathbreakers), that is shut and kept by them until the time comes.
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/J.R.R._Tolkien_-_Dunharrow.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/a/ab/J.R.R._Tolkien_-_Dunharrow.jpg/300px-J.R.R._Tolkien_-_Dunharrow.jpg" decoding="async" loading="lazy" width="300" height="263" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/a/ab/J.R.R._Tolkien_-_Dunharrow.jpg/450px-J.R.R._Tolkien_-_Dunharrow.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/a/ab/J.R.R._Tolkien_-_Dunharrow.jpg/600px-J.R.R._Tolkien_-_Dunharrow.jpg 2x" data-file-width="1000" data-file-height="878"/></a><figcaption><i>Dunharrow</i> by <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a> (obsolete drawing)</figcaption></figure>
+> Reference: {{RK|Muster}}, p. 797-8
 
-In an earlier draft version of the chapter [The King of the Golden Hall](../T/The_King_of_the_Golden_Hall.md) the name *Dunberg* was used for the refuge where the people of Rohan may long defend themselves, which was later called Dunharrow.<sup id="cite_ref-19" class="reference"><a href="#cite_note-19">[19]</a></sup>
+In {{TA|2569}} finished the building of [Meduseld](/wiki/Meduseld), the Golden Hall, in [Edoras](/wiki/Edoras). At the opening feast for the new hall
 
-In earlier versions of the chapter [The Muster of Rohan](../T/The_Muster_of_Rohan.md) the name Dunharrow was used as the name of the mountain, which was later called Starkhorn.<sup id="cite_ref-20" class="reference"><a href="#cite_note-20">[20]</a></sup><sup id="cite_ref-21" class="reference"><a href="#cite_note-21">[21]</a></sup> In the first version there was a natural amphitheatre on the western side of the mountain and there were caves in the mountain, which had been made by forgotten men as their dwelling and holy place who had vanished and gone away and mingled with the people of Dunland and Lebennin. It is also mentioned that some folk, dark with grey eyes, in whose veins flowed the blood of the forgotten men still lived at Dunharrow.<sup id="cite_ref-22" class="reference"><a href="#cite_note-22">[22]</a></sup> In a later version this concept is retained, a long forgotten folk, which had vanished and gone far away had dwelt there and made a dark temple.<sup id="cite_ref-23" class="reference"><a href="#cite_note-23">[23]</a></sup> In the next version the it is mentioned that the ancient men of Dunharrow whose name was lost had not served Sauron and made a refuge that no enemy could conquer there.<sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[24]</a></sup> In the following version the Rohirrim only found one old man who spoke in a strange language that they could not understand when they came first to Dunharrow and wondered where the rest of his people were.<sup id="cite_ref-25" class="reference"><a href="#cite_note-25">[25]</a></sup> In those versions the caves including a torchlit hall for feasts were later used by the Rohirrim.<sup id="cite_ref-26" class="reference"><a href="#cite_note-26">[26]</a></sup>
+> Reference: Baldor vowed that he would walk the Paths of the Dead.<ref>{{App|Mark}}, entry 2512-70 2. Brego, p. 1068
 
-Tolkien had made an illustration of Dunharrow and the [Firienfeld](../F/Firienfeld.md), that was first published in *[The Lord of the Rings 1977 Calendar](../T/The_Lord_of_the_Rings_1977_Calendar.md)*. That illustration represented an earlier conception of the [Dark Door](Dark_Door.md), that didn't fit the description in the published text. [Christopher Tolkien](../C/Christopher_Tolkien.md) noted that the [Dimholt](Dimholt.md) and the pillar of stone are absent. Tolkien himself had added the note 'No longer fits story'.<sup id="cite_ref-27" class="reference"><a href="#cite_note-27">[27]</a></sup>
+In {{TA|2570}}, Baldor went to Dunharrow, entered the Dark Door and did not return.
 
-In a later version of the chapter the two lines of standing stones led to a dark wood called the *Firienholt* that climbed on the sides of a hill called the *Firien* with a huge doorway and caverns in the side of the hill, which no one had dared to enter in living memory.<sup id="cite_ref-28" class="reference"><a href="#cite_note-28">[28]</a></sup> In an outline for book V the name *Firgen* is mentioned in brackets after *Firien* for the hill and the name *Halifirien* is provided as an alternative name. Dunharrow is the name of a cave in the hill and that cave is said to be a *haliern*.<sup id="cite_ref-29" class="reference"><a href="#cite_note-29">[29]</a></sup> A *haliern* (*hálig-ern*) is an Old English word for a holy place or a sanctuary.<sup id="cite_ref-30" class="reference"><a href="#cite_note-30">[30]</a></sup>
+> Reference: {{App|TA}}, entry for the year 2570, p. 1087
 
-Tolkien made two other drawings of Dunharrow , which were published in [Sauron Defeated](../S/Sauron_Defeated.md) and also represented earlier conceptions that do not fit the description in the published text.<sup id="cite_ref-31" class="reference"><a href="#cite_note-31">[31]</a></sup>
+It is possible that the Rohirrim assumed that Dunharrow could have been a temple, because they called it *Dúnharg* in their own language,
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+> Reference: {{App|E1iv}}, p. 1129
 
-### Dunharrow in adaptations {#Dunharrow_in_adaptations}
+which means temple on the hillside.
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png.md" title="Dunharrow plateau in The Lord of the Rings: The Return of the King"><img alt="Dunharrow plateau in The Lord of the Rings: The Return of the King" src="https://tolkiengateway.net/w/images/thumb/f/f7/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png/250px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png" decoding="async" loading="lazy" width="250" height="104" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f7/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png/375px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f7/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png/500px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Dunharrow.png 2x" data-file-width="1920" data-file-height="798"/></a></span></div>
-			<div class="gallerytext">
-<p>Dunharrow plateau in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King.md" title="The Lord of the Rings: The Return of the King">The Lord of the Rings: The Return of the King</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Dunharrow.jpg.md" title="Dunharrow plateau in The Lord of the Rings Online"><img alt="Dunharrow plateau in The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/c/cf/The_Lord_of_the_Rings_Online_-_Dunharrow.jpg/250px-The_Lord_of_the_Rings_Online_-_Dunharrow.jpg" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/cf/The_Lord_of_the_Rings_Online_-_Dunharrow.jpg/375px-The_Lord_of_the_Rings_Online_-_Dunharrow.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/cf/The_Lord_of_the_Rings_Online_-_Dunharrow.jpg/500px-The_Lord_of_the_Rings_Online_-_Dunharrow.jpg 2x" data-file-width="1920" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p>Dunharrow plateau in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-</ul>
+> Reference: {{HM|N}}, entry **Dunharrow**, p. 769
 
-<b>2013: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+When Rohan was invaded by the [Dunlendings](/wiki/Dunlendings) in {{TA|2758}} some Rohirrim, including [Fréaláf](/wiki/Fréaláf), took refuge in Dunharrow. Soon after the end of the [Long Winter](/wiki/Long_Winter) in {{TA|2759|n}} Fréaláf and a small company of men led a daring surprise raid from Dunharrow against the Dunlendings in spring during which they recaptured [Edoras](/wiki/Edoras) and killed [Wulf](/wiki/Wulf), the leader of the Dunlendings, in [Meduseld](/wiki/Meduseld).
 
-<dl><dd>The Dunharrow plateau is a major landmark in the &#34;Kingstead&#34; area of <a href="../W/Westemnet.md" title="Westemnet">Westemnet</a>.</dd></dl>
+> Reference: {{App|Eorl}}, p. 1067
 
-<span></span>
+Some [Orcs](/wiki/Orcs) who were driven from the north in the [War of the Dwarves and Orcs](/wiki/War_of_the_Dwarves_and_Orcs) traversed Rohan and sought refuge in the [White Mountains](/wiki/White_Mountains).
 
-## References {#References}
+> Reference: {{App|Stewards}}, entry for steward Beregond, p. 1054
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="../U/Unfinished_index.md" title="Unfinished index">Unfinished index for <i>The Lord of the Rings</i></a>&#34;, in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, entry <b>Hold of Dunharrow</b>, p. 407</span>
-</li>
-<li id="cite_note-Map-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Map_2-0">2.0</a></sup> <sup><a href="#cite_ref-Map_2-1">2.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Map_of_Rohan,_Gondor,_and_Mordor.md" title="Map of Rohan, Gondor, and Mordor">Map of Rohan, Gondor, and Mordor</a>&#34;</span>
-</li>
-<li id="cite_note-Muster-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Muster_3-0">3.0</a></sup> <sup><a href="#cite_ref-Muster_3-1">3.1</a></sup> <sup><a href="#cite_ref-Muster_3-2">3.2</a></sup> <sup><a href="#cite_ref-Muster_3-3">3.3</a></sup> <sup><a href="#cite_ref-Muster_3-4">3.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Muster_of_Rohan.md" title="The Muster of Rohan">The Muster of Rohan</a>&#34;, p. 794</span>
-</li>
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Passing_of_the_Grey_Company.md" title="The Passing of the Grey Company">The Passing of the Grey Company</a>&#34;, p. 786</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Drúedain.md" title="The Drúedain">The Drúedain</a>&#34;, &#34;The Faithful Stone&#34;</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Drúedain.md" title="The Drúedain">The Drúedain</a>&#34;, &#34;Further notes on the Drúedain&#34;</span>
-</li>
-<li id="cite_note-Baldor-7"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Baldor_7-0">7.0</a></sup> <sup><a href="#cite_ref-Baldor_7-1">7.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Muster_of_Rohan.md" title="The Muster of Rohan">The Muster of Rohan</a>&#34;, p. 797-8</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The House of Eorl&#34;, &#34;The Kings of the Mark&#34;, entry 2512-70 2. Brego, p. 1068</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year 2570, p. 1087</span>
-</li>
-<li id="cite_note-AppE-10"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-AppE_10-0">10.0</a></sup> <sup><a href="#cite_ref-AppE_10-1">10.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_E.md" title="Appendix E">Appendix E</a>, &#34;Pronunciation of Words and Names&#34;, &#34;Note&#34;, p. 1129</span>
-</li>
-<li id="cite_note-Nomen-11"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Nomen_11-0">11.0</a></sup> <sup><a href="#cite_ref-Nomen_11-1">11.1</a></sup> <sup><a href="#cite_ref-Nomen_11-2">11.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="../G/Guide_to_the_Names_in_The_Lord_of_the_Rings.md" title="Guide to the Names in The Lord of the Rings">Nomenclature of <i>The Lord of the Rings</i></a>&#34; in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, entry <b>Dunharrow</b>, p. 769</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The House of Eorl&#34;, p. 1067</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, &#34;The Stewards&#34;, entry for steward Beregond, p. 1054</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The House of Eorl&#34;, &#34;The Kings of the Mark&#34;, entry 2780-2851 12. <i>Walda</i>, p. 1069</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Great Years&#34;, entries for the year 3019, March 7, 8, 9 and 10, p. 1093</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text"><a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, p. 407</span>
-</li>
-<li id="cite_note-17"><span class="mw-cite-backlink"><a href="#cite_ref-17">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Bosworth Toller&#39;s Anglo-Saxon Dictionary online</span>. <span class="cite-web-article"><a class="external text" href="https://bosworthtoller.com/8106" rel="noreferrer noopener" target="_blank">&#34;<i>DÚN</i> f.&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="https://bosworthtoller.com" rel="noreferrer noopener" target="_blank"><i>Bosworth-Toller Anglo-Saxon Dictionary</i></a></span>. <span class="cite-web-accessed">Retrieved 14 April 2024</span></cite></span>
-</li>
-<li id="cite_note-18"><span class="mw-cite-backlink"><a href="#cite_ref-18">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Bosworth Toller&#39;s Anglo-Saxon Dictionary online</span>. <span class="cite-web-article"><a class="external text" href="https://bosworthtoller.com/18496" rel="noreferrer noopener" target="_blank">&#34;<i>hearh</i> f.&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="https://bosworthtoller.com" rel="noreferrer noopener" target="_blank"><i>Bosworth-Toller Anglo-Saxon Dictionary</i></a></span>. <span class="cite-web-accessed">Retrieved 14 April 2024</span></cite></span>
-</li>
-<li id="cite_note-19"><span class="mw-cite-backlink"><a href="#cite_ref-19">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Treason_of_Isengard.md" title="The Treason of Isengard">The Treason of Isengard</a></i>, &#34;XXVI. The King of the Golden Hall&#34;, p. 447</span>
-</li>
-<li id="cite_note-20"><span class="mw-cite-backlink"><a href="#cite_ref-20">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, pp. 240 and 242</span>
-</li>
-<li id="cite_note-21"><span class="mw-cite-backlink"><a href="#cite_ref-21">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;IV. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Many_Roads_Lead_Eastward_(1)&amp;action=edit&amp;redlink=1" title="Many Roads Lead Eastward (1) (page does not exist)">Many Roads Lead Eastward (1)</a>&#34;, Notes, note 2</span>
-</li>
-<li id="cite_note-22"><span class="mw-cite-backlink"><a href="#cite_ref-22">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, pp. 235-236</span>
-</li>
-<li id="cite_note-23"><span class="mw-cite-backlink"><a href="#cite_ref-23">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, p. 238</span>
-</li>
-<li id="cite_note-24"><span class="mw-cite-backlink"><a href="#cite_ref-24">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, p. 241</span>
-</li>
-<li id="cite_note-25"><span class="mw-cite-backlink"><a href="#cite_ref-25">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, p. 242</span>
-</li>
-<li id="cite_note-26"><span class="mw-cite-backlink"><a href="#cite_ref-26">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, pp. 236, 242-244, 247-248</span>
-</li>
-<li id="cite_note-27"><span class="mw-cite-backlink"><a href="#cite_ref-27">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../P/Pictures_by_J.R.R._Tolkien.md" title="Pictures by J.R.R. Tolkien">Pictures by J.R.R. Tolkien</a></i>, picture 29. Dunharrow</span>
-</li>
-<li id="cite_note-28"><span class="mw-cite-backlink"><a href="#cite_ref-28">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(ii) The Muster of Rohan</i>, p. 251</span>
-</li>
-<li id="cite_note-29"><span class="mw-cite-backlink"><a href="#cite_ref-29">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, <i>(iii) Sketches for Book Five</i>, p. 257</span>
-</li>
-<li id="cite_note-30"><span class="mw-cite-backlink"><a href="#cite_ref-30">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Three: Minas Tirith&#34;, &#34;II. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Book_Five_Begun_and_Abandoned&amp;action=edit&amp;redlink=1" title="Book Five Begun and Abandoned (page does not exist)">Book Five Begun and Abandoned</a>&#34;, Notes, note 35, p. 267</span>
-</li>
-<li id="cite_note-31"><span class="mw-cite-backlink"><a href="#cite_ref-31">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../S/Sauron_Defeated.md" title="Sauron Defeated">Sauron Defeated</a></i>, &#34;Part One: The End of the Third Age: Appendix, Drawings of Orthanc and Dunharrow&#34;, p. 140 and p. 141, p. 136 and p. 137</span>
-</li>
-</ol></div>
+Those invaders were hunted down by [Brytta Léofa](/wiki/Brytta_Léofa). However some were seen still lingering near Dunharrow and killed King [Walda](/wiki/Walda) and his companions when they rode by mountain paths from Dunharrow in {{TA|2851}}.
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>
-</th></tr>
-<tr>
-<td style="margin: 0; padding: 0px;">
-<table style="margin: 0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a>, <a href="../G/Gimli.md" title="Gimli">Gimli</a> and <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a class="mw-selflink selflink">Dunharrow</a> · <a href="../P/Paths_of_the_Dead.md" title="Paths of the Dead">Paths of the Dead</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../H/Hill_of_Erech.md" title="Hill of Erech">Hill of Erech</a> · <a href="../L/Lamedon.md" title="Lamedon">Lamedon</a> · <a href="../L/Linhir.md" title="Linhir">Linhir</a> · <a href="../L/Lebennin.md" title="Lebennin">Lebennin</a> · <a href="../P/Pelargir.md" title="Pelargir">Pelargir</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>†
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="Dead_Marshes.md" title="Dead Marshes">Dead Marshes</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../H/Henneth_Annûn.md" title="Henneth Annûn">Henneth Annûn</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../M/Morgul_Vale.md" title="Morgul Vale">Morgul Vale</a> · <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a> · <a href="../C/Cirith_Ungol.md" title="Cirith Ungol">Cirith Ungol</a> · <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> · <a href="../T/Tower_of_Cirith_Ungol.md" title="Tower of Cirith Ungol">Tower of Cirith Ungol</a> · <a href="../M/Mordor.md" title="Mordor">Mordor</a> · <a href="../M/Morgai.md" title="Morgai">Morgai</a> · <a href="../P/Plateau_of_Gorgoroth.md" title="Plateau of Gorgoroth">Plateau of Gorgoroth</a> · <a href="../M/Mount_Doom.md" title="Mount Doom">Mount Doom</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3)"><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>† · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a class="mw-selflink selflink">Dunharrow</a> · <a href="Drúadan_Forest.md" title="Drúadan Forest">Drúadan Forest</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-</td></tr></tbody></table>
+> Reference: {{App|Mark}}, entry 2780-2851 12. *Walda*, p. 1069
+
+[Aragorn](/wiki/Aragorn), [Gimli](/wiki/Gimli), [Legolas](/wiki/Legolas), and the [Grey Company](/wiki/Grey_Company) arrived at Dunharrow on [7 March](/wiki/7_March) {{TA|3019}} and then left at dawn the next day to take the Paths of the Dead. [Théoden](/wiki/Théoden) came to Dunharrow with his riders and [Merry](/wiki/Meriadoc_Brandybuck) on [9 March](/wiki/9_March) and rode out for [Gondor](/wiki/Gondor) on [the 10th](/wiki/10_March).
+
+> Reference: {{App|Great}}, entries for the year 3019, March 7, 8, 9 and 10, p. 1093
+
+## Etymology
+
+*Dunharrow* is the modernized form of [Rohanese](/wiki/Rohanese) ([Old English](/wiki/Old_English)) *Dúnharg*
+
+> Reference: (or *Dūnhaerg*), which means "the heathen fane on the hillside".<ref name="Nomen" /> A fane is an archaic word meaning temple.<ref>{{HM|RC}}, p. 407
+
+The first element of the name is probably *dún* ("mountain", "hill").
+
+> Reference: {{webcite|author=Bosworth Toller's Anglo-Saxon Dictionary online|articleurl=https://bosworthtoller.com/8106|articlename=*DÚN* f.|website=Eldamo|accessed=14 April 2024}}
+
+The second element of the name is *haerg* ("temple"
+
+> Reference: {{webcite|author=Bosworth Toller's Anglo-Saxon Dictionary online|articleurl=https://bosworthtoller.com/18496|articlename=*hearh* f.|website=Eldamo|accessed=14 April 2024}}
+
+), which was modernized as *harrow*, because it exists as an element in English place-names, such as *Harrow (on the Hill)*.
+
+> Reference: ==Other versions of the legendarium==
+
+[thumb|*Dunharrow* by [[J.R.R. Tolkien](/wiki/File:J.R.R._Tolkien_-_Dunharrow.jpg) (obsolete drawing)]]
+
+In an earlier draft version of the chapter [The King of the Golden Hall](/wiki/The_King_of_the_Golden_Hall) the name *Dunberg* was used for the refuge where the people of Rohan may long defend themselves, which was later called Dunharrow.<ref>{{TI|King}}, p. 447
+
+In earlier versions of the chapter [The Muster of Rohan](/wiki/The_Muster_of_Rohan) the name Dunharrow was used as the name of the mountain, which was later called Starkhorn.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, pp. 240 and 242
+
+> Reference: {{WR|3|IV}}, Notes, note 2
+
+In the first version there was a natural amphitheatre on the western side of the mountain and there were caves in the mountain, which had been made by forgotten men as their dwelling and holy place who had vanished and gone away and mingled with the people of Dunland and Lebennin. It is also mentioned that some folk, dark with grey eyes, in whose veins flowed the blood of the forgotten men still lived at Dunharrow.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, pp. 235-236
+
+In a later version this concept is retained, a long forgotten folk, which had vanished and gone far away had dwelt there and made a dark temple.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, p. 238
+
+In the next version the it is mentioned that the ancient men of Dunharrow whose name was lost had not served Sauron and made a refuge that no enemy could conquer there.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, p. 241
+
+In the following version the Rohirrim only found one old man who spoke in a strange language that they could not understand when they came first to Dunharrow and wondered where the rest of his people were.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, p. 242
+
+In those versions the caves including a torchlit hall for feasts were later used by the Rohirrim.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, pp. 236, 242-244, 247-248
+
+Tolkien had made an illustration of Dunharrow and the [Firienfeld](/wiki/Firienfeld), that was first published in *[The Lord of the Rings 1977 Calendar](/wiki/The_Lord_of_the_Rings_1977_Calendar)*. That illustration represented an earlier conception of the [Dark Door](/wiki/Dark_Door), that didn't fit the description in the published text. [Christopher Tolkien](/wiki/Christopher_Tolkien) noted that the [Dimholt](/wiki/Dimholt) and the pillar of stone are absent. Tolkien himself had added the note 'No longer fits story'.
+
+> Reference: {{HM|PT}}, picture 29. Dunharrow
+
+In a later version of the chapter the two lines of standing stones led to a dark wood called the *Firienholt* that climbed on the sides of a hill called the *Firien* with a huge doorway and caverns in the side of the hill, which no one had dared to enter in living memory.
+
+> Reference: {{WR|3|II}}, *(ii) The Muster of Rohan*, p. 251
+
+In an outline for book V the name *Firgen* is mentioned in brackets after *Firien* for the hill and the name *Halifirien* is provided as an alternative name. Dunharrow is the name of a cave in the hill and that cave is said to be a *haliern*.
+
+> Reference: {{WR|3|II}}, *(iii) Sketches for Book Five*, p. 257
+
+A *haliern* (*hálig-ern*) is an Old English word for a holy place or a sanctuary.
+
+> Reference: {{WR|3|II}}, Notes, note 35, p. 267
+
+Tolkien made two other drawings of Dunharrow, which were published in [Sauron Defeated](/wiki/Sauron_Defeated) and also represented earlier conceptions that do not fit the description in the published text.
+
+> Reference: {{SD|Appendix}}, p. 140 and p. 141, p. 136 and p. 137
+
+## Portrayal in adaptations
+
+### Dunharrow in adaptations
+
+<gallery mode="traditional" widths="250px" heights="150px">
+
+File:The Lord of the Rings - The Return of the King - Dunharrow.png|Dunharrow plateau in *[The Lord of the Rings: The Return of the King](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King)*
+
+File:The Lord of the Rings Online - Dunharrow.jpg|Dunharrow plateau in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+</gallery>
+
+**2013: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:The Dunharrow plateau is a major landmark in the "Kingstead" area of [Westemnet](/wiki/Westemnet).
+
+{{references}}
+
+{{FellowshipRoute}}
+
+[de:Dunharg](/wiki/de:Dunharg)
+
+[fr:encyclo:geographie:villes tours et forteresses:rohan:dunharrow](/wiki/fr:encyclo:geographie:villes_tours_et_forteresses:rohan:dunharrow)
+
+[fi:Dunharg](/wiki/fi:Dunharg)

@@ -2,89 +2,55 @@
 title: "Of the Coming of the Elves and the Captivity of Melkor"
 page_id: 14509
 namespace: 0
-revision_id: 401954
-timestamp: "2024-07-17T00:27:16Z"
+revision_id: 449166
 source_url: "https://tolkiengateway.net/wiki/Of_the_Coming_of_the_Elves_and_the_Captivity_of_Melkor"
-content_sha256: 7df174077f8539f1ab87434f6f2bec591059817ea302b13780799307527d2585
+content_sha256: 3356decb1cd374bae53d1840a97f5ee63905d103f64456065ec059579b2a9e43
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "The Silmarillion chapters"
-langlinks:
-  - lang: "fr"
-    name: "français"
-    title: "tolkien/resumes/silm/qs3"
-    url: "https://www.tolkiendil.com/tolkien/resumes/silm/qs3"
-  - lang: "fi"
-    name: "suomi"
-    title: "Haltioiden tulo ja Melkorin vangitseminen (Silmarillion)"
-    url: "https://kontu.wiki/Haltioiden_tulo_ja_Melkorin_vangitseminen_(Silmarillion)"
-images:
-  - "Ted_Nasmith_-_At_Lake_Cuiviénen.jpg"
 ---
 
-<table cellpadding="3" cellspacing="0" class="mw-collapsible mw-collapsed silmarillion-chapters" style="float:right; clear:right; margin:0 0 1em 1em; border:var(--tg-border-base); background-color:var(--tg-color-surface-2); border-radius:var(--tg-border-radius-large);">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5); border-top-left-radius:var(--tg-border-radius-large); border-top-right-radius:var(--tg-border-radius-large); padding:10px;"><i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i> chapters 
-</th></tr>
-<tr>
-<td>
-<ol><li><a href="../A/Ainulindalë.md" title="Ainulindalë">Ainulindalë</a></li>
-<li><a href="../V/Valaquenta.md" title="Valaquenta">Valaquenta</a></li>
-<li><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a>
-<ol><li><a href="Of_the_Beginning_of_Days.md" title="Of the Beginning of Days">Of the Beginning of Days</a></li>
-<li><a href="Of_Aulë_and_Yavanna.md" title="Of Aulë and Yavanna">Of Aulë and Yavanna</a></li>
-<li><a class="mw-selflink selflink">Of the Coming of the Elves</a></li>
-<li><a href="Of_Thingol_and_Melian.md" title="Of Thingol and Melian">Of Thingol and Melian</a></li>
-<li><a href="Of_Eldamar_and_the_Princes_of_the_Eldalië.md" title="Of Eldamar and the Princes of the Eldalië">Of Eldamar</a></li>
-<li><a href="Of_Fëanor_and_the_Unchaining_of_Melkor.md" title="Of Fëanor and the Unchaining of Melkor">Of Fëanor</a></li>
-<li><a href="Of_the_Silmarils_and_the_Unrest_of_the_Noldor.md" title="Of the Silmarils and the Unrest of the Noldor">Of the Silmarils</a></li>
-<li><a href="Of_the_Darkening_of_Valinor.md" title="Of the Darkening of Valinor">Of the Darkening of Valinor</a></li>
-<li><a href="Of_the_Flight_of_the_Noldor.md" title="Of the Flight of the Noldor">Of the Flight of the Noldor</a></li>
-<li><a href="Of_the_Sindar.md" title="Of the Sindar">Of the Sindar</a></li>
-<li><a href="Of_the_Sun_and_Moon_and_the_Hiding_of_Valinor.md" title="Of the Sun and Moon and the Hiding of Valinor">Of the Sun and Moon</a></li>
-<li><a href="Of_Men.md" title="Of Men">Of Men</a></li>
-<li><a href="Of_the_Return_of_the_Noldor.md" title="Of the Return of the Noldor">Of the Return of the Noldor</a></li>
-<li><a href="Of_Beleriand_and_its_Realms~31103.md" title="Of Beleriand and its Realms">Of Beleriand and its Realms</a></li>
-<li><a href="Of_the_Noldor_in_Beleriand.md" title="Of the Noldor in Beleriand">Of the Noldor in Beleriand</a></li>
-<li><a href="Of_Maeglin.md" title="Of Maeglin">Of Maeglin</a></li>
-<li><a href="Of_the_Coming_of_Men_into_the_West.md" title="Of the Coming of Men into the West">Of the Coming of Men</a></li>
-<li><a href="Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin.md" title="Of the Ruin of Beleriand and the Fall of Fingolfin">Of the Ruin of Beleriand</a></li>
-<li><a href="Of_Beren_and_Lúthien.md" title="Of Beren and Lúthien">Of Beren and Lúthien</a></li>
-<li><a href="Of_the_Fifth_Battle%253A_Nirnaeth_Arnoediad.md" title="Of the Fifth Battle: Nirnaeth Arnoediad">Of the Fifth Battle</a></li>
-<li><a href="Of_Túrin_Turambar.md" title="Of Túrin Turambar">Of Túrin Turambar</a></li>
-<li><a href="Of_the_Ruin_of_Doriath.md" title="Of the Ruin of Doriath">Of the Ruin of Doriath</a></li>
-<li><a href="Of_Tuor_and_the_Fall_of_Gondolin.md" title="Of Tuor and the Fall of Gondolin">Of the Fall of Gondolin</a></li>
-<li><a href="Of_the_Voyage_of_Eärendil_and_the_War_of_Wrath.md" title="Of the Voyage of Eärendil and the War of Wrath">Of the Voyage of Eärendil</a></li></ol></li>
-<li><a href="../A/Akallabêth.md" title="Akallabêth">Akallabêth</a></li>
-<li><a href="Of_the_Rings_of_Power_and_the_Third_Age.md" title="Of the Rings of Power and the Third Age">Of the Rings of Power</a></li></ol>
-</td></tr></tbody></table>
+categories: []
 
-**Of the Coming of the Elves and the Captivity of Melkor** is the third chapter of the *[Quenta Silmarillion](../Q/Quenta_Silmarillion.md)* section within *[The Silmarillion](../T/The_Silmarillion.md)*.
+{{short description|Chapter 3 of the Quenta Silmarillion}}
 
-## Synopsis {#Synopsis}
+{{silmarillion-chapters}}
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_At_Lake_Cuiviénen.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/5/54/Ted_Nasmith_-_At_Lake_Cuivi%C3%A9nen.jpg/200px-Ted_Nasmith_-_At_Lake_Cuivi%C3%A9nen.jpg" decoding="async" loading="lazy" width="200" height="302" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/54/Ted_Nasmith_-_At_Lake_Cuivi%C3%A9nen.jpg/300px-Ted_Nasmith_-_At_Lake_Cuivi%C3%A9nen.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/5/54/Ted_Nasmith_-_At_Lake_Cuivi%C3%A9nen.jpg/400px-Ted_Nasmith_-_At_Lake_Cuivi%C3%A9nen.jpg 2x" data-file-width="794" data-file-height="1200"/></a><figcaption><i>At Lake Cuiviénen</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+**Of the Coming of the Elves and the Captivity of Melkor** is the third chapter of the *[Quenta Silmarillion](/wiki/Quenta_Silmarillion)* section within *[The Silmarillion](/wiki/The_Silmarillion)*.
 
-The [Valar](../V/Valar.md) remained in [Aman](../A/Aman.md) under the light of the [Two Trees](../T/Two_Trees.md), and only [Yavanna](../Y/Yavanna.md) and [Oromë](Oromë.md) returned to [Middle-earth](../M/Middle-earth.md) at times. From there they brought tidings that those lands were under [Melkor](../M/Melkor.md)'s shadow. Thus many Valar wished to make war on Melkor, especially [Tulkas](../T/Tulkas.md). But [Mandos](../M/Mandos.md) warned them in name of [Manwë](../M/Manwë.md) that they could not make war because the [Firstborn](../F/Firstborn.md) were coming in that age. Then [Varda](../V/Varda.md) prepared the world by placing new and more powerful [stars](../S/Stars.md) in the sky to guide the [Elves](../E/Elves.md) in the darkness of Middle-earth. Under the new lights, the Elves awoke at [Cuiviénen](../C/Cuiviénen.md), but this only became known to the Valar after Oromë came upon them by chance.
+## Synopsis
 
-In Cuiviénen the Elves invented [languages](../L/Languages.md) and lived in peace, but they were also tormented by Melkor, who sent [evil creatures](../H/Hunter_and_Rider.md) to plague them and instilled in their hearts fears of the [Rider](../H/Hunter_and_Rider.md). It is said that he also captured many Elves in [Utumno](../U/Utumno.md), and corrupted, them creating [Orcs](Orcs.md) in mockery of the Elves. This was said to be the most evil deed of Melkor.
+[200px|left|thumb|*At Lake Cuiviénen* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_At_Lake_Cuiviénen.jpg)]]
 
-Returning from Middle-earth, Oromë told the Valar of the Elves, and of the shadows that troubled them. Then the Valar went to war against Melkor in the [Battle of the Powers](../B/Battle_of_the_Powers.md), in which the Elves heard a great shaking and were worried but did not take part in the battle. After many battles, Melkor was found cowering in the depths of Utumno, and [Aulë](../A/Aulë.md) wrought the chain [Angainor](../A/Angainor.md) to keep him in captivity. He was [chained](../C/Chaining_of_Melkor.md) by Tulkas and imprisoned in the [Halls of Mandos](../H/Halls_of_Mandos.md). However, many of Melkor's servants escaped and hid in [Angband](../A/Angband.md), and [Sauron](../S/Sauron.md) was among these.
+The [Valar](/wiki/Valar) remained in [Aman](/wiki/Aman) under the light of the [Two Trees](/wiki/Two_Trees), and only [Yavanna](/wiki/Yavanna) and [Oromë](/wiki/Oromë) returned to [Middle-earth](/wiki/Middle-earth) at times. From there they brought tidings that those lands were under [Melkor](/wiki/Melkor)'s shadow. Thus many Valar wished to make war on Melkor, especially [Tulkas](/wiki/Tulkas). But [Mandos](/wiki/Mandos) warned them in name of [Manwë](/wiki/Manwë) that they could not make war because the [Firstborn](/wiki/Firstborn) were coming in that age. Then [Varda](/wiki/Varda) prepared the world by placing new and more powerful [stars](/wiki/stars) in the sky to guide the [Elves](/wiki/Elves) in the darkness of Middle-earth. Under the new lights, the Elves awoke at [Cuiviénen](/wiki/Cuiviénen), but this only became known to the Valar after Oromë came upon them by chance.
 
-The Valar sent Oromë to call the Elves to [Valinor](../V/Valinor.md), and he choose [Ingwë](../I/Ingwë.md), [Finwë](../F/Finwë.md) and [Elwë](../E/Elwë.md) as ambassadors, because many Elves did not trust the Valar. The three ambassadors told their Kindreds about the [Light of Valinor](../L/Light_of_Valinor.md), and the Elves embarked on the journey across Middle-earth, save a few who refused, and became the dark Elves, or the [Avari](../A/Avari.md). Thus began the [Great Journey](../G/Great_Journey.md) and the [Sundering of the Elves](../S/Sundering_of_the_Elves.md). While the Elves crossed Middle-earth, many of the [Teleri](../T/Teleri.md), the the most numerous host, fell off along the way, creating new Elven peoples. The Elves eventually reached [Beleriand](../B/Beleriand.md) by the sea. Here more Teleri stayed, for their love of the ocean, or returned to the forests ([Sindar](../S/Sindar.md)). On the shores of the [Great Sea](../G/Great_Sea.md), Oromë left the Elves to seek the counsel of Manwë.
+In Cuiviénen the Elves invented [languages](/wiki/languages) and lived in peace, but they were also tormented by Melkor, who sent [evil creatures](/wiki/Hunter_and_Rider) to plague them and instilled in their hearts fears of the [Rider](/wiki/Hunter_and_Rider). It is said that he also captured many Elves in [Utumno](/wiki/Utumno), and corrupted, them creating [Orcs](/wiki/Orcs) in mockery of the Elves. This was said to be the most evil deed of Melkor.
 
-## Sundering of the Elves {#Sundering_of_the_Elves}
+Returning from Middle-earth, Oromë told the Valar of the Elves, and of the shadows that troubled them. Then the Valar went to war against Melkor in the [Battle of the Powers](/wiki/Battle_of_the_Powers), in which the Elves heard a great shaking and were worried but did not take part in the battle. After many battles, Melkor was found cowering in the depths of Utumno, and [Aulë](/wiki/Aulë) wrought the chain [Angainor](/wiki/Angainor) to keep him in captivity. He was [chained](/wiki/Chaining_of_Melkor) by Tulkas and imprisoned in the [Halls of Mandos](/wiki/Halls_of_Mandos). However, many of Melkor's servants escaped and hid in [Angband](/wiki/Angband), and [Sauron](/wiki/Sauron) was among these.
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../Q/Quendi.md" title="Quendi">Quendi</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../C/Calaquendi.md" title="Calaquendi">Calaquendi</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../M/Moriquendi.md" title="Moriquendi">Moriquendi</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../V/Vanyar.md" title="Vanyar">Vanyar</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../N/Noldor.md" title="Noldor">Noldor</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../T/Teleri.md" title="Teleri">Teleri</a><br/>(<a href="../F/Falmari.md" title="Falmari">Falmari</a>)</td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../T/Teleri.md" title="Teleri">Teleri</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Avari.md" title="Avari">Avari</a></td></tr><tr align="center"></tr>
-</tbody></table></div>
+The Valar sent Oromë to call the Elves to [Valinor](/wiki/Valinor), and he choose [Ingwë](/wiki/Ingwë), [Finwë](/wiki/Finwë) and [Elwë](/wiki/Elwë) as ambassadors, because many Elves did not trust the Valar. The three ambassadors told their Kindreds about the [Light of Valinor](/wiki/Light_of_Valinor), and the Elves embarked on the journey across Middle-earth, save a few who refused, and became the dark Elves, or the [Avari](/wiki/Avari). Thus began the [Great Journey](/wiki/Great_Journey) and the [Sundering of the Elves](/wiki/Sundering_of_the_Elves). While the Elves crossed Middle-earth, many of the [Teleri](/wiki/Teleri), the most numerous host, fell off along the way, creating new Elven peoples. The Elves eventually reached [Beleriand](/wiki/Beleriand) by the sea. Here more Teleri stayed, for their love of the ocean, or returned to the forests ([Sindar](/wiki/Sindar)). On the shores of the [Great Sea](/wiki/Great_Sea), Oromë left the Elves to seek the counsel of Manwë.
 
-## External links {#External_links}
+## Sundering of the Elves
 
-- <a class="external text" href="http://entmoot.tolkientrail.com/showthread.php?t=7291" rel="noreferrer noopener" target="_blank">Chapter discussion at Entmoot.com</a>
-- <a class="external text" href="http://forum.barrowdowns.com/showthread.php?t=13391" rel="noreferrer noopener" target="_blank">Chapter discussion at BarrowDowns.com</a>
+{{familytree/start}}
+
+{{familytree | | | | | | | | | | QUE | | | | | | | |QUE=[Quendi](/wiki/Quendi)}}
+
+{{familytree | | | | | |,|-|-|-|-|^|-|-|-|-|.| | | |}}
+
+{{familytree | | | | | CAL | | | | | | | | MOR | | |CAL=[Calaquendi](/wiki/Calaquendi)|MOR=[Moriquendi](/wiki/Moriquendi) }}
+
+{{familytree | |,|-|-|-|+|-|-|-|.| | | |,|-|^|-|.| |}}
+
+{{familytree | VAN | | NOL | | FAL | | TEL | | AVA | VAN=[Vanyar](/wiki/Vanyar)|NOL=[Noldor](/wiki/Noldor)|FAL=[Teleri](/wiki/Teleri)<br />([Falmari](/wiki/Falmari))|TEL=[Teleri](/wiki/Teleri)|AVA=[Avari](/wiki/Avari)}}
+
+{{familytree/end}}
+
+## External links
+
+* [http://entmoot.tolkientrail.com/showthread.php?t=7291 Chapter discussion at Entmoot.com]
+
+* [http://forum.barrowdowns.com/showthread.php?t=13391 Chapter discussion at BarrowDowns.com]
+
+[fr:tolkien/resumes/silm/qs3](/wiki/fr:tolkien/resumes/silm/qs3)
+
+[fi:Haltioiden tulo ja Melkorin vangitseminen (Silmarillion)](/wiki/fi:Haltioiden_tulo_ja_Melkorin_vangitseminen_(Silmarillion))

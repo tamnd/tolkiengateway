@@ -2,35 +2,30 @@
 title: "Elfling"
 page_id: 13052
 namespace: 0
-revision_id: 369107
-timestamp: "2023-02-22T12:41:00Z"
+revision_id: 449521
 source_url: "https://tolkiengateway.net/wiki/Elfling"
-content_sha256: 2871cd3fcb55368650a4c3b47b675d1aa7c29e8469b2faa4de2b0f2d44afb69b
+content_sha256: 06651e6ecec50f154891afd9cc19dd2c083da9cd1681571d5a78bd83f325da01
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "Mailing lists"
-langlinks:
-  - lang: "fi"
-    name: "suomi"
-    title: "Elfling"
-    url: "https://kontu.wiki/Elfling"
 ---
 
-**Elfling** was a mailing list dedicated to the [languages](../L/Languages.md) created by [J.R.R. Tolkien](../J/J.R.R._Tolkien.md). It was founded on [7 September](../_/7_September.md) [1998](../_/1998.md) by Dorothea Salo, and was maintained by Brook Conner and moderated by [David Salo](../D/David_Salo.md).
+categories:
+  - "Mailing lists"
 
-As of 12 Septemer 2013 Elfling was dissolved, but transformed into a forum maintained by [David Salo](../D/David_Salo.md).<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>
+{{short description|Mailing list about Tolkien's languages, founded in 1998}}
 
-## External links {#External_links}
+**Elfling** was a mailing list dedicated to the [languages](/wiki/languages) created by [J.R.R. Tolkien](/wiki/J.R.R._Tolkien). It was founded on [7 September](/wiki/7_September) [1998](/wiki/1998) by Dorothea Salo, and was maintained by Brook Conner and moderated by [David Salo](/wiki/David_Salo).
 
-- <a class="external text" href="http://elfling.midgardsmal.com/" rel="noreferrer noopener" target="_blank">Official website (Elfling.midgardsmal.com)</a> (fallen site)
-- <a class="external text" href="https://tolkienlistsearch.herokuapp.com/browse/#elfling" rel="noreferrer noopener" target="_blank">Tolkien List Search</a>: An archive of this and other mailing lists.
+As of 12 September 2013 Elfling was dissolved, but transformed into a forum maintained by [David Salo](/wiki/David_Salo).
 
-<span></span>
+> Reference: {{webcite|author=|articleurl=http://www.lotrplaza.com/showthread.php?76295-Elfling-gone-with-the-wind|articlename=Elfling gone with the wind?|dated=|website=Plaza|accessed=6 October 2013}}
 
-## References {#References}
+## External links
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-article"><a class="external text" href="http://www.lotrplaza.com/showthread.php?76295-Elfling-gone-with-the-wind" rel="noreferrer noopener" target="_blank">&#34;Elfling gone with the wind?&#34;</a></span>. <span class="cite-web-website">Plaza</span>. <span class="cite-web-accessed">Retrieved 6 October 2013</span></cite></span>
-</li>
-</ol></div>
+*[http://elfling.midgardsmal.com/ Official website (Elfling.midgardsmal.com)] (fallen site)
+
+*[https://tolkienlistsearch.herokuapp.com/browse/#elfling Tolkien List Search]: An archive of this and other mailing lists.
+
+{{references}}
+
+[fi:Elfling](/wiki/fi:Elfling)

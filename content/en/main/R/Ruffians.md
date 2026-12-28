@@ -2,90 +2,100 @@
 title: "Ruffians"
 page_id: 11479
 namespace: 0
-revision_id: 440623
-timestamp: "2026-07-29T18:22:26Z"
+revision_id: 449190
 source_url: "https://tolkiengateway.net/wiki/Ruffians"
-content_sha256: a2c763b45b7a17d99ed3135147d77d4d8587ac30310cf1400390e8a1aaebc632
+content_sha256: 2296d98c48233319fdc75b91efd96578c877ee66254aa1691bb300fde28f4002
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
   - "Men"
   - "Organizations"
   - "Servants of Saruman"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Strolche"
-    url: "https://www.ardapedia.org/wiki/Strolche"
-images:
-  - "Ted_Nasmith_-_Storming_the_Bank.jpg"
----
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Storming_the_Bank.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/9/97/Ted_Nasmith_-_Storming_the_Bank.jpg/300px-Ted_Nasmith_-_Storming_the_Bank.jpg" decoding="async" loading="lazy" width="300" height="218" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/97/Ted_Nasmith_-_Storming_the_Bank.jpg/450px-Ted_Nasmith_-_Storming_the_Bank.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/9/97/Ted_Nasmith_-_Storming_the_Bank.jpg/600px-Ted_Nasmith_-_Storming_the_Bank.jpg 2x" data-file-width="1117" data-file-height="812"/></a><figcaption><i>Storming the Bank</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|*Storming the Bank* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Storming_the_Bank.jpg)]]
 
-**Ruffians**, also known in the [Shire](../S/Shire.md) as the **[Chief](../C/Chief_Shirriff.md)'s Men** or **[Sharkey](../S/Sharkey.md)'s Men**, were a group of [Men](../M/Men.md) and [Half-orcs](../H/Half-orcs.md) from the lands south of the Shire.
+**Ruffians**, also known in the [Shire](/wiki/Shire) as the **[Chief](/wiki/Chief_Shirriff)'s Men** or **[Sharkey](/wiki/Sharkey)'s Men**, were a group of [Men](/wiki/Men) and [Half-orcs](/wiki/Half-orcs) from the lands south of the Shire.
 
-## History {#History}
+## History
 
-In the late autumn or early winter of [T.A.](../T/Third_Age.md) [3018](../T/Third_Age_3018.md), [a lot](../S/Southerners.md) of Men, mostly ruffians, came to the Shire with great wagons from the south. The ruffians among them were working for [Saruman](../S/Saruman.md), and it was because of him and his interest in procuring [pipe-weed](../P/Pipe-weed.md) for himself that they were traveling north. Some of them left to carry pipe-weed and other goods from the Shire back south to [Isengard](../I/Isengard.md), while others remained and helped [Lotho](../L/Lotho_Sackville-Baggins.md) take over the Shire. Soon even more Men came. They felled [trees,](../T/Trees.md) built sheds and houses for themselves across the Shire and ordered the hobbits around, taking what they wanted and suppressing any dissent.<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>
+In the late autumn or early winter of {{TA|3018}}, [a lot](/wiki/Southerners) of Men, mostly ruffians, came to the Shire with great wagons from the south. The ruffians among them were working for [Saruman](/wiki/Saruman), and it was because of him and his interest in procuring [pipe-weed](/wiki/pipe-weed) for himself that they were traveling north. Some of them left to carry pipe-weed and other goods from the Shire back south to [Isengard](/wiki/Isengard), while others remained and helped [Lotho](/wiki/Lotho_Sackville-Baggins) take over the Shire. Soon even more Men came. They felled [trees,](/wiki/trees) built sheds and houses for themselves across the Shire and ordered the hobbits around, taking what they wanted and suppressing any dissent.
 
-Around the same time, some Men came to [Bree](../B/Bree.md) up the [Greenway](../G/Greenway.md) from the south. While some of them were refugees, many were bad men.<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup> Before the end of [T.A.](../T/Third_Age.md) [3018](../T/Third_Age_3018.md), the [Bree-landers](../B/Bree-landers.md) expelled the newcomers from Bree, but early in [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md), after a heavy snowfall, these Men attacked Bree with the help of [Harry Goatleaf](../H/Harry_Goatleaf.md) and [Bill Ferny](../B/Bill_Ferny.md), who might have let them in. In a resulting [set-to](../S/Set-to_in_Bree.md), five Bree-landers were killed, but the ruffians were ultimately defeated.<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup> Some of them retreated to the woods beyond [Archet](../A/Archet.md), where they lived as robbers,<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[4]</a></sup> while some others, like Bill Ferny, joined Sharkey's Men in the Shire.<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>
+> Reference: {{Cite DTP|id=LR 6.08.169}}
 
-Meanwhile, in the Shire, soon after the New Year of [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md), Lotho declared himself the [Chief Shirriff](../C/Chief_Shirriff.md).<sup id="cite_ref-:0_6-0" class="reference"><a href="#cite_note-:0-6">[6]</a></sup> However, [Paladin Took](../P/Paladin_Took_II.md), the [Thain](../T/Thain.md) of the Shire, refused to acknowledge Lotho's authority and didn't let the ruffians enter [Tookland](../T/Tookland.md). This lead to skirmishes, in which three ruffians, as well as one or two hobbits, were shot. After that, the ruffians became more ruthless.<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup> On [September 22](../_/22_September.md), [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md), when Sharkey himself came to the Shire and usurped Lotho, the actions of the ruffians became even harsher.<sup id="cite_ref-:0_6-1" class="reference"><a href="#cite_note-:0-6">[6]</a></sup> By that time, the Shire was occupied by about 300 ruffians,<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup> armed with whips, [knives](../K/Knives.md), clubs and some [bows](../B/Bows.md).<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup>
+Around the same time, some Men came to [Bree](/wiki/Bree) up the [Greenway](/wiki/Greenway) from the south. While some of them were refugees, many were bad men.
 
-One of the leaders of the ruffians was killed<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup> and about a score of them<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup> were captured<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup> by the [Shire-hobbits](../S/Shire-hobbits.md) on [November 2](../_/2_November.md), during the rebellion in Bywater. As a result of the [Battle of Bywater](../B/Battle_of_Bywater.md) on the next day, [November 3](../_/3_November.md), nearly seventy more ruffians were killed and buried in the [Battle Pit](../B/Battle_Pit.md), and a dozen more imprisoned.<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[13]</a></sup> After that, the southern gangs of ruffians offered little resistance and fled from the Shire, and those ruffians who were captured were shown to the borders.<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup>
+> Reference: {{Cite DTP|id=LR 6.07.027}}
 
-## Etymology {#Etymology}
+Before the end of {{TA|3018}}, the [Bree-landers](/wiki/Bree-landers) expelled the newcomers from Bree, but early in {{TA|3019}}, after a heavy snowfall, these Men attacked Bree with the help of [Harry Goatleaf](/wiki/Harry_Goatleaf) and [Bill Ferny](/wiki/Bill_Ferny), who might have let them in. In a resulting [set-to](/wiki/Set-to_in_Bree), five Bree-landers were killed, but the ruffians were ultimately defeated.
 
-*Ruffian* is an [English](../M/Modern_English.md) word that derives from the <a class="extiw" href="http://en.wikipedia.org/wiki/Middle_French" title="wikipedia:Middle French">Middle French</a> word *rufian*, which itself derives from the <a class="extiw" href="http://en.wikipedia.org/wiki/Italian_language" title="wikipedia:Italian language">Italian</a> word *ruffiano* (“pimp”). The word *Ruffian* is defined as a "*scoundrel, rascal or unprincipled, deceitful, brutal and unreliable person.*"<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup>
+> Reference: {{Cite DTP|id=LR 6.07.029}}
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+Some of them retreated to the woods beyond [Archet](/wiki/Archet), where they lived as robbers,
 
-<b>1981: <a href="../T/The_Lord_of_the_Rings_(1981_radio_series).md" title="The Lord of the Rings (1981 radio series)"><i>The Lord of the Rings</i> (1981 radio series)</a>:</b>
+> Reference: {{Cite DTP|id=LR 6.07.030}}
 
-<dl><dd><a href="../J/John_Bott.md" title="John Bott">John Bott</a> portrays one of the Ruffians of the Chief&#39;s Men.</dd></dl>
+while some others, like Bill Ferny, joined Sharkey's Men in the Shire.
 
-<b>2003: <a class="mw-redirect" href="../P/Pán_prsteňov_(2001-2003_Slovak_radio_series).md" title="Pán prsteňov (2001-2003 Slovak radio series)"><i>Pán prsteňov</i> (2001-2003 Slovak radio series)</a>:</b>
+> Reference: {{Cite DTP|id=LR 6.08.019}}
 
-<dl><dd>The voices of two Ruffians of the Chief&#39;s Men are provided by Martin Vitek and Ivan Laca.</dd></dl>
+Meanwhile, in the Shire, soon after the New Year of {{TA|3019}}, Lotho declared himself the [Chief Shirriff](/wiki/Chief_Shirriff).
 
-<b>2007: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+> Reference: {{Cite DTP|id=LR 6.08.170}}
 
-<dl><dd>The Ruffians of Sharkey&#39;s Men can be found in regions throughout central <a href="../E/Eriador.md" title="Eriador">Eriador</a>, including <a href="../B/Bree-land.md" title="Bree-land">Bree-land</a> and the <a class="mw-redirect" href="../S/Shire.md" title="Shire">Shire</a>. They are classified as &#34;Brigands&#34;, a common type of enemy found across Middle-earth.</dd></dl>
+However, [Paladin Took](/wiki/Paladin_Took_II), the [Thain](/wiki/Thain) of the Shire, refused to acknowledge Lotho's authority and didn't let the ruffians enter [Tookland](/wiki/Tookland). This lead to skirmishes, in which three ruffians, as well as one or two hobbits, were shot. After that, the ruffians became more ruthless.
 
-<span></span>
+> Reference: {{Cite DTP|id=LR 6.08.141}}
 
-## References {#References}
+On [September 22](/wiki/22_September), {{TA|3019}}, when Sharkey himself came to the Shire and usurped Lotho, the actions of the ruffians became even harsher.
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.169/" rel="noreferrer noopener" target="_blank">LR 6.08.169</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 169</span></cite></span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.07.027/" rel="noreferrer noopener" target="_blank">LR 6.07.027</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../H/Homeward_Bound.md" title="Homeward Bound">Homeward Bound</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 27</span></cite></span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.07.029/" rel="noreferrer noopener" target="_blank">LR 6.07.029</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../H/Homeward_Bound.md" title="Homeward Bound">Homeward Bound</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 29</span></cite></span>
-</li>
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.07.030/" rel="noreferrer noopener" target="_blank">LR 6.07.030</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../H/Homeward_Bound.md" title="Homeward Bound">Homeward Bound</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 30</span></cite></span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.019/" rel="noreferrer noopener" target="_blank">LR 6.08.019</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 19</span></cite></span>
-</li>
-<li id="cite_note-:0-6"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-:0_6-0">6.0</a></sup> <sup><a href="#cite_ref-:0_6-1">6.1</a></sup></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.170/" rel="noreferrer noopener" target="_blank">LR 6.08.170</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 170</span></cite></span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.141/" rel="noreferrer noopener" target="_blank">LR 6.08.141</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 141</span></cite></span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.137/" rel="noreferrer noopener" target="_blank">LR 6.08.137</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 137</span></cite></span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.139/" rel="noreferrer noopener" target="_blank">LR 6.08.139</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 139</span></cite></span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.159/" rel="noreferrer noopener" target="_blank">LR 6.08.159</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 159</span></cite></span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.147/" rel="noreferrer noopener" target="_blank">LR 6.08.147</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 147</span></cite></span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.160/" rel="noreferrer noopener" target="_blank">LR 6.08.160</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 160</span></cite></span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.08.198/" rel="noreferrer noopener" target="_blank">LR 6.08.198</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a href="../T/The_Scouring_of_the_Shire.md" title="The Scouring of the Shire">The Scouring of the Shire</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 198</span></cite></span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><cite class="citation cite-dtp"><span class="cite-dtp-identifier ext-floatingui-reference"><a class="external text" href="https://cite.digitaltolkien.com/LR/6.09.006/" rel="noreferrer noopener" target="_blank">LR 6.09.006</a></span><span class="cite-dtp-identifier-tooltip ext-floatingui-content"><a class="external text" href="https://digitaltolkien.com/citation-systems" rel="noreferrer noopener" target="_blank">Digital Tolkien Project Citation Systems</a></span><span class="cite-dtp-author" title="author"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></span>, <span class="cite-dtp-work" title="work"><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></span>, <span class="cite-dtp-book" title="book">&#34;<a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a>&#34;</span>, <span class="cite-dtp-chapter" title="chapter">&#34;<a class="mw-redirect" href="../T/The_Grey_Havens.md" title="The Grey Havens">The Grey Havens</a>&#34;</span>, <span class="cite-dtp-paragraph" title="paragraph">Paragraph 6</span></cite></span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a class="external text" href="http://en.wiktionary.org/wiki/ruffian" rel="noreferrer noopener" target="_blank">Ruffian</a> Wiktionary entry</span>
-</li>
-</ol></div>
+> Reference: By that time, the Shire was occupied by about 300 ruffians,<ref>{{Cite DTP|id=LR 6.08.137}}
+
+armed with whips, [knives](/wiki/knives), clubs and some [bows](/wiki/bows).
+
+> Reference: {{Cite DTP|id=LR 6.08.139}}
+
+One of the leaders of the ruffians was killed
+
+> Reference: {{Cite DTP|id=LR 6.08.159}}
+
+and about a score of them
+
+> Reference: {{Cite DTP|id=LR 6.08.147}}
+
+were captured
+
+> Reference: {{Cite DTP|id=LR 6.08.160}}
+
+by the [Shire-hobbits](/wiki/Shire-hobbits) on [November 2](/wiki/2_November), during the rebellion in [Bywater](/wiki/Bywater). As a result of the [Battle of Bywater](/wiki/Battle_of_Bywater) on the next day, [November 3](/wiki/3_November), nearly seventy more ruffians were killed and buried in the [Battle Pit](/wiki/Battle_Pit), and a dozen more imprisoned.
+
+> Reference: {{Cite DTP|id=LR 6.08.198}}
+
+After that, the southern gangs of ruffians offered little resistance and fled from the Shire, and those ruffians who were captured were shown to the borders.
+
+> Reference: {{Cite DTP|id=LR 6.09.006}}
+
+## Etymology
+
+*Ruffian* is an [English](/wiki/Modern_English) word that derives from the [Middle French](/wiki/Wikipedia:Middle_French) word *rufian*, which itself derives from the [Italian](/wiki/Wikipedia:Italian_language) word *ruffiano* (“pimp”). The word *Ruffian* is defined as a "*scoundrel, rascal or unprincipled, deceitful, brutal and unreliable person.*"
+
+> Reference: [http://en.wiktionary.org/wiki/ruffian Ruffian] Wiktionary entry
+
+## Portrayal in adaptations
+
+**1981: [*The Lord of the Rings* (1981 radio series)](/wiki/The_Lord_of_the_Rings_(1981_radio_series)):**
+
+:[John Bott](/wiki/John_Bott) portrays one of the Ruffians of the Chief's Men.
+
+**2003: [*Pán prsteňov* (2001-2003 Slovak radio series)](/wiki/Pán_prsteňov_(2001-2003_Slovak_radio_series)):**
+
+:The voices of two Ruffians of the Chief's Men are provided by Martin Vitek and Ivan Laca.
+
+**2007: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:The Ruffians of Sharkey's Men can be found in regions throughout central [Eriador](/wiki/Eriador), including [Bree-land](/wiki/Bree-land) and the [Shire](/wiki/Shire). They are classified as "Brigands", a common type of enemy found across Middle-earth.
+
+{{references}}
+
+[de:Strolche](/wiki/de:Strolche)

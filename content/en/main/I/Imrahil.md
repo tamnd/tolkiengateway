@@ -2,14 +2,14 @@
 title: "Imrahil"
 page_id: 3543
 namespace: 0
-revision_id: 440652
-timestamp: "2026-08-01T20:10:41Z"
+revision_id: 449176
 source_url: "https://tolkiengateway.net/wiki/Imrahil"
-content_sha256: d34df0dc56775f225517f5ee6d5a9a64ac0a815cdec769ee61cddb07ca50bb1f
+content_sha256: 068d651b27ea5c8649f94ca441591acf5c9c2a0954b16392e193cad79e69981a
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
-  - "Pronounced articles"
   - "Adûnaic names"
   - "Characters in The Lord of the Rings"
   - "Dúnedain"
@@ -17,263 +17,203 @@ categories:
   - "Gondorians"
   - "Princes of Dol Amroth"
   - "Third Age characters"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Imrahil"
-    url: "https://www.ardapedia.org/wiki/Imrahil"
-  - lang: "fi"
-    name: "suomi"
-    title: "Imrahil"
-    url: "https://kontu.wiki/Imrahil"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo/personnages/hommes/3a/dunedain/gondoriens/imrahil"
-    url: "https://www.tolkiendil.com/encyclo/personnages/hommes/3a/dunedain/gondoriens/imrahil"
-images:
-  - "Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_(detail).jpg"
-  - "The_Return_of_the_King_(1980_film)_-_Imrahil.png"
-  - "Donato_Giancola_-_Imrahil.jpg"
-  - "Decipher_-_Imrahil.jpg"
-  - "SBG_-_Imrahil.gif"
-  - "The_Lord_of_the_Rings_Online_-_Imrahil.jpg"
-  - "Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg"
-  - "Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg"
-  - "John_Howe_-_Prince_Imrahil.jpg"
-  - "Sound-icon.png"
-  - "Imrahil.mp3"
 infobox:
-  - label: "Other names"
-    value: "\"the Fair\""
-  - label: "Titles"
-    value: "Prince of Dol Amroth"
-  - label: "Location"
-    value: "Dol Amroth"
-  - label: "Language"
-    value: "Westron"
-  - label: "Birth"
-    value: "T.A. 2955"
-  - label: "Rule"
-    value: "T.A. 3010 - Fo.A. 34"
-  - label: "Death"
-    value: "Fo.A. 34 (aged 100);"
-  - label: "House"
-    value: "House of Dol Amroth"
-  - label: "Parentage"
-    value: "Adrahil"
-  - label: "Siblings"
-    value: "Ivriniel and Finduilas"
-  - label: "Children"
-    value: "Elphir, Erchirion, Amrothos and Lothíriel"
-  - label: "Gender"
-    value: "Male"
-  - label: "Gallery"
-    value: "Images of Imrahil"
----
+  age: "100"
+  birth: "{{TA|2955}}"
+  caption: "\"Imrahil - The Prince of Dol Amroth\" (detail) by [[Andrea Piparo]]"
+  children: "[[Elphir]], [[Erchirion]], [[Amrothos]] and [[Lothíriel]]"
+  death: "{{FoA|34}}"
+  gender: "Male"
+  house: "[[House of Dol Amroth]]"
+  image: "Andrea Piparo - Imrahil - The Prince of Dol Amroth (detail).jpg"
+  language: "[[Westron]]"
+  location: "[[Dol Amroth]]"
+  name: "Imrahil"
+  othernames: "\"the Fair\""
+  parentage: "[[Adrahil]]"
+  people: "[[Gondorians|Gondorian]]"
+  rule: "{{TA|3010}} - {{FoA|34}}"
+  siblings: "[[Ivriniel]] and [[Finduilas (wife of Denethor)|Finduilas]]"
+  titles: "[[Princes of Dol Amroth|Prince of Dol Amroth]]"
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_(detail).jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/0/02/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_%28detail%29.jpg/320px-Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_%28detail%29.jpg" decoding="async" loading="lazy" width="320" height="333" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/02/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_%28detail%29.jpg/480px-Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_%28detail%29.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/02/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_%28detail%29.jpg/640px-Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth_%28detail%29.jpg 2x" data-file-width="981" data-file-height="1020"/></a><figcaption>&#34;Imrahil - The Prince of Dol Amroth&#34; (detail) by <a href="../A/Andrea_Piparo.md" title="Andrea Piparo">Andrea Piparo</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../G/Gondorians.md" title="Gondorians">Gondorian</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Imrahil</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data">&#34;the Fair&#34;</td></tr><tr><th scope="row" class="tg-infobox-label">Titles</th><td class="tg-infobox-data"><a class="mw-redirect" href="../P/Princes_of_Dol_Amroth.md" title="Princes of Dol Amroth">Prince of Dol Amroth</a></td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a href="../D/Dol_Amroth.md" title="Dol Amroth">Dol Amroth</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../W/Westron.md" title="Westron">Westron</a></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2955.md" title="Third Age 2955">2955</a></td></tr><tr><th scope="row" class="tg-infobox-label">Rule</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3010.md" title="Third Age 3010">3010</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_34.md" title="Fourth Age 34">34</a></td></tr><tr><th scope="row" class="tg-infobox-label">Death</th><td class="tg-infobox-data"><a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_34.md" title="Fourth Age 34">34</a> (aged 100)<br/></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Family</span></th></tr><tr><th scope="row" class="tg-infobox-label">House</th><td class="tg-infobox-data"><a href="../H/House_of_Dol_Amroth.md" title="House of Dol Amroth">House of Dol Amroth</a></td></tr><tr><th scope="row" class="tg-infobox-label">Parentage</th><td class="tg-infobox-data"><a href="../A/Adrahil.md" title="Adrahil">Adrahil</a></td></tr><tr><th scope="row" class="tg-infobox-label">Siblings</th><td class="tg-infobox-data"><a href="Ivriniel.md" title="Ivriniel">Ivriniel</a> and <a href="../F/Finduilas_(wife_of_Denethor).md" title="Finduilas (wife of Denethor)">Finduilas</a></td></tr><tr><th scope="row" class="tg-infobox-label">Children</th><td class="tg-infobox-data"><a href="../E/Elphir.md" title="Elphir">Elphir</a>, <a href="../E/Erchirion.md" title="Erchirion">Erchirion</a>, <a href="../A/Amrothos.md" title="Amrothos">Amrothos</a> and <a href="../L/Lothíriel.md" title="Lothíriel">Lothíriel</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male</td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Imrahil.md" title="Category:Images of Imrahil">Images of Imrahil</a></td></tr></tbody></table>
+{{quote|That is a fair lord and a great captain of men. If Gondor has such men still in these days of fading, great must have been its glory in the days of its rising.|[Legolas](/wiki/Legolas) in *[The Return of the King](/wiki/The_Return_of_the_King)*, "[The Last Debate](/wiki/The_Last_Debate)"}}
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>That is a fair lord and a great captain of men. If Gondor has such men still in these days of fading, great must have been its glory in the days of its rising.
-</p>
-<p class="tg-quote-footer"><cite><a href="../L/Legolas.md" title="Legolas">Legolas</a> in <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Last_Debate.md" title="The Last Debate">The Last Debate</a>&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+**Imrahil** was the twenty-second [Prince of Dol Amroth](/wiki/Prince_of_Dol_Amroth).
 
-**Imrahil** was the twenty-second [Prince of Dol Amroth](../P/Prince_of_Dol_Amroth.md).
+## History
 
-## History {#History}
+### Early life
 
-### Early life {#Early_life}
+Imrahil was the only son of [Adrahil](/wiki/Adrahil) of [Dol Amroth](/wiki/Dol_Amroth). He had two older sisters, [Ivriniel](/wiki/Ivriniel) and [Finduilas](/wiki/Finduilas_(wife_of_Denethor)). After his father's death, he became Prince in {{TA|3010}}. Imrahil had four children:  [Elphir](/wiki/Elphir), [Erchirion](/wiki/Erchirion), [Amrothos](/wiki/Amrothos) and [Lothíriel](/wiki/Lothíriel).
 
-Imrahil was the only son of [Adrahil](../A/Adrahil.md) of [Dol Amroth](../D/Dol_Amroth.md). He had two older sisters, [Ivriniel](Ivriniel.md) and [Finduilas](<../F/Finduilas_(wife_of_Denethor).md>). After his father's death, he became Prince in [T.A.](../T/Third_Age.md) [3010](../T/Third_Age_3010.md). Imrahil had four children: [Elphir](../E/Elphir.md), [Erchirion](../E/Erchirion.md), [Amrothos](../A/Amrothos.md) and [Lothíriel](../L/Lothíriel.md).<sup id="cite_ref-Elendil_1-0" class="reference"><a href="#cite_note-Elendil-1">[1]</a></sup>
+> Reference: {{PM|Elendil}}, *The Line of Dol Amroth*, p. 221
 
-### War of the Ring {#War_of_the_Ring}
+### War of the Ring
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Prince_Imrahil.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/2/22/John_Howe_-_Prince_Imrahil.jpg/120px-John_Howe_-_Prince_Imrahil.jpg" decoding="async" loading="lazy" width="120" height="305" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/22/John_Howe_-_Prince_Imrahil.jpg/180px-John_Howe_-_Prince_Imrahil.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/2/22/John_Howe_-_Prince_Imrahil.jpg/240px-John_Howe_-_Prince_Imrahil.jpg 2x" data-file-width="244" data-file-height="621"/></a><figcaption><i>Prince Imrahil</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+[120px|left|thumb|*Prince Imrahil* by [[John Howe](/wiki/File:John_Howe_-_Prince_Imrahil.jpg)]]
 
-During the [War of the Ring](../W/War_of_the_Ring.md), Imrahil came to the aid of his brother-in-law, [Denethor II](../D/Denethor.md). On [9 March](../_/9_March.md), [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md), he came into [Minas Tirith](../M/Minas_Tirith.md) with a company of knights and seven hundred soldiers.<sup id="cite_ref-MT_2-0" class="reference"><a href="#cite_note-MT-2">[2]</a></sup> On [13 March](../_/13_March.md), as [Southrons](../S/Southrons.md) harassed [Faramir](../F/Faramir.md), Imrahil and his knights, with [Gandalf](../G/Gandalf.md), formed a sortie, and Imrahil himself saved his sister-son from his pursuers.<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup> Faramir received a poisonous wound, and Denethor fell to madness. Being the highest ranking officer in [Gondor](../G/Gondor.md) fit for battle, Imrahil took command, and quickly passed it on to Gandalf.
+During the [War of the Ring](/wiki/War_of_the_Ring), Imrahil came to the aid of his brother-in-law, [Denethor II](/wiki/Denethor). On [9 March](/wiki/9_March), {{TA|3019}}, he came into [Minas Tirith](/wiki/Minas_Tirith) with a company of knights and seven hundred soldiers.
 
-Two days later, the [Battle of the Pelennor Fields](../B/Battle_of_the_Pelennor_Fields.md) raged before the city. Imrahil ventured outside the city, and witnessed the funeral procession of [Théoden](../T/Théoden.md). Here he beheld [Éowyn](../_/Éowyn.md), and wondered that Rohan would send even women in Gondor's great need. Though Théoden had passed, Imrahil recognised that Éowyn still lived (though she was near death), and ordered that she be taken to the [Houses of Healing](../H/Houses_of_Healing.md).
+> Reference: {{RK|MT}}, p. 771
 
-Because [Éomer](../_/Éomer.md) and his riders were outnumbered, Imrahil rode into battle, together with [Húrin the Tall](<../H/Húrin_(Warden_of_the_Keys).md>), [Forlong of Lossarnach](../F/Forlong.md) and [Hirluin the Fair](../H/Hirluin.md), and they were soon joined by [Aragorn](../A/Aragorn.md) who landed at [Harlond](../H/Harlond_in_Gondor.md). Imrahil continued East, driving the frightened [Variags](../V/Variags.md) and [orcs](../O/Orcs.md) away.
+On [13 March](/wiki/13_March), as [Southrons](/wiki/Southrons) harassed [Faramir](/wiki/Faramir), Imrahil and his knights, with [Gandalf](/wiki/Gandalf), formed a sortie, and Imrahil himself saved his sister-son from his pursuers.
 
-Imrahil survived the battle unscathed, and together with Éomer and Aragorn he came to the [Great Gate of Minas Tirith](../G/Great_Gate_of_Minas_Tirith.md).<sup id="cite_ref-Battle_4-0" class="reference"><a href="#cite_note-Battle-4">[4]</a></sup> Imrahil recognized that Aragorn was the rightful King, but he agreed that it was wise for Aragorn to wait to enter the city, because he knew Denethor was strong-willed and proud.
+> Reference: {{RK|Siege}}, pp. 820-21
 
-When Imrahil learned that Denethor was dead and Faramir dying, he suggested that Aragorn be summoned, remembering that the Kings of old were great healers. Aragorn came at Gandalf's request to heal the wounded Faramir, Éowyn, and [Merry](../M/Meriadoc_Brandybuck.md), but he declared that Prince Imrahil should rule the City until Faramir awoke, in effect granting Imrahil the temporary position of Steward. Though Aragorn also declared that Gandalf should lead them in all things for the remaining days of the war, to which Imrahil agreed.
+Faramir received a poisonous wound, and Denethor fell to madness. Being the highest ranking officer in [Gondor](/wiki/Gondor) fit for battle, Imrahil took command, and quickly passed it on to Gandalf.
 
-On [16 March](../_/16_March.md), [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md), [Legolas](../L/Legolas.md) recognized that Imrahil had elven-blood when he looked at him during their meeting in Minas Tirith.<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup> On the same day Imrahil participated in the [debate](../L/Last_Debate.md) of the [Captains of the West](../C/Captains_of_the_West.md). Gandalf proposed that they march to the [Morannon](../M/Morannon.md) to distract Sauron's attention from [Frodo](../F/Frodo_Baggins.md) the Ring-bearer. Aragorn agreed to this advice and said that he did not yet claim to command any man, so the others should choose if they wanted to follow it. Imrahil said that he considered Aragorn to be his liege-lord, regardless whether Aragorn claimed it or not and that he would follow him. Imrahil also stated that he stood in the place of the [Steward of Gondor](../S/Steward_of_Gondor.md) and advised that some troops should remain to protect the City. In the end it was decided that an army of 7,000 would ride forth. Imrahil laughed at the thought.<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup> [Húrin the Tall](../H/Húrin_the_Tall.md) was left behind in command.
+Two days later, the [Battle of the Pelennor Fields](/wiki/Battle_of_the_Pelennor_Fields) raged before the city. Imrahil ventured outside the city, and witnessed the funeral procession of [Théoden](/wiki/Théoden). Here he beheld [Éowyn](/wiki/Éowyn), and wondered that [Rohan](/wiki/Rohan) would send even women in Gondor's great need. Though Théoden had passed, Imrahil recognised that Éowyn still lived (though she was near death), and ordered that she be taken to the [Houses of Healing](/wiki/Houses_of_Healing).
 
-The <a class="mw-redirect mw-disambig" href="../H/Host_of_the_West.md" title="Host of the West">Host of the West</a> left Minas Tirith on [18 March](../_/18_March.md). Bypassing [Minas Morgul](../M/Minas_Morgul.md) and marching North, the heralds announced the coming of King Elessar at Imrahil's advice. When Sauron's forces emerged from the Black Gate on March 25, Imrahil stood on the front line with his men. They fought the [Battle of the Morannon](../B/Battle_of_the_Morannon.md) until [the One Ring](../T/The_One_Ring.md) was destroyed.<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup>
+Because [Éomer](/wiki/Éomer) and his riders were outnumbered, Imrahil rode into battle, together with [Húrin the Tall](/wiki/Húrin_(Warden_of_the_Keys)), [Forlong of Lossarnach](/wiki/Forlong) and [Hirluin the Fair](/wiki/Hirluin), and they were soon joined by [Aragorn](/wiki/Aragorn) who landed at [Harlond](/wiki/Harlond_in_Gondor). Imrahil continued East, driving the frightened [Variags](/wiki/Variags) and [orcs](/wiki/orcs) away.
 
-Prince Imrahil was present at the celebrations of the [field of Cormallen](../F/Field_of_Cormallen.md), and the coronation of Aragorn as King Elessar, and rode with the funeral procession of King Théoden to Rohan, remaining in [Edoras](../E/Edoras.md) after the King's burial on [August 10](../A/August_10.md). Imrahil and Éomer became great friends, and in [T.A.](../T/Third_Age.md) [3021](../T/Third_Age_3021.md) Éomer wed Imrahil's daughter [Lothíriel](../L/Lothíriel.md).<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup>
+Imrahil survived the battle unscathed, and together with Éomer and Aragorn he came to the [Great Gate of Minas Tirith](/wiki/Great_Gate_of_Minas_Tirith).
 
-### Later life {#Later_life}
+> Reference: {{RK|Battle}}, p. 849
 
-After the War of the Ring, Prince Imrahil and his nephew [Faramir](../F/Faramir.md), [Prince of Ithilien](../P/Prince_of_Ithilien.md), were King Elessar's chief commanders. Imrahil was also part of the Great [Council of Gondor](../C/Council_of_Gondor.md), and remained an advisor of the King.<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup>
+Imrahil recognized that Aragorn was the rightful King, but he agreed that it was wise for Aragorn to wait to enter the city, because he knew Denethor was strong-willed and proud.
 
-Prince Imrahil died in the year [34](../F/Fourth_Age_34.md) of the [Fourth Age](../F/Fourth_Age.md), and was succeed by his eldest son [Elphir](../E/Elphir.md), who continued the line of Princes.<sup id="cite_ref-Elendil_1-1" class="reference"><a href="#cite_note-Elendil-1">[1]</a></sup>
+When Imrahil learned that Denethor was dead and Faramir dying, he suggested that Aragorn be summoned, remembering that the Kings of old were great healers. Aragorn came at Gandalf's request to heal the wounded Faramir, Éowyn, and [Merry](/wiki/Meriadoc_Brandybuck), but he declared that Prince Imrahil should rule the City until Faramir awoke, in effect granting Imrahil the temporary position of Steward. Though Aragorn also declared that Gandalf should lead them in all things for the remaining days of the war, to which Imrahil agreed.
 
-## Etymology {#Etymology}
+On [16 March](/wiki/16_March), {{TA|3019}}, [Legolas](/wiki/Legolas) recognized that Imrahil had elven-blood when he looked at him during their meeting in Minas Tirith.
 
-<div style="right: 0px; clear: right; float:right; margin: 0px 0px 10px 10px;">
-<table style="border:var(--tg-border-base); background-color:var(--tg-color-surface-2); font-size: 0.8em; line-height: 1.5;border-radius:var(--tg-border-radius-large);" width="275px">
-<tbody><tr>
-<td style="text-align:center; padding-bottom:3px" colspan="2"></td>
-</tr>
-<tr>
-<td rowspan="2"><span class="plainlinks"><span typeof="mw:File"><a href="../../file/I/Imrahil.mp3.md" title="File:Imrahil.mp3"><img src="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/38px-Sound-icon.png" decoding="async" loading="lazy" width="38" height="29" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/57px-Sound-icon.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/76px-Sound-icon.png 2x" data-file-width="128" data-file-height="96"/></a></span></span></td>
-<td style="text-align:center"><b><a href="../../file/I/Imrahil.mp3.md" title="File:Imrahil.mp3">File:Imrahil.mp3</a></b></td>
-</tr>
-<tr>
-<td style="font-size: small; padding-bottom: 3px; text-align:center;">By <a href="https://tolkiengateway.net/wiki/User:Ardamir" title="User:Ardamir">Ardamir</a>. (<a class="extiw" href="http://en.wikipedia.org/wiki/Media_help" title="wikipedia:Media help">Media help</a>)</td>
-</tr>
-</tbody></table>
-</div>
+> Reference: {{RK|Debate}}, p. 872
 
-*Imrahil* is an [Adûnaic](../A/Adûnaic.md) name.<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup><sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup> Its meaning is not glossed.
+On the same day Imrahil participated in the [debate](/wiki/Last_Debate) of the [Captains of the West](/wiki/Captains_of_the_West). Gandalf proposed that they march to the [Morannon](/wiki/Morannon) to distract Sauron's attention from [Frodo](/wiki/Frodo_Baggins) the Ring-bearer. Aragorn agreed to this advice and said that he did not yet claim to command any man, so the others should choose if they wanted to follow it. Imrahil said that he considered Aragorn to be his liege-lord, regardless whether Aragorn claimed it or not and that he would follow him. Imrahil also stated that he stood in the place of the [Steward of Gondor](/wiki/Steward_of_Gondor) and advised that some troops should remain to protect the City. In the end it was decided that an army of 7,000 would ride forth. Imrahil laughed at the thought.
 
-The second element *-hil*, also seen in the name *[Adrahil](../A/Adrahil.md)*, is perhaps related to the [Westron](../W/Westron.md) ending *-kil*<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[note 1]</a></sup> and perhaps ultimately related to [Elvish](../E/Elvish.md) "follower" ([KHIL](../K/KHILI.md#Other_versions)).<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[12]</a></sup><sup id="cite_ref-LR_14-0" class="reference"><a href="#cite_note-LR-14">[13]</a></sup><sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[14]</a></sup>
+> Reference: {{RK|Debate}}, pp. 878-82
 
-Considering the Elvish root KHIL, [Carl F. Hostetter](../C/Carl_F._Hostetter.md) and [Patrick H. Wynne](../P/Patrick_H._Wynne.md) have proposed as a possible meaning "Heir of Imra" with the first element *Imra* being the same as the first element in the name [Imrazôr](Imrazôr.md) and the second element *-hil* ("heir").<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[15]</a></sup>
+[Húrin the Tall](/wiki/Húrin_the_Tall) was left behind in command.
 
-## Genealogy {#Genealogy}
+The [Host of the West](/wiki/Host_of_the_West) left Minas Tirith on [18 March](/wiki/18_March). Bypassing [Minas Morgul](/wiki/Minas_Morgul) and marching North, the heralds announced the coming of King Elessar at Imrahil's advice. When Sauron's forces emerged from the Black Gate on March 25, Imrahil stood on the front line with his men. They fought the [Battle of the Morannon](/wiki/Battle_of_the_Morannon) until [the One Ring](/wiki/the_One_Ring) was destroyed.
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Angelimir.md" title="Angelimir">Angelimir</a><br/><small><i><a href="../T/Third_Age_2866.md" title="Third Age 2866">2866</a> - <a href="../T/Third_Age_2977.md" title="Third Age 2977">2977</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Adrahil.md" title="Adrahil">Adrahil</a><br/><small><i><a href="../T/Third_Age_2917.md" title="Third Age 2917">2917</a> - <a href="../T/Third_Age_3010.md" title="Third Age 3010">3010</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Ivriniel.md" title="Ivriniel">Ivriniel</a><br/><small><i>b. <a href="../T/Third_Age_2947.md" title="Third Age 2947">2947</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Finduilas_(wife_of_Denethor).md" title="Finduilas (wife of Denethor)">Finduilas</a><br/><small><i><a href="../T/Third_Age_2950.md" title="Third Age 2950">2950</a> - <a href="../T/Third_Age_2988.md" title="Third Age 2988">2988</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../D/Denethor.md" title="Denethor">Denethor II</a><br/><small><i><a href="../T/Third_Age_2930.md" title="Third Age 2930">2930</a> - <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>IMRAHIL</b><br/><small><i><a href="../T/Third_Age_2955.md" title="Third Age 2955">2955</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_34.md" title="Fourth Age 34">34</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a class="mw-redirect" href="../K/Kings_of_Rohan.md" title="Kings of Rohan"><i>Kings of<br/>Rohan</i></a></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right tg-familytree-connector--dotted"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Boromir.md" title="Boromir">Boromir</a><br/><small><i><a href="../T/Third_Age_2978.md" title="Third Age 2978">2978</a> - <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Faramir.md" title="Faramir">Faramir</a><br/><small><i><a href="../T/Third_Age_2983.md" title="Third Age 2983">2983</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_82.md" title="Fourth Age 82">82</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Elphir.md" title="Elphir">Elphir</a><br/><small><i><a href="../T/Third_Age_2987.md" title="Third Age 2987">2987</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_67.md" title="Fourth Age 67">67</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Erchirion.md" title="Erchirion">Erchirion</a><br/><small><i>b. <a href="../T/Third_Age_2990.md" title="Third Age 2990">2990</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Amrothos.md" title="Amrothos">Amrothos</a><br/><small><i>b. <a href="../T/Third_Age_2994.md" title="Third Age 2994">2994</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../L/Lothíriel.md" title="Lothíriel">Lothíriel</a><br/><small><i>b. <a href="../T/Third_Age_2999.md" title="Third Age 2999">2999</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../_/Éomer.md" title="Éomer">Éomer</a><br/><small><i><a href="../T/Third_Age_2991.md" title="Third Age 2991">2991</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_63.md" title="Fourth Age 63">63</a></i></small></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Elboron.md" title="Elboron">Elboron</a><br/><small><i>unknown</i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Alphros.md" title="Alphros">Alphros</a><br/><small><i><a href="../T/Third_Age_3017.md" title="Third Age 3017">3017</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_95.md" title="Fourth Age 95">95</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Elfwine.md" title="Elfwine">Elfwine</a><br/><small><i>unknown</i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-</tbody></table></div>
+> Reference: {{RK|Gate}}, p. 891
 
-## Description {#Description}
+Prince Imrahil was present at the celebrations of the [field of Cormallen](/wiki/field_of_Cormallen), and the coronation of Aragorn as King Elessar, and rode with the funeral procession of King Théoden to Rohan, remaining in [Edoras](/wiki/Edoras) after the King's burial on [August 10](/wiki/August_10). Imrahil and Éomer became great friends, and in {{TA|3021}} Éomer wed Imrahil's daughter [Lothíriel](/wiki/Lothíriel).
 
-Imrahil was fair<sup id="cite_ref-17" class="reference"><a href="#cite_note-17">[16]</a></sup> and beardless.<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[17]</a></sup>
+> Reference: {{App|Mark}}, *Third Line*, entry 2991-F.A. 63 *Éomer Éadig*, p. 1070
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+### Later life
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Return_of_the_King_(1980_film)_-_Imrahil.png.md" title="The Return of the King (1980 film)"><img alt="The Return of the King (1980 film)" src="https://tolkiengateway.net/w/images/thumb/2/2f/The_Return_of_the_King_%281980_film%29_-_Imrahil.png/171px-The_Return_of_the_King_%281980_film%29_-_Imrahil.png" decoding="async" loading="lazy" width="171" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/2f/The_Return_of_the_King_%281980_film%29_-_Imrahil.png/256px-The_Return_of_the_King_%281980_film%29_-_Imrahil.png 1.5x, https://tolkiengateway.net/w/images/2/2f/The_Return_of_the_King_%281980_film%29_-_Imrahil.png 2x" data-file-width="262" data-file-height="230"/></a></span></div>
-			<div class="gallerytext">
-<p><a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/D/Donato_Giancola_-_Imrahil.jpg.md" title="Middle-earth Collectible Card Game: The Wizards"><img alt="Middle-earth Collectible Card Game: The Wizards" src="https://tolkiengateway.net/w/images/thumb/c/c8/Donato_Giancola_-_Imrahil.jpg/179px-Donato_Giancola_-_Imrahil.jpg" decoding="async" loading="lazy" width="179" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c8/Donato_Giancola_-_Imrahil.jpg/268px-Donato_Giancola_-_Imrahil.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/c8/Donato_Giancola_-_Imrahil.jpg/357px-Donato_Giancola_-_Imrahil.jpg 2x" data-file-width="400" data-file-height="336"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../M/Middle-earth_Collectible_Card_Game.md" title="Middle-earth Collectible Card Game">Middle-earth Collectible Card Game</a></i>: <i><a href="../M/Middle-earth%253A_The_Wizards.md" title="Middle-earth: The Wizards">The Wizards</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/D/Decipher_-_Imrahil.jpg.md" title="The Lord of the Rings Trading Card Game[note 2]"><img alt="The Lord of the Rings Trading Card Game[note 2]" src="https://tolkiengateway.net/w/images/thumb/0/01/Decipher_-_Imrahil.jpg/198px-Decipher_-_Imrahil.jpg" decoding="async" loading="lazy" width="198" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/01/Decipher_-_Imrahil.jpg/297px-Decipher_-_Imrahil.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/01/Decipher_-_Imrahil.jpg/397px-Decipher_-_Imrahil.jpg 2x" data-file-width="588" data-file-height="445"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings_Trading_Card_Game.md" title="The Lord of the Rings Trading Card Game">The Lord of the Rings Trading Card Game</a></i><sup id="cite_ref-19" class="reference"><a href="#cite_note-19">[note 2]</a></sup>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/S/SBG_-_Imrahil.gif.md" title="Middle-earth Strategy Battle Game"><img alt="Middle-earth Strategy Battle Game" src="https://tolkiengateway.net/w/images/thumb/4/4c/SBG_-_Imrahil.gif/69px-SBG_-_Imrahil.gif" decoding="async" loading="lazy" width="69" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/4/4c/SBG_-_Imrahil.gif 1.5x" data-file-width="94" data-file-height="204"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../M/Middle-earth_Strategy_Battle_Game.md" title="Middle-earth Strategy Battle Game">Middle-earth Strategy Battle Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Imrahil.jpg.md" title="The Lord of the Rings Online"><img alt="The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/4/4e/The_Lord_of_the_Rings_Online_-_Imrahil.jpg/83px-The_Lord_of_the_Rings_Online_-_Imrahil.jpg" decoding="async" loading="lazy" width="83" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/4e/The_Lord_of_the_Rings_Online_-_Imrahil.jpg/125px-The_Lord_of_the_Rings_Online_-_Imrahil.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/4/4e/The_Lord_of_the_Rings_Online_-_Imrahil.jpg/166px-The_Lord_of_the_Rings_Online_-_Imrahil.jpg 2x" data-file-width="600" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/A/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg.md" title="War of the Ring: The Card Game"><img alt="War of the Ring: The Card Game" src="https://tolkiengateway.net/w/images/thumb/8/88/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg/136px-Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg" decoding="async" loading="lazy" width="136" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/88/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg/204px-Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/8/88/Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg/272px-Andrea_Piparo_-_Imrahil_-_The_Prince_of_Dol_Amroth.jpg 2x" data-file-width="981" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../W/War_of_the_Ring%253A_The_Card_Game.md" title="War of the Ring: The Card Game">War of the Ring: The Card Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/J/Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg.md" title="The Lord of the Rings: Tales of Middle-earth"><img alt="The Lord of the Rings: Tales of Middle-earth" src="https://tolkiengateway.net/w/images/thumb/7/7a/Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg/205px-Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg" decoding="async" loading="lazy" width="205" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/7a/Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg/307px-Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/7/7a/Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg/409px-Justyna_Dura_-_Prince_Imrahil_the_Fair.jpg 2x" data-file-width="1000" data-file-height="734"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings%253A_Tales_of_Middle-earth.md" title="The Lord of the Rings: Tales of Middle-earth">The Lord of the Rings: Tales of Middle-earth</a></i>
-</p>
-			</div>
-		</li>
-</ul>
+After the War of the Ring, Prince Imrahil and his nephew [Faramir](/wiki/Faramir), [Prince of Ithilien](/wiki/Prince_of_Ithilien), were King Elessar's chief commanders. Imrahil was also part of the Great [Council of Gondor](/wiki/Council_of_Gondor), and remained an advisor of the King.
 
-<b>1980: <a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>:</b>
+> Reference: {{L|244}}
 
-<dl><dd>Imrahil is not mentioned by name. However, in the film&#39;s version of the <a href="../L/Last_Debate.md" title="Last Debate">Last Debate</a>, <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> and <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> are joined by individuals who, based on the book scene, can be inferred to be Imrahil, <a href="../_/Éomer.md" title="Éomer">Éomer</a>, <a href="../E/Elladan_and_Elrohir.md" title="Elladan and Elrohir">Elladan, and Elrohir</a>.</dd></dl>
+Prince Imrahil died in the year {{FoA|34|n}} of the [Fourth Age](/wiki/Fourth_Age), and was succeed by his eldest son [Elphir](/wiki/Elphir), who continued the line of Princes.
 
-<b>1992: <a href="../D/Der_Herr_der_Ringe_(1992_German_radio_series).md" title="Der Herr der Ringe (1992 German radio series)"><i>Der Herr der Ringe</i> (1992 German radio series)</a>:</b>
+> Reference: ==Etymology==
 
-<dl><dd>Imrahil is played by Gert Andresen.</dd></dl>
+{{Pronounce|Imrahil.mp3|Ardamir}}
 
-**2004**: [The Lord of the Rings Trading Card Game](../T/The_Lord_of_the_Rings_Trading_Card_Game.md):
+*Imrahil* is an [Adûnaic](/wiki/Adûnaic) name.<ref>{{App|Consonants}}, entry CH, p. 1113
 
-<dl><dd>Imrahil&#39;s card in 2004&#39;s <i>Siege of Gondor</i> expansion depicts him as the Prince of Dol Amoroth and a knight of Gondor at <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a>.</dd></dl>
+> Reference: {{PM|Languages}}, manuscript F2, §9 footnote concerning names in Quenya
 
-<b>2015: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+Its meaning is not glossed.
 
-<dl><dd>Imrahil is featured prominently in the main storyline and is first met within the gates of <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a>. He is close to <a href="../G/Gandalf.md" title="Gandalf">Mithrandir</a> and has his trust, so the Wizard often leaves him and the player to take care of certain problems while he is too preoccupied elsewhere.</dd></dl>
+The second element *-hil*, also seen in the name *[Adrahil](/wiki/Adrahil)*, is perhaps related to the [Westron](/wiki/Westron) ending *-kil*
 
-## Notes {#Notes}
+> Reference: This ending is found in words like *[banakil](/wiki/banakil), [Tarkil](/wiki/Tarkil)* and possibly means "man"
 
-<span><div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text">This ending is found in words like <i><a href="../B/Banakil.md" title="Banakil">banakil</a>, <a href="../T/Tarkil.md" title="Tarkil">Tarkil</a></i> and possibly means &#34;man&#34;</span>
-</li>
-<li id="cite_note-19"><span class="mw-cite-backlink"><a href="#cite_ref-19">↑</a></span> <span class="reference-text">Imrahil&#39;s card depicts the character played by <a href="Ian_Hughes.md" title="Ian Hughes">Ian Hughes</a>. In the film&#39;s credits, he is identified as <a href="Irolas.md" title="Irolas">Irolas</a></span>
-</li>
-</ol></div></span>
+and perhaps ultimately related to [Elvish](/wiki/Elvish) "follower" ([KHIL](/wiki/KHILI#Other_versions)).
 
-## References {#References}
+> Reference: {{PE|17}}, entry **tark**, p. 101
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-Elendil-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Elendil_1-0">1.0</a></sup> <sup><a href="#cite_ref-Elendil_1-1">1.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;VII. <a href="../T/The_Heirs_of_Elendil.md" title="The Heirs of Elendil">The Heirs of Elendil</a>&#34;, <i>The Line of Dol Amroth</i>, p. 221</span>
-</li>
-<li id="cite_note-MT-2"><span class="mw-cite-backlink"><a href="#cite_ref-MT_2-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Minas_Tirith_(chapter).md" title="Minas Tirith (chapter)">Minas Tirith</a>&#34;, p. 771</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Siege_of_Gondor.md" title="The Siege of Gondor">The Siege of Gondor</a>&#34;, pp. 820-21</span>
-</li>
-<li id="cite_note-Battle-4"><span class="mw-cite-backlink"><a href="#cite_ref-Battle_4-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Battle_of_the_Pelennor_Fields.md" title="The Battle of the Pelennor Fields">The Battle of the Pelennor Fields</a>&#34;, p. 849</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Last_Debate.md" title="The Last Debate">The Last Debate</a>&#34;, p. 872</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Last_Debate.md" title="The Last Debate">The Last Debate</a>&#34;, pp. 878-82</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Black_Gate_Opens.md" title="The Black Gate Opens">The Black Gate Opens</a>&#34;, p. 891</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The House of Eorl&#34;, &#34;The Kings of the Mark&#34;, <i>Third Line</i>, entry 2991-F.A. 63 <i>Éomer Éadig</i>, p. 1070</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_244.md" title="Letter 244">Letter 244</a>, (undated, written circa <a href="../_/1963.md" title="1963">1963</a>)</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_E.md" title="Appendix E">Appendix E</a>, &#34;Pronunciation of Words and Names&#34;, &#34;Consonants&#34;, entry CH, p. 1113</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;II. <a href="../T/The_Appendix_on_Languages.md" title="The Appendix on Languages">The Appendix on Languages</a>&#34;, manuscript F2, §9 footnote concerning names in Quenya</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry <b>tark</b>, p. 101</span>
-</li>
-<li id="cite_note-LR-14"><span class="mw-cite-backlink"><a href="#cite_ref-LR_14-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, Part Three: &#34;<a href="../T/The_Etymologies.md" title="The Etymologies">The Etymologies</a>&#34;, entry <b>KHIL-</b>, p. 405</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../A/Andreas_Möhn.md" title="Andreas Möhn">Andreas Möhn</a></span>. <span class="cite-web-article"><a class="external text" href="http://web.archive.org/web/20130308120545/http://lalaith.vpsurf.de/Tolkien/Fr_Atani.html" rel="noreferrer noopener" target="_blank">&#34;Etymologies of Atani languages&#34;</a></span>. <span class="cite-web-website">Lalaith&#39;s Science Pages</span></cite></span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text"><a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a>, <a class="mw-redirect" href="../P/Patrick_Wynne.md" title="Patrick Wynne">Patrick Wynne</a>, &#34;An Adunaic Dictionary&#34;, published in <i><a href="../V/Vinyar_Tengwar_25.md" title="Vinyar Tengwar 25">Vinyar Tengwar 25</a></i> (September <a href="../_/1992.md" title="1992">1992</a>), pp. 16-17</span>
-</li>
-<li id="cite_note-17"><span class="mw-cite-backlink"><a href="#cite_ref-17">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Battle_of_the_Pelennor_Fields.md" title="The Battle of the Pelennor Fields">The Battle of the Pelennor Fields</a>&#34;</span>
-</li>
-<li id="cite_note-18"><span class="mw-cite-backlink"><a href="#cite_ref-18">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a> (ed.), “Part Two. Body, Mind and Spirit: V. Beards,” in <i><a href="../T/The_Nature_of_Middle-earth.md" title="The Nature of Middle-earth">The Nature of Middle-earth</a></i> (<a href="../H/HarperCollins.md" title="HarperCollins">HarperCollins</a>, 2021)
-<dl><dd>I replied that I myself imagined Aragorn, Denethor, Imrahil, Boromir, Faramir as beardless.</dd></dl>
-</span></li>
-</ol></div>
+> Reference: {{LR|Etymologies}}, entry **KHIL-**, p. 405
 
-<div class="tg-seq"><table class="tg-seq-table wikitable wikitable--border">
-<tbody><tr class="tg-seq-head"><td><div class="tg-seq-label">Born</div><div class="tg-seq-value"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2955.md" title="Third Age 2955">2955</a></div></td><td><div class="tg-seq-title">Imrahil</div><div class="tg-seq-label"><a href="../H/House_of_Dol_Amroth.md" title="House of Dol Amroth">House of Dol Amroth</a></div></td><td><div class="tg-seq-label">Died</div><div class="tg-seq-value"><a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_34.md" title="Fourth Age 34">34</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../A/Adrahil.md" title="Adrahil">Adrahil</a></div></td><td width="45%"><div class="tg-seq-value">22nd <a class="mw-redirect" href="../P/Princes_of_Dol_Amroth.md" title="Princes of Dol Amroth">Prince of Dol Amroth</a></div><div class="tg-seq-label"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3010.md" title="Third Age 3010">3010</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_34.md" title="Fourth Age 34">34</a></div></td><td width="27.5%"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../E/Elphir.md" title="Elphir">Elphir</a></div></td></tr>
-</tbody></table></div>
+> Reference: {{webcite|author=[Andreas Möhn](/wiki/Andreas_Möhn)|articleurl=http://web.archive.org/web/20130308120545/http://lalaith.vpsurf.de/Tolkien/Fr_Atani.html|articlename=Etymologies of Atani languages|website=Lalaith's Science Pages}}
+
+Considering the Elvish root KHIL, [Carl F. Hostetter](/wiki/Carl_F._Hostetter) and [Patrick H. Wynne](/wiki/Patrick_H._Wynne) have proposed as a possible meaning "Heir of Imra" with the first element *Imra* being the same as the first element in the name [Imrazôr](/wiki/Imrazôr) and the second element *-hil* ("heir").
+
+> Reference: [Carl F. Hostetter](/wiki/Carl_F._Hostetter), [Patrick Wynne](/wiki/Patrick_Wynne), "An Adunaic Dictionary", published in *[Vinyar Tengwar 25](/wiki/Vinyar_Tengwar_25)* (September [1992](/wiki/1992)), pp. 16-17
+
+## Genealogy
+
+{{familytree/start}}
+
+{{familytree | | | | | | | ANG | | | | | | | | | | | | | | | | | | | | |ANG=[Angelimir](/wiki/Angelimir)<br/><small>*{{TA|2866|n}} - {{TA|2977|n}}*</small>}}
+
+{{familytree | | | | | | | |!| | | | | | | | | | | | | | | | | | | | | |}}
+
+{{familytree | | | | | | | ADR | | | | | | | | | | | | | | | | | | | | |ADR=[Adrahil](/wiki/Adrahil)<br/><small>*{{TA|2917|n}} - {{TA|3010|n}}*</small>}}
+
+{{familytree | |,|-|-|-|v|-|^|-|-|-|-|-|.| | | | | | | | | | | | | | | |}}
+
+{{familytree | IVR | | FIN |y| DEN | | IMR | | | | | | | | | | | | ROH |IVR=[Ivriniel](/wiki/Ivriniel)<br/><small>*b. {{TA|2947|n}}*</small>|FIN=[Finduilas](/wiki/Finduilas_(wife_of_Denethor))<br/><small>*{{TA|2950|n}} - {{TA|2988|n}}*</small>|DEN=[Denethor II](/wiki/Denethor)<br/><small>*{{TA|2930|n}} - {{TA|3019|n}}*†</small>|IMR=**IMRAHIL**<br/><small>*{{TA|2955|n}} - {{FoA|34}}*</small>|ROH=[*Kings of<br/>Rohan*](/wiki/Kings_of_Rohan)}}
+
+{{familytree | | | |,|-|-|-|(| | | |,|-|^|-|v|-|-|-|v|-|-|-|.| | | |:| |}}
+
+{{familytree | | | BOR | | FAR | | ELP | | ERC | | AMR | | LOT |y| EOM |BOR=[Boromir](/wiki/Boromir)<br/><small>*{{TA|2978|n}} - {{TA|3019|n}}*†</small>|FAR=[Faramir](/wiki/Faramir)<br/><small>*{{TA|2983|n}} - {{FoA|82}}*</small>|ELP=[Elphir](/wiki/Elphir)<br/><small>*{{TA|2987|n}} - {{FoA|67}}*</small>|ERC=[Erchirion](/wiki/Erchirion)<br/><small>*b. {{TA|2990|n}}*</small>|AMR=[Amrothos](/wiki/Amrothos)<br/><small>*b. {{TA|2994|n}}*</small>|LOT=[Lothíriel](/wiki/Lothíriel)<br/><small>*b. {{TA|2999|n}}*</small>|EOM=[Éomer](/wiki/Éomer)<br/><small>*{{TA|2991|n}} - {{FoA|63}}*</small>}}
+
+{{familytree | | | | | | | |!| | | |!| | | | | | | | | | | | | |!| | | |}}
+
+{{familytree | | | | | | | ELB | | ALP | | | | | | | | | | | | ELF | | |ELB=[Elboron](/wiki/Elboron)<br/><small>*unknown*</small>|ALP=[Alphros](/wiki/Alphros)<br/><small>*{{TA|3017|n}} - {{FoA|95}}*</small>|ELF=[Elfwine](/wiki/Elfwine)<br/><small>*unknown*</small>}}
+
+{{familytree/end}}
+
+## Description
+
+Imrahil was fair
+
+> Reference: {{RK|Battle}}
+
+and beardless.
+
+> Reference: {{NM|Beards}}: I replied that I myself imagined Aragorn, Denethor, Imrahil, Boromir, Faramir as beardless.
+
+## Portrayal in adaptations
+
+<gallery mode="traditional" widths="250px" heights="150px">
+
+The Return of the King (1980 film) - Imrahil.png|[*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film))
+
+Donato Giancola - Imrahil.jpg|*[Middle-earth Collectible Card Game](/wiki/Middle-earth_Collectible_Card_Game)*: *[The Wizards](/wiki/Middle-earth:_The_Wizards)*
+
+Decipher - Imrahil.jpg|*[The Lord of the Rings Trading Card Game](/wiki/The_Lord_of_the_Rings_Trading_Card_Game)*
+
+> Reference: Imrahil's card depicts the character played by [Ian Hughes](/wiki/Ian_Hughes). In the film's credits, he is identified as [Irolas](/wiki/Irolas)
+
+SBG - Imrahil.gif|*[Middle-earth Strategy Battle Game](/wiki/Middle-earth_Strategy_Battle_Game)*
+
+The Lord of the Rings Online - Imrahil.jpg|*[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+Andrea Piparo - Imrahil - The Prince of Dol Amroth.jpg|*[War of the Ring: The Card Game](/wiki/War_of_the_Ring:_The_Card_Game)*
+
+Justyna Dura - Prince Imrahil the Fair.jpg|*[The Lord of the Rings: Tales of Middle-earth](/wiki/The_Lord_of_the_Rings:_Tales_of_Middle-earth)*
+
+</gallery>
+
+**1980: [*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film)):**
+
+:Imrahil is not mentioned by name. However, in the film's version of the [Last Debate](/wiki/Last_Debate), [Aragorn](/wiki/Aragorn) and [Gandalf](/wiki/Gandalf) are joined by individuals who, based on the book scene, can be inferred to be Imrahil, [Éomer](/wiki/Éomer), [Elladan, and Elrohir](/wiki/Elladan_and_Elrohir).
+
+**1992: [*Der Herr der Ringe* (1992 German radio series)](/wiki/Der_Herr_der_Ringe_(1992_German_radio_series)):**
+
+:Imrahil is played by Gert Andresen.
+
+**2004**: [The Lord of the Rings Trading Card Game](/wiki/The_Lord_of_the_Rings_Trading_Card_Game):
+
+:Imrahil's card in 2004's *Siege of Gondor* expansion depicts him as the Prince of Dol Amroth and a knight of Gondor at [Minas Tirith](/wiki/Minas_Tirith).
+
+**[2012](/wiki/2012): *[Lego The Lord of the Rings: The Video Game](/wiki/Lego_The_Lord_of_the_Rings:_The_Video_Game)*:**
+
+:Imrahil is a playable character in the game.
+
+**2015: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:Imrahil is featured prominently in the main storyline and is first met within the gates of [Minas Tirith](/wiki/Minas_Tirith). He is close to [Mithrandir](/wiki/Gandalf) and has his trust, so the Wizard often leaves him and the player to take care of certain problems while he is too preoccupied elsewhere.
+
+{{References|Notes}}
+
+{{seq-start}}
+
+{{seq-head
+
+{{seq
+
+{{seq-end}}
+
+[de: Imrahil](/wiki/de:_Imrahil)
+
+[fi: Imrahil](/wiki/fi:_Imrahil)
+
+[fr:encyclo/personnages/hommes/3a/dunedain/gondoriens/imrahil](/wiki/fr:encyclo/personnages/hommes/3a/dunedain/gondoriens/imrahil)

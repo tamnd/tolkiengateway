@@ -2,218 +2,152 @@
 title: "Black Gate"
 page_id: 1506
 namespace: 0
-revision_id: 420328
-timestamp: "2025-04-25T12:42:52Z"
+revision_id: 449436
 source_url: "https://tolkiengateway.net/wiki/Black_Gate"
-content_sha256: ac20047902cf0b10f36580e1d8cace525a6e6ee24e961d2cc844e4997d80f507
+content_sha256: dde1c155b5aca50127d6d2a9885567b6c9f8bfb876fd5a0edfbbbeac85564cd1
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
   - "Doors and gates"
   - "Fortresses"
   - "Mordor"
-hidden_categories:
-  - "Pages with non-sufficient width image in infobox"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Morannon"
-    url: "https://www.ardapedia.org/wiki/Morannon"
-  - lang: "fi"
-    name: "suomi"
-    title: "Musta Portti"
-    url: "https://kontu.wiki/Musta_Portti"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo/geographie/villes tours et forteresses/mordor/porte noire"
-    url: "https://www.tolkiendil.com/encyclo/geographie/villes_tours_et_forteresses/mordor/porte_noire"
-images:
-  - "John_Howe_-_The_Black_Gates.jpg"
-  - "The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg"
-  - "The_Lord_of_the_Rings_Online_-_Black_Gate.jpg"
-infobox:
-  - label: "Other names"
-    value: "Morannon (S); Gate of Mordor; Gates of Mordor; Sauron's gate"
-  - label: "Location"
-    value: "Northern end of Cirith Gorgor, between Ephel Dúath and Ered Lithui"
-  - label: "Type"
-    value: "Gate"
-  - label: "Description"
-    value: "Iron gate with two doors in a wall of stone"
-  - label: "Inhabitants"
-    value: "forces of Sauron, later Gondorians, then again forces of Sauron"
-  - label: "Created"
-    value: "after S.A. 1000"
-  - label: "Destroyed"
-    value: "25 March, T.A. 3019"
-  - label: "Gallery"
-    value: "Images of the Black Gate"
----
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_The_Black_Gates.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/e/ef/John_Howe_-_The_Black_Gates.jpg/304px-John_Howe_-_The_Black_Gates.jpg" decoding="async" loading="lazy" width="304" height="480" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/e/ef/John_Howe_-_The_Black_Gates.jpg 1.5x" data-file-width="441" data-file-height="696"/></a><figcaption>&#34;The Black Gates&#34; by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle">Gate</td></tr><tr><th colspan="2" class="tg-infobox-title"><span>The Black Gate</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>General Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data"><i>Morannon</i> (<a href="../S/Sindarin.md" title="Sindarin">S</a>)<br/>Gate of Mordor<br/>Gates of Mordor<br/>Sauron&#39;s gate</td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data">Northern end of <a href="../C/Cirith_Gorgor.md" title="Cirith Gorgor">Cirith Gorgor</a>, between <a href="../E/Ephel_Dúath.md" title="Ephel Dúath">Ephel Dúath</a> and <a href="../E/Ered_Lithui.md" title="Ered Lithui">Ered Lithui</a></td></tr><tr><th scope="row" class="tg-infobox-label">Type</th><td class="tg-infobox-data">Gate</td></tr><tr><th scope="row" class="tg-infobox-label">Description</th><td class="tg-infobox-data">Iron gate with two doors in a wall of stone</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>People and History</span></th></tr><tr><th scope="row" class="tg-infobox-label">Inhabitants</th><td class="tg-infobox-data">forces of <a href="../S/Sauron.md" title="Sauron">Sauron</a>, later <a href="../G/Gondorians.md" title="Gondorians">Gondorians</a>, then again forces of Sauron</td></tr><tr><th scope="row" class="tg-infobox-label">Created</th><td class="tg-infobox-data">after <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_1000.md" title="Second Age 1000">1000</a></td></tr><tr><th scope="row" class="tg-infobox-label">Destroyed</th><td class="tg-infobox-data"><a href="../_/25_March.md" title="25 March">25 March</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_the_Black_Gate.md" title="Category:Images of the Black Gate">Images of the Black Gate</a></td></tr></tbody></table>
+{{location infobox
 
-The **Black Gate** ([Sindarin](../S/Sindarin.md): **Morannon**) was the main entrance into the land of [Mordor](../M/Mordor.md).
+The **Black Gate** ([Sindarin](/wiki/Sindarin): **Morannon**) was the main entrance into the land of [Mordor](/wiki/Mordor).
 
-## Appearance {#Appearance}
+## Appearance
 
-The Black Gate blocked the pass of [Cirith Gorgor](../C/Cirith_Gorgor.md), the gap between the [Ephel Dúath](../E/Ephel_Dúath.md) and the [Ered Lithui](../E/Ered_Lithui.md) in the northwestern corner of Mordor.<sup id="cite_ref-Map_1-0" class="reference"><a href="#cite_note-Map-1">[1]</a></sup> The Black Gate was a single gate of iron, which consisted of two vast iron doors under a frowning arch,<sup id="cite_ref-Opens_2-0" class="reference"><a href="#cite_note-Opens-2">[2]</a></sup> in a rampart of stone with a battlement that stretched between the high cliffs on either side of the mouth of the pass. On two sheer, black-boned and bare hills that were thrust forward from the mouth of the pass stood two strong and tall towers, the [Towers of the Teeth](../T/Towers_of_the_Teeth.md).<sup id="cite_ref-Closed_3-0" class="reference"><a href="#cite_note-Closed-3">[3]</a></sup>
+The Black Gate blocked the pass of [Cirith Gorgor](/wiki/Cirith_Gorgor), the gap between the [Ephel Dúath](/wiki/Ephel_Dúath) and the [Ered Lithui](/wiki/Ered_Lithui) in the northwestern corner of Mordor.
 
-Immediately north of the Black Gate was the [Desolation of the Morannon](../D/Desolation_of_the_Morannon.md) and the [Slag-hills](../S/Slag-hills.md). Further north of it was the [Dagorlad](../D/Dagorlad.md).<sup id="cite_ref-Map_1-1" class="reference"><a href="#cite_note-Map-1">[1]</a></sup> North of the Black Gate a road running north from [Ithilien](../I/Ithilien.md) met another road that went north in the direction of the [Dagorlad](../D/Dagorlad.md) and a third road that ran east along the Ered Lithui.<sup id="cite_ref-Note15_4-0" class="reference"><a href="#cite_note-Note15-4">[4]</a></sup><sup id="cite_ref-Roads_5-0" class="reference"><a href="#cite_note-Roads-5">[5]</a></sup> South of the Black Gate was the valley of <a class="mw-redirect mw-disambig" href="../U/Udûn.md" title="Udûn">Udûn</a> that led to the plain of [Gorgoroth](../G/Gorgoroth.md) in Mordor.<sup id="cite_ref-Map_1-2" class="reference"><a href="#cite_note-Map-1">[1]</a></sup>
+> Reference: {{FR|Map}}
 
-## History {#History}
+The Black Gate was a single gate of iron, which consisted of two vast iron doors under a frowning arch,
 
-The Black Gate was built by Sauron<sup id="cite_ref-Closed_3-1" class="reference"><a href="#cite_note-Closed-3">[3]</a></sup> after he chose Mordor as a land to make into a stronghold in [S.A.](../S/Second_Age.md) [1000](../S/Second_Age_1000.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup>
+> Reference: {{RK|Gate}}, p. 887
 
-In [S.A.](../S/Second_Age.md) [3434](../S/Second_Age_3434.md) the [Battle of Dagorlad](Battle_of_Dagorlad.md)<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup> took place at the plain [Dagorlad](../D/Dagorlad.md) in front of the Black Gate.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup>
+in a rampart of stone with a battlement that stretched between the high cliffs on either side of the mouth of the pass. On two sheer, black-boned and bare hills that were thrust forward from the mouth of the pass stood two strong and tall towers, the [Towers of the Teeth](/wiki/Towers_of_the_Teeth).
 
-After Sauron's fall, the Men of Gondor built the Towers of the Teeth to prevent his return to Mordor<sup id="cite_ref-Closed_3-2" class="reference"><a href="#cite_note-Closed-3">[3]</a></sup> and the Black Gate was manned by the forces of Gondor.
+> Reference: {{TT|Gate}}, p. 636
 
-After the [Great Plague](../G/Great_Plague.md) devastated Gondor in [T.A.](../T/Third_Age.md) [1636](../T/Third_Age_1636.md),<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup> the watch on the borders of Mordor ceased and the fortresses that guarded the passes were unmanned in [T.A.](../T/Third_Age.md) [1640](../T/Third_Age_1640.md) because of a lack of troops.<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup><sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup> It is possible that the Towers of the Teeth and the other fortresses that guarded the passes into Mordor were only abandoned temporarily and were manned again by troops from Gondor when sufficient troops became available again later.
+Immediately north of the Black Gate was the [Desolation of the Morannon](/wiki/Desolation_of_the_Morannon) and the [Slag-hills](/wiki/Slag-hills). Further north of it was the [Dagorlad](/wiki/Dagorlad).
 
-In [T.A.](../T/Third_Age.md) [1944](../T/Third_Age_1944.md) when king [Ondoher](../O/Ondoher.md) of Gondor and both his sons fell in a battle against the [Wainriders](../W/Wainriders.md) north of the Morannon<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup><sup id="cite_ref-Northmen_13-0" class="reference"><a href="#cite_note-Northmen-13">[13]</a></sup> the Morannon and the Towers of the Teeth were still manned by troops from Gondor.<sup id="cite_ref-Note15_4-1" class="reference"><a href="#cite_note-Note15-4">[4]</a></sup>
+> Reference: North of the Black Gate a road running north from [Ithilien](/wiki/Ithilien) met another road that went north in the direction of the [Dagorlad](/wiki/Dagorlad) and a third road that ran east along the Ered Lithui.<ref name=Note15>{{UT|8e}}, note 15
 
-As the strength of Gondor failed the Towers of the Teeth and probably also the Black Gate were abandoned by the Men of Gondor and stood empty for long years.<sup id="cite_ref-Closed_3-3" class="reference"><a href="#cite_note-Closed-3">[3]</a></sup> It is possible that the Black Gate was occupied by the forces of Sauron after the Witch-king came to Mordor in [T.A.](../T/Third_Age.md) [1980](../T/Third_Age_1980.md).<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup>
+> Reference: {{TT|Gate}}, p. 639
 
-During the [War of the Ring](../W/War_of_the_Ring.md), on [24 March](../_/24_March.md) [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md),<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup> the Army of the West, numbering under 6,000 men, arrived at the Black Gate with the intention of drawing the [Eye of Sauron](../E/Eye_of_Sauron.md) away from [Mount Doom](../M/Mount_Doom.md), to allow [Frodo](../F/Frodo_Baggins.md) the Ringbearer to cast [the One Ring](../T/The_One_Ring.md) into the [Crack of Doom](../C/Cracks_of_Doom.md) within it.<sup id="cite_ref-Opens_2-1" class="reference"><a href="#cite_note-Opens-2">[2]</a></sup> On [25 March](../_/25_March.md), [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md)<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[16]</a></sup> the Army of the West challenged Sauron. As a reaction, the forces of Sauron came out of the Black Gate, an army of Easterlings that had hidden in the shadows of the Ered Lithui beyond the eastern Tower of the Teeth approached and orcs poured down from the hills on either side of the Black Gate and attacked the Army of the West. When the [One Ring](../O/One_Ring.md) fell into the Cracks of Doom the volcano Mount Doom erupted,<sup id="cite_ref-17" class="reference"><a href="#cite_note-17">[17]</a></sup> and the Towers of the Teeth, the rampart and the Black Gate collapsed in an earthquake. The forces of Sauron fled, most of the Men of [Rhûn](../R/Rhûn.md) and [Harad](../H/Harad.md) fled eastward, some of them surrendered and the rest were destroyed.<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[18]</a></sup>
+South of the Black Gate was the valley of [Udûn](/wiki/Udûn) that led to the plain of [Gorgoroth](/wiki/Gorgoroth) in Mordor.
 
-## Other names {#Other_names}
+> Reference: ==History==
 
-The Black Gate was also referred to as the Morannon,<sup id="cite_ref-Closed_3-4" class="reference"><a href="#cite_note-Closed-3">[3]</a></sup> the Gate of Mordor,<sup id="cite_ref-Roads_5-1" class="reference"><a href="#cite_note-Roads-5">[5]</a></sup><sup id="cite_ref-19" class="reference"><a href="#cite_note-19">[19]</a></sup> the Gates of Mordor<sup id="cite_ref-Northmen_13-1" class="reference"><a href="#cite_note-Northmen-13">[13]</a></sup><sup id="cite_ref-20" class="reference"><a href="#cite_note-20">[20]</a></sup> or Sauron's gate.<sup id="cite_ref-21" class="reference"><a href="#cite_note-21">[21]</a></sup>
+The Black Gate was built by Sauron<ref name=Closed/> after he chose Mordor as a land to make into a stronghold in {{SA|1000}}.<ref>{{App|SA}}, entry for the year *c.* 1000, p. 1083
 
-*Morannon* is a [Sindarin](../S/Sindarin.md)<sup id="cite_ref-annon_22-0" class="reference"><a href="#cite_note-annon-22">[22]</a></sup> name which means "Black Gate".<sup id="cite_ref-23" class="reference"><a href="#cite_note-23">[23]</a></sup> It is a compound of *[môr](../M/Môr.md)* ("black", "dark", "darkness")<sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[24]</a></sup> and *[annon](../A/Annon.md)* ("(great) gate", "door").<sup id="cite_ref-annon_22-1" class="reference"><a href="#cite_note-annon-22">[22]</a></sup>
+In {{SA|3434}} the [Battle of Dagorlad](/wiki/Battle_of_Dagorlad)
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+> Reference: {{App|SA}}, entry for the year 3434, p. 1084
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg.md" title="The Black Gate in The Lord of the Rings: The Return of the King"><img alt="The Black Gate in The Lord of the Rings: The Return of the King" src="https://tolkiengateway.net/w/images/thumb/d/d4/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg/250px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg" decoding="async" loading="lazy" width="250" height="104" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/d4/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg/375px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/d/d4/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg/500px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_The_Black_Gate.jpg 2x" data-file-width="1000" data-file-height="417"/></a></span></div>
-			<div class="gallerytext">
-<p>The Black Gate in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King.md" title="The Lord of the Rings: The Return of the King">The Lord of the Rings: The Return of the King</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Black_Gate.jpg.md" title="The Black Gate in The Lord of the Rings Online"><img alt="The Black Gate in The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/0/07/The_Lord_of_the_Rings_Online_-_Black_Gate.jpg/250px-The_Lord_of_the_Rings_Online_-_Black_Gate.jpg" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/07/The_Lord_of_the_Rings_Online_-_Black_Gate.jpg/375px-The_Lord_of_the_Rings_Online_-_Black_Gate.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/07/The_Lord_of_the_Rings_Online_-_Black_Gate.jpg/500px-The_Lord_of_the_Rings_Online_-_Black_Gate.jpg 2x" data-file-width="1920" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p>The Black Gate in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-</ul>
+took place at the plain [Dagorlad](/wiki/Dagorlad) in front of the Black Gate.
 
-<b><a href="../_/1987.md" title="1987">1987</a>-<a href="../_/1996.md" title="1996">96</a>: <i><a href="../M/Middle-earth_Role_Playing.md" title="Middle-earth Role Playing">Middle-earth Role Playing</a></i>:</b>
+> Reference: {{S|Rings}}, "before the gate of the Black Land
 
-<dl><dd>The <i><a href="../T/Teeth_of_Mordor_(book).md" title="Teeth of Mordor (book)">Teeth of Mordor</a></i> module in the <i>Fortresses of Middle-earth</i> series contains drawings of the Black Gate with the Towers of the Teeth and a floor plan and description of the Black Gate. It is described that <a href="../I/Isildur.md" title="Isildur">Isildur</a> began a grand plan to seal off Mordor and that the construction began before the end of <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> and was completed during the reign of <a href="../R/Rómendacil_I.md" title="Rómendacil I">Rómendacil I</a> (<a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_492.md" title="Third Age 492">492</a> - <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_541.md" title="Third Age 541">541</a>). It is mentioned that by <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_1640.md" title="Third Age 1640">1640</a> the last citadel guarding Mordor was abandoned. It is said that in the same year of the closing of the Dúnadan fortresses guarding Mordor Sauron sent all <a class="mw-redirect" href="../R/Ringwraiths.md" title="Ringwraiths">Ringwraiths</a> except the <a href="../W/Witch-king.md" title="Witch-king">Witch-king</a> and <a href="../K/Khamûl.md" title="Khamûl">Khamûl</a> to lake <a class="mw-redirect" href="../N/Núrnen.md" title="Núrnen">Núrnen</a> with the mission to ready Mordor for his return. It is described that they sent scouts north who found that the Gondorian fortresses were abandoned and that the Ringwraith Dwar of Waw occupied the Black Gate with Orcs, Trolls and mannish servants. It is further said that he repaired and changed the towers and the Black Gate in secret and that Gondor concerned with internal matters scarcely noted the activity. It is described that the Black Gate was destroyed in the cataclysm of Sauron&#39;s fall.</dd></dl>
+After Sauron's fall, the Men of Gondor built the Towers of the Teeth to prevent his return to Mordor
 
-<b><a href="../_/2001.md" title="2001">2001</a>-<a href="../_/2003.md" title="2003">03</a>: <a href="../T/The_Lord_of_the_Rings_(film_series).md" title="The Lord of the Rings (film series)"><i>The Lord of the Rings</i> (film series)</a>:</b>
+> Reference: and the Black Gate was manned by the forces of [Gondor](/wiki/Gondor).
 
-<dl><dd>The Black Gate is present in the film series. in <a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers.md" title="The Lord of the Rings: The Two Towers">the second film</a> it appears as a double gate, operated by Trolls, where <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a> attempt to go through the Gate until convinced by <a href="../G/Gollum.md" title="Gollum">Gollum</a> not to do so. In <a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King.md" title="The Lord of the Rings: The Return of the King">the third film</a> the Black Gate is a focal point of the <a href="Battle_of_the_Morannon.md" title="Battle of the Morannon">Battle of the Morannon</a>, and after the destruction of <a href="../T/The_One_Ring.md" title="The One Ring">the One Ring</a> the Black Gate and the <a href="../T/Towers_of_the_Teeth.md" title="Towers of the Teeth">Towers of the Teeth</a> are seen to collapse.</dd></dl>
+After the [Great Plague](/wiki/Great_Plague) devastated Gondor in {{TA|1636}},<ref>{{App|TA}}, entry for the year 1636, p. 1086
 
-<b><a href="../_/2017.md" title="2017">2017</a>: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+the watch on the borders of Mordor ceased and the fortresses that guarded the passes were unmanned in {{TA|1640}} because of a lack of troops.
 
-<dl><dd>The Black Gate appears in the game as the location of a number of quests in the lead up to the defeat of <a href="../S/Sauron.md" title="Sauron">Sauron</a>.</dd></dl>
+> Reference: {{App|Gondor}}, entry for King Telemnar, p. 1048
 
-<span></span>
+> Reference: {{App|TA}}, entry for the year 1640, p. 1086
 
-## References {#References}
+It is possible that the Towers of the Teeth and the other fortresses that guarded the passes into Mordor were only abandoned temporarily and were manned again by troops from Gondor when sufficient troops became available again later.
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-Map-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Map_1-0">1.0</a></sup> <sup><a href="#cite_ref-Map_1-1">1.1</a></sup> <sup><a href="#cite_ref-Map_1-2">1.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, &#34;<a href="../T/The_West_of_Middle-earth_at_the_End_of_the_Third_Age.md" title="The West of Middle-earth at the End of the Third Age">The West of Middle-earth at the End of the Third Age</a>&#34; [map]</span>
-</li>
-<li id="cite_note-Opens-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Opens_2-0">2.0</a></sup> <sup><a href="#cite_ref-Opens_2-1">2.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Black_Gate_Opens.md" title="The Black Gate Opens">The Black Gate Opens</a>&#34;, p. 887</span>
-</li>
-<li id="cite_note-Closed-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Closed_3-0">3.0</a></sup> <sup><a href="#cite_ref-Closed_3-1">3.1</a></sup> <sup><a href="#cite_ref-Closed_3-2">3.2</a></sup> <sup><a href="#cite_ref-Closed_3-3">3.3</a></sup> <sup><a href="#cite_ref-Closed_3-4">3.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Black_Gate_is_Closed.md" title="The Black Gate is Closed">The Black Gate is Closed</a>&#34;, p. 636</span>
-</li>
-<li id="cite_note-Note15-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Note15_4-0">4.0</a></sup> <sup><a href="#cite_ref-Note15_4-1">4.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../C/Cirion_and_Eorl_and_the_Friendship_of_Gondor_and_Rohan.md" title="Cirion and Eorl and the Friendship of Gondor and Rohan">Cirion and Eorl and the Friendship of Gondor and Rohan</a>&#34;, &#34;Notes&#34;, note 15</span>
-</li>
-<li id="cite_note-Roads-5"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Roads_5-0">5.0</a></sup> <sup><a href="#cite_ref-Roads_5-1">5.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Black_Gate_is_Closed.md" title="The Black Gate is Closed">The Black Gate is Closed</a>&#34;, p. 639</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, entry for the year <i>c.</i> 1000, p. 1083</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, entry for the year 3434, p. 1084</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<a href="../O/Of_the_Rings_of_Power_and_the_Third_Age.md" title="Of the Rings of Power and the Third Age">Of the Rings of Power and the Third Age</a>&#34;, &#34;before the gate of the Black Land</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year 1636, p. 1086</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, entry for King Telemnar, p. 1048</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year 1640, p. 1086</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, entry for King Ondoher, p. 1049</span>
-</li>
-<li id="cite_note-Northmen-13"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Northmen_13-0">13.0</a></sup> <sup><a href="#cite_ref-Northmen_13-1">13.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../C/Cirion_and_Eorl_and_the_Friendship_of_Gondor_and_Rohan.md" title="Cirion and Eorl and the Friendship of Gondor and Rohan">Cirion and Eorl and the Friendship of Gondor and Rohan</a>&#34;, &#34;(i) The Northmen and the Wainriders&#34;</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year 1980, p. 1087</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Great Years&#34;, 24 March of the year 3019, p. 1094</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Great Years&#34;, 25 March of the year 3019, p. 1094</span>
-</li>
-<li id="cite_note-17"><span class="mw-cite-backlink"><a href="#cite_ref-17">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Mount_Doom_(chapter).md" title="Mount Doom (chapter)">Mount Doom</a>&#34;, p. 947</span>
-</li>
-<li id="cite_note-18"><span class="mw-cite-backlink"><a href="#cite_ref-18">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Field_of_Cormallen.md" title="The Field of Cormallen">The Field of Cormallen</a>&#34;, p. 949</span>
-</li>
-<li id="cite_note-19"><span class="mw-cite-backlink"><a href="#cite_ref-19">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Black_Gate_Opens.md" title="The Black Gate Opens">The Black Gate Opens</a>&#34;, p. 883</span>
-</li>
-<li id="cite_note-20"><span class="mw-cite-backlink"><a href="#cite_ref-20">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Disaster_of_the_Gladden_Fields.md" title="The Disaster of the Gladden Fields">The Disaster of the Gladden Fields</a>&#34;, &#34;Notes&#34;, note 14</span>
-</li>
-<li id="cite_note-21"><span class="mw-cite-backlink"><a href="#cite_ref-21">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Passage_of_the_Marshes.md" title="The Passage of the Marshes">The Passage of the Marshes</a>&#34;, p. 631</span>
-</li>
-<li id="cite_note-annon-22"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-annon_22-0">22.0</a></sup> <sup><a href="#cite_ref-annon_22-1">22.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry S <i>morannon</i>, p. 87</span>
-</li>
-<li id="cite_note-23"><span class="mw-cite-backlink"><a href="#cite_ref-23">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_144.md" title="Letter 144">Letter 144</a>, (dated <a href="../_/25_April.md" title="25 April">25 April</a> <a href="../_/1954.md" title="1954">1954</a>)</span>
-</li>
-<li id="cite_note-24"><span class="mw-cite-backlink"><a href="#cite_ref-24">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry S <b>mor</b>, p. 31</span>
-</li>
-</ol></div>
+In {{TA|1944}} when king [Ondoher](/wiki/Ondoher) of Gondor and both his sons fell in a battle against the [Wainriders](/wiki/Wainriders) north of the Morannon
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>
-</th></tr>
-<tr>
-<td style="margin: 0; padding: 0px;">
-<table style="margin: 0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a>, <a href="../G/Gimli.md" title="Gimli">Gimli</a> and <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../P/Paths_of_the_Dead.md" title="Paths of the Dead">Paths of the Dead</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../H/Hill_of_Erech.md" title="Hill of Erech">Hill of Erech</a> · <a href="../L/Lamedon.md" title="Lamedon">Lamedon</a> · <a href="../L/Linhir.md" title="Linhir">Linhir</a> · <a href="../L/Lebennin.md" title="Lebennin">Lebennin</a> · <a href="../P/Pelargir.md" title="Pelargir">Pelargir</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a class="mw-selflink selflink">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="Boromir.md" title="Boromir">Boromir</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>†
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../D/Dead_Marshes.md" title="Dead Marshes">Dead Marshes</a> · <a class="mw-selflink selflink">Black Gate</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../H/Henneth_Annûn.md" title="Henneth Annûn">Henneth Annûn</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../M/Morgul_Vale.md" title="Morgul Vale">Morgul Vale</a> · <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a> · <a href="../C/Cirith_Ungol.md" title="Cirith Ungol">Cirith Ungol</a> · <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> · <a href="../T/Tower_of_Cirith_Ungol.md" title="Tower of Cirith Ungol">Tower of Cirith Ungol</a> · <a href="../M/Mordor.md" title="Mordor">Mordor</a> · <a href="../M/Morgai.md" title="Morgai">Morgai</a> · <a href="../P/Plateau_of_Gorgoroth.md" title="Plateau of Gorgoroth">Plateau of Gorgoroth</a> · <a href="../M/Mount_Doom.md" title="Mount Doom">Mount Doom</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3)"><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>† · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a class="mw-selflink selflink">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../D/Drúadan_Forest.md" title="Drúadan Forest">Drúadan Forest</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a class="mw-selflink selflink">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-</td></tr></tbody></table>
+> Reference: {{App|Gondor}}, entry for King Ondoher, p. 1049
+
+> Reference: {{UT|Northmen}}
+
+the Morannon and the Towers of the Teeth were still manned by troops from Gondor.
+
+> Reference: As the strength of Gondor failed the Towers of the Teeth and probably also the Black Gate were abandoned by the Men of Gondor and stood empty for long years.<ref name=Closed/> It is possible that the Black Gate was occupied by the forces of Sauron after the Witch-king came to Mordor in {{TA|1980}}.<ref>{{App|TA}}, entry for the year 1980, p. 1087
+
+During the [War of the Ring](/wiki/War_of_the_Ring), on [24 March](/wiki/24_March) {{TA|3019}},
+
+> Reference: {{App|Great}}, 24 March of the year 3019, p. 1094
+
+the [Army of the West](/wiki/Army_of_the_West), numbering under 6,000 men, arrived at the Black Gate with the intention of drawing the [Eye of Sauron](/wiki/Eye_of_Sauron) away from [Mount Doom](/wiki/Mount_Doom), to allow [Frodo](/wiki/Frodo_Baggins) the Ringbearer to cast [the One Ring](/wiki/the_One_Ring) into the [Crack of Doom](/wiki/Cracks_of_Doom) within it.
+
+> Reference: On [25 March](/wiki/25_March), {{TA|3019}}<ref>{{App|Great}}, 25 March of the year 3019, p. 1094
+
+the Army of the West challenged Sauron. As a reaction, the forces of Sauron came out of the Black Gate, an army of [Easterlings](/wiki/Easterlings) that had hidden in the shadows of the Ered Lithui beyond the eastern Tower of the Teeth approached and orcs poured down from the hills on either side of the Black Gate and attacked the Army of the West. When the [One Ring](/wiki/One_Ring) fell into the Cracks of Doom the volcano Mount Doom erupted,
+
+> Reference: {{RK|Doom}}, p. 947
+
+and the Towers of the Teeth, the rampart and the Black Gate collapsed in an earthquake. The forces of Sauron fled, most of the Men of [Rhûn](/wiki/Rhûn) and [Harad](/wiki/Harad) fled eastward, some of them surrendered and the rest were destroyed.
+
+> Reference: {{RK|Cormallen}}, p. 949
+
+## Other names
+
+The Black Gate was also referred to as the Morannon,
+
+> Reference: the Gate of Mordor,<ref name=Roads/><ref>{{RK|Gate}}, p. 883
+
+the Gates of Mordor
+
+> Reference: <ref>{{UT|7a}}, note 14
+
+or Sauron's gate.
+
+> Reference: {{TT|Marshes}}, p. 631
+
+*Morannon* is a [Sindarin](/wiki/Sindarin)
+
+> Reference: {{PE|17}}, entry S *morannon*, p. 87
+
+name which means "Black Gate".
+
+> Reference: {{L|144}}
+
+It is a compound of *[môr](/wiki/môr)* ("black", "dark", "darkness")
+
+> Reference: {{PE|17}}, entry S **mor**, p. 31
+
+and *[annon](/wiki/annon)* ("(great) gate", "door").<ref name=annon/>
+
+## Portrayal in adaptations
+
+<gallery mode="traditional" widths="250px" heights="150px">
+
+File:The Lord of the Rings - The Return of the King - The Black Gate.jpg|The Black Gate in *[The Lord of the Rings: The Return of the King](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King)*
+
+File:The Lord of the Rings Online - Black Gate.jpg|The Black Gate in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+</gallery>
+
+**[1987](/wiki/1987)-[96](/wiki/1996): *[Middle-earth Role Playing](/wiki/Middle-earth_Role_Playing)*:**
+
+:The *[Teeth of Mordor](/wiki/Teeth_of_Mordor_(book))* module in the *Fortresses of Middle-earth* series contains drawings of the Black Gate with the Towers of the Teeth and a floor plan and description of the Black Gate. It is described that [Isildur](/wiki/Isildur) began a grand plan to seal off Mordor and that the construction began before the end of {{TA|3019}} and was completed during the reign of [Rómendacil I](/wiki/Rómendacil_I) ({{TA|492}} - {{TA|541}}). It is mentioned that by {{TA|1640}} the last citadel guarding Mordor was abandoned. It is said that in the same year of the closing of the Dúnadan fortresses guarding Mordor Sauron sent all [Ringwraiths](/wiki/Ringwraiths) except the [Witch-king](/wiki/Witch-king) and [Khamûl](/wiki/Khamûl) to lake [Núrnen](/wiki/Núrnen) with the mission to ready Mordor for his return. It is described that they sent scouts north who found that the Gondorian fortresses were abandoned and that the Ringwraith Dwar of Waw occupied the Black Gate with Orcs, Trolls and mannish servants. It is further said that he repaired and changed the towers and the Black Gate in secret and that Gondor concerned with internal matters scarcely noted the activity. It is described that the Black Gate was destroyed in the cataclysm of Sauron's fall.
+
+**[2001](/wiki/2001)-[03](/wiki/2003): [*The Lord of the Rings* (film series)](/wiki/The_Lord_of_the_Rings_(film_series)):**
+
+:The Black Gate is present in the film series. In [the second film](/wiki/The_Lord_of_the_Rings:_The_Two_Towers) it appears as a double gate, operated by Trolls, where [Frodo](/wiki/Frodo_Baggins) and [Sam](/wiki/Samwise_Gamgee) attempt to go through the Gate until convinced by [Gollum](/wiki/Gollum) not to do so. In [the third film](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King) the Black Gate is a focal point of the [Battle of the Morannon](/wiki/Battle_of_the_Morannon), and after the destruction of [the One Ring](/wiki/the_One_Ring) the Black Gate and the [Towers of the Teeth](/wiki/Towers_of_the_Teeth) are seen to collapse.
+
+**[2017](/wiki/2017): *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:The Black Gate appears in the game as the location of a number of quests in the lead up to the defeat of [Sauron](/wiki/Sauron).
+
+{{references}}
+
+{{FellowshipRoute}}
+
+[de:Morannon](/wiki/de:Morannon)
+
+[fi:Musta Portti](/wiki/fi:Musta_Portti)
+
+[fr:encyclo/geographie/villes tours et forteresses/mordor/porte noire](/wiki/fr:encyclo/geographie/villes_tours_et_forteresses/mordor/porte_noire)

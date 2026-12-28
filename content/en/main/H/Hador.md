@@ -2,14 +2,14 @@
 title: "Hador"
 page_id: 2882
 namespace: 0
-revision_id: 419721
-timestamp: "2025-03-26T19:38:19Z"
+revision_id: 449503
 source_url: "https://tolkiengateway.net/wiki/Hador"
-content_sha256: 5391b69698226165b2545b4a5a5f3638e5a70b4be33126a2acde783cd6228c41
+content_sha256: 7652a624edd433b9998732559b40b4ee78014b354a9bbe8642fea13db864e8de
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
-  - "Pronounced articles"
   - "Characters in The Silmarillion"
   - "Edain"
   - "First Age characters"
@@ -17,266 +17,203 @@ categories:
   - "Lords of Dor-lómin"
   - "Noldorin names"
   - "Sindarin names"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Hador Lórindol"
-    url: "https://www.ardapedia.org/wiki/Hador_L%C3%B3rindol"
-  - lang: "fi"
-    name: "suomi"
-    title: "Hador"
-    url: "https://kontu.wiki/Hador"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo:personnages:hommes:1a:peuple de hador:hador"
-    url: "https://www.tolkiendil.com/encyclo:personnages:hommes:1a:peuple_de_hador:hador"
-images:
-  - "Kimberly_-_Hador_the_Goldenhaired.jpg"
-  - "CdxIconArticleDisambiguation.svg"
-  - "Sound-icon.png"
-  - "Hador_Lorindol.mp3"
 infobox:
-  - label: "Other names"
-    value: "Lórindol, the Golden-haired"
-  - label: "Titles"
-    value: "Lord of Dor-lómin"
-  - label: "Position"
-    value: "Head of the House of Hador"
-  - label: "Location"
-    value: "Dor-lómin"
-  - label: "Language"
-    value: "Mannish dialect, Sindarin"
-  - label: "Birth"
-    value: "F.A. 390; Foothills of the Ered Wethrin"
-  - label: "Rule"
-    value: "F.A. 416 - 455"
-  - label: "Death"
-    value: "F.A. 455 (aged 65); Eithel Sirion"
-  - label: "House"
-    value: "House of Hador"
-  - label: "Parentage"
-    value: "Hathol"
-  - label: "Spouse"
-    value: "Gildis"
-  - label: "Children"
-    value: "Glóredhel; Galdor; Gundor"
-  - label: "Gender"
-    value: "Male"
-  - label: "Hair colour"
-    value: "Golden"
-  - label: "Eye colour"
-    value: "Blue"
-  - label: "Clothing"
-    value: "Dragon-helm of Dor-lómin"
-  - label: "Gallery"
-    value: "Images of Hador"
----
+  age: "65<ref name=Det/>"
+  birth: "{{FA|390}}<ref name=Gen/><ref>{{GA|123}}, p. 48</ref>"
+  birthlocation: "Foothills of the [[Ered Wethrin]]"
+  caption: "\"Hador the Goldenhaired\" by [[:Category:Images by Kimberly|Kimberly]]"
+  children: "[[Glóredhel]]<ref name=Gen/><br />[[Galdor (Lord of Dor-lómin)|Galdor]]<ref name=Gen/><br />[[Gundor]]<ref name=Gen/>"
+  clothing: "[[Dragon-helm of Dor-lómin]]<ref name=Departure/>"
+  death: "{{FA|455}}<ref name=Gen/><ref name=Det/>"
+  deathlocation: "[[Eithel Sirion]]<ref name=Det/>"
+  eyes: "Blue<ref name=\"Swest\"/>"
+  gender: "Male"
+  hair: "Golden<ref name=\"Swest\"/>"
+  house: "[[House of Hador]]"
+  image: "Kimberly - Hador the Goldenhaired.jpg"
+  language: "[[Mannish]] dialect, [[Sindarin]]<ref name=\"Swest\">{{S|West}}</ref>"
+  location: "[[Dor-lómin]]"
+  name: "Hador"
+  othernames: "[[Lórindol]], the Golden-haired"
+  parentage: "[[Hathol]]<ref name=Gen>{{WJ|14}}, ''The new genealogies of the Edain'', ''(ii) The House of Hador'', p. 234</ref>"
+  people: "[[Edain|Adan]]"
+  position: "Head of the House of Hador"
+  rule: "{{FA|416}}<ref name=Chi/> - {{FA|455|n}}<ref name=Gen/><ref name=Det>{{GA|147}}, pp. 52-53</ref>"
+  spouse: "[[Gildis]]<ref name=Gen/>"
+  titles: "[[Lord of Dor-lómin]]"
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">The name <b>Hador</b> refers to more than one character, item or concept. For a list of other meanings, see <b><a class="mw-disambig" href="Hador_(disambiguation).md" title="Hador (disambiguation)">Hador (disambiguation)</a></b>.</div></div>
+{{disambig-more|Hador|[Hador (disambiguation)](/wiki/Hador_(disambiguation))}}
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/K/Kimberly_-_Hador_the_Goldenhaired.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/4/42/Kimberly_-_Hador_the_Goldenhaired.jpg/320px-Kimberly_-_Hador_the_Goldenhaired.jpg" decoding="async" loading="lazy" width="320" height="431" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/42/Kimberly_-_Hador_the_Goldenhaired.jpg/480px-Kimberly_-_Hador_the_Goldenhaired.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/4/42/Kimberly_-_Hador_the_Goldenhaired.jpg/640px-Kimberly_-_Hador_the_Goldenhaired.jpg 2x" data-file-width="1861" data-file-height="2506"/></a><figcaption>&#34;Hador the Goldenhaired&#34; by <a href="../../category/I/Images_by_Kimberly.md" title="Category:Images by Kimberly">Kimberly</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../E/Edain.md" title="Edain">Adan</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Hador</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data"><a class="mw-redirect" href="../L/Lórindol.md" title="Lórindol">Lórindol</a>, the Golden-haired</td></tr><tr><th scope="row" class="tg-infobox-label">Titles</th><td class="tg-infobox-data"><a href="../L/Lord_of_Dor-lómin.md" title="Lord of Dor-lómin">Lord of Dor-lómin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Position</th><td class="tg-infobox-data">Head of the House of Hador</td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a href="../D/Dor-lómin.md" title="Dor-lómin">Dor-lómin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../M/Mannish.md" title="Mannish">Mannish</a> dialect, <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a><sup id="cite_ref-Swest_1-0" class="reference"><a href="#cite_note-Swest-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_390.md" title="First Age 390">390</a><sup id="cite_ref-Gen_2-0" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup><sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup><br/>Foothills of the <a href="../E/Ered_Wethrin.md" title="Ered Wethrin">Ered Wethrin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Rule</th><td class="tg-infobox-data"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_416.md" title="First Age 416">416</a><sup id="cite_ref-Chi_5-0" class="reference"><a href="#cite_note-Chi-5">[5]</a></sup> - <a href="../F/First_Age_455.md" title="First Age 455">455</a><sup id="cite_ref-Gen_2-2" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup><sup id="cite_ref-Det_4-3" class="reference"><a href="#cite_note-Det-4">[4]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Death</th><td class="tg-infobox-data"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_455.md" title="First Age 455">455</a><sup id="cite_ref-Gen_2-1" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup><sup id="cite_ref-Det_4-0" class="reference"><a href="#cite_note-Det-4">[4]</a></sup> (aged 65<sup id="cite_ref-Det_4-2" class="reference"><a href="#cite_note-Det-4">[4]</a></sup>)<br/><a href="../E/Eithel_Sirion.md" title="Eithel Sirion">Eithel Sirion</a><sup id="cite_ref-Det_4-1" class="reference"><a href="#cite_note-Det-4">[4]</a></sup></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Family</span></th></tr><tr><th scope="row" class="tg-infobox-label">House</th><td class="tg-infobox-data"><a href="House_of_Hador.md" title="House of Hador">House of Hador</a></td></tr><tr><th scope="row" class="tg-infobox-label">Parentage</th><td class="tg-infobox-data"><a href="Hathol.md" title="Hathol">Hathol</a><sup id="cite_ref-Gen_2-3" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Spouse</th><td class="tg-infobox-data"><a href="../G/Gildis.md" title="Gildis">Gildis</a><sup id="cite_ref-Gen_2-4" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Children</th><td class="tg-infobox-data"><a href="../G/Glóredhel.md" title="Glóredhel">Glóredhel</a><sup id="cite_ref-Gen_2-5" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup><br/><a href="../G/Galdor_(Lord_of_Dor-lómin).md" title="Galdor (Lord of Dor-lómin)">Galdor</a><sup id="cite_ref-Gen_2-6" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup><br/><a href="../G/Gundor.md" title="Gundor">Gundor</a><sup id="cite_ref-Gen_2-7" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male</td></tr><tr><th scope="row" class="tg-infobox-label">Hair colour</th><td class="tg-infobox-data">Golden<sup id="cite_ref-Swest_1-1" class="reference"><a href="#cite_note-Swest-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Eye colour</th><td class="tg-infobox-data">Blue<sup id="cite_ref-Swest_1-2" class="reference"><a href="#cite_note-Swest-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Clothing</th><td class="tg-infobox-data"><a href="../D/Dragon-helm_of_Dor-lómin.md" title="Dragon-helm of Dor-lómin">Dragon-helm of Dor-lómin</a><sup id="cite_ref-Departure_6-0" class="reference"><a href="#cite_note-Departure-6">[6]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Hador.md" title="Category:Images of Hador">Images of Hador</a></td></tr></tbody></table>
+> Reference: <ref>{{GA|123}}, p. 48
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>Greatest was the House of Hador Golden-head, peer of Elven-lords. Many of his people were like him, golden-haired and blue-eyed; they were tall and strong, quick to wrath and laughter, fierce in battle, generous to friend and to foe, swift in resolve, fast in loyalty, joyous in heart, the children of Ilúvatar in the youth of Mankind.
-</p>
-<p class="tg-quote-footer"><cite><a href="../T/The_Later_Quenta_Silmarillion.md" title="The Later Quenta Silmarillion">The Later <i>Quenta Silmarillion</i></a>, &#34;Of the Coming of Men into the West&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+> Reference: - {{FA|455|n}}<ref name=Gen/><ref name=Det>{{GA|147}}, pp. 52-53
 
-**Hador Lórindol** was the first [Lord of Dor-lómin](../L/Lord_of_Dor-lómin.md), and the founder of the [House of Hador](House_of_Hador.md). He was a direct descendant of [Marach](../M/Marach.md), the original leader of the Third House of the Edain, and ancestor to [Húrin](Húrin.md) and [Huor](Huor.md).<sup id="cite_ref-Had_7-0" class="reference"><a href="#cite_note-Had-7">[7]</a></sup>
+> Reference: <ref name=Det/>
 
-## History {#History}
+> Reference: | children=[Glóredhel](/wiki/Glóredhel)<ref name=Gen/><br />[Galdor](/wiki/Galdor_(Lord_of_Dor-lómin))<ref name=Gen/><br />[Gundor](/wiki/Gundor)<ref name=Gen/>
 
-Hador's ancestor, [Malach](../M/Malach.md), spent 14 years in the Kingdom of [Fingolfin](../F/Fingolfin.md), [High King of the Noldor](High_King_of_the_Noldor.md), and became friendly with the Elves. Although neither Hador's grandfather [Magor](../M/Magor.md) nor his father [Hathol](Hathol.md) served under any Elf-lord,<sup id="cite_ref-Gen_2-8" class="reference"><a href="#cite_note-Gen-2">[2]</a></sup> Hador entered Fingolfin's household and was beloved by the king.<sup id="cite_ref-Swest_1-3" class="reference"><a href="#cite_note-Swest-1">[1]</a></sup> In [F.A.](../F/First_Age.md) [416](../F/First_Age_416.md) Fingolfin granted Hador a hereditary fiefdom in [Dor-lómin](../D/Dor-lómin.md),<sup id="cite_ref-Chi_5-1" class="reference"><a href="#cite_note-Chi-5">[5]</a></sup> where he gathered most of the people of his kin, thus forming the noble **[House of Hador](House_of_Hador.md)**. To celebrate the event, prince [Fingon](../F/Fingon.md) presented him with the [Dragon-helm of Dor-lómin](../D/Dragon-helm_of_Dor-lómin.md), for whom it was also called the [Helm of Hador](Helm_of_Hador.md).<sup id="cite_ref-Departure_6-1" class="reference"><a href="#cite_note-Departure-6">[6]</a></sup>
+{{Quote|Greatest was the House of Hador Golden-head, peer of Elven-lords. Many of his people were like him, golden-haired and blue-eyed; they were tall and strong, quick to wrath and laughter, fierce in battle, generous to friend and to foe, swift in resolve, fast in loyalty, joyous in heart, the children of Ilúvatar in the youth of Mankind.|[The Later *Quenta Silmarillion*](/wiki/The_Later_Quenta_Silmarillion), "Of the Coming of Men into the West"}}
 
-Noble Hador was remembered as an [Elf-friend](../E/Elf-friend.md) (in his household only [Elvish](../E/Elvish.md) was spoken<sup id="cite_ref-Had_7-1" class="reference"><a href="#cite_note-Had-7">[7]</a></sup>), the greatest chieftain of the Edain and peer of Elven-lords, and his House became the greatest of the [Three Houses](../T/Three_Houses.md) of the [Edain](../E/Edain.md). He ruled Dor-lómin for 39 years until the [Dagor Bragollach](../D/Dagor_Bragollach.md). He commanded the rearguard of his liege Fingolfin at the spring of [Eithel Sirion](../E/Eithel_Sirion.md), but was slain along with his youngest son Gundor. In his honor, his descendants would call themselves the [House of Hador](House_of_Hador.md).<sup id="cite_ref-Ruin_8-0" class="reference"><a href="#cite_note-Ruin-8">[8]</a></sup>
+**Hador Lórindol** was the first [Lord of Dor-lómin](/wiki/Lord_of_Dor-lómin), and the founder of the [House of Hador](/wiki/House_of_Hador). He was a direct descendant of [Marach](/wiki/Marach), the original leader of the Third House of the Edain, and ancestor to [Húrin](/wiki/Húrin) and [Huor](/wiki/Huor).<ref name=Had>{{WJ|14}}, *Of the Kindreds and Houses of the Edain*, §31, pp. 223-224
 
-Thousands of years later, at [The Council of Elrond](../T/The_Council_of_Elrond.md), Hador was named among "the mighty Elf-friends of old", along with Húrin, [Túrin](../T/Túrin.md), and [Beren](../B/Beren.md).<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup>
+## History
 
-## Etymology {#Etymology}
+Hador's ancestor, [Malach](/wiki/Malach), spent 14 years in the Kingdom of [Fingolfin](/wiki/Fingolfin), [High King of the Noldor](/wiki/High_King_of_the_Noldor), and became friendly with the Elves. Although neither Hador's grandfather [Magor](/wiki/Magor) nor his father [Hathol](/wiki/Hathol) served under any Elf-lord,
 
-<div style="right: 0px; clear: right; float:right; margin: 0px 0px 10px 10px;">
-<table style="border:var(--tg-border-base); background-color:var(--tg-color-surface-2); font-size: 0.8em; line-height: 1.5;border-radius:var(--tg-border-radius-large);" width="275px">
-<tbody><tr>
-<td style="text-align:center; padding-bottom:3px" colspan="2"></td>
-</tr>
-<tr>
-<td rowspan="2"><span class="plainlinks"><span typeof="mw:File"><a href="../../file/H/Hador_Lorindol.mp3.md" title="File:Hador Lorindol.mp3"><img src="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/38px-Sound-icon.png" decoding="async" loading="lazy" width="38" height="29" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/57px-Sound-icon.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/76px-Sound-icon.png 2x" data-file-width="128" data-file-height="96"/></a></span></span></td>
-<td style="text-align:center"><b><a href="../../file/H/Hador_Lorindol.mp3.md" title="File:Hador Lorindol.mp3">File:Hador Lorindol.mp3</a></b></td>
-</tr>
-<tr>
-<td style="font-size: small; padding-bottom: 3px; text-align:center;">By <a href="https://tolkiengateway.net/wiki/User:Ardamir" title="User:Ardamir">Ardamir</a>. (<a class="extiw" href="http://en.wikipedia.org/wiki/Media_help" title="wikipedia:Media help">Media help</a>)</td>
-</tr>
-</tbody></table>
-</div>
+> Reference: Hador entered Fingolfin's household and was beloved by the king.<ref name="Swest"/> In {{FA|416}} Fingolfin granted Hador a hereditary fiefdom in [Dor-lómin](/wiki/Dor-lómin),<ref name=Chi>{{WJ|14}}, p. 228
 
-<dl><dd><i>For the etymology of</i> Hador, <i>see the article</i> <a href="Hador_(word).md" title="Hador (word)">hador (word)</a>.</dd></dl>
+where he gathered most of the people of his kin, thus forming the noble **[House of Hador](/wiki/House_of_Hador)**. To celebrate the event, prince [Fingon](/wiki/Fingon) presented him with the [Dragon-helm of Dor-lómin](/wiki/Dragon-helm_of_Dor-lómin), for whom it was also called the [Helm of Hador](/wiki/Helm_of_Hador).
 
-Hador's epithet, *Lórindol*, is the [lenited](../L/Lenition.md) form of *Glórindol*,<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup> which is [Sindarin](../S/Sindarin.md) for "Goldenhead", from *[glaur](../G/Glaur.md)* ("golden") and *[dol](../D/Dol.md)* ("head"),<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup> a reference to his golden hair. It was a trait shared by many other members of his House.
+> Reference: {{UT|2c}}
 
-## Genealogy {#Genealogy}
+Noble Hador was remembered as an [Elf-friend](/wiki/Elf-friend) (in his household only [Elvish](/wiki/Elvish) was spoken
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../M/Magor.md" title="Magor">Magor</a><br/><small><i>b. <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_341.md" title="First Age 341">341</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Hathol.md" title="Hathol">Hathol</a><br/><small><i>b. <a href="../F/First_Age_365.md" title="First Age 365">365</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>HADOR</b><br/><small><i><a href="../F/First_Age_390.md" title="First Age 390">390</a> - <a href="../F/First_Age_455.md" title="First Age 455">455</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Gildis.md" title="Gildis">Gildis</a><br/><small><i>unknown</i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a class="mw-redirect" href="Haldir_(Chieftain_of_the_Haladin).md" title="Haldir (Chieftain of the Haladin)">Haldir</a><br/><small><i><a href="../F/First_Age_414.md" title="First Age 414">414</a> - <a href="../F/First_Age_472.md" title="First Age 472">472</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Glóredhel.md" title="Glóredhel">Glóredhel</a><br/><small><i><a href="../F/First_Age_415.md" title="First Age 415">415</a> - <a href="../F/First_Age_472.md" title="First Age 472">472</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Galdor_(Lord_of_Dor-lómin).md" title="Galdor (Lord of Dor-lómin)">Galdor</a><br/><small><i><a href="../F/First_Age_417.md" title="First Age 417">417</a> - <a href="../F/First_Age_462.md" title="First Age 462">462</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Hareth.md" title="Hareth">Hareth</a><br/><small><i>b. <a href="../F/First_Age_420.md" title="First Age 420">420</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Gundor.md" title="Gundor">Gundor</a><br/><small><i><a href="../F/First_Age_419.md" title="First Age 419">419</a> - <a href="../F/First_Age_455.md" title="First Age 455">455</a></i></small></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Handir.md" title="Handir">Handir</a><br/><small><i><a href="../F/First_Age_441.md" title="First Age 441">441</a> - <a href="../F/First_Age_495.md" title="First Age 495">495</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Húrin.md" title="Húrin">Húrin</a><br/><small><i><a href="../F/First_Age_441.md" title="First Age 441">441</a> - <a href="../F/First_Age_502.md" title="First Age 502">502</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Huor.md" title="Huor">Huor</a><br/><small><i><a href="../F/First_Age_444.md" title="First Age 444">444</a> - <a href="../F/First_Age_472.md" title="First Age 472">472</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-</tbody></table></div>
+> Reference: ), the greatest chieftain of the Edain and peer of Elven-lords, and his House became the greatest of the [Three Houses](/wiki/Three_Houses) of the [Edain](/wiki/Edain). He ruled Dor-lómin for 39 years until the [Dagor Bragollach](/wiki/Dagor_Bragollach). He commanded the rearguard of his liege Fingolfin at the spring of [Eithel Sirion](/wiki/Eithel_Sirion), but was slain along with his youngest son Gundor. In his honor, his descendants would call themselves the [House of Hador](/wiki/House_of_Hador).<ref name="Ruin">{{S|Fingolfin}}
 
-## Other versions of the legendarium {#Other_versions_of_the_legendarium}
+Thousands of years later, at [The Council of Elrond](/wiki/The_Council_of_Elrond), Hador was named among "the mighty Elf-friends of old", along with Húrin, [Túrin](/wiki/Túrin), and [Beren](/wiki/Beren).
 
-### Early legendarium: three generations {#Early_legendarium:_three_generations}
+> Reference: {{FR|Council}}
 
-On the first introduction of the Edain there was about thirty-five years between their arrival in Beleriand and Morgoth's assault that would become known as the Battle of Sudden Flame. Both the [House of Bëor](House_of_Bëor.md) and the House of Hadar were represented with three generations. In this scheme Hador consistently had five functions:
+## Etymology
 
-- Last of the "Fathers of Men" to lead his people into Beleriand
-- Entered into vassalage under Fingolfin within Hithlum
-- Founder of the House of Hador
-- Grandfather of Húrin and Huor
-- Perished while defending Fingolfin in the Battle of Sudden Flame
+{{Pronounce|Hador Lorindol.mp3|Ardamir}}
 
-On his first conception, Hador "the tall" was the leader of one of two houses of Men which entered Beleriand, arriving shortly after the people of [Bëor](../B/Bëor.md). His two sons were *[Haleth](Haleth.md)* and *[Gumlin](../G/Gumlin.md)*, with Gumlin in turn being the father of Húrin and Huor.<sup id="cite_ref-q9_12-0" class="reference"><a href="#cite_note-q9-12">[12]</a></sup> The people of his son Haleth were the last of the Edain to remain free in Beleriand, being neither penned in Hithlum nor subjugated by Morgoth.<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[13]</a></sup>
+:*For the etymology of* Hador, *see the article* [hador (word)](/wiki/hador_(word)).
 
-In emendations to the earliest concept, Hador's epithet was changed to "the Golden-haired", Haleth became an unrelated leader of an independent third people (which were the second to enter Beleriand), and Hador's other son became *[Gundor](../G/Gundor.md)*.<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup>
+Hador's epithet, *Lórindol*, is the [lenited](/wiki/Lenition) form of *Glórindol*,
 
-Throughout multiple later revisions the duration of the Siege of Angband increased, and the coming of Men pushed forward with it. Hador's functions thus remained the same.
+> Reference: {{webcite|author=Paul Strack|articleurl=http://eldamo.org/content/words/word-1901332585.html|articlename=S. *Glórindol* m.|website=Eldamo|accessed=7 March 2020}}
 
-<table class="wikitable">
-<caption>
-</caption>
-<tbody><tr>
-<th>Birth
-</th>
-<th>Entering Beleriand
-</th>
-<th>Death
-</th>
-<th>Source
-</th></tr>
-<tr>
-<td>88
-</td>
-<td>120
-</td>
-<td>155
-</td>
-<td><a href="../T/The_Earliest_Annals_of_Beleriand.md" title="The Earliest Annals of Beleriand">The Earliest Annals of Beleriand</a> (1st version)<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup>
-</td></tr>
-<tr>
-<td>190
-</td>
-<td>220
-</td>
-<td>?
-</td>
-<td><a href="../T/The_Earliest_Annals_of_Beleriand.md" title="The Earliest Annals of Beleriand">The Earliest Annals of Beleriand</a> (2nd version)<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[16]</a></sup>
-</td></tr>
-<tr>
-<td>190 &gt; 390
-</td>
-<td>220 &gt; 420
-</td>
-<td>256 &gt; 456
-</td>
-<td><a href="../T/The_Later_Annals_of_Beleriand.md" title="The Later Annals of Beleriand">The Later Annals of Beleriand</a><sup id="cite_ref-LR_17-0" class="reference"><a href="#cite_note-LR-17">[17]</a></sup>
-</td></tr>
-<tr>
-<td>390
-</td>
-<td>420
-</td>
-<td>455
-</td>
-<td><a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a><sup id="cite_ref-ga_18-0" class="reference"><a href="#cite_note-ga-18">[18]</a></sup>
-</td></tr></tbody></table>
+which is [Sindarin](/wiki/Sindarin) for "Goldenhead", from *[glaur](/wiki/glaur)* ("golden") and *[dol](/wiki/dol)* ("head"),
 
-In *The Later Annals of Beleriand*, two introductions were of Hador's folk abandoning their own tongue to take the speech of the Elves, and Hador's daughter *Glorwendel*.<sup id="cite_ref-LR_17-1" class="reference"><a href="#cite_note-LR-17">[17]</a></sup>
+> Reference: {{S|Appendix}}, entries *dol*, *laurë*
 
-In *The Grey Annals*, Hador joined Fingolfin after hearing that there was room and need of folk in Hithlum. His folk are described as having come from a northland people who were hardy to endure cold and long wandering; thus they did not fear to at times to go far into the North and keep watch on any movements of the Enemy. The date of his people entering Dor-lómin is specified as the year 423.<sup id="cite_ref-ga_18-1" class="reference"><a href="#cite_note-ga-18">[18]</a></sup>
+a reference to his golden hair. It was a trait shared by many other members of his House.
 
-### Later legendarium: seven generations {#Later_legendarium:_seven_generations}
+## Genealogy
 
-In *[The Later Quenta Silmarillion](../T/The_Later_Quenta_Silmarillion.md)* the entry of Men into Beleriand was pulled back by over a century to the year 310, and thus four additional generations were required.
+{{familytree/start}}
 
-In the initial new conception Hador kept his chronologically later functions as grandfather of Húrin, and death in the Battle of Sudden Flame. Hador's function as a Father of Men was now given to [Marach](../M/Marach.md) and three further generations—[Malach](../M/Malach.md), [Magor](../M/Magor.md), and [Hathol](Hathol.md)—were inserted between Marach and Hador. In this conception Hador was in Fingolfin's household between the years 405–415, and was granted the lordship of Dor-lómin in 416.<sup id="cite_ref-west_19-0" class="reference"><a href="#cite_note-west-19">[19]</a></sup>
+{{familytree| | | | | | | | | MAG | | | | | | | | |MAG=[Magor](/wiki/Magor)<br /><small>*b. {{FA|341}}*</small>}}
 
-In a final emendation "Hador Lorindol first lord of Dorlómin" was moved up to become the son of Malach, and "Magor Dagorlind the Sword singer in battle" was moved down as the son of Hathol. While [Christopher Tolkien](../C/Christopher_Tolkien.md) did not use this last revision for *[The Silmarillion](../T/The_Silmarillion.md)*, he notes "that this was not an ephemeral change is seen from the [Athrabeth](../A/Athrabeth.md), where Adanel is the sister of Hador Lorindol, not of Magor". This was also seen in an emendation where Hador replaced Magor, as joining his father Aradan, in talking many of their people westwards, with Hador leading the greater number of his folk down the Sirion to dwell in the vales on the southern slopes of the [Ered Wethrin](../E/Ered_Wethrin.md).<sup id="cite_ref-west_19-1" class="reference"><a href="#cite_note-west-19">[19]</a></sup>
+{{familytree| | | | | | | | | |!| | | | | | | | | |}}
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../M/Marach.md" title="Marach">Marach</a><br/><small><i><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_282.md" title="First Age 282">282</a> - <a href="../F/First_Age_376.md" title="First Age 376">376</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../Z/Zimrahin.md" title="Zimrahin">Zimrahin</a><br/><small><i>unknown</i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../M/Malach.md" title="Malach">Malach</a><br/><small><i><a href="../F/First_Age_307.md" title="First Age 307">307</a> - <a href="../F/First_Age_398.md" title="First Age 398">398</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../I/Imlach.md" title="Imlach">Imlach</a><br/><small><i>b. <a href="../F/First_Age_310.md" title="First Age 310">310</a></i></small></td></tr><tr align="center"><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Belemir.md" title="Belemir">Belemir</a><br/><small><i>b. <a href="../F/First_Age_339.md" title="First Age 339">339</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Adanel.md" title="Adanel">Adanel</a><br/><small><i>b. <a href="../F/First_Age_339.md" title="First Age 339">339</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>HADOR</b><br/><small><i>b. <a href="../F/First_Age_341.md" title="First Age 341">341</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Amlach.md" title="Amlach">Amlach</a><br/><small><i>b. <a href="../F/First_Age_337.md" title="First Age 337">337</a></i></small></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Beren_(son_of_Belemir).md" title="Beren (son of Belemir)">Beren</a><br/><small>b. <i><a href="../F/First_Age_374.md" title="First Age 374">374</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Hathol.md" title="Hathol">Hathol</a><br/><small><i>b. <a href="../F/First_Age_365.md" title="First Age 365">365</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><i>unknown<br/>children</i></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Emeldir.md" title="Emeldir">Emeldir</a><br/><small><i>b. <a href="../F/First_Age_406.md" title="First Age 406">406</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Barahir.md" title="Barahir">Barahir</a><br/><small><i><a href="../F/First_Age_400.md" title="First Age 400">400</a> - <a href="../F/First_Age_460.md" title="First Age 460">460</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../M/Magor.md" title="Magor">Magor</a><br/><small><i><a href="../F/First_Age_390.md" title="First Age 390">390</a> - <a href="../F/First_Age_455.md" title="First Age 455">455</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Beren.md" title="Beren">Beren</a><br/><small><i><a href="../F/First_Age_432.md" title="First Age 432">432</a> - <a href="../F/First_Age_503.md" title="First Age 503">503</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-</tbody></table></div>
+{{familytree| | | | | | | | | HAT | | | | | | | | ||HAT=[Hathol](/wiki/Hathol)<br /><small>*b. {{FA|365|n}}*</small>}}
 
-<span></span>
+{{familytree| | | | | | | | | |!| | | | | | | | | |}}
 
-## References {#References}
+{{familytree| | | | | | | | | HAD |y| GIL | | | | |HAD=**HADOR**<br /><small>*{{FA|390|n}} - {{FA|455|n}}*</small>|GIL=[Gildis](/wiki/Gildis)<br /><small>*unknown*</small>}}
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-Swest-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Swest_1-0">1.0</a></sup> <sup><a href="#cite_ref-Swest_1-1">1.1</a></sup> <sup><a href="#cite_ref-Swest_1-2">1.2</a></sup> <sup><a href="#cite_ref-Swest_1-3">1.3</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_the_Coming_of_Men_into_the_West.md" title="Of the Coming of Men into the West">Of the Coming of Men into the West</a>&#34;</span>
-</li>
-<li id="cite_note-Gen-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Gen_2-0">2.0</a></sup> <sup><a href="#cite_ref-Gen_2-1">2.1</a></sup> <sup><a href="#cite_ref-Gen_2-2">2.2</a></sup> <sup><a href="#cite_ref-Gen_2-3">2.3</a></sup> <sup><a href="#cite_ref-Gen_2-4">2.4</a></sup> <sup><a href="#cite_ref-Gen_2-5">2.5</a></sup> <sup><a href="#cite_ref-Gen_2-6">2.6</a></sup> <sup><a href="#cite_ref-Gen_2-7">2.7</a></sup> <sup><a href="#cite_ref-Gen_2-8">2.8</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Of the Coming of Men into the West (Chapter 14)&#34;, <i>The new genealogies of the Edain</i>, <i>(ii) The House of Hador</i>, p. 234</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;:  §123, p. 48</span>
-</li>
-<li id="cite_note-Det-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Det_4-0">4.0</a></sup> <sup><a href="#cite_ref-Det_4-1">4.1</a></sup> <sup><a href="#cite_ref-Det_4-2">4.2</a></sup> <sup><a href="#cite_ref-Det_4-3">4.3</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;:  §147, pp. 52-53</span>
-</li>
-<li id="cite_note-Chi-5"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Chi_5-0">5.0</a></sup> <sup><a href="#cite_ref-Chi_5-1">5.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Of the Coming of Men into the West (Chapter 14)&#34;, p. 228</span>
-</li>
-<li id="cite_note-Departure-6"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Departure_6-0">6.0</a></sup> <sup><a href="#cite_ref-Departure_6-1">6.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>,  &#34;<a href="../N/Narn_i_Hîn_Húrin.md" title="Narn i Hîn Húrin">Narn i Hîn Húrin (The Tale of the Children of Húrin)</a>&#34;, &#34;The Departure of Túrin&#34;</span>
-</li>
-<li id="cite_note-Had-7"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Had_7-0">7.0</a></sup> <sup><a href="#cite_ref-Had_7-1">7.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Of the Coming of Men into the West (Chapter 14)&#34;, <i>Of the Kindreds and Houses of the Edain</i>, §31, pp. 223-224</span>
-</li>
-<li id="cite_note-Ruin-8"><span class="mw-cite-backlink"><a href="#cite_ref-Ruin_8-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin.md" title="Of the Ruin of Beleriand and the Fall of Fingolfin">Of the Ruin of Beleriand and the Fall of Fingolfin</a>&#34;</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"></span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Paul Strack</span>. <span class="cite-web-article"><a class="external text" href="http://eldamo.org/content/words/word-1901332585.html" rel="noreferrer noopener" target="_blank">&#34;S. <i>Glórindol</i> m.&#34;</a></span>. <span class="cite-web-website"><a href="../E/Eldamo.md" title="Eldamo">Eldamo - An Elvish Lexicon</a></span>. <span class="cite-web-accessed">Retrieved 7 March 2020</span></cite></span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;Appendix: Elements in Quenya and Sindarin Names&#34;, entries <i>dol</i>, <i>laurë</i></span>
-</li>
-<li id="cite_note-q9-12"><span class="mw-cite-backlink"><a href="#cite_ref-q9_12-0">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Shaping_of_Middle-earth.md" title="The Shaping of Middle-earth">The Shaping of Middle-earth</a></i>, &#34;III. <a href="../T/The_Quenta.md" title="The Quenta">The <i>Quenta</i></a>: [Section] 9&#34;</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Shaping_of_Middle-earth.md" title="The Shaping of Middle-earth">The Shaping of Middle-earth</a></i>, &#34;III. <a href="../T/The_Quenta.md" title="The Quenta">The <i>Quenta</i></a>: [Section] 13&#34;</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Shaping_of_Middle-earth.md" title="The Shaping of Middle-earth">The Shaping of Middle-earth</a></i>, &#34;III. <a href="../T/The_Quenta.md" title="The Quenta">The <i>Quenta</i></a>: Commentary on the <i>Quenta</i>, [Section] 9&#34;</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Shaping_of_Middle-earth.md" title="The Shaping of Middle-earth">The Shaping of Middle-earth</a></i>, &#34;VII. <a href="../T/The_Earliest_Annals_of_Beleriand.md" title="The Earliest Annals of Beleriand">The Earliest <i>Annals of Beleriand</i></a>: [The first version of <a href="../T/The_Earliest_Annals_of_Beleriand.md" title="The Earliest Annals of Beleriand">The Earliest <i>Annals of Beleriand</i></a> (Text AB I)]&#34;</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Shaping_of_Middle-earth.md" title="The Shaping of Middle-earth">The Shaping of Middle-earth</a></i>, &#34;VII. <a href="../T/The_Earliest_Annals_of_Beleriand.md" title="The Earliest Annals of Beleriand">The Earliest <i>Annals of Beleriand</i></a>: The second version of <a href="../T/The_Earliest_Annals_of_Beleriand.md" title="The Earliest Annals of Beleriand">The Earliest <i>Annals of Beleriand</i></a> [text AB II]&#34;</span>
-</li>
-<li id="cite_note-LR-17"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-LR_17-0">17.0</a></sup> <sup><a href="#cite_ref-LR_17-1">17.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, &#34;Part Two: Valinor and Middle-earth before <i>The Lord of the Rings</i>, III. <a href="../T/The_Later_Annals_of_Beleriand.md" title="The Later Annals of Beleriand">The Later Annals of Beleriand</a>&#34;</span>
-</li>
-<li id="cite_note-ga-18"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-ga_18-0">18.0</a></sup> <sup><a href="#cite_ref-ga_18-1">18.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;</span>
-</li>
-<li id="cite_note-west-19"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-west_19-0">19.0</a></sup> <sup><a href="#cite_ref-west_19-1">19.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Of the Coming of Men into the West (Chapter 14)&#34;</span>
-</li>
-</ol></div>
+{{familytree| | | | | |,|-|-|-|v|-|^|-|-|-|-|-|.| |}}
 
-<div class="tg-seq"><table class="tg-seq-table wikitable wikitable--border">
-<tbody><tr class="tg-seq-head"><td><div class="tg-seq-label">Born</div><div class="tg-seq-value"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_390.md" title="First Age 390">390</a></div></td><td><div class="tg-seq-title">Hador</div><div class="tg-seq-label"><a href="House_of_Hador.md" title="House of Hador">House of Hador</a></div></td><td><div class="tg-seq-label">Died</div><div class="tg-seq-value"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_455.md" title="First Age 455">455</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="Hathol.md" title="Hathol">Hathol</a></div></td><td width="45%"><div class="tg-seq-value">5th Head of the <a href="House_of_Hador.md" title="House of Hador">House of Hador</a></div><div class="tg-seq-label"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_415.md" title="First Age 415">415</a> - <a href="../F/First_Age_455.md" title="First Age 455">455</a></div></td><td width="27.5%" rowspan="2"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../G/Galdor_(Lord_of_Dor-lómin).md" title="Galdor (Lord of Dor-lómin)">Galdor</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-value">None</div><div class="tg-seq-label">New title</div></td><td width="45%"><div class="tg-seq-value">1st <a href="../L/Lord_of_Dor-lómin.md" title="Lord of Dor-lómin">Lord</a> of <a href="../D/Dor-lómin.md" title="Dor-lómin">Dor-lómin</a></div><div class="tg-seq-label"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_416.md" title="First Age 416">416</a> - <a href="../F/First_Age_455.md" title="First Age 455">455</a></div></td></tr>
-</tbody></table></div>
+{{familytree| HAL |y| GLO | | GAL |y| HAR | | GUN |HAL=[Haldir](/wiki/Haldir_(Chieftain_of_the_Haladin))<br /><small>*{{FA|414|n}} - {{FA|472|n}}*</small>|GLO=[Glóredhel](/wiki/Glóredhel)<br /><small>*{{FA|415|n}} - {{FA|472|n}}*</small>|GAL=[Galdor](/wiki/Galdor_(Lord_of_Dor-lómin))<br /><small>*{{FA|417|n}} - {{FA|462|n}}*</small>|HAR=[Hareth](/wiki/Hareth)<br /><small>*b. {{FA|420|n}}*</small>|GUN=[Gundor](/wiki/Gundor)<br /><small>*{{FA|419|n}} - {{FA|455|n}}*</small>}}
+
+{{familytree| | | |!| | | | | |,|-|^|-|.| | | | | |}}
+
+{{familytree| | | HAN | | | | HUR | | HUO | | | | |HAN=[Handir](/wiki/Handir)<br /><small>*{{FA|441|n}} - {{FA|495|n}}*</small>|HUR=[Húrin](/wiki/Húrin)<br /><small>*{{FA|441|n}} - {{FA|502|n}}*</small>|HUO=[Huor](/wiki/Huor)<br /><small>''{{FA|444|n}} - {{FA|472|n}}</small>}}
+
+{{familytree/end}}
+
+## Other versions of the legendarium
+
+### Early legendarium: three generations
+
+On the first introduction of the Edain there was about thirty-five years between their arrival in Beleriand and [Morgoth](/wiki/Morgoth)'s assault that would become known as the Battle of Sudden Flame. Both the [House of Bëor](/wiki/House_of_Bëor) and the House of Hador were represented with three generations. In this scheme Hador consistently had five functions:
+
+* Last of the "Fathers of Men" to lead his people into Beleriand
+
+* Entered into vassalage under Fingolfin within Hithlum
+
+* Founder of the House of Hador
+
+* Grandfather of Húrin and Huor
+
+* Perished while defending Fingolfin in the Battle of Sudden Flame
+
+On his first conception, Hador "the tall" was the leader of one of two houses of Men which entered Beleriand, arriving shortly after the people of [Bëor](/wiki/Bëor). His two sons were *[Haleth](/wiki/Haleth)* and *[Gumlin](/wiki/Gumlin)*, with Gumlin in turn being the father of Húrin and Huor.
+
+> Reference: {{SM|Q9}}
+
+The people of his son Haleth were the last of the Edain to remain free in Beleriand, being neither penned in Hithlum nor subjugated by Morgoth.
+
+> Reference: {{SM|Q13}}
+
+In emendations to the earliest concept, Hador's epithet was changed to "the Golden-haired", Haleth became an unrelated leader of an independent third people (which were the second to enter Beleriand), and Hador's other son became *[Gundor](/wiki/Gundor)*.
+
+> Reference: {{SM|CQ9}}
+
+Throughout multiple later revisions the duration of the Siege of Angband increased, and the coming of Men pushed forward with it.  Hador's functions thus remained the same.
+
+{| class="wikitable"
+
+!Birth
+
+!Entering Beleriand
+
+!Death
+
+!Source
+
+> Reference: {{SM|7I}}
+
+> Reference: {{SM|7II}}
+
+> Reference: {{LR|P2III}}
+
+> Reference: {{WJ|One}}
+
+In *The Later Annals of Beleriand*, two introductions were of Hador's folk abandoning their own tongue to take the speech of the Elves, and Hador's daughter *Glorwendel*.
+
+> Reference: In *The Grey Annals*, Hador joined Fingolfin after hearing that there was room and need of folk in Hithlum. His folk are described as having come from a northland people who were hardy to endure cold and long wandering; thus they did not fear to at times to go far into the North and keep watch on any movements of the Enemy. The date of his people entering Dor-lómin is specified as the year 423.<ref name=ga />
+
+### Later legendarium: seven generations
+
+In *[The Later Quenta Silmarillion](/wiki/The_Later_Quenta_Silmarillion)* the entry of Men into Beleriand was pulled back by over a century to the year 310, and thus four additional generations were required.
+
+In the initial new conception Hador kept his chronologically later functions as grandfather of Húrin, and death in the Battle of Sudden Flame. Hador's function as a Father of Men was now given to [Marach](/wiki/Marach) and three further generations—[Malach](/wiki/Malach), [Magor](/wiki/Magor), and [Hathol](/wiki/Hathol)—were inserted between Marach and Hador. In this conception Hador was in Fingolfin's household between the years 405–415, and was granted the lordship of Dor-lómin in 416.<ref name=west>{{WJ|West}}
+
+In a final emendation "Hador Lorindol first lord of Dorlómin" was moved up to become the son of Malach, and "Magor Dagorlind the Sword singer in battle" was moved down as the son of Hathol. While [Christopher Tolkien](/wiki/Christopher_Tolkien) did not use this last revision for *[The Silmarillion](/wiki/The_Silmarillion)*, he notes "that this was not an ephemeral change is seen from the [Athrabeth](/wiki/Athrabeth), where Adanel is the sister of Hador Lorindol, not of Magor". This was also seen in an emendation where Hador replaced Magor, as joining his father Aradan, in talking many of their people westwards, with Hador leading the greater number of his folk down the Sirion to dwell in the vales on the southern slopes of the [Ered Wethrin](/wiki/Ered_Wethrin).<ref name=west />
+
+{{familytree/start}}
+
+{{familytree| | | | | | | | | | | | | | | MAR | | |MAR=[Marach](/wiki/Marach)<br /><small>*{{FA|282}} - {{FA|376|n}}*</small>}}
+
+{{familytree| | | | | | | | | | | | | |,|-|^|-|.| |}}
+
+{{familytree| | | | | ZIM |~|~|y|~|~| MAL | | IML |ZIM=[Zimrahin](/wiki/Zimrahin)<br /><small>*unknown*</small>|MAL=[Malach](/wiki/Malach)<br /><small>*{{FA|307|n}} - {{FA|398|n}}*</small>|IML=[Imlach](/wiki/Imlach)<br /><small>*b. {{FA|310|n}}*</small>}}
+
+{{familytree| | | | | |,|-|-|-|^|-|-|-|.| | | |!| |}}
+
+{{familytree| BEL |y| ADA | | | | | | HAD | | AML |BEL=[Belemir](/wiki/Belemir)<br /><small>*b. {{FA|339|n}}*</small>|ADA=[Adanel](/wiki/Adanel)<br /><small>*b. {{FA|339|n}}*</small>|HAD=**HADOR**<br /><small>*b. {{FA|341|n}}*</small>|AML=[Amlach](/wiki/Amlach)<br /><small>*b. {{FA|337|n}}*</small>}}
+
+{{familytree| | | |!| | | | | | | | | |!| | | | | |}}
+
+{{familytree| | | BEN | | | | | | | | HAT | | | | |BEN=[Beren](/wiki/Beren_(son_of_Belemir))<br /><small>b. *{{FA|374|n}}*</small>|HAT=[Hathol](/wiki/Hathol)<br /><small>*b. {{FA|365|n}}*</small>}}
+
+{{familytree| |,|-|^|-|.| | | | | | | |!| | | | | |}}
+
+{{familytree| CHI | | EME |y| BAR | | MAG | | | | |CHI=*unknown<br />children*|EME=[Emeldir](/wiki/Emeldir)<br /><small>*b. {{FA|406|n}}*</small>|BAR=[Barahir](/wiki/Barahir)<br /><small>*{{FA|400|n}} - {{FA|460|n}}*</small>|MAG=[Magor](/wiki/Magor)<br /><small>*{{FA|390|n}} - {{FA|455|n}}*</small>}}
+
+{{familytree| | | | | | | |!| | | | | | | | | | | |}}
+
+{{familytree| | | | | | | BER | | | | | | | | | | |BER=[Beren](/wiki/Beren)<br /><small>*{{FA|432|n}} - {{FA|503|n}}*</small>}}
+
+{{familytree/end}}
+
+{{references}}
+
+{{seq-start}}
+
+{{seq-head
+
+{{seq
+
+{{seq
+
+{{seq-end}}
+
+[de:Hador Lórindol](/wiki/de:Hador_Lórindol)
+
+[fi:Hador](/wiki/fi:Hador)
+
+[fr:encyclo:personnages:hommes:1a:peuple de hador:hador](/wiki/fr:encyclo:personnages:hommes:1a:peuple_de_hador:hador)

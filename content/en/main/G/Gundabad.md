@@ -2,136 +2,120 @@
 title: "Gundabad"
 page_id: 2843
 namespace: 0
-revision_id: 426478
-timestamp: "2025-10-22T15:59:00Z"
+revision_id: 449135
 source_url: "https://tolkiengateway.net/wiki/Gundabad"
-content_sha256: eefd25597258f55104d5a67b472808e0eb10a10587c3e3e463128851bb455a4e
+content_sha256: 00868c58da55a18d37fbca18e8f78b9e7481b4a7c82a99f41f3cd7a81770f50b
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
-  - "Dwarven realms"
   - "Dwarven names"
+  - "Dwarven realms"
   - "Evil realms"
   - "Khuzdul words"
   - "Mountains"
-hidden_categories:
-  - "Pages with non-sufficient width image in infobox"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Gundabad"
-    url: "https://www.ardapedia.org/wiki/Gundabad"
-  - lang: "fi"
-    name: "suomi"
-    title: "Gundabadin vuori"
-    url: "https://kontu.wiki/Gundabadin_vuori"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo/geographie/reliefs/monts brumeux/mont gundabad"
-    url: "https://www.tolkiendil.com/encyclo/geographie/reliefs/monts_brumeux/mont_gundabad"
-images:
-  - "Larry_Elmore_-_Mount_Gundabad.jpg"
-  - "CdxIconArticleDisambiguation.svg"
-  - "The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg"
-  - "The_Lord_of_the_Rings_Online_-_Gundabad.jpg"
-infobox:
-  - label: "Location"
-    value: "At the northern end of the Misty Mountains and west of the Grey Mountains"
-  - label: "Type"
-    value: "Mountain"
-  - label: "Description"
-    value: "A large mountain, where Durin the Deathless awoke; later capital of the Orcs of the region"
-  - label: "Inhabitants"
-    value: "Historically connected with the Longbeards, but contested and occupied by the Orcs during the Second and Third Ages"
-  - label: "Events"
-    value: "Awakening of Durin; First Sacking of Gundabad; Second Sacking of Gundabad"
-  - label: "Gallery"
-    value: "Images of Gundabad"
----
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">This article is about <b>a mountain in <a href="../R/Rhovanion.md" title="Rhovanion">Rhovanion</a></b>. For the <a href="../M/Middle-earth_Role_Playing.md" title="Middle-earth Role Playing">MERP</a> supplement, see <b><a href="../M/Mount_Gundabad_(book).md" title="Mount Gundabad (book)">Mount Gundabad (book)</a></b>.</div></div>
+{{disambig-two|a mountain in [Rhovanion](/wiki/Rhovanion)|[MERP](/wiki/Middle-earth_Role_Playing) supplement|[Mount Gundabad (book)](/wiki/Mount_Gundabad_(book))}}
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/L/Larry_Elmore_-_Mount_Gundabad.jpg.md"><img src="https://tolkiengateway.net/w/images/6/6b/Larry_Elmore_-_Mount_Gundabad.jpg" decoding="async" loading="lazy" width="288" height="243" class="mw-file-element" data-file-width="288" data-file-height="243"/></a><figcaption>&#34;Mount Gundabad&#34; by <a href="../L/Larry_Elmore.md" title="Larry Elmore">Larry Elmore</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle">Mountain</td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Gundabad</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>General Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data">At the northern end of the <a href="../M/Misty_Mountains.md" title="Misty Mountains">Misty Mountains</a> and west of the <a href="Grey_Mountains.md" title="Grey Mountains">Grey Mountains</a></td></tr><tr><th scope="row" class="tg-infobox-label">Type</th><td class="tg-infobox-data">Mountain</td></tr><tr><th scope="row" class="tg-infobox-label">Description</th><td class="tg-infobox-data">A large mountain, where <a class="mw-redirect" href="../D/Durin_the_Deathless.md" title="Durin the Deathless">Durin the Deathless</a> awoke; later capital of the <a href="../O/Orcs_of_the_Misty_Mountains.md" title="Orcs of the Misty Mountains">Orcs of the region</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>People and History</span></th></tr><tr><th scope="row" class="tg-infobox-label">Inhabitants</th><td class="tg-infobox-data">Historically connected with the <a class="mw-redirect" href="../L/Longbeards.md" title="Longbeards">Longbeards</a>, but contested and occupied by the <a href="../O/Orcs.md" title="Orcs">Orcs</a> during the <a href="../S/Second_Age.md" title="Second Age">Second</a> and <a href="../T/Third_Age.md" title="Third Age">Third Ages</a></td></tr><tr><th scope="row" class="tg-infobox-label">Events</th><td class="tg-infobox-data">Awakening of Durin<br/><a class="mw-redirect" href="../F/First_Sacking_of_Gundabad.md" title="First Sacking of Gundabad">First Sacking of Gundabad</a><br/><a class="mw-redirect" href="../S/Second_Sacking_of_Gundabad.md" title="Second Sacking of Gundabad">Second Sacking of Gundabad</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Gundabad.md" title="Category:Images of Gundabad">Images of Gundabad</a></td></tr></tbody></table>
+{{location infobox
 
-**Mount Gundabad** was a mountain adjacent to the northern reaches of the [Misty Mountains](../M/Misty_Mountains.md). It was revered by the [Dwarves](../D/Dwarves.md) but usually occupied by [Orcs](../O/Orcs.md).
+**Mount Gundabad** was a mountain adjacent to the northern reaches of the [Misty Mountains](/wiki/Misty_Mountains).  It was revered by the [Dwarves](/wiki/Dwarves) but usually occupied by [Orcs](/wiki/Orcs).
 
-## Description {#Description}
+## Description
 
-From the northern part of the [Vales of Anduin](../V/Vales_of_Anduin.md), Mount Gundabad appeared to be the northern endpoint of the [Misty Mountains](../M/Misty_Mountains.md) and the western endpoint of the [Grey Mountains](Grey_Mountains.md), although slightly separated from both ranges.<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> In actuality, the Misty Mountains continued past Mount Gundabad in a north-westerly direction (this extension was known as the [Mountains of Angmar](../M/Mountains_of_Angmar.md)). In all maps the mountain was shown as having three conjoined peaks. Bordering [Forodwaith](<../F/Forodwaith_(lands).md>) to the north, the mountain undoubtedly had a cold climate.<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup>
+From the northern part of the [Vales of Anduin](/wiki/Vales_of_Anduin), Mount Gundabad appeared to be the northern endpoint of the [Misty Mountains](/wiki/Misty_Mountains) and the western endpoint of the [Grey Mountains](/wiki/Grey_Mountains), although slightly separated from both ranges.
 
-## History {#History}
+> Reference: {{H|Wilderland}}
 
-According to the [Dwarves](../D/Dwarves.md), <a class="mw-redirect mw-disambig" href="../D/Durin.md" title="Durin">Durin the Deathless</a>, eldest of the [Fathers of the Dwarves](../F/Fathers_of_the_Dwarves.md), awoke at Mount Gundabad shortly after the [Awakening of the Elves](../A/Awakening_of_the_Elves.md). From that time forward, the mountain was revered by the Dwarves.<sup id="cite_ref-Relations_3-0" class="reference"><a href="#cite_note-Relations-3">[3]</a></sup> However, since Durin awoke alone he did not stay at the mountain; he walked southward until he founded [Khazad-dûm](../M/Moria.md).<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[4]</a></sup> In the early ages, Mount Gundabad did serve as a place of assembly for delegations of Dwarves, yet there is no mention of any making permanent residence there.<sup id="cite_ref-Relations_3-1" class="reference"><a href="#cite_note-Relations-3">[3]</a></sup>
+In actuality, the Misty Mountains continued past Mount Gundabad in a north-westerly direction (this extension was known as the [Mountains of Angmar](/wiki/Mountains_of_Angmar)).  In all maps the mountain was shown as having three conjoined peaks. Bordering [Forodwaith](/wiki/Forodwaith_(lands)) to the north, the mountain undoubtedly had a cold climate.
 
-In [S.A.](../S/Second_Age.md) [1695](../S/Second_Age_1695.md), [Sauron](../S/Sauron.md) invaded [Eriador](../E/Eriador.md). In [1697](../S/Second_Age_1697.md), he [conquered](../S/Sack_of_Eregion.md) [Eregion](../E/Eregion.md)<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup> and would have overwhelmed [Elrond](../E/Elrond.md), leading refugees northward, but he was attacked in the rear by forces sent from Khazad-dûm. Sauron drove the Dwarves back but could not breach the [Doors of Durin](../D/Doors_of_Durin.md). Frustrated, he commanded the Orcs to harry the Dwarves wherever they could be found.<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup> Soon thereafter, came the [First Sacking of Gundabad](../F/First_Sacking_of_Gundabad.md), followed by a long occupation by Orcs.<sup id="cite_ref-Relations_3-2" class="reference"><a href="#cite_note-Relations-3">[3]</a></sup>
+> Reference: {{UT|Map}}
 
-Around the year [T.A.](../T/Third_Age.md) [1300](../T/Third_Age_1300.md), the realm of [Angmar](../A/Angmar.md) arose.<sup id="cite_ref-TA_7-0" class="reference"><a href="#cite_note-TA-7">[7]</a></sup> Its lands lay on both sides of the Misty Mountains<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup> so Mount Gundabad was part of its domains. Although Angmar was destroyed in [1975](../T/Third_Age_1975.md),<sup id="cite_ref-TA_7-1" class="reference"><a href="#cite_note-TA-7">[7]</a></sup> the last remnants of its people east of the mountains were driven away<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup> in [1977](../T/Third_Age_1977.md).<sup id="cite_ref-TA_7-2" class="reference"><a href="#cite_note-TA-7">[7]</a></sup> Gundabad itself remained populated with Orcs.
+## History
 
-After the death of King [Thrór](../T/Thrór.md) in [2790](../T/Third_Age_2790.md), the Dwarves gathered for vengeance. The [War of the Dwarves and Orcs](../W/War_of_the_Dwarves_and_Orcs.md) began in [2793](../T/Third_Age_2793.md)<sup id="cite_ref-TA_7-3" class="reference"><a href="#cite_note-TA-7">[7]</a></sup> and the [Second Sacking of Gundabad](../S/Second_Sacking_of_Gundabad.md) occurred.<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup> Although it is likely that the Dwarves cleared the mountain of all Orcs, the Orcs returned and Mount Gundabad again served as their capital in the North.<sup id="cite_ref-Burst_11-0" class="reference"><a href="#cite_note-Burst-11">[11]</a></sup>
+According to the [Dwarves](/wiki/Dwarves), [Durin the Deathless](/wiki/Durin), eldest of the [Fathers of the Dwarves](/wiki/Fathers_of_the_Dwarves), awoke at Mount Gundabad shortly after the [Awakening of the Elves](/wiki/Awakening_of_the_Elves). From that time forward, the mountain was revered by the Dwarves.
 
-In [2941](../T/Third_Age_2941.md),<sup id="cite_ref-TA_7-4" class="reference"><a href="#cite_note-TA-7">[7]</a></sup> [Thorin](../T/Thorin.md) [Oakenshield](../O/Oakenshield.md), [Gandalf](Gandalf.md), several Dwarves, and [Bilbo Baggins](../B/Bilbo_Baggins.md), entered the Misty Mountains. While in the mountains, the [Great Goblin](Great_Goblin.md) was killed and the party escaped. Furious, the Orcs gathered at Mount Gundabad under the command of [Bolg](../B/Bolg.md) to seek revenge. Hearing of the death of [Smaug](../S/Smaug.md), they marched on the [Lonely Mountain](../L/Lonely_Mountain.md).<sup id="cite_ref-Burst_11-1" class="reference"><a href="#cite_note-Burst-11">[11]</a></sup> However, the Orcs lost the [Battle of Five Armies](../B/Battle_of_Five_Armies.md) and three parts of their numbers.<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup> Orcs still lived at Mount Gundabad by the end of the [Third Age](../T/Third_Age.md) but in a very reduced state.
+> Reference: {{PM|Relations}},p. 301
 
-## Etymology {#Etymology}
+However, since Durin awoke alone he did not stay at the mountain; he walked southward until he founded [Khazad-dûm](/wiki/Moria).
 
-*Gundabad* is said to be a "in origin a [Khuzdul](../K/Khuzdul.md) name". Its meaning, however, is unknown.<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[13]</a></sup>
+> Reference: {{FR|II4}}
 
-A recogniseable element is Khuzdul *gundu*, meaning "underground hall", but it is not known if this word is indeed part of the name *Gundabad*.<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup>
+In the early ages, Mount Gundabad did serve as a place of assembly for delegations of Dwarves, yet there is no mention of any making permanent residence there.
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+> Reference: In {{SA|1695}}, [Sauron](/wiki/Sauron) invaded [Eriador](/wiki/Eriador).  In {{SA|1697|n}}, he [conquered](/wiki/Sack_of_Eregion) [Eregion](/wiki/Eregion)<ref>{{App|SA}}
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/7/74/The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg/350px-The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg" decoding="async" loading="lazy" width="350" height="144" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/74/The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg/525px-The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/7/74/The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg/700px-The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg 2x" data-file-width="1280" data-file-height="526"/></a><figcaption>Gundabad in <a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> film series</a></figcaption></figure>
+and would have overwhelmed [Elrond](/wiki/Elrond), leading refugees northward, but he was attacked in the rear by forces sent from Khazad-dûm. Sauron drove the Dwarves back but could not breach the [Doors of Durin](/wiki/Doors_of_Durin). Frustrated, he commanded the Orcs to harry the Dwarves wherever they could be found.
 
-<b>2012: <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey.md" title="The Hobbit: An Unexpected Journey">The Hobbit: An Unexpected Journey</a></i>:</b>
+> Reference: {{UT|Concerning}}
 
-<dl><dd>On their way to <a href="../R/Rivendell.md" title="Rivendell">Rivendell</a>, <a href="../R/Radagast.md" title="Radagast">Radagast</a> and <a href="Gandalf.md" title="Gandalf">Gandalf</a> are pursued by <a href="../A/Azog.md" title="Azog">Azog</a>&#39;s <a href="../O/Orcs.md" title="Orcs">Orcs</a> and swift <a href="../W/Wargs.md" title="Wargs">Wargs</a> of Gundabad, according to Gandalf.</dd></dl>
+Soon thereafter came the [First Sacking of Gundabad](/wiki/First_Sacking_of_Gundabad), followed by a long occupation by Orcs.
 
-<b>2014: <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies.md" title="The Hobbit: The Battle of the Five Armies">The Hobbit: The Battle of the Five Armies</a></i>:</b>
+> Reference: Around the year {{TA|1300}}, the realm of [Angmar](/wiki/Angmar) arose.<ref name="TA">{{App|TA}}
 
-<dl><dd>Gundabad is a large fortress of the Misty Mountains, housing a large number of Orcs and bats. <a href="../L/Legolas.md" title="Legolas">Legolas</a> and <a href="../T/Tauriel.md" title="Tauriel">Tauriel</a> travel there and discover the second orc army heading for <a href="../L/Lonely_Mountain.md" title="Lonely Mountain">Erebor</a>. Legolas remarks that their people fought a battle there in another Age and his mother was killed at that place.</dd></dl>
+Its lands lay on both sides of the Misty Mountains
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Gundabad.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/c/cb/The_Lord_of_the_Rings_Online_-_Gundabad.jpg/350px-The_Lord_of_the_Rings_Online_-_Gundabad.jpg" decoding="async" loading="lazy" width="350" height="197" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/cb/The_Lord_of_the_Rings_Online_-_Gundabad.jpg/525px-The_Lord_of_the_Rings_Online_-_Gundabad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/cb/The_Lord_of_the_Rings_Online_-_Gundabad.jpg/700px-The_Lord_of_the_Rings_Online_-_Gundabad.jpg 2x" data-file-width="1920" data-file-height="1080"/></a><figcaption>Gundabad in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i></figcaption></figure>
+> Reference: {{App|Eriador}}
 
-<b>2020: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+so Mount Gundabad was part of its domains.  Angmar was destroyed in {{TA|1975|n}},
 
-<dl><dd>Gundabad is translated as &#34;Mountain-home&#34;. The region lying before the Gates of Gundabad, between <a href="../L/Langwell.md" title="Langwell">Langwell</a> and <a href="Greylin.md" title="Greylin">Greylin</a>, is known as &#34;Elderslade&#34;. Months after the fall of <a href="../S/Sauron.md" title="Sauron">Sauron</a>, Elderslade is the site of the &#34;War of Three Peaks&#34;, in which <a href="../D/Durin_VII.md" title="Durin VII">Prince Durin</a>, son of <a href="../T/Thorin_Stonehelm.md" title="Thorin Stonehelm">Thorin Stonehelm</a>, leads an army of <a href="../D/Dwarves.md" title="Dwarves">Dwarves</a> to reclaim Gundabad from the forces of &#34;Gorgar the Ruthless&#34;, son of <a href="../B/Bolg.md" title="Bolg">Bolg</a>.</dd></dl>
+> Reference: and the last remnants of its people east of the mountains were driven away<ref>{{App|Eorl}}
 
-<dl><dd>Within the mountain, the &#34;Delvings of Gundabad&#34; are divided into five areas. &#34;Máttugard&#34; is the main citadel and site of Gundabad&#39;s throne. &#34;Deepscrave&#34; is a tall and deep cavern that once housed the common folk of Gundabad, now occupied by Orcs. The gem-studded &#34;Pit of Stone-jaws&#34; is home to Gundabad&#39;s tombs. In a basalt cavern at the heart of the mountain lies &#34;Gloomingtarn&#34;, called in Khuzdul &#34;Durthuzâram&#34;, the lake upon which Durin the Deathless awoke. The overgrown gardens of &#34;Clovengap&#34; are exposed to the sky through a rift in the mountainside.</dd></dl>
+in {{TA|1977|n}}.
 
-<dl><dd>To the north of Gundabad lies &#34;Câr Bronach&#34;, the easternmost extent of Angmar. The western slopes of the mountain are called the &#34;Welkin-lofts&#34;, and are the site of several dwarven structures, including a meeting place for the Seven Houses.</dd></dl>
+> Reference: Gundabad itself remained populated with Orcs.
 
-<dl><dd>According to Longbeard legend, when he relocated his kingdom to Khazad-dûm, Durin I named his best friend, &#34;Mótsog&#34;, the first Lord of Gundabad. He came to regret that decision, for Mótsog betrayed Durin and led his &#34;Greymaul&#34; followers in an uprising against their fellow Longbeards.</dd></dl>
+After the death of King [Thrór](/wiki/Thrór) in {{TA|2790|n}}, the Dwarves gathered for vengeance. The [War of the Dwarves and Orcs](/wiki/War_of_the_Dwarves_and_Orcs) began in {{TA|2793|n}}<ref name="TA"/> and the [Second Sacking of Gundabad](/wiki/Second_Sacking_of_Gundabad) occurred.<ref>{{App|Durin}}
 
-<span></span>
+Although it is likely that the Dwarves cleared the mountain of all Orcs, the Orcs returned and Mount Gundabad again served as their capital in the North.
 
-## References {#References}
+> Reference: {{H|Burst}}
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../M/Map_of_Wilderland.md" title="Map of Wilderland">Map of Wilderland</a>&#34;</span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_West_of_Middle-earth_at_the_End_of_the_Third_Age.md" title="The West of Middle-earth at the End of the Third Age">The West of Middle-earth at the End of the Third Age</a>&#34; [map]</span>
-</li>
-<li id="cite_note-Relations-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Relations_3-0">3.0</a></sup> <sup><a href="#cite_ref-Relations_3-1">3.1</a></sup> <sup><a href="#cite_ref-Relations_3-2">3.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;X. <a href="../O/Of_Dwarves_and_Men.md" title="Of Dwarves and Men">Of Dwarves and Men</a>&#34;, &#34;Relations of the Longbeard Dwarves and Men&#34;,p. 301</span>
-</li>
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Journey_in_the_Dark.md" title="A Journey in the Dark">A Journey in the Dark</a>&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_History_of_Galadriel_and_Celeborn.md" title="The History of Galadriel and Celeborn">The History of Galadriel and Celeborn</a>&#34;, &#34;Concerning Galadriel and Celeborn&#34;</span>
-</li>
-<li id="cite_note-TA-7"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-TA_7-0">7.0</a></sup> <sup><a href="#cite_ref-TA_7-1">7.1</a></sup> <sup><a href="#cite_ref-TA_7-2">7.2</a></sup> <sup><a href="#cite_ref-TA_7-3">7.3</a></sup> <sup><a href="#cite_ref-TA_7-4">7.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Eriador, Arnor, and the Heirs of Isildur&#34;</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The House of Eorl&#34;</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;Durin&#39;s Folk&#34;</span>
-</li>
-<li id="cite_note-Burst-11"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Burst_11-0">11.0</a></sup> <sup><a href="#cite_ref-Burst_11-1">11.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Clouds_Burst.md" title="The Clouds Burst">The Clouds Burst</a>&#34;</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Return_Journey.md" title="The Return Journey">The Return Journey</a>&#34;</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, p. 301</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../H/Helge_Fauskanger.md" title="Helge Fauskanger">Helge Fauskanger</a></span>. <span class="cite-web-article"><a class="external text" href="http://folk.uib.no/hnohf/khuzdul.htm" rel="noreferrer noopener" target="_blank">&#34;Khuzdul&#34;</a></span>. <span class="cite-web-website">Arda</span></cite></span>
-</li>
-</ol></div>
+In {{TA|2941|n}},
+
+> Reference: [Thorin](/wiki/Thorin) [Oakenshield](/wiki/Oakenshield), [Gandalf](/wiki/Gandalf), several Dwarves, and [Bilbo Baggins](/wiki/Bilbo_Baggins), entered the Misty Mountains. While in the mountains, the [Great Goblin](/wiki/Great_Goblin) was killed and the party escaped.  Furious, the Orcs gathered at Mount Gundabad under the command of [Bolg](/wiki/Bolg) to seek revenge.  Hearing of the death of [Smaug](/wiki/Smaug), they marched on the [Lonely Mountain](/wiki/Lonely_Mountain).<ref name="Burst"/>  However, the Orcs lost the [Battle of Five Armies](/wiki/Battle_of_Five_Armies) and three parts of their numbers.<ref>{{H|Return}}
+
+Orcs still lived at Mount Gundabad by the end of the [Third Age](/wiki/Third_Age) but in a very reduced state.
+
+## Etymology
+
+*Gundabad* is said to be a "in origin a [Khuzdul](/wiki/Khuzdul) name". Its meaning, however, is unknown.
+
+> Reference: {{HM|PM}}, p. 301
+
+A recogniseable element is Khuzdul *gundu*, meaning "underground hall", but it is not known if this word is indeed part of the name *Gundabad*.
+
+> Reference: {{webcite|author=[Helge Fauskanger](/wiki/Helge_Fauskanger)|articleurl=http://folk.uib.no/hnohf/khuzdul.htm|articlename=Khuzdul|website=Arda|accessed=}}
+
+## Portrayal in adaptations
+
+[thumb|350px|Gundabad in [[The Hobbit (film series)|*The Hobbit* film series](/wiki/File:The_Hobbit_-_The_Battle_of_the_Five_Armies_-_Gundabad_fortress.jpg)]]
+
+**2012: *[The Hobbit: An Unexpected Journey](/wiki/The_Hobbit:_An_Unexpected_Journey)*:**
+
+:On their way to [Rivendell](/wiki/Rivendell), [Radagast](/wiki/Radagast) and [Gandalf](/wiki/Gandalf) are pursued by [Azog](/wiki/Azog)'s [Orcs](/wiki/Orcs) and swift [Wargs](/wiki/Wargs) of Gundabad, according to Gandalf.
+
+**2014: *[The Hobbit: The Battle of the Five Armies](/wiki/The_Hobbit:_The_Battle_of_the_Five_Armies)*:**
+
+:Gundabad is a large fortress of the Misty Mountains, housing a large number of Orcs and bats. [Legolas](/wiki/Legolas) and [Tauriel](/wiki/Tauriel) travel there and discover the second orc army heading for [Erebor](/wiki/Lonely_Mountain). Legolas remarks that their people fought a battle there in another Age and his mother was killed at that place.
+
+[thumb|350px|left|Gundabad in *[[The Lord of the Rings Online](/wiki/File:The_Lord_of_the_Rings_Online_-_Gundabad.jpg)*]]
+
+**2020: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:Gundabad is translated as "Mountain-home". The region lying before the Gates of Gundabad, between [Langwell](/wiki/Langwell) and [Greylin](/wiki/Greylin), is known as "Elderslade". Months after the fall of [Sauron](/wiki/Sauron), Elderslade is the site of the "War of Three Peaks", in which [Prince Durin](/wiki/Durin_VII), son of [Thorin Stonehelm](/wiki/Thorin_Stonehelm), leads an army of [Dwarves](/wiki/Dwarves) to reclaim Gundabad from the forces of "Gorgar the Ruthless", son of [Bolg](/wiki/Bolg).
+
+:Within the mountain, the "Delvings of Gundabad" are divided into five areas. "Máttugard" is the main citadel and site of Gundabad's throne. "Deepscrave" is a tall and deep cavern that once housed the common folk of Gundabad, now occupied by Orcs. The gem-studded "Pit of Stone-jaws" is home to Gundabad's tombs. In a basalt cavern at the heart of the mountain lies "Gloomingtarn", called in Khuzdul "Durthuzâram", the lake upon which Durin the Deathless awoke. The overgrown gardens of "Clovengap" are exposed to the sky through a rift in the mountainside.
+
+:To the north of Gundabad lies "Câr Bronach", the easternmost extent of Angmar. The western slopes of the mountain are called the "Welkin-lofts", and are the site of several dwarven structures, including a meeting place for the Seven Houses.
+
+:According to Longbeard legend, when he relocated his kingdom to Khazad-dûm, Durin I named his best friend, "Mótsog", the first Lord of Gundabad. He came to regret that decision, for Mótsog betrayed Durin and led his "Greymaul" followers in an uprising against their fellow Longbeards.
+
+{{references}}
+
+[de:Gundabad](/wiki/de:Gundabad)
+
+[fi:Gundabadin vuori](/wiki/fi:Gundabadin_vuori)
+
+[fr:encyclo/geographie/reliefs/monts brumeux/mont gundabad](/wiki/fr:encyclo/geographie/reliefs/monts_brumeux/mont_gundabad)

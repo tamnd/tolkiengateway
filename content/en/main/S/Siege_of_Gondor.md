@@ -2,92 +2,91 @@
 title: "Siege of Gondor"
 page_id: 11505
 namespace: 0
-revision_id: 436874
-timestamp: "2026-03-29T13:35:58Z"
+revision_id: 449077
 source_url: "https://tolkiengateway.net/wiki/Siege_of_Gondor"
-content_sha256: b9b8f4a3344cf4a14c9e6220872c3ea0e078a1e9aa20330aa97be3d557f1b770
+content_sha256: 592c5d1df802cddaeeb508399a295a318afb02e26b60020c779f0247a6bce325
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
   - "Conflicts of the War of the Ring"
   - "Sieges"
-images:
-  - "Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg"
-  - "CdxIconArticleDisambiguation.svg"
-  - "CdxIconArticle.svg"
-infobox:
-  - label: "Conflict"
-    value: "War of the Ring"
-  - label: "Place"
-    value: "Minas Tirith and fields of Pelennor, Gondor"
-  - label: "Outcome"
-    value: "Siege broken by Gondor and Rohan"
----
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">The name <b>Siege of Gondor</b> refers to more than one character, item or concept. For a list of other meanings, see <b><a class="mw-disambig" href="Siege_of_Gondor_(disambiguation).md" title="Siege of Gondor (disambiguation)">Siege of Gondor (disambiguation)</a></b>.</div></div>
+{{disambig-more|Siege of Gondor|[Siege of Gondor (disambiguation)](/wiki/Siege_of_Gondor_(disambiguation))}}
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/S/Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/2/28/Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg/320px-Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg" decoding="async" loading="lazy" width="320" height="158" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/28/Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg/480px-Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/2/28/Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg/640px-Stephen_Hickman_-_Siege_of_Minas_Tirith.jpg 2x" data-file-width="800" data-file-height="394"/></a><figcaption></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../_/13_March.md" title="13 March">13 March</a> - <a href="../_/14_March.md" title="14 March">14 March</a> <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Siege of Gondor</span></th></tr><tr><td colspan="2" class="tg-infobox-data"><hr/></td></tr><tr><th scope="row" class="tg-infobox-label">Conflict</th><td class="tg-infobox-data"><a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a></td></tr><tr><th scope="row" class="tg-infobox-label">Place</th><td class="tg-infobox-data"><a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> and fields of <a class="mw-redirect" href="../P/Pelennor.md" title="Pelennor">Pelennor</a>, <a href="../G/Gondor.md" title="Gondor">Gondor</a></td></tr><tr><th scope="row" class="tg-infobox-label">Outcome</th><td class="tg-infobox-data">Siege broken by Gondor and Rohan</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Combatants</span></th></tr><tr><td colspan="2" class="tg-infobox-data"><div class="template-flexbox" style="--template-flexbox-columns:2;--template-flexbox-direction:row;--template-flexbox-gap:0.5rem"><div class="template-flexbox-item" style="--template-flexbox-item-span:1"><a href="../G/Gondor.md" title="Gondor">Gondor</a>, <a href="../R/Rohan.md" title="Rohan">Rohan</a></div><div class="template-flexbox-item" style="--template-flexbox-item-span:1"><a href="../M/Mordor.md" title="Mordor">Mordor</a>, <a href="../H/Harad.md" title="Harad">Harad</a>, <a href="../R/Rhûn.md" title="Rhûn">Rhûn</a>, <a href="../K/Khand.md" title="Khand">Khand</a></div></div></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Commanders</span></th></tr><tr><td colspan="2" class="tg-infobox-data"><div class="template-flexbox" style="--template-flexbox-columns:2;--template-flexbox-direction:row;--template-flexbox-gap:0.5rem"><div class="template-flexbox-item" style="--template-flexbox-item-span:1">*<a href="../D/Denethor.md" title="Denethor">Denethor</a>
-<ul><li><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a></li>
-<li><a href="../F/Faramir.md" title="Faramir">Faramir</a></li>
-<li><a href="../F/Forlong.md" title="Forlong">Forlong</a></li>
-<li><a href="../I/Imrahil.md" title="Imrahil">Imrahil</a></li>
-<li><a href="../H/Hirluin.md" title="Hirluin">Hirluin</a></li>
-<li><a href="../T/Théoden.md" title="Théoden">Théoden</a></li>
-<li><a href="../G/Grimbold.md" title="Grimbold">Grimbold</a></li>
-<li><a href="../_/Éomer.md" title="Éomer">Éomer</a></li></ul></div><div class="template-flexbox-item" style="--template-flexbox-item-span:1">*The <a href="../W/Witch-king.md" title="Witch-king">Witch-king</a> of <a href="../A/Angmar.md" title="Angmar">Angmar</a>
-<li><a href="../G/Gothmog_(Lieutenant_of_Morgul).md" title="Gothmog (Lieutenant of Morgul)">Gothmog</a></li></div></div></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Strength</span></th></tr><tr><td colspan="2" class="tg-infobox-data"><div class="template-flexbox" style="--template-flexbox-columns:2;--template-flexbox-direction:row;--template-flexbox-gap:0.5rem"><div class="template-flexbox-item" style="--template-flexbox-item-span:1">Unknown number engaged</div><div class="template-flexbox-item" style="--template-flexbox-item-span:1">Unknown number engaged</div></div></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Casualties</span></th></tr><tr><td colspan="2" class="tg-infobox-data"><div class="template-flexbox" style="--template-flexbox-columns:2;--template-flexbox-direction:row;--template-flexbox-gap:0.5rem"><div class="template-flexbox-item" style="--template-flexbox-item-span:1">Heavy</div><div class="template-flexbox-item" style="--template-flexbox-item-span:1">Heavy</div></div></td></tr></tbody></table>
+{{battle
 
-<table class="tg-infobox floatright"><tbody><tr><th colspan="2" class="tg-infobox-title"><span><a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a></span></th></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="Sauron&#39;s_attack_on_Osgiliath.md" title="Sauron&#39;s attack on Osgiliath">Osgiliath (1)</a> · <a href="../B/Battle_of_the_Chamber_of_Mazarbul.md" title="Battle of the Chamber of Mazarbul">Moria</a> · <a href="../F/First_Battle_of_the_Fords_of_Isen.md" title="First Battle of the Fords of Isen">Isen (1)</a> · <a href="../B/Breaking_of_the_Fellowship.md" title="Breaking of the Fellowship">Rauros</a> · <a href="Second_Battle_of_the_Fords_of_Isen.md" title="Second Battle of the Fords of Isen">Isen (2)</a> · <a href="../A/Ambush_at_Fangorn_Forest.md" title="Ambush at Fangorn Forest">Fangorn</a> · <a href="../B/Battle_of_Isengard.md" title="Battle of Isengard">Isengard</a> · <a href="../B/Battle_of_the_Hornburg.md" title="Battle of the Hornburg">Hornburg</a> · <a class="mw-redirect" href="../F/Faramir&#39;s_defense_of_Osgiliath.md" title="Faramir&#39;s defense of Osgiliath">Osgiliath (2)</a> · <a class="mw-selflink selflink">Siege of Gondor</a> · <a href="../B/Battle_under_the_trees.md" title="Battle under the trees">Mirkwood</a> · <a href="../B/Battle_of_Dale.md" title="Battle of Dale">Dale</a> · <a href="../B/Battle_of_the_Pelennor_Fields.md" title="Battle of the Pelennor Fields">Pelennor Fields</a> · <a href="../B/Battle_of_the_Morannon.md" title="Battle of the Morannon">Black Gate</a> · <a href="../F/Fall_of_Dol_Guldur.md" title="Fall of Dol Guldur">Dol Guldur</a> · <a href="../B/Battle_of_Bywater.md" title="Battle of Bywater">Bywater</a></td></tr></tbody></table>
+*[Gandalf](/wiki/Gandalf)
 
-The **Siege of Gondor**, also known as the **Siege of Minas Tirith** after [Gondor](../G/Gondor.md)'s chief city, was a series of battles waged by [Sauron](Sauron.md) aimed at the capture of [Minas Tirith](../M/Minas_Tirith.md), as part of the [War of the Ring](../W/War_of_the_Ring.md). The siege was broken by the [Battle of the Pelennor Fields](../B/Battle_of_the_Pelennor_Fields.md).
+*[Faramir](/wiki/Faramir)
 
-## History {#History}
+*[Forlong](/wiki/Forlong)
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/9/9c/CdxIconArticle.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content"><i>Main article:</i> <b><a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a></b></div></div>
+*[Imrahil](/wiki/Imrahil)
 
-<br>
+*[Hirluin](/wiki/Hirluin)
 
-### Prelude {#Prelude}
+*[Théoden](/wiki/Théoden)
 
-According to Sauron's plan to find his [One Ring](../T/The_One_Ring.md) and conquer [Gondor](../G/Gondor.md), on [20 June](../_/20_June.md) [3018](../T/Third_Age_3018.md) he sent the [Lord of the Nazgûl](../W/Witch-king.md) to [attack](Sauron's_attack_on_Osgiliath.md) [Osgiliath](../O/Osgiliath.md).<sup id="cite_ref-Great_1-0" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> Although the chief and secret purpose of the battle was to release the Nazgûl for the hunt, it also served to test [Denethor](../D/Denethor.md)'s strength and to destroy the bridge across the river.<sup id="cite_ref-Hunt_2-0" class="reference"><a href="#cite_note-Hunt-2">[2]</a></sup>
+*[Grimbold](/wiki/Grimbold)
 
-For months thereafter Sauron continued to amass his forces in Mordor.<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup> However, the deliberate pace of his preparations was thrown into turmoil on [6 March](../_/6_March.md) [3019](../T/Third_Age_3019.md)<sup id="cite_ref-Great_1-1" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> when Aragorn looked into the [Orthanc-stone](../O/Orthanc-stone.md) and revealed himself, the heir of [Isildur](../I/Isildur.md), and [Andúril](../A/Andúril.md) to Sauron.<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[4]</a></sup> In response Sauron ordered all of his ready forces to immediately prepare to take the capital city of Gondor.
+*[Éomer](/wiki/Éomer)
 
-[Gandalf](../G/Gandalf.md) arrived with [Pippin](../P/Peregrin_Took.md) at Minas Tirith on [9 March](../_/9_March.md).<sup id="cite_ref-Great_1-2" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> Most of the citizens were sent south and west, except those skilled in the arts of healing and boys who refused to leave. The same day, nearly 3,000 men from [Belfalas](../B/Belfalas.md), [Dol Amroth](../D/Dol_Amroth.md) and other places arrived to assist the garrison. However, it was less than a tenth of what was needed. Many of those that were needed from [Lebennin](../L/Lebennin.md) and Belfalas were holding off the [Black Fleet](../C/Corsairs.md) of [Umbar](../U/Umbar.md). As evening drew on darkness began flowing out of Mordor.<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>
+*[Gothmog](/wiki/Gothmog_(Lieutenant_of_Morgul))
 
-On [10 March](../_/10_March.md), the [Dawnless Day](../D/Dawnless_Day.md),<sup id="cite_ref-Great_1-3" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> Gandalf saved [Faramir](../F/Faramir.md) as he was pursued closely by the Nazgȗl. Denethor, upon hearing the report of his son on the doings in [Ithilien](../I/Ithilien.md), and of his allowing the Ring-bearer to go free, reprimanded him for his decision. He also did not share his son's opinion that Osgiliath was a liability. Faramir accepted the dangerous, perhaps suicidal, charge of defending the ruined city and the [Rammas Echor](../R/Rammas_Echor.md), riding for Osgiliath.<sup id="cite_ref-Siege_6-0" class="reference"><a href="#cite_note-Siege-6">[6]</a></sup> From the [Morannon](../M/Morannon.md) an army came forth, took [Cair Andros](../C/Cair_Andros.md), and entered [Anórien](../A/Anórien.md). In the evening a host issued from [Minas Morgul](../M/Minas_Morgul.md) and headed towards Osgiliath.<sup id="cite_ref-Great_1-4" class="reference"><a href="#cite_note-Great-1">[1]</a></sup>
+{{wotr}}
 
-### Battles at Osgiliath and the Rammas Echor {#Battles_at_Osgiliath_and_the_Rammas_Echor}
+The **Siege of Gondor**, also known as the **Siege of Minas Tirith** after [Gondor](/wiki/Gondor)'s chief city, was a series of battles waged by [Sauron](/wiki/Sauron) aimed at the capture of [Minas Tirith](/wiki/Minas_Tirith), as part of the [War of the Ring](/wiki/War_of_the_Ring). The siege was broken by the [Battle of the Pelennor Fields](/wiki/Battle_of_the_Pelennor_Fields).
 
-On the morning of [11 March](../_/11_March.md)<sup id="cite_ref-Great_1-5" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> the Lord of the Nazgûl led the assault upon the western side of Osgiliath. Many boats had been built in secret which allowed them to swiftly overwhelm the defenders, who despite their fierce defence, could only do minimal casualties to the forces arrayed against them. On [12 March](../_/12_March.md)<sup id="cite_ref-Great_1-6" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> Faramir retreated to the Rammas Echor. The wall did not hold long as the invaders blasted many breaches through the defences. Gandalf, upon learning the Lord of the Nazgûl was on the field, went from the city to assist the beleaguered forces. On [13 March](../_/13_March.md),<sup id="cite_ref-Great_1-7" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> as Faramir retired to the city he fell wounded while battling against an Easterling champion. Only a charge by Prince [Imrahil](../I/Imrahil.md) and the Knights of [Dol Amroth](../D/Dol_Amroth.md) saved him. As the defenders retreated to the city, a sortie of cavalry sent out by Denethor scattered the pursuit and allowed them to come in safely. Denethor, upon seeing his son wounded and unconscious, lost his will to fight and gave no more thought to the defence of his city.<sup id="cite_ref-Siege_6-1" class="reference"><a href="#cite_note-Siege-6">[6]</a></sup>
+## History
 
-### The Siege {#The_Siege}
+See also: [War of the Ring](/wiki/War_of_the_Ring).
 
-The defenders of Minas Tirith watched all day on [14 March](../_/14_March.md)<sup id="cite_ref-Great_1-8" class="reference"><a href="#cite_note-Great-1">[1]</a></sup> as the hosts of Mordor dug pits and set up siege weapons beyond their range. At first they mocked the supposed foolishness. But, as the Nazgûl continued swooping near the city and uttering cries of death, their morale dropped. The Mordor host then used their siege engines to launch stones at the city, many of which burst into flame as they came crashing down. Then, the heads of all those that had been slain in battle were flung over the city. The whole first level was soon in flames.
+### Prelude
+
+According to Sauron's plan to find his [One Ring](/wiki/The_One_Ring) and conquer [Gondor](/wiki/Gondor), on [20 June](/wiki/20_June) {{TA|3018|n}} he sent the [Lord of the Nazgûl](/wiki/Witch-king) to [attack](/wiki/Sauron's_attack_on_Osgiliath) [Osgiliath](/wiki/Osgiliath).
+
+> Reference: {{App|Great}}
+
+Although the chief and secret purpose of the battle was to release the [Nazgûl](/wiki/Nazgûl) for the hunt, it also served to test [Denethor](/wiki/Denethor)'s strength and to destroy the bridge across the river.
+
+> Reference: {{UT|Hunt}}
+
+For months thereafter Sauron continued to amass his forces in Mordor.
+
+> Reference: {{TT|IV4}}
+
+However, the deliberate pace of his preparations was thrown into turmoil on [6 March](/wiki/6_March) {{TA|3019|n}}
+
+> Reference: when Aragorn looked into the [Orthanc-stone](/wiki/Orthanc-stone) and revealed himself, the heir of [Isildur](/wiki/Isildur), and [Andúril](/wiki/Andúril) to Sauron.<ref>{{RK|V2}}
+
+In response Sauron ordered all of his ready forces to immediately prepare to take the capital city of Gondor.
+
+[Gandalf](/wiki/Gandalf) arrived with [Pippin](/wiki/Peregrin_Took) at Minas Tirith on [9 March](/wiki/9_March).
+
+> Reference: Most of the citizens were sent south and west, except those skilled in the arts of healing and boys who refused to leave. The same day, nearly 3,000 men from [Belfalas](/wiki/Belfalas), [Dol Amroth](/wiki/Dol_Amroth) and other places arrived to assist the garrison. However, it was less than a tenth of what was needed. Many of those that were needed from [Lebennin](/wiki/Lebennin) and Belfalas were holding off the [Black Fleet](/wiki/Corsairs) of [Umbar](/wiki/Umbar). As evening drew on darkness began flowing out of Mordor.<ref>{{RK|V1}}
+
+On [10 March](/wiki/10_March), the [Dawnless Day](/wiki/Dawnless_Day),
+
+> Reference: Gandalf saved [Faramir](/wiki/Faramir) as he was pursued closely by the Nazgûl.  Denethor, upon hearing the report of his son on the doings in [Ithilien](/wiki/Ithilien), and of his allowing the Ring-bearer to go free, reprimanded him for his decision. He also did not share his son's opinion that Osgiliath was a liability. Faramir accepted the dangerous, perhaps suicidal, charge of defending the ruined city and the [Rammas Echor](/wiki/Rammas_Echor), riding for Osgiliath.<ref name="Siege">{{RK|V4}}
+
+From the [Morannon](/wiki/Morannon) an army came forth, took [Cair Andros](/wiki/Cair_Andros), and entered [Anórien](/wiki/Anórien). In the evening a host issued from [Minas Morgul](/wiki/Minas_Morgul) and headed towards Osgiliath.<ref name="Great" />
+
+### Battles at Osgiliath and the Rammas Echor
+
+On the morning of [11 March](/wiki/11_March)<ref name="Great" /> the Lord of the Nazgûl led the assault upon the western side of Osgiliath. Many boats had been built in secret which allowed them to swiftly overwhelm the defenders, who despite their fierce defence, could only do minimal casualties to the forces arrayed against them.  On [12 March](/wiki/12_March)<ref name="Great" /> Faramir retreated to the Rammas Echor. The wall did not hold long as the invaders blasted many breaches through the defences. Gandalf, upon learning the Lord of the Nazgûl was on the field, went from the city to assist the beleaguered forces. On [13 March](/wiki/13_March),<ref name="Great" /> as Faramir retired to the city he fell wounded while battling against an Easterling champion. Only a charge by Prince [Imrahil](/wiki/Imrahil) and the Knights of [Dol Amroth](/wiki/Dol_Amroth) saved him. As the defenders retreated to the city, a sortie of cavalry sent out by Denethor scattered the pursuit and allowed them to come in safely. Denethor, upon seeing his son wounded and unconscious, lost his will to fight and gave no more thought to the defence of his city.<ref name="Siege" />
+
+### The Siege
+
+The defenders of Minas Tirith watched all day on [14 March](/wiki/14_March)<ref name="Great" /> as the hosts of Mordor dug pits and set up siege weapons beyond their range. At first they mocked the supposed foolishness. But, as the Nazgûl continued swooping near the city and uttering cries of death, their morale dropped. The Mordor host then used their siege engines to launch stones at the city, many of which burst into flame as they came crashing down. Then, the heads of all those that had been slain in battle were flung over the city. The whole first level was soon in flames.
 
 Seeing that the defenders' will was already broken, near midnight the Lord of the Nazgûl launched his assault upon the city. Swathes of defenders fled to the higher levels, but enough stayed at their posts that many attackers were killed trying to reach the walls. Most of the siege towers were also destroyed as they rolled forward. These defenders were soon overrun, however, and either fled or were slaughtered. Breaching explosives were set upon the wall, and flashes of fire and deep rumbling roared in the night as the host of Mordor began blasting down the wall. The Witch-king moved in to conquer the first level himself.
 
-The hardest thrust was made against the [Great Gate](../G/Great_Gate_of_Minas_Tirith.md). The Witch-king rode beside the battering ram [Grond](<../G/Grond_(battering_ram).md>). When it began to strike the gate, the Witch-King cried spells that reinforced it and weakened the gate; in only three strikes the gate was broken. All fled but Gandalf, who stood defiant. The Lord of the Nazgûl mocked him and drew his sword, flames coursing down the blade; however, at this moment the winds began to blow away the clouds Sauron had gathered over Gondor, a cock crowed and horns blown in the north heralded the coming of the Rohirrim. The Lord of the Nazgûl left to deal with the Riders of [Rohan](../R/Rohan.md) and the [Battle of Pelennor Fields](../B/Battle_of_the_Pelennor_Fields.md) ensued. The siege was broken during the battle.<sup id="cite_ref-Siege_6-2" class="reference"><a href="#cite_note-Siege-6">[6]</a></sup>
+The hardest thrust was made against the [Great Gate](/wiki/Great_Gate_of_Minas_Tirith). The Witch-king rode beside the battering ram [Grond](/wiki/Grond_(battering_ram)). When it began to strike the gate, the Witch-King cried spells that reinforced it and weakened the gate; in only three strikes the gate was broken. All fled but Gandalf, who stood defiant. The Lord of the Nazgûl mocked him and drew his sword, flames coursing down the blade; however, at this moment the winds began to blow away the clouds Sauron had gathered over Gondor, a cock crowed and horns blown in the north heralded the coming of the Rohirrim. The Lord of the Nazgûl left to deal with the Riders of [Rohan](/wiki/Rohan) and the [Battle of Pelennor Fields](/wiki/Battle_of_the_Pelennor_Fields) ensued. The siege was broken during the battle.<ref name="Siege" />
 
-## External links {#External_links}
+## External links
 
-- <a class="external text" href="https://acoup.blog/2019/05/10/collections-the-siege-of-gondor/" rel="noreferrer noopener" target="_blank">Bret Devereaux, The Siege of Gondor</a>
+*[https://acoup.blog/2019/05/10/collections-the-siege-of-gondor/ Bret Devereaux, The Siege of Gondor]
 
-<span></span>
-
-## References {#References}
-
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-Great-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Great_1-0">1.0</a></sup> <sup><a href="#cite_ref-Great_1-1">1.1</a></sup> <sup><a href="#cite_ref-Great_1-2">1.2</a></sup> <sup><a href="#cite_ref-Great_1-3">1.3</a></sup> <sup><a href="#cite_ref-Great_1-4">1.4</a></sup> <sup><a href="#cite_ref-Great_1-5">1.5</a></sup> <sup><a href="#cite_ref-Great_1-6">1.6</a></sup> <sup><a href="#cite_ref-Great_1-7">1.7</a></sup> <sup><a href="#cite_ref-Great_1-8">1.8</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Great Years&#34;</span>
-</li>
-<li id="cite_note-Hunt-2"><span class="mw-cite-backlink"><a href="#cite_ref-Hunt_2-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Hunt_for_the_Ring.md" title="The Hunt for the Ring">The Hunt for the Ring</a>&#34;</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../O/Of_Herbs_and_Stewed_Rabbit.md" title="Of Herbs and Stewed Rabbit">Of Herbs and Stewed Rabbit</a>&#34;</span>
-</li>
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Passing_of_the_Grey_Company.md" title="The Passing of the Grey Company">The Passing of the Grey Company</a>&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Minas_Tirith_(chapter).md" title="Minas Tirith (chapter)">Minas Tirith</a>&#34;</span>
-</li>
-<li id="cite_note-Siege-6"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Siege_6-0">6.0</a></sup> <sup><a href="#cite_ref-Siege_6-1">6.1</a></sup> <sup><a href="#cite_ref-Siege_6-2">6.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Siege_of_Gondor.md" title="The Siege of Gondor">The Siege of Gondor</a>&#34;</span>
-</li>
-</ol></div>
+{{references}}

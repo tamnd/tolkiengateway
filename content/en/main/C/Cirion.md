@@ -2,178 +2,130 @@
 title: "Cirion"
 page_id: 1736
 namespace: 0
-revision_id: 438712
-timestamp: "2026-05-22T08:46:39Z"
+revision_id: 449549
 source_url: "https://tolkiengateway.net/wiki/Cirion"
-content_sha256: 717f31e31095d73b72461ab69466bfab6c35988ffbde7cf0e16503ce6cb64832
+content_sha256: 971f955e0043103b0cac03cde23f7eb782efb84a1204a80f11bb8eca3395aaed
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
-  - "Pronounced articles"
   - "Gondorians"
   - "House of Húrin"
   - "Ruling stewards"
   - "Sindarin names"
   - "Third Age characters"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Cirion"
-    url: "https://www.ardapedia.org/wiki/Cirion"
-  - lang: "fi"
-    name: "suomi"
-    title: "Cirion"
-    url: "https://kontu.wiki/Cirion"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo:personnages:hommes:3a:dunedain:gondoriens:cirion"
-    url: "https://www.tolkiendil.com/encyclo:personnages:hommes:3a:dunedain:gondoriens:cirion"
-images:
-  - "Alan_Lee_-_Cirion.jpg"
-  - "Sound-icon.png"
-  - "Cirion.mp3"
-  - "The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg"
 infobox:
-  - label: "Titles"
-    value: "Ruling Steward"
-  - label: "Location"
-    value: "Gondor"
-  - label: "Language"
-    value: "Westron, Sindarin, Quenya"
-  - label: "Birth"
-    value: "T.A. 2449"
-  - label: "Rule"
-    value: "T.A. 2489 - 2567 (78 years)"
-  - label: "Death"
-    value: "T.A. 2567 (aged 118);"
-  - label: "House"
-    value: "House of Húrin"
-  - label: "Parentage"
-    value: "Boromir"
-  - label: "Children"
-    value: "Hallas"
-  - label: "Gender"
-    value: "Male"
-  - label: "Gallery"
-    value: "Images of Cirion"
----
+  age: "118"
+  birth: "{{TA|2449}}"
+  caption: "\"Cirion\" by [[Alan Lee]]"
+  children: "[[Hallas]]"
+  death: "{{TA|2567}}"
+  gender: "Male"
+  house: "[[House of Húrin]]"
+  image: "Alan Lee - Cirion.jpg"
+  language: "[[Westron]], [[Sindarin]], [[Quenya]]"
+  location: "[[Gondor]]"
+  name: "Cirion"
+  parentage: "[[Boromir (Steward of Gondor)|Boromir]]"
+  people: "[[Gondorians|Gondorian]]"
+  rule: "{{TA|2489}} - {{TA|2567|n}} (78 years)"
+  titles: "[[Ruling Steward]]"
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Alan_Lee_-_Cirion.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/3/37/Alan_Lee_-_Cirion.jpg/320px-Alan_Lee_-_Cirion.jpg" decoding="async" loading="lazy" width="320" height="218" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/37/Alan_Lee_-_Cirion.jpg/480px-Alan_Lee_-_Cirion.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/3/37/Alan_Lee_-_Cirion.jpg/640px-Alan_Lee_-_Cirion.jpg 2x" data-file-width="4096" data-file-height="2788"/></a><figcaption>&#34;Cirion&#34; by <a href="../A/Alan_Lee.md" title="Alan Lee">Alan Lee</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../G/Gondorians.md" title="Gondorians">Gondorian</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Cirion</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Titles</th><td class="tg-infobox-data"><a class="mw-redirect" href="../R/Ruling_Steward.md" title="Ruling Steward">Ruling Steward</a></td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a href="../G/Gondor.md" title="Gondor">Gondor</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../W/Westron.md" title="Westron">Westron</a>, <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a>, <a href="../Q/Quenya.md" title="Quenya">Quenya</a></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2449.md" title="Third Age 2449">2449</a></td></tr><tr><th scope="row" class="tg-infobox-label">Rule</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2489.md" title="Third Age 2489">2489</a> - <a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a> (78 years)</td></tr><tr><th scope="row" class="tg-infobox-label">Death</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a> (aged 118)<br/></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Family</span></th></tr><tr><th scope="row" class="tg-infobox-label">House</th><td class="tg-infobox-data"><a href="../H/House_of_Húrin.md" title="House of Húrin">House of Húrin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Parentage</th><td class="tg-infobox-data"><a href="../B/Boromir_(Steward_of_Gondor).md" title="Boromir (Steward of Gondor)">Boromir</a></td></tr><tr><th scope="row" class="tg-infobox-label">Children</th><td class="tg-infobox-data"><a href="../H/Hallas.md" title="Hallas">Hallas</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male</td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Cirion.md" title="Category:Images of Cirion">Images of Cirion</a></td></tr></tbody></table>
+**Cirion** was the twelfth [Ruling Steward](/wiki/Ruling_Steward) of [Gondor](/wiki/Gondor).
 
-**Cirion** was the twelfth [Ruling Steward](../R/Ruling_Steward.md) of [Gondor](../G/Gondor.md).
+## History
 
-## History {#History}
+Cirion was born in the year {{TA|2449|n}} of the [Third Age](/wiki/Third_Age).
 
-Cirion was born in the year [2449](../T/Third_Age_2449.md) of the [Third Age](../T/Third_Age.md).<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> Despite his father's recent victories, Cirion inherited a shrunken kingdom upon assuming the Stewardship in [T.A.](../T/Third_Age.md) [2489](../T/Third_Age_2489.md);<sup id="cite_ref-South_2-0" class="reference"><a href="#cite_note-South-2">[2]</a></sup> [Ithilien](../I/Ithilien.md) was deserted, the [Corsairs of Umbar](Corsairs_of_Umbar.md) again raided [the coasts](../O/Outlands.md) while the population of [Calenardhon](Calenardhon.md) was diminishing. All he could do was directing all his power to defend his borders.<sup id="cite_ref-gondor_3-0" class="reference"><a href="#cite_note-gondor-3">[3]</a></sup>
+> Reference: {{PM|Elendil}}, p. 205
 
-### Threat from the North {#Threat_from_the_North}
+Despite his father's recent victories, Cirion inherited a shrunken kingdom upon assuming the Stewardship in {{TA|2489}};
 
-One of Cirion's main concerns was the threat of invasion from the north, where the forts along the [Anduin](../A/Anduin.md) had long been abandoned. He stationed a few men there and sent scouts into the area between [Mirkwood](../M/Mirkwood.md) and [Dagorlad](../D/Dagorlad.md). Cirion's spies discovered new enemies, the [Balchoth](../B/Balchoth.md), steadily migrating in from the [East](../E/East.md). Cirion was hard put to it to hold the line of the [Anduin](../A/Anduin.md).<sup id="cite_ref-gondor_3-1" class="reference"><a href="#cite_note-gondor-3">[3]</a></sup>
+> Reference: [Ithilien](/wiki/Ithilien) was deserted, the [Corsairs of Umbar](/wiki/Corsairs_of_Umbar) again raided [the coasts](/wiki/Outlands) while the population of [Calenardhon](/wiki/Calenardhon) was diminishing. All he could do was directing all his power to defend his borders.<ref name=gondor>{{App|Stewards}}
 
-After the winter of [2509](../T/Third_Age_2509.md), reports came to Cirion that hosts of men were mustering along the southern edge of Mirkwood with plans to invade Gondor. Desperately, Cirion dispatched several messengers to the [Éothéod](../_/Éothéod.md), who were old allies of Gondor but had removed to the far north near the sources of the Anduin.
+### Threat from the North
 
-Six volunteer riders were chosen to attempt the nine hundred and fifty mile journey through [Calenardhon](Calenardhon.md), over the [Undeeps](../U/Undeeps.md), and past the shadow of [Dol Guldur](../D/Dol_Guldur.md). Only one, [Borondir](../B/Borondir.md), got through to [Framsburg](../F/Framsburg.md) when he delivered his message to King [Eorl](../E/Eorl.md) the Young.
+One of Cirion's main concerns was the threat of invasion from the north, where the forts along the [Anduin](/wiki/Anduin) had long been abandoned. He stationed a few men there and sent scouts into the area between [Mirkwood](/wiki/Mirkwood) and [Dagorlad](/wiki/Dagorlad).
 
-### Battle of the Fields of Celebrant {#Battle_of_the_Fields_of_Celebrant}
+Cirion's spies discovered new enemies, the [Balchoth](/wiki/Balchoth), steadily migrating in from the [East](/wiki/East). Cirion was hard put to it to hold the line of the [Anduin](/wiki/Anduin).
 
-Knowing that there was scant chance of his message arriving, and not knowing if the Éothéod would respond, Cirion gathered as great a strength as he could and prepared to lead it himself against the threat, while leaving his son [Hallas](../H/Hallas.md) in command at [Minas Tirith](../M/Minas_Tirith.md).
+> Reference: After the winter of {{TA|2509|n}}, reports came to Cirion that hosts of men were mustering along the southern edge of Mirkwood with plans to invade Gondor.  Desperately, Cirion dispatched several messengers to the [Éothéod](/wiki/Éothéod), who were old allies of Gondor but had removed to the far north near the sources of the Anduin.
 
-However, as Cirion led his forces north, the Balchoth crossed the Anduin on rafts and overpowered the defenders. Cirion's army was cut off and driven north over the [Limlight](../L/Limlight.md). Then came a sudden attack by a horde of [Orcs](../O/Orcs_of_the_Misty_Mountains.md) descending from the [Misty Mountains](../M/Misty_Mountains.md), which pressed Cirion towards the Anduin. Hope was failing when suddenly the horns of Eorl's riders were heard and the fortunes of the [Battle of the Field of Celebrant](../B/Battle_of_the_Field_of_Celebrant.md) were reversed. Eorl the Young and his riders swept away the enemy, pursuing the Balchoth across the fields of Calenardhon.<sup id="cite_ref-gondor_3-2" class="reference"><a href="#cite_note-gondor-3">[3]</a></sup><sup id="cite_ref-Cirion_4-0" class="reference"><a href="#cite_note-Cirion-4">[4]</a></sup>
+Six volunteer riders were chosen to attempt the nine-hundred-and-fifty-mile journey through [Calenardhon](/wiki/Calenardhon), over the [Undeeps](/wiki/Undeeps), and past the shadow of [Dol Guldur](/wiki/Dol_Guldur). Only one, [Borondir](/wiki/Borondir), got through to [Framsburg](/wiki/Framsburg) when he delivered his message to King [Eorl](/wiki/Eorl) the Young.
 
-### Founding of Rohan {#Founding_of_Rohan}
+### Battle of the Fields of Celebrant
 
-After the great victory, Cirion parted from Eorl but asked him to meet him again in three months upon the banks of the [Mering Stream](../M/Mering_Stream.md). When they met again, Cirion had caused the overgrown path up [Amon Anwar](../H/Halifirien.md) to be cleared, and the two men with their parties ascended the hill.
+Knowing that there was scant chance of his message arriving, and not knowing if the Éothéod would respond, Cirion gathered as great a strength as he could and prepared to lead it himself against the threat, while leaving his son [Hallas](/wiki/Hallas) in command at [Minas Tirith](/wiki/Minas_Tirith).
 
-Prior reaching the top, Cirion revealed his resolution, to offer to Eorl the land of Calenardhon for him and his people, in perpetual alliance with Gondor. Eorl accepted, in acknowledgment of Cirion's wisdom and friendship. The group then continued to climb and, at the summit, Cirion revealed the tomb of [Elendil](../E/Elendil.md). Before witnesses (Cirion’s son [Hallas](../H/Hallas.md), the [Prince](../P/Princes_of_Dol_Amroth.md) of [Dol Amroth](../D/Dol_Amroth.md), and two other [Councilors of Gondor](Council_of_Gondor.md)), Cirion pledged his bond with Eorl. In return, Eorl swore the [Oath of Eorl](../O/Oath_of_Eorl.md) and became the first [King of Rohan](../K/King_of_Rohan.md).<sup id="cite_ref-Cirion_4-1" class="reference"><a href="#cite_note-Cirion-4">[4]</a></sup>
+However, as Cirion led his forces north, the Balchoth crossed the Anduin on rafts and overpowered the defenders. Cirion's army was cut off and driven north over the [Limlight](/wiki/Limlight). Then came a sudden attack by a horde of [Orcs](/wiki/Orcs_of_the_Misty_Mountains) descending from the [Misty Mountains](/wiki/Misty_Mountains), which pressed Cirion towards the Anduin. Hope was failing when suddenly the horns of Eorl's riders were heard and the fortunes of the [Battle of the Field of Celebrant](/wiki/Battle_of_the_Field_of_Celebrant) were reversed. Eorl the Young and his riders swept away the enemy, pursuing the Balchoth across the fields of Calenardhon.<ref name=gondor/><ref name="Cirion">{{UT|Eorl}}
 
-When [Rohan](../R/Rohan.md) was founded, Cirion judged that the "Tradition of Isildur" was now made void: The hallow was no longer "at the midpoint" and Gondor was not the Kingdom as it was when Isildur spoke. Cirion removed the casket that Isildur had set within the mound and sent it to the [Hallows](../H/Hallows.md) of [Minas Tirith](../M/Minas_Tirith.md).<sup id="cite_ref-Tradition_5-0" class="reference"><a href="#cite_note-Tradition-5">[5]</a></sup>
+### Founding of Rohan
 
-After Cirion's death at [2567](../T/Third_Age_2567.md), he was succeeded by his son Hallas.<sup id="cite_ref-South_2-1" class="reference"><a href="#cite_note-South-2">[2]</a></sup>
+After the great victory, Cirion parted from Eorl but asked him to meet him again in three months upon the banks of the [Mering Stream](/wiki/Mering_Stream). When they met again, Cirion had caused the overgrown path up [Amon Anwar](/wiki/Halifirien) to be cleared, and the two men with their parties ascended the hill.
 
-## Etymology {#Etymology}
+Prior reaching the top, Cirion revealed his resolution, to offer to Eorl the land of Calenardhon for him and his people, in perpetual alliance with Gondor. Eorl accepted, in acknowledgment of Cirion's wisdom and friendship. The group then continued to climb and, at the summit, Cirion revealed the tomb of [Elendil](/wiki/Elendil). Before witnesses (Cirion’s son [Hallas](/wiki/Hallas), the [Prince](/wiki/Princes_of_Dol_Amroth) of [Dol Amroth](/wiki/Dol_Amroth), and two other [Councilors of Gondor](/wiki/Council_of_Gondor)), Cirion pledged his bond with Eorl. In return, Eorl swore the [Oath of Eorl](/wiki/Oath_of_Eorl) and became the first [King of Rohan](/wiki/King_of_Rohan).
 
-<div style="right: 0px; clear: right; float:right; margin: 0px 0px 10px 10px;">
-<table style="border:var(--tg-border-base); background-color:var(--tg-color-surface-2); font-size: 0.8em; line-height: 1.5;border-radius:var(--tg-border-radius-large);" width="275px">
-<tbody><tr>
-<td style="text-align:center; padding-bottom:3px" colspan="2"></td>
-</tr>
-<tr>
-<td rowspan="2"><span class="plainlinks"><span typeof="mw:File"><a href="../../file/C/Cirion.mp3.md" title="File:Cirion.mp3"><img src="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/38px-Sound-icon.png" decoding="async" loading="lazy" width="38" height="29" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/57px-Sound-icon.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/76px-Sound-icon.png 2x" data-file-width="128" data-file-height="96"/></a></span></span></td>
-<td style="text-align:center"><b><a href="../../file/C/Cirion.mp3.md" title="File:Cirion.mp3">File:Cirion.mp3</a></b></td>
-</tr>
-<tr>
-<td style="font-size: small; padding-bottom: 3px; text-align:center;">By <a href="https://tolkiengateway.net/wiki/User:Ardamir" title="User:Ardamir">Ardamir</a>. (<a class="extiw" href="http://en.wikipedia.org/wiki/Media_help" title="wikipedia:Media help">Media help</a>)</td>
-</tr>
-</tbody></table>
-</div>
+> Reference: When [Rohan](/wiki/Rohan) was founded, Cirion judged that the "Tradition of [Isildur](/wiki/Isildur)" was now made void: The hallow was no longer "at the midpoint" and Gondor was not the Kingdom as it was when [Isildur](/wiki/Isildur) spoke. Cirion removed the casket that Isildur had set within the mound and sent it to the [Hallows](/wiki/Hallows) of [Minas Tirith](/wiki/Minas_Tirith).<ref name="Tradition">{{UT|Tradition}}
 
-*Cirion* is apparently [Sindarin](../S/Sindarin.md), but it was never glossed. [David Salo](../D/David_Salo.md) suggested it could mean "Shipman, sailor".<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup>
+After Cirion's death at {{TA|2567|n}}, he was succeeded by his son Hallas.
 
-## Genealogy {#Genealogy}
+> Reference: {{App|South}}
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../D/Denethor_I.md" title="Denethor I">Denethor I</a><br/><small><i><a href="../T/Third_Age_2375.md" title="Third Age 2375">2375</a> - <a href="../T/Third_Age_2477.md" title="Third Age 2477">2477</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><i>two daughters</i><br/><small><i>unknown</i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Boromir_(Steward_of_Gondor).md" title="Boromir (Steward of Gondor)">Boromir</a><br/><small><i><a href="../T/Third_Age_2410.md" title="Third Age 2410">2410</a> - <a href="../T/Third_Age_2489.md" title="Third Age 2489">2489</a></i></small></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>CIRION</b><br/><small><i><a href="../T/Third_Age_2449.md" title="Third Age 2449">2449</a> - <a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a></i></small></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../H/Hallas.md" title="Hallas">Hallas</a><br/><small><i><a href="../T/Third_Age_2480.md" title="Third Age 2480">2480</a> - <a href="../T/Third_Age_2605.md" title="Third Age 2605">2605</a></i></small></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../H/Húrin_II.md" title="Húrin II">Húrin II</a><br/><small><i><a href="../T/Third_Age_2515.md" title="Third Age 2515">2515</a> - <a href="../T/Third_Age_2628.md" title="Third Age 2628">2628</a></i></small></td></tr><tr align="center"></tr>
-</tbody></table></div>
+## Etymology
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+{{Pronounce|Cirion.mp3|Ardamir}}
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/bc/The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg/300px-The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg" decoding="async" loading="lazy" width="300" height="266" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/bc/The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg/450px-The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/bc/The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg/600px-The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg 2x" data-file-width="1110" data-file-height="984"/></a><figcaption><i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i> tapestry: The Oath of Eorl</figcaption></figure>
+*Cirion* is apparently [Sindarin](/wiki/Sindarin), but it was never glossed. [David Salo](/wiki/David_Salo) suggested it could mean "Shipman, sailor".
 
-<b>2012: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+> Reference: {{HM|GS}}, pp. 245, 346
 
-<dl><dd>A statue of Eorl and Cirion is erected near the site of their first meeting. A tapestry called &#34;The Oath of Eorl&#34; showing Cirion is found in the Mead Hall of <a href="../A/Aldburg.md" title="Aldburg">Aldburg</a>.</dd></dl>
+## Genealogy
 
-<span></span>
+{{familytree/start}}
 
-## References {#References}
+{{familytree | | | DEN | | |DEN=[Denethor I](/wiki/Denethor_I)<br/><small>*{{TA|2375|n}} - {{TA|2477|n}}*</small>}}
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;VII. <a href="../T/The_Heirs_of_Elendil.md" title="The Heirs of Elendil">The Heirs of Elendil</a>&#34;, p. 205</span>
-</li>
-<li id="cite_note-South-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-South_2-0">2.0</a></sup> <sup><a href="#cite_ref-South_2-1">2.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;The Realms in Exile&#34;, &#34;The Southern Line: Heirs of Anarion&#34;</span>
-</li>
-<li id="cite_note-gondor-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-gondor_3-0">3.0</a></sup> <sup><a href="#cite_ref-gondor_3-1">3.1</a></sup> <sup><a href="#cite_ref-gondor_3-2">3.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, &#34;The Stewards&#34;</span>
-</li>
-<li id="cite_note-Cirion-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Cirion_4-0">4.0</a></sup> <sup><a href="#cite_ref-Cirion_4-1">4.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="Cirion_and_Eorl_and_the_Friendship_of_Gondor_and_Rohan.md" title="Cirion and Eorl and the Friendship of Gondor and Rohan">Cirion and Eorl and the Friendship of Gondor and Rohan</a>&#34;, &#34;(iii) Cirion and Eorl&#34;</span>
-</li>
-<li id="cite_note-Tradition-5"><span class="mw-cite-backlink"><a href="#cite_ref-Tradition_5-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="Cirion_and_Eorl_and_the_Friendship_of_Gondor_and_Rohan.md" title="Cirion and Eorl and the Friendship of Gondor and Rohan">Cirion and Eorl and the Friendship of Gondor and Rohan</a>&#34;, &#34;(iv) The Tradition of Isildur&#34;</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../D/David_Salo.md" title="David Salo">David Salo</a> (<a href="../_/2004.md" title="2004">2004</a>), <i><a href="../A/A_Gateway_to_Sindarin.md" title="A Gateway to Sindarin">A Gateway to Sindarin</a></i>, pp. 245, 346</span>
-</li>
-</ol></div>
+{{familytree | |,|-|^|-|.| |}}
 
-<div class="tg-seq"><table class="tg-seq-table wikitable wikitable--border">
-<tbody><tr class="tg-seq-head"><td><div class="tg-seq-label">Born</div><div class="tg-seq-value"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2449.md" title="Third Age 2449">2449</a></div></td><td><div class="tg-seq-title">Cirion</div><div class="tg-seq-label"><a href="../H/House_of_Húrin.md" title="House of Húrin">House of Húrin</a></div></td><td><div class="tg-seq-label">Died</div><div class="tg-seq-value"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../B/Boromir_(Steward_of_Gondor).md" title="Boromir (Steward of Gondor)">Boromir</a></div></td><td width="45%"><div class="tg-seq-value">12th <a class="mw-redirect" href="../R/Ruling_Steward.md" title="Ruling Steward">Ruling Steward of Gondor</a></div><div class="tg-seq-label"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2489.md" title="Third Age 2489">2489</a> - <a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a></div></td><td width="27.5%"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../H/Hallas.md" title="Hallas">Hallas</a></div></td></tr>
-</tbody></table></div>
+{{familytree | DAU | | BOR |DAU=*two daughters*<br/><small>*unknown*</small>|BOR=[Boromir](/wiki/Boromir_(Steward_of_Gondor))<br/><small>*{{TA|2410|n}} - {{TA|2489|n}}*</small>}}
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="2"><b>The Southern Line and the Heirs of <a href="../A/Anárion.md" title="Anárion">Anárion</a></b>
-</th></tr>
-<tr>
-<td align="right" style="background:var(--tg-color-surface-3); font-size: 90%; padding-left: 4px; padding-right: 4px;"><b><a class="mw-redirect" href="../K/Kings_of_Gondor.md" title="Kings of Gondor">Kings of Gondor</a>:</b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../E/Elendil.md" title="Elendil">Elendil</a>  (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3320.md" title="Second Age 3320">3320</a> - <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></i>) · <a href="../I/Isildur.md" title="Isildur">Isildur</a>  (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a> - <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2.md" title="Third Age 2">2</a></i>) and <a href="../A/Anárion.md" title="Anárion">Anárion</a>  (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3320.md" title="Second Age 3320">3320</a> - <a href="../S/Second_Age_3440.md" title="Second Age 3440">3440</a></i>) · <a href="../M/Meneldil.md" title="Meneldil">Meneldil</a> (<i><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2.md" title="Third Age 2">2</a> - <a href="../T/Third_Age_158.md" title="Third Age 158">158</a></i>) · <a href="Cemendur_(King_of_Gondor).md" title="Cemendur (King of Gondor)">Cemendur</a> (<i><a href="../T/Third_Age_158.md" title="Third Age 158">158</a> - <a href="../T/Third_Age_238.md" title="Third Age 238">238</a></i>) · <a href="../E/Eärendil_(King_of_Gondor).md" title="Eärendil (King of Gondor)">Eärendil</a> (<i><a href="../T/Third_Age_238.md" title="Third Age 238">238</a> - <a href="../T/Third_Age_324.md" title="Third Age 324">324</a></i>) · <a href="../A/Anardil_(King_of_Gondor).md" title="Anardil (King of Gondor)">Anardil</a> (<i><a href="../T/Third_Age_324.md" title="Third Age 324">324</a> - <a href="../T/Third_Age_411.md" title="Third Age 411">411</a></i>) · <a href="../O/Ostoher.md" title="Ostoher">Ostoher</a> (<i><a href="../T/Third_Age_411.md" title="Third Age 411">411</a> - <a href="../T/Third_Age_492.md" title="Third Age 492">492</a></i>) · <a href="../R/Rómendacil_I.md" title="Rómendacil I">Rómendacil I</a> (<i><a href="../T/Third_Age_492.md" title="Third Age 492">492</a> - <a href="../T/Third_Age_541.md" title="Third Age 541">541</a></i>) · <a href="../T/Turambar_(King_of_Gondor).md" title="Turambar (King of Gondor)">Turambar</a> (<i><a href="../T/Third_Age_541.md" title="Third Age 541">541</a> - <a href="../T/Third_Age_667.md" title="Third Age 667">667</a></i>) · <a href="../A/Atanatar_I.md" title="Atanatar I">Atanatar I</a> (<i><a href="../T/Third_Age_667.md" title="Third Age 667">667</a> - <a href="../T/Third_Age_748.md" title="Third Age 748">748</a></i>) · <a href="../S/Siriondil_(King_of_Gondor).md" title="Siriondil (King of Gondor)">Siriondil</a> (<i><a href="../T/Third_Age_748.md" title="Third Age 748">748</a> - <a href="../T/Third_Age_830.md" title="Third Age 830">830</a></i>) · <a href="../T/Tarannon_Falastur.md" title="Tarannon Falastur">Tarannon Falastur</a> (<i><a href="../T/Third_Age_830.md" title="Third Age 830">830</a> - <a href="../T/Third_Age_913.md" title="Third Age 913">913</a></i>) · <a href="../E/Eärnil_I.md" title="Eärnil I">Eärnil I</a> (<i><a href="../T/Third_Age_913.md" title="Third Age 913">913</a> - <a href="../T/Third_Age_936.md" title="Third Age 936">936</a></i>) · <a href="Ciryandil.md" title="Ciryandil">Ciryandil</a> (<i><a href="../T/Third_Age_936.md" title="Third Age 936">936</a> - <a href="../T/Third_Age_1015.md" title="Third Age 1015">1015</a></i>) · <a href="../H/Hyarmendacil_I.md" title="Hyarmendacil I">Hyarmendacil I</a> (<i><a href="../T/Third_Age_1015.md" title="Third Age 1015">1015</a> - <a href="../T/Third_Age_1149.md" title="Third Age 1149">1149</a></i>) · <a href="../A/Atanatar_II.md" title="Atanatar II">Atanatar II Alcarin</a> (<i><a href="../T/Third_Age_1149.md" title="Third Age 1149">1149</a> - <a href="../T/Third_Age_1226.md" title="Third Age 1226">1226</a></i>) · <a href="../N/Narmacil_I.md" title="Narmacil I">Narmacil I</a> (<i><a href="../T/Third_Age_1226.md" title="Third Age 1226">1226</a> - <a href="../T/Third_Age_1294.md" title="Third Age 1294">1294</a></i>) · <a href="Calmacil_(King_of_Gondor).md" title="Calmacil (King of Gondor)">Calmacil</a> (<i><a href="../T/Third_Age_1294.md" title="Third Age 1294">1294</a> - <a href="../T/Third_Age_1304.md" title="Third Age 1304">1304</a></i>) · <a href="../R/Rómendacil_II.md" title="Rómendacil II">Rómendacil II</a> (<i><a href="../T/Third_Age_1304.md" title="Third Age 1304">1304</a> - <a href="../T/Third_Age_1366.md" title="Third Age 1366">1366</a></i>) · <a href="../V/Valacar.md" title="Valacar">Valacar</a> (<i><a href="../T/Third_Age_1366.md" title="Third Age 1366">1366</a> - <a href="../T/Third_Age_1432.md" title="Third Age 1432">1432</a></i>) · <a href="../E/Eldacar_(King_of_Gondor).md" title="Eldacar (King of Gondor)">Eldacar</a> (<i><a href="../T/Third_Age_1432.md" title="Third Age 1432">1432</a> - <a href="../T/Third_Age_1437.md" title="Third Age 1437">1437</a></i>) · <a href="Castamir.md" title="Castamir">Castamir the Usurper</a> (<i><a href="../T/Third_Age_1437.md" title="Third Age 1437">1437</a> - <a href="../T/Third_Age_1447.md" title="Third Age 1447">1447</a></i>) · <a href="../E/Eldacar_(King_of_Gondor).md" title="Eldacar (King of Gondor)">Eldacar</a> restored (<i><a href="../T/Third_Age_1447.md" title="Third Age 1447">1447</a> - <a href="../T/Third_Age_1490.md" title="Third Age 1490">1490</a></i>) · <a href="../A/Aldamir.md" title="Aldamir">Aldamir</a> (<i><a href="../T/Third_Age_1490.md" title="Third Age 1490">1490</a> - <a href="../T/Third_Age_1540.md" title="Third Age 1540">1540</a></i>) · <a href="../H/Hyarmendacil_II.md" title="Hyarmendacil II">Hyarmendacil II</a> (<i><a href="../T/Third_Age_1540.md" title="Third Age 1540">1540</a> - <a href="../T/Third_Age_1621.md" title="Third Age 1621">1621</a></i>) · <a href="../M/Minardil.md" title="Minardil">Minardil</a> (<i><a href="../T/Third_Age_1621.md" title="Third Age 1621">1621</a> - <a href="../T/Third_Age_1634.md" title="Third Age 1634">1634</a></i>) · <a href="../T/Telemnar.md" title="Telemnar">Telemnar</a> (<i><a href="../T/Third_Age_1634.md" title="Third Age 1634">1634</a> - <a href="../T/Third_Age_1636.md" title="Third Age 1636">1636</a></i>) · <a href="../T/Tarondor_(King_of_Gondor).md" title="Tarondor (King of Gondor)">Tarondor</a> (<i><a href="../T/Third_Age_1636.md" title="Third Age 1636">1636</a> - <a href="../T/Third_Age_1798.md" title="Third Age 1798">1798</a></i>) · <a href="../T/Telumehtar_Umbardacil.md" title="Telumehtar Umbardacil">Telumehtar Umbardacil</a> (<i><a href="../T/Third_Age_1798.md" title="Third Age 1798">1798</a> - <a href="../T/Third_Age_1850.md" title="Third Age 1850">1850</a></i>) · <a href="../N/Narmacil_II.md" title="Narmacil II">Narmacil II</a> (<i><a href="../T/Third_Age_1850.md" title="Third Age 1850">1850</a> - <a href="../T/Third_Age_1856.md" title="Third Age 1856">1856</a></i>) · <a href="Calimehtar_(King_of_Gondor).md" title="Calimehtar (King of Gondor)">Calimehtar</a> (<i><a href="../T/Third_Age_1856.md" title="Third Age 1856">1856</a> - <a href="../T/Third_Age_1936.md" title="Third Age 1936">1936</a></i>) · <a href="../O/Ondoher.md" title="Ondoher">Ondoher</a> (<i><a href="../T/Third_Age_1936.md" title="Third Age 1936">1936</a> - <a href="../T/Third_Age_1944.md" title="Third Age 1944">1944</a></i>) · <a href="../E/Eärnil_II.md" title="Eärnil II">Eärnil II</a> (<i><a href="../T/Third_Age_1945.md" title="Third Age 1945">1945</a> - <a href="../T/Third_Age_2043.md" title="Third Age 2043">2043</a></i>) · <a href="../E/Eärnur.md" title="Eärnur">Eärnur</a> (<i><a href="../T/Third_Age_2043.md" title="Third Age 2043">2043</a> - <a href="../T/Third_Age_2050.md" title="Third Age 2050">2050</a></i>)
-</td></tr>
-<tr>
-<td align="right" style="background:var(--tg-color-surface-3); font-size: 90%; padding-left: 4px; padding-right: 4px;"><b><a class="mw-redirect" href="../S/Stewards_of_Gondor.md" title="Stewards of Gondor">Stewards of Gondor</a>:</b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../H/Húrin_of_Emyn_Arnen.md" title="Húrin of Emyn Arnen">Húrin of Emyn Arnen</a></i> (<i>c. <a href="../T/Third_Age.md" title="Third Age">T.A.</a> 1630s</i>) · <a href="../P/Pelendur.md" title="Pelendur">Pelendur</a> (<i>before <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_1944.md" title="Third Age 1944">1944</a> - <a href="../T/Third_Age_1998.md" title="Third Age 1998">1998</a></i>) · <i><a href="../V/Vorondil.md" title="Vorondil">Vorondil</a></i> (<i><a href="../T/Third_Age_1998.md" title="Third Age 1998">1998</a> - <a href="../T/Third_Age_2029.md" title="Third Age 2029">2029</a></i>) · <a href="../M/Mardil.md" title="Mardil">Mardil Voronwë</a> (<i><a href="../T/Third_Age_2029.md" title="Third Age 2029">2029</a> - <a href="../T/Third_Age_2080.md" title="Third Age 2080">2080</a></i>) · <a href="../E/Eradan.md" title="Eradan">Eradan</a> (<i><a href="../T/Third_Age_2080.md" title="Third Age 2080">2080</a> - <a href="../T/Third_Age_2116.md" title="Third Age 2116">2116</a></i>) · <a href="../H/Herion.md" title="Herion">Herion</a> (<i><a href="../T/Third_Age_2116.md" title="Third Age 2116">2116</a> - <a href="../T/Third_Age_2148.md" title="Third Age 2148">2148</a></i>) · <a href="../B/Belegorn.md" title="Belegorn">Belegorn</a> (<i><a href="../T/Third_Age_2148.md" title="Third Age 2148">2148</a> - <a href="../T/Third_Age_2204.md" title="Third Age 2204">2204</a></i>) · <a href="../H/Húrin_I.md" title="Húrin I">Húrin I</a> (<i><a href="../T/Third_Age_2204.md" title="Third Age 2204">2204</a> - <a href="../T/Third_Age_2244.md" title="Third Age 2244">2244</a></i>) · <a href="../T/Túrin_I.md" title="Túrin I">Túrin I</a> (<i><a href="../T/Third_Age_2244.md" title="Third Age 2244">2244</a> - <a href="../T/Third_Age_2278.md" title="Third Age 2278">2278</a></i>) · <a href="../H/Hador_(Steward_of_Gondor).md" title="Hador (Steward of Gondor)">Hador</a> (<i><a href="../T/Third_Age_2278.md" title="Third Age 2278">2278</a> - <a href="../T/Third_Age_2395.md" title="Third Age 2395">2395</a></i>) · <a href="../B/Barahir_(Steward_of_Gondor).md" title="Barahir (Steward of Gondor)">Barahir</a> (<i><a href="../T/Third_Age_2395.md" title="Third Age 2395">2395</a> - <a href="../T/Third_Age_2412.md" title="Third Age 2412">2412</a></i>) · <a href="../D/Dior_(Steward_of_Gondor).md" title="Dior (Steward of Gondor)">Dior</a> (<i><a href="../T/Third_Age_2412.md" title="Third Age 2412">2412</a> - <a href="../T/Third_Age_2435.md" title="Third Age 2435">2435</a></i>) · <a href="../D/Denethor_I.md" title="Denethor I">Denethor I</a> (<i><a href="../T/Third_Age_2435.md" title="Third Age 2435">2435</a> - <a href="../T/Third_Age_2477.md" title="Third Age 2477">2477</a></i>) · <a href="../B/Boromir_(Steward_of_Gondor).md" title="Boromir (Steward of Gondor)">Boromir</a> (<i><a href="../T/Third_Age_2477.md" title="Third Age 2477">2477</a> - <a href="../T/Third_Age_2489.md" title="Third Age 2489">2489</a></i>) · <a class="mw-selflink selflink">Cirion</a> (<i><a href="../T/Third_Age_2489.md" title="Third Age 2489">2489</a> - <a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a></i>) · <a href="../H/Hallas.md" title="Hallas">Hallas</a> (<i><a href="../T/Third_Age_2567.md" title="Third Age 2567">2567</a> - <a href="../T/Third_Age_2605.md" title="Third Age 2605">2605</a></i>) · <a href="../H/Húrin_II.md" title="Húrin II">Húrin II</a> (<i><a href="../T/Third_Age_2605.md" title="Third Age 2605">2605</a> - <a href="../T/Third_Age_2628.md" title="Third Age 2628">2628</a></i>) · <a href="../B/Belecthor_I.md" title="Belecthor I">Belecthor I</a> (<i><a href="../T/Third_Age_2628.md" title="Third Age 2628">2628</a> - <a href="../T/Third_Age_2655.md" title="Third Age 2655">2655</a></i>) · <a href="../O/Orodreth_(Steward_of_Gondor).md" title="Orodreth (Steward of Gondor)">Orodreth</a> (<i><a href="../T/Third_Age_2655.md" title="Third Age 2655">2655</a> - <a href="../T/Third_Age_2685.md" title="Third Age 2685">2685</a></i>) · <a href="../E/Ecthelion_I.md" title="Ecthelion I">Ecthelion I</a> (<i><a href="../T/Third_Age_2685.md" title="Third Age 2685">2685</a> - <a href="../T/Third_Age_2698.md" title="Third Age 2698">2698</a></i>) · <a href="../E/Egalmoth_(Steward_of_Gondor).md" title="Egalmoth (Steward of Gondor)">Egalmoth</a> (<i><a href="../T/Third_Age_2698.md" title="Third Age 2698">2698</a> - <a href="../T/Third_Age_2743.md" title="Third Age 2743">2743</a></i>) · <a href="../B/Beren_(Steward_of_Gondor).md" title="Beren (Steward of Gondor)">Beren</a> (<i><a href="../T/Third_Age_2743.md" title="Third Age 2743">2743</a> - <a href="../T/Third_Age_2763.md" title="Third Age 2763">2763</a></i>) · <a href="../B/Beregond_(Steward_of_Gondor).md" title="Beregond (Steward of Gondor)">Beregond</a> (<i><a href="../T/Third_Age_2763.md" title="Third Age 2763">2763</a> - <a href="../T/Third_Age_2811.md" title="Third Age 2811">2811</a></i>) · <a href="../B/Belecthor_II.md" title="Belecthor II">Belecthor II</a> (<i><a href="../T/Third_Age_2811.md" title="Third Age 2811">2811</a> - <a href="../T/Third_Age_2872.md" title="Third Age 2872">2872</a></i>) · <a href="../T/Thorondir.md" title="Thorondir">Thorondir</a> (<i><a href="../T/Third_Age_2872.md" title="Third Age 2872">2872</a> - <a href="../T/Third_Age_2882.md" title="Third Age 2882">2882</a></i>) · <a href="../T/Túrin_II.md" title="Túrin II">Túrin II</a> (<i><a href="../T/Third_Age_2882.md" title="Third Age 2882">2882</a> - <a href="../T/Third_Age_2914.md" title="Third Age 2914">2914</a></i>) · <a href="../T/Turgon_(Steward_of_Gondor).md" title="Turgon (Steward of Gondor)">Turgon</a> (<i><a href="../T/Third_Age_2914.md" title="Third Age 2914">2914</a> - <a href="../T/Third_Age_2953.md" title="Third Age 2953">2953</a></i>) · <a href="../E/Ecthelion_II.md" title="Ecthelion II">Ecthelion II</a> (<i><a href="../T/Third_Age_2953.md" title="Third Age 2953">2953</a> - <a href="../T/Third_Age_2984.md" title="Third Age 2984">2984</a></i>) · <a href="../D/Denethor.md" title="Denethor">Denethor II</a> (<i><a href="../T/Third_Age_2984.md" title="Third Age 2984">2984</a> - <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <i><a href="../F/Faramir.md" title="Faramir">Faramir</a></i> (<i><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_82.md" title="Fourth Age 82">82</a></i>) · <i><a href="../E/Elboron.md" title="Elboron">Elboron</a></i>  (<i><a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_82.md" title="Fourth Age 82">82</a> onwards)</i>
-</td></tr>
-<tr>
-<td align="right" style="background:var(--tg-color-surface-3); font-size: 90%; padding-left: 4px; padding-right: 4px;"><b>Kings of Gondor:</b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Aragorn.md" title="Aragorn">Elessar</a> (<i><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_120.md" title="Fourth Age 120">120</a></i>) · <a href="../E/Eldarion.md" title="Eldarion">Eldarion</a> (<i><a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_120.md" title="Fourth Age 120">120</a> onwards)</i>
-</td></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-3); font-size: 90%;" colspan="2">Non-<a class="mw-redirect" href="../R/Ruling_Steward.md" title="Ruling Steward">ruling stewards</a> are in <i>italics</i>
-</td></tr></tbody></table>
+{{familytree | | | | | |!| |}}
+
+{{familytree | | | | | CIR |CIR=**CIRION**<br/><small>*{{TA|2449|n}} - {{TA|2567|n}}*</small>}}
+
+{{familytree | | | | | |!| |}}
+
+{{familytree | | | | | HAL |HAL=[Hallas](/wiki/Hallas)<br/><small>*{{TA|2480|n}} - {{TA|2605|n}}*</small>}}
+
+{{familytree | | | | | |!| |}}
+
+{{familytree | | | | | HAL |HAL=[Húrin II](/wiki/Húrin_II)<br/><small>*{{TA|2515|n}} - {{TA|2628|n}}*</small>}}
+
+{{familytree/end}}
+
+## Portrayal in adaptations
+
+[thumb|*[[The Lord of the Rings Online](/wiki/File:The_Lord_of_the_Rings_Online_-_The_Oath_of_Eorl.jpg)* tapestry: The Oath of Eorl]]
+
+**2012: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+: A statue of Eorl and Cirion is erected near the site of their first meeting. A tapestry called "The Oath of Eorl" showing Cirion is found in the Mead Hall of [Aldburg](/wiki/Aldburg).
+
+{{references}}
+
+{{seq-start}}
+
+{{seq-head
+
+{{seq
+
+{{seq-end}}
+
+{{rulingstewards}}
+
+[de:Cirion](/wiki/de:Cirion)
+
+[fi:Cirion](/wiki/fi:Cirion)
+
+[fr:encyclo:personnages:hommes:3a:dunedain:gondoriens:cirion](/wiki/fr:encyclo:personnages:hommes:3a:dunedain:gondoriens:cirion)

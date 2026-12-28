@@ -2,64 +2,46 @@
 title: "Budgeford"
 page_id: 1632
 namespace: 0
-revision_id: 430305
-timestamp: "2026-01-13T18:30:10Z"
+revision_id: 449535
 source_url: "https://tolkiengateway.net/wiki/Budgeford"
-content_sha256: 80fd0fe0a799a121cd3901621789ca70abbdae49fc9dbaeeb83403bdcd087361
+content_sha256: 3f2cd436d5b49e846d8a2982900a7c104a3382104dfe1ed2b9615acfe53cb879
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "Cities, towns and villages of the Shire"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Balgfurt (Ort)"
-    url: "https://www.ardapedia.org/wiki/Balgfurt_(Ort)"
-  - lang: "fi"
-    name: "suomi"
-    title: "Bolgin kahlaamo"
-    url: "https://kontu.wiki/Bolgin_kahlaamo"
-images:
-  - "Matěj_Čadil_-_Budgeford.jpg"
-  - "The_Lord_of_the_Rings_Online_-_Budgeford.jpg"
-infobox:
-  - label: "Location"
-    value: "Eastfarthing, the Shire"
-  - label: "Type"
-    value: "Town"
-  - label: "Inhabitants"
-    value: "Hobbits"
-  - label: "Gallery"
-    value: "Images of Budgeford"
 ---
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Matěj_Čadil_-_Budgeford.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/0/00/Mat%C4%9Bj_%C4%8Cadil_-_Budgeford.jpg/320px-Mat%C4%9Bj_%C4%8Cadil_-_Budgeford.jpg" decoding="async" loading="lazy" width="320" height="403" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/00/Mat%C4%9Bj_%C4%8Cadil_-_Budgeford.jpg/480px-Mat%C4%9Bj_%C4%8Cadil_-_Budgeford.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/00/Mat%C4%9Bj_%C4%8Cadil_-_Budgeford.jpg/640px-Mat%C4%9Bj_%C4%8Cadil_-_Budgeford.jpg 2x" data-file-width="1644" data-file-height="2069"/></a><figcaption>&#34;Budgeford&#34; by <a href="../../category/I/Images_by_Matěj_Čadil.md" title="Category:Images by Matěj Čadil">Matěj Čadil</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle">Town</td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Budgeford</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>General Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a href="../E/Eastfarthing.md" title="Eastfarthing">Eastfarthing</a>, <a href="../T/The_Shire.md" title="The Shire">the Shire</a></td></tr><tr><th scope="row" class="tg-infobox-label">Type</th><td class="tg-infobox-data">Town</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>People and History</span></th></tr><tr><th scope="row" class="tg-infobox-label">Inhabitants</th><td class="tg-infobox-data"><a href="../H/Hobbits.md" title="Hobbits">Hobbits</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Budgeford.md" title="Category:Images of Budgeford">Images of Budgeford</a></td></tr></tbody></table>
+categories:
+  - "Cities, towns and villages of the Shire"
 
-**Budgeford** was a [Hobbit](../H/Hobbits.md) settlement in the [eastern part](../E/Eastfarthing.md) of [the Shire](../T/The_Shire.md), so close to the [Brandywine Bridge](Brandywine_Bridge.md) that it fell in the district known as [Bridgefields](Bridgefields.md). It lay on the tributary of the [Brandywine](Brandywine.md) known simply as [the Water](../T/The_Water.md), north of [Whitfurrows](../W/Whitfurrows.md). The town of Budgeford was the seat of the [Bolgers](Bolger_Family~66348.md), an important family among the [Shire-hobbits](../S/Shire-hobbits.md).<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>
+{{short description|Hobbit village in Bridgefields, home of the Bolgers}}
 
-## Etymology {#Etymology}
+{{location infobox
 
-The 'ford' in its name apparently derives from a ford across this stream. On the [Shire Map](../A/A_Part_of_the_Shire.md) the name is written **Budge Ford**, perhaps denoting especially the ford.
+**Budgeford** was a [Hobbit](/wiki/Hobbits) settlement in the [eastern part](/wiki/Eastfarthing) of [the Shire](/wiki/the_Shire), so close to the [Brandywine Bridge](/wiki/Brandywine_Bridge) that it fell in the district known as [Bridgefields](/wiki/Bridgefields). It lay on the tributary of the [Brandywine](/wiki/Brandywine) known simply as [the Water](/wiki/the_Water), north of [Whitfurrows](/wiki/Whitfurrows). The town of Budgeford was the seat of the [Bolgers](/wiki/Bolger_Family), an important family among the [Shire-hobbits](/wiki/Shire-hobbits).
 
-*Budge-* was an obscure [Hobbitish](../H/Hobbitish.md) element of no clear meaning in [Westron](../W/Westron.md), believed to be connected to *bulge* and [Bolgers](Bolgers.md).<sup id="cite_ref-Nomen_2-0" class="reference"><a href="#cite_note-Nomen-2">[2]</a></sup> Based on this, [David Salo](../D/David_Salo.md) has suggested that the name represents a possible [Old Hobbitish](../O/Old_English.md) form \**Bolgraford* "Ford of the Bolgers".<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup>
+> Reference: {{FR|Part}}
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+## Etymology
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Budgeford.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/3/33/The_Lord_of_the_Rings_Online_-_Budgeford.jpg/300px-The_Lord_of_the_Rings_Online_-_Budgeford.jpg" decoding="async" loading="lazy" width="300" height="169" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/33/The_Lord_of_the_Rings_Online_-_Budgeford.jpg/450px-The_Lord_of_the_Rings_Online_-_Budgeford.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/3/33/The_Lord_of_the_Rings_Online_-_Budgeford.jpg/600px-The_Lord_of_the_Rings_Online_-_Budgeford.jpg 2x" data-file-width="1920" data-file-height="1080"/></a><figcaption>Budgeford in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i></figcaption></figure>
+The 'ford' in its name apparently derives from a ford across this stream. On the [Shire Map](/wiki/A_Part_of_the_Shire) the name is written **Budge Ford**, perhaps denoting especially the ford.
 
-<b>2007: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+*Budge-* was an obscure [Hobbitish](/wiki/Hobbitish) element of no clear meaning in [Westron](/wiki/Westron), believed to be connected to *bulge* and [Bolgers](/wiki/Bolgers).
 
-<dl><dd>Budgeford lies directly on the Water is a major farming community.</dd></dl>
+> Reference: {{HM|N}}, p. 767
 
-<span></span>
+Based on this, [David Salo](/wiki/David_Salo) has suggested that the name represents a possible [Old Hobbitish](/wiki/Old_English) form **Bolgraford* "Ford of the Bolgers".
 
-## References {#References}
+> Reference: {{webcite|author=[David Salo](/wiki/David_Salo)|articleurl=https://tolkienlistsearch.herokuapp.com/message/5e9c35b63ee6a6c41e9862d6|articlename=Hobbitish Place-names (1.21)|dated=23 November 1998|website=[Elfling](/wiki/Elfling)|accessed=2022-09-23}}
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Part_of_the_Shire.md" title="A Part of the Shire">A Part of the Shire</a>&#34; map</span>
-</li>
-<li id="cite_note-Nomen-2"><span class="mw-cite-backlink"><a href="#cite_ref-Nomen_2-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="../G/Guide_to_the_Names_in_The_Lord_of_the_Rings.md" title="Guide to the Names in The Lord of the Rings">Nomenclature of <i>The Lord of the Rings</i></a>&#34; in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, p. 767</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../D/David_Salo.md" title="David Salo">David Salo</a> (23 November 1998)</span>. <span class="cite-web-article"><a class="external text" href="https://tolkienlistsearch.herokuapp.com/message/5e9c35b63ee6a6c41e9862d6" rel="noreferrer noopener" target="_blank">&#34;Hobbitish Place-names (1.21)&#34;</a></span>. <span class="cite-web-website"><a href="../E/Elfling.md" title="Elfling">Elfling</a></span>. <span class="cite-web-accessed">Retrieved 23 September 2022</span></cite></span>
-</li>
-</ol></div>
+## Portrayal in adaptations
+
+[thumb|left|Budgeford in *[[The Lord of the Rings Online](/wiki/File:The_Lord_of_the_Rings_Online_-_Budgeford.jpg)*]]
+
+**2007: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:Budgeford lies directly on the Water is a major farming community.
+
+{{references}}
+
+[de:Balgfurt (Ort)](/wiki/de:Balgfurt_(Ort))
+
+[fi:Bolgin kahlaamo](/wiki/fi:Bolgin_kahlaamo)
