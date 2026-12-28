@@ -2,129 +2,79 @@
 title: "Noldorin"
 page_id: 9805
 namespace: 0
-revision_id: 430086
-timestamp: "2026-01-06T10:50:57Z"
+revision_id: 449167
 source_url: "https://tolkiengateway.net/wiki/Noldorin"
-content_sha256: a298161cf70090f6b73a67a090e57c1a1ec80cee3639a49dc4a92780f4d98584
+content_sha256: a070455f17a7b9b04cd68d320684f5c20d34ee0d254f5461a5b5bd0c165f790d
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
-  - "Cleanup"
   - "Languages in The Book of Lost Tales"
   - "Noldor"
   - "Noldorin"
   - "Sindarin"
-langlinks:
-  - lang: "fr"
-    name: "français"
-    title: "encyclo/langues/gnomique"
-    url: "https://www.tolkiendil.com/encyclo/langues/gnomique"
-images:
-  - "Material_icon_-_Mop.svg"
-  - "CdxIconArticleDisambiguation.svg"
----
 
-<div class="t-maintenance metadata t-maintenance--yellow"><div class="ext-floatingui-reference"><div class="t-maintenance-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/4/47/Material_icon_-_Mop.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="t-maintenance-label">Cleanup</div></div><div class="ext-floatingui-content">This article or section needs to be <b>cleaned up</b> to conform to a <a href="../../project/M/Manual_of_Style.md" title="Tolkien Gateway:Manual of Style">higher standard of article quality</a>.<blockquote class="tg-quote noexcerpt">
-<p>I shan&#39;t call it the end, till we&#39;ve cleared up the mess.
-</p>
-<p class="tg-quote-footer"><cite><a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a></cite></p>
-</blockquote></div></div>
+{{short description|The language of the Noldor in writings from the 1930s and 40s, precursor to Sindarin.}}
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">This article is about <b>the earlier version of <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a></b>. For the dialect of <a href="../Q/Quenya.md" title="Quenya">Quenya</a> spoken by the <a href="Noldor.md" title="Noldor">Noldor</a> in <a href="../M/Middle-earth.md" title="Middle-earth">Middle-earth</a>, see <b><a href="../E/Exilic_Quenya.md" title="Exilic Quenya">Exilic Quenya</a></b>.</div></div>
+{{cleanup}}
 
-**Noldorin** is an [Elvish](../E/Elvish.md) dialect from an earlier version of the [legendarium](../L/Legendarium.md), a precursor to [Sindarin](../S/Sindarin.md).
+{{disambig-two|the earlier version of [Sindarin](/wiki/Sindarin)|dialect of [Quenya](/wiki/Quenya) spoken by the [Noldor](/wiki/Noldor) in [Middle-earth](/wiki/Middle-earth)|[Exilic Quenya](/wiki/Exilic_Quenya)}}
 
-## History {#History}
+**Noldorin** is an [Elvish](/wiki/Elvish) dialect from an earlier version of the [legendarium](/wiki/legendarium), a precursor to [Sindarin](/wiki/Sindarin).
 
-[Kornoldorin](../K/Kornoldorin.md) ("Gnomish of [Kôr](../K/Kôr.md)" or "Old Noldorin") was the language of the [Gnomes](../G/Gnomes.md) in [Valinor](../V/Valinor.md). It was similar to [Qenya](../Q/Qenya.md), the language of the [Lindar](../V/Vanyar.md), but incorporated [Solosimpin](../S/Solosimpi.md) influence.
+## History
 
-When the Noldoli came to the [Great Lands](../G/Great_Lands.md) with [Fëanor](../F/Fëanor.md), they intermingled with the [Ilkorindi](../I/Ilkorindi.md), the [Dark Elves](../D/Dark_Elves.md), and their languages, Kornoldorin and [Ilkorin](../I/Ilkorin.md) respectively, were likewise mingled. This was the origin of Noldorin.
+[Kornoldorin](/wiki/Kornoldorin) ("Gnomish of [Kôr](/wiki/Kôr)" or "Old Noldorin") was the language of the [Gnomes](/wiki/Gnomes) in [Valinor](/wiki/Valinor). It was similar to [Qenya](/wiki/Qenya), the language of the [Lindar](/wiki/Vanyar), but incorporated [Solosimpi](/wiki/Solosimpi)n influence.
 
-Noldorin was rich in various dialects, including those of [Mithrim](../M/Mithrim.md), [Gondolin](../G/Gondolin.md), [Nargothrond](Nargothrond.md), and [Himring](../H/Himring.md)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup><sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup> and the [Fëanorian dialect](../F/Fëanorian_dialect.md) of [East Beleriand](../E/East_Beleriand.md) spoken by the folk of the [Sons of Fëanor](../S/Sons_of_Fëanor.md).<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup>
+When the Noldoli came to the [Great Lands](/wiki/Great_Lands) with [Fëanor](/wiki/Fëanor), they intermingled with the [Ilkorindi](/wiki/Ilkorindi), the [Dark Elves](/wiki/Dark_Elves), and their languages, Kornoldorin and [Ilkorin](/wiki/Ilkorin) respectively, were likewise mingled. This was the origin of Noldorin.
 
-## Writing System {#Writing_System}
+Noldorin was rich in various dialects, including those of [Mithrim](/wiki/Mithrim), [Gondolin](/wiki/Gondolin), [Nargothrond](/wiki/Nargothrond), and [Himring](/wiki/Himring)
 
-[Tengwar](../T/Tengwar.md) was the main writing system used by the Noldor (and other [Races](../R/Races.md)) for many [Ages](../A/Ages.md). It was created by [Fëanor](../F/Fëanor.md) of the [House of Finwë](../H/House_of_Finwë.md) in [Y.T.](../Y/Years_of_the_Trees.md) [1250](../Y/Year_of_the_Trees_1250.md) of the [First Age of Arda](../F/First_Age.md) and remained in use throughout the course of history. A well known example of the use of Tengwar is the inscription on [The One Ring](../T/The_One_Ring.md), written in [Black Speech](../B/Black_Speech.md).
+> Reference: {{LR|Lhammas}} p.177
 
-## External history {#External_history}
+> Reference: {{PE|14}} p.61-62
 
-A Celtic-sounding language spoken by the Gnomes/Noldoli existed since the beginning of Tolkien's mythology. In its first stages it was called [Gnomish](../G/Gnomish.md) and resembled the later Noldorin/Sindarin despite noticeable differences.
+and the [Fëanorian dialect](/wiki/Fëanorian_dialect)  of [East Beleriand](/wiki/East_Beleriand) spoken by the folk of the [Sons of Fëanor](/wiki/Sons_of_Fëanor).
 
-The evolution of the language continued over several years. During the 1930s it was known as Noldorin, and gained a greater similarity to the Sindarin of *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)*. This version of the language appears in the *[Etymologies](../T/The_Etymologies.md)*.
+> Reference: {{PE|18}}, pp. 26-7, 80
+
+## Writing System
+
+[Tengwar](/wiki/Tengwar) was the main writing system used by the Noldor (and other [Races](/wiki/Races)) for many [Ages](/wiki/Ages). It was created by [Fëanor](/wiki/Fëanor) of the [House of Finwë](/wiki/House_of_Finwë) in {{YT|1250}} of the [First Age of Arda](/wiki/First_Age) and remained in use throughout the course of history. A well known example of the use of Tengwar is the inscription on [The One Ring](/wiki/The_One_Ring), written in [Black Speech](/wiki/Black_Speech).
+
+## External history
+
+A Celtic-sounding language spoken by the Gnomes/Noldoli existed since the beginning of Tolkien's mythology. In its first stages it was called [Gnomish](/wiki/Gnomish) and resembled the later Noldorin/Sindarin despite noticeable differences.
+
+The evolution of the language continued over several years. During the 1930s it was known as Noldorin, and gained a greater similarity to the Sindarin of *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)*. This version of the language appears in the *[Etymologies](/wiki/The_Etymologies)*.
 
 Noldorin was the existing version of the language during the writing of *The Lord of the Rings*. The Elvish phrases in *The Lord of the Rings*, now known as Sindarin, were "Noldorin" in Tolkien's mind throughout the writing process. It was only while compiling the Appendices that he decided to rewrite the language's back-story and change the name to Sindarin.
 
-Tolkien consulted the Noldorin language of the *Etymologies* extensively in his work on Sindarin, adapting old words to fit his new version of the language. This same method of adapting Noldorin words to create Sindarin equivalents is used by modern students of Elvish. The resulting vocabulary is typically referred to as "[Neo-Sindarin](Neo-Sindarin.md)" to distinguish it from attested Sindarin.
+Tolkien consulted the Noldorin language of the *Etymologies* extensively in his work on Sindarin, adapting old words to fit his new version of the language. This same method of adapting Noldorin words to create Sindarin equivalents is used by modern students of Elvish. The resulting vocabulary is typically referred to as "[Neo-Sindarin](/wiki/Neo-Sindarin)" to distinguish it from attested Sindarin.
 
-### An example of Noldorin to Sindarin adaptation {#An_example_of_Noldorin_to_Sindarin_adaptation}
+### An example of Noldorin to Sindarin adaptation
 
 The Old Noldorin initial *l-/r-* became *lh-/rh-* in Noldorin. In Sindarin, however, they remain the same. The Old Noldorin diphthong *ai* becomes *oe* in Noldorin, but *ae* in Sindarin.
 
-According to the *Etymologies*, the Old Noldorin word *raika* evolved into Noldorin *rhoeg*. A modern student of Elvish would update this word to the Neo-Sindarin \**raeg*.
+According to the *Etymologies*, the Old Noldorin word *raika* evolved into Noldorin *rhoeg*. A modern student of Elvish would update this word to the Neo-Sindarin **raeg*.
 
-## See also {#See_also}
+## See also
 
-- [Kornoldorin](../K/Kornoldorin.md)
-- [Salmar](../S/Salmar.md), also named *Noldorin* in early manuscripts
-- [Gnomish](../G/Gnomish.md), also called *Goldogrin*, precursor of Noldorin
+*[Kornoldorin](/wiki/Kornoldorin)
 
-## External links {#External_links}
+*[Salmar](/wiki/Salmar), also named *Noldorin* in early manuscripts
 
-- <a class="external text" href="http://www.science-and-fiction.org/elvish/index.html#grammar_noldorin" rel="noreferrer noopener" target="_blank">Three articles about Noldorin</a> by [Thorsten Renk](../T/Thorsten_Renk.md)
-- <a class="external text" href="http://glaemscrafu.jrrvf.com/english/noldorin.html" rel="noreferrer noopener" target="_blank">Texts and sound examples</a> at [Glǽmscrafu](../G/Glǽmscrafu.md)
+*[Gnomish](/wiki/Gnomish), also called *Goldogrin*, precursor of Noldorin
 
-<span></span>
+## External links
 
-## References {#References}
+*[http://www.science-and-fiction.org/elvish/index.html#grammar_noldorin Three articles about Noldorin] by [Thorsten Renk](/wiki/Thorsten_Renk)
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, &#34;Part Two: Valinor and Middle-earth before <i>The Lord of the Rings</i>, V. <a href="../T/The_Lhammas.md" title="The Lhammas">The <i>Lhammas</i></a>&#34; p.177</span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Early Qenya and The Valmaric Script&#34;, in <a href="../P/Parma_Eldalamberon_14.md" title="Parma Eldalamberon 14"><i>Parma Eldalamberon</i> XIV</a> (edited by <a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a>, <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>, <a href="../A/Arden_R._Smith.md" title="Arden R. Smith">Arden R. Smith</a>, <a href="../P/Patrick_H._Wynne.md" title="Patrick H. Wynne">Patrick H. Wynne</a>, and <a href="../B/Bill_Welden.md" title="Bill Welden">Bill Welden</a>) p.61-62</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Tengwesta Qenderinwa and Pre-Fëanorian Alphabets Part 2&#34;, in <a href="../P/Parma_Eldalamberon_18.md" title="Parma Eldalamberon 18"><i>Parma Eldalamberon</i> XVIII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>, <a href="../A/Arden_R._Smith.md" title="Arden R. Smith">Arden R. Smith</a>, and <a href="../P/Patrick_H._Wynne.md" title="Patrick H. Wynne">Patrick H. Wynne</a>), pp. 26-7, 80</span>
-</li>
-</ol></div>
+*[http://glaemscrafu.jrrvf.com/english/noldorin.html Texts and sound examples] at [Glǽmscrafu](/wiki/Glǽmscrafu)
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5);" colspan="2"><a href="../L/Languages.md" title="Languages">Languages</a> and scripts in <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">Tolkien</a>&#39;s works
-</th></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;"><a href="../E/Elvish.md" title="Elvish">Elvish</a>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Angerthas.md" title="Angerthas">Angerthas</a> (<a href="../A/Angerthas_Daeron.md" title="Angerthas Daeron">Angerthas Daeron</a>) · <a href="../A/Avarin.md" title="Avarin">Avarin</a> (<a class="mw-redirect" href="../E/East_Avarin.md" title="East Avarin">East</a> · <a class="mw-redirect" href="North_Avarin.md" title="North Avarin">North</a> · <a class="mw-redirect" href="../W/West_Avarin.md" title="West Avarin">West</a>) · <a href="../C/Cirth.md" title="Cirth">Cirth</a> (<a href="../C/Certhas_Daeron.md" title="Certhas Daeron">Certhas Daeron</a>) · <a href="../C/Common_Eldarin.md" title="Common Eldarin">Common Eldarin</a> · <a href="../M/Mátengwië.md" title="Mátengwië">Mátengwië</a> · <a href="../M/Moon-letters.md" title="Moon-letters">Moon-letters</a> · <a class="mw-redirect" href="Nandorin.md" title="Nandorin">Nandorin</a> · <a href="../P/Primitive_Quendian.md" title="Primitive Quendian">Primitive Quendian</a> · <a href="../Q/Quenya.md" title="Quenya">Quenya</a> (<a href="../E/Exilic_Quenya.md" title="Exilic Quenya">Exilic</a> · <a href="../V/Valinorean_Quenya.md" title="Valinorean Quenya">Valinorean</a> · <a class="mw-redirect" href="../V/Vanyarin_Quenya.md" title="Vanyarin Quenya">Vanyarin</a>) · <a href="../S/Sarati.md" title="Sarati">Sarati</a> · <a href="../S/Silvan_Elvish.md" title="Silvan Elvish">Silvan Elvish</a> · <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a> (<a href="../D/Doriathrin.md" title="Doriathrin">Doriathrin</a> · <a href="../F/Falathrin.md" title="Falathrin">Falathrin</a> · <a href="Númenórean_Sindarin.md" title="Númenórean Sindarin">Númenórean</a> · <a href="North_Sindarin.md" title="North Sindarin">Mithrimin</a> · <a href="../O/Old_Sindarin.md" title="Old Sindarin">Old</a>) · <a href="../T/Telerin.md" title="Telerin">Telerin</a> (<a href="../C/Common_Telerin.md" title="Common Telerin">Common</a>) · <a href="../T/Tengwar.md" title="Tengwar">Tengwar</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;"><a href="../M/Mannish.md" title="Mannish">Mannish</a>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Adûnaic.md" title="Adûnaic">Adûnaic</a> · <a href="../D/Drúadan_language.md" title="Drúadan language">Drúadan</a> · <a href="../D/Dunlendish.md" title="Dunlendish">Dunlendish</a> · <a href="../H/Halethian.md" title="Halethian">Halethian</a> · <a href="Northern_Mannish.md" title="Northern Mannish">Northern Mannish</a> (<a href="../L/Language_of_Dale.md" title="Language of Dale">Language of Dale</a> · <a href="../R/Rohanese.md" title="Rohanese">Rohanese</a>) · <a href="../P/Pre-Númenórean.md" title="Pre-Númenórean">Pre-Númenórean</a> · <a href="../T/Taliska.md" title="Taliska">Taliska</a> · <a class="new" href="https://tolkiengateway.net/w/index.php?title=Skirditaila&amp;action=edit&amp;redlink=1" title="Skirditaila (page does not exist)">Taliskan skirditaila</a> · <a href="../W/Westron.md" title="Westron">Westron</a> (<a href="../B/Bucklandish.md" title="Bucklandish">Bucklandish</a> · <a href="../H/Hobbitish.md" title="Hobbitish">Hobbitish</a>)
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Dwarvish
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Angerthas.md" title="Angerthas">Angerthas</a> (<a href="../A/Angerthas_Erebor.md" title="Angerthas Erebor">Erebor</a> · <a href="../A/Angerthas_Moria.md" title="Angerthas Moria">Moria</a>) · <a href="../A/Aulëan.md" title="Aulëan">Aulëan</a> · <a href="../I/Iglishmêk.md" title="Iglishmêk">Iglishmêk</a> · <a href="../K/Khuzdul.md" title="Khuzdul">Khuzdul</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Other
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../B/Black_Speech.md" title="Black Speech">Black Speech</a> · <a href="../M/Melkian.md" title="Melkian">Melkian</a> · <a href="../E/Entish.md" title="Entish">Old Entish</a> · <a href="../O/Orkish.md" title="Orkish">Orkish</a> · <a href="../V/Valarin.md" title="Valarin">Valarin</a> · <a href="../W/Wolf-language.md" title="Wolf-language">Wolf-language</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Earlier legendarium
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../G/Gnomish.md" title="Gnomish">Gnomish</a> · <a href="../G/Gnomic_Letters.md" title="Gnomic Letters">Gnomic Letters</a> · <a href="../G/Gondolinic_Runes.md" title="Gondolinic Runes">Gondolinic Runes</a> · <a href="../I/Ilkorin.md" title="Ilkorin">Ilkorin</a> · <a href="../K/Keladian.md" title="Keladian">Keladian</a> · <a class="mw-selflink selflink">Noldorin</a> (<a href="../F/Fëanorian_dialect.md" title="Fëanorian dialect">Fëanorian dialect</a> · <a href="../K/Kornoldorin.md" title="Kornoldorin">Kornoldorin</a>) · <a href="../O/Oromëan.md" title="Oromëan">Oromëan</a> · <a href="../Q/Qenya.md" title="Qenya">Qenya</a> · <a href="../V/Valmaric_script.md" title="Valmaric script">Valmaric script</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Outside the legendarium
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Animalic.md" title="Animalic">Animalic</a> · <a href="../A/Arktik.md" title="Arktik">Arktik</a> · <a href="../G/Gautisk.md" title="Gautisk">Gautisk</a> · <a href="../G/Goblin_Alphabet.md" title="Goblin Alphabet">Goblin Alphabet</a> · <a href="../M/Mágol.md" title="Mágol">Mágol</a> · <a href="Naffarin.md" title="Naffarin">Naffarin</a> · <a href="New_English_Alphabet.md" title="New English Alphabet">New English Alphabet</a> · <a href="Nevbosh.md" title="Nevbosh">Nevbosh</a> · <a href="../P/Privata_Kodo_Skauta.md" title="Privata Kodo Skauta">Privata Kodo Skauta</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Real-world
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../C/Celtic.md" title="Celtic">Celtic</a> · <a href="../M/Modern_English.md" title="Modern English">English</a> (<a href="../O/Old_English.md" title="Old English">Old</a> · <a href="../M/Middle_English.md" title="Middle English">Middle</a> · <a href="../A/AB_language.md" title="AB language">AB</a>) · <a href="../F/Finnish.md" title="Finnish">Finnish</a> · <a href="North_Germanic_languages.md" title="North Germanic languages">Germanic</a> · <a href="../G/Gothic.md" title="Gothic">Gothic</a> · <a href="../H/Hebrew.md" title="Hebrew">Hebrew</a> · <a href="../L/Latin.md" title="Latin">Latin</a> · <a href="../R/Runes.md" title="Runes">Runic alphabet</a> · <a href="../W/Welsh.md" title="Welsh">Welsh</a>
-</td></tr>
-<tr>
-<td align="center" style="background: var(--tg-color-surface-3); font-size: 90%;" colspan="2"><i><a href="../A/Alphabet_of_Fëanor%253A_Numenian,_or_Westron,_Mode.md" title="Alphabet of Fëanor: Numenian, or Westron, Mode">Alphabet of Fëanor: Numenian, or Westron, Mode</a></i> · &#34;<a href="../A/A_Secret_Vice.md" title="A Secret Vice">A Secret Vice</a>&#34; (<i><a class="mw-redirect" href="../A/A_Secret_Vice_(book).md" title="A Secret Vice (book)">book</a></i>) · &#34;<a href="../T/The_Lhammas.md" title="The Lhammas">The Lhammas</a>&#34; · &#34;<a href="../T/The_Tree_of_Tongues.md" title="The Tree of Tongues">The Tree of Tongues</a>&#34; · <a href="../S/Sub-creation.md" title="Sub-creation">Sub-creation</a>
-</td></tr></tbody></table>
+{{references}}
+
+{{languages}}
+
+[fr:encyclo/langues/gnomique](/wiki/fr:encyclo/langues/gnomique)

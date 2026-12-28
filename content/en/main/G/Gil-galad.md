@@ -2,16 +2,14 @@
 title: "Gil-galad"
 page_id: 2254
 namespace: 0
-revision_id: 431903
-timestamp: "2026-01-27T06:31:04Z"
+revision_id: 449160
 source_url: "https://tolkiengateway.net/wiki/Gil-galad"
-content_sha256: 374e4fbaa9e1670d7557f3e1f9c5fd3165cf183c79a6fd574b1883cbc1d6c881
+content_sha256: 539c8fe5767e66cde47fa56ff5d1dbd87e8bb05755392c7037bc23dd29386a3c
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-short_description: "Last High King of the Noldor"
+---
+
 categories:
-  - "Articles with IPA"
-  - "Pronounced articles"
   - "Characters in The Silmarillion"
   - "First Age characters"
   - "House of Finarfin"
@@ -22,363 +20,320 @@ categories:
   - "Rulers in Middle-earth"
   - "Second Age characters"
   - "Sindarin names"
-hidden_categories:
-  - "Pages with short description"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Gil-galad"
-    url: "https://www.ardapedia.org/wiki/Gil-galad"
-  - lang: "fi"
-    name: "suomi"
-    title: "Gil-galad"
-    url: "https://kontu.wiki/Gil-galad"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo/personnages/elfes/noldor/gil-galad"
-    url: "https://www.tolkiendil.com/encyclo/personnages/elfes/noldor/gil-galad"
-  - lang: "ru"
-    name: "русский"
-    title: "Гиль-галад"
-    url: "https://lotr.su/wiki/%D0%93%D0%B8%D0%BB%D1%8C-%D0%B3%D0%B0%D0%BB%D0%B0%D0%B4"
-images:
-  - "Kimberly_-_Gil-galad.jpg"
-  - "The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg"
-  - "The_Lord_of_the_Rings_Online_-_Gil-galad.jpg"
-  - "The_Rings_of_Power_(TV_series)_-_High_King_Gil-galad.jpg"
-  - "Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg"
-  - "Irsanna_-_Gil-galad.jpg"
-  - "Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg"
-  - "Abe_Papakhian_-_Last_Alliance.jpg"
-  - "Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg"
-  - "Sound-icon.png"
-  - "Ereinion_Gil-galad.mp3"
-  - "J.R.R._Tolkien_-_Gil-galad_heraldic_device_(I).jpg"
-  - "Karolina_Węgrzyn_-_Scion_of_Kings_son_of_Orodreth_(colored).jpg"
-  - "Karolina_Węgrzyn_-_Scion_of_Kings_son_of_Fingon_(colored).jpg"
 infobox:
-  - label: "Pronunciation"
-    value: "S, [eˈreɪnjon ˈɡilɡalad]"
-  - label: "Other names"
-    value: "Ereinion (S, fn), Gil-galad (an); Artanáro/Rodnor (Q/S); Finellach, Finwain (S)"
-  - label: "Titles"
-    value: "High King of the Elves of the West; King of the Noldor"
-  - label: "Location"
-    value: "Falas; Havens of Sirion; Lindon"
-  - label: "Affiliation"
-    value: "Last Alliance of Elves and Men"
-  - label: "Language"
-    value: "Quenya and Sindarin"
-  - label: "Birth"
-    value: "Around F.A. 455 (see below); Beleriand"
-  - label: "Rule"
-    value: "F.A. 510 - S.A. 3441"
-  - label: "Death"
-    value: "S.A. 3441 (aged 3576+); Siege of Barad-dûr"
-  - label: "Notable for"
-    value: "Defeating Sauron at the Siege of Barad-dûr alongside Elendil"
-  - label: "House"
-    value: "House of FinarfinNB"
-  - label: "Parentage"
-    value: "Orodreth & his unnamed wifeNB"
-  - label: "Siblings"
-    value: "Finduilas"
-  - label: "Spouse"
-    value: "Never married"
-  - label: "Children"
-    value: "None"
-  - label: "Gender"
-    value: "Male"
-  - label: "Height"
-    value: "Tall"
-  - label: "Hair colour"
-    value: "Silver"
-  - label: "Weaponry"
-    value: "Aeglos"
-  - label: "Gallery"
-    value: "Images of Gil-galad"
----
+  affiliation: "[[Last Alliance of Elves and Men]]"
+  age: "3576+"
+  birth: "Around {{FA|455}} (see ''[[#Date of birth|below]]'')"
+  birthlocation: "[[Beleriand]]"
+  caption: "\"Gil-galad\" by [[:Category:Images by Kimberly|Kimberly]]"
+  children: "None"
+  death: "{{SA|3441}}"
+  deathlocation: "[[Siege of Barad-dûr]]"
+  gender: "Male"
+  hair: "Silver<ref name=Finwain>{{NM|P2iv}}, p. 186</ref>"
+  height: "Tall"
+  house: "[[House of Finarfin]]<sup>[[#Parentage|NB]]</sup>"
+  image: "Kimberly - Gil-galad.jpg"
+  language: "[[Quenya]] and [[Sindarin]]"
+  location: "[[Falas]]<br/>[[Havens of Sirion]]<br>[[Lindon]]"
+  name: "Gil-galad"
+  notablefor: "Defeating Sauron at the Siege of Barad-dûr alongside [[Elendil]]"
+  othernames: "''Ereinion'' ([[Sindarin|S]], [[Father-name|fn]]), ''Gil-galad'' ([[Epessë|an]])<br/>''Artanáro''/''Rodnor'' ([[Quenya|Q]]/[[Sindarin|S]])<br/>''Finellach, Finwain'' ([[Sindarin|S]])"
+  parentage: "[[Orodreth]] & his unnamed wife<sup>[[#Parentage|NB]]</sup>"
+  people: "[[Noldor|Noldo]]"
+  pronun: "[[Sindarin|S]], {{IPA|[ɛˈrɛ͡ɪn.ɪ.ɔn ɡɪlˈɡa.lad]}}"
+  rule: "{{FA|510}} - {{SA|3441}}"
+  siblings: "[[Finduilas]]"
+  spouse: "Never married"
+  titles: "[[High King of the Elves of the West]]<ref>{{App|B1}}, second paragraph</ref><br>[[King of the Noldor]]"
+  weapons: "[[Aeglos (spear)|Aeglos]]"
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/K/Kimberly_-_Gil-galad.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/5/5c/Kimberly_-_Gil-galad.jpg/320px-Kimberly_-_Gil-galad.jpg" decoding="async" loading="lazy" width="320" height="430" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/5c/Kimberly_-_Gil-galad.jpg/480px-Kimberly_-_Gil-galad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/5/5c/Kimberly_-_Gil-galad.jpg/640px-Kimberly_-_Gil-galad.jpg 2x" data-file-width="1842" data-file-height="2476"/></a><figcaption>&#34;Gil-galad&#34; by <a href="../../category/I/Images_by_Kimberly.md" title="Category:Images by Kimberly">Kimberly</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../N/Noldor.md" title="Noldor">Noldo</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Gil-galad</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Pronunciation</th><td class="tg-infobox-data"><a href="../S/Sindarin.md" title="Sindarin">S</a>, <span title="Pronunciation in IPA" class="IPA">[eˈreɪnjon ˈɡilɡalad]</span></td></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data"><i>Ereinion</i> (<a href="../S/Sindarin.md" title="Sindarin">S</a>, <a href="../F/Father-name.md" title="Father-name">fn</a>), <i>Gil-galad</i> (<a href="../E/Epessë.md" title="Epessë">an</a>)<br/><i>Artanáro</i>/<i>Rodnor</i> (<a href="../Q/Quenya.md" title="Quenya">Q</a>/<a href="../S/Sindarin.md" title="Sindarin">S</a>)<br/><i>Finellach, Finwain</i> (<a href="../S/Sindarin.md" title="Sindarin">S</a>)</td></tr><tr><th scope="row" class="tg-infobox-label">Titles</th><td class="tg-infobox-data"><a class="mw-redirect" href="../H/High_King_of_the_Elves_of_the_West.md" title="High King of the Elves of the West">High King of the Elves of the West</a><sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup><br/><a href="../K/King_of_the_Noldor.md" title="King of the Noldor">King of the Noldor</a></td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a href="../F/Falas.md" title="Falas">Falas</a><br/><a class="mw-redirect" href="../H/Havens_of_Sirion.md" title="Havens of Sirion">Havens of Sirion</a><br/><a href="../L/Lindon.md" title="Lindon">Lindon</a></td></tr><tr><th scope="row" class="tg-infobox-label">Affiliation</th><td class="tg-infobox-data"><a href="../L/Last_Alliance_of_Elves_and_Men.md" title="Last Alliance of Elves and Men">Last Alliance of Elves and Men</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../Q/Quenya.md" title="Quenya">Quenya</a> and <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data">Around <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_455.md" title="First Age 455">455</a> (see <i><a href="#Date_of_birth">below</a></i>)<br/><a href="../B/Beleriand.md" title="Beleriand">Beleriand</a></td></tr><tr><th scope="row" class="tg-infobox-label">Rule</th><td class="tg-infobox-data"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_510.md" title="First Age 510">510</a> - <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></td></tr><tr><th scope="row" class="tg-infobox-label">Death</th><td class="tg-infobox-data"><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a> (aged 3576+)<br/><a href="../S/Siege_of_Barad-dûr.md" title="Siege of Barad-dûr">Siege of Barad-dûr</a></td></tr><tr><th scope="row" class="tg-infobox-label">Notable for</th><td class="tg-infobox-data">Defeating Sauron at the Siege of Barad-dûr alongside <a href="../E/Elendil.md" title="Elendil">Elendil</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Family</span></th></tr><tr><th scope="row" class="tg-infobox-label">House</th><td class="tg-infobox-data"><a href="../H/House_of_Finarfin.md" title="House of Finarfin">House of Finarfin</a><sup><a href="#Parentage">NB</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Parentage</th><td class="tg-infobox-data"><a href="../O/Orodreth.md" title="Orodreth">Orodreth</a> &amp; his unnamed wife<sup><a href="#Parentage">NB</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Siblings</th><td class="tg-infobox-data"><a href="../F/Finduilas.md" title="Finduilas">Finduilas</a></td></tr><tr><th scope="row" class="tg-infobox-label">Spouse</th><td class="tg-infobox-data">Never married</td></tr><tr><th scope="row" class="tg-infobox-label">Children</th><td class="tg-infobox-data">None</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male</td></tr><tr><th scope="row" class="tg-infobox-label">Height</th><td class="tg-infobox-data">Tall</td></tr><tr><th scope="row" class="tg-infobox-label">Hair colour</th><td class="tg-infobox-data">Silver<sup id="cite_ref-Finwain_2-0" class="reference"><a href="#cite_note-Finwain-2">[2]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Weaponry</th><td class="tg-infobox-data"><a href="../A/Aeglos_(spear).md" title="Aeglos (spear)">Aeglos</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Gil-galad.md" title="Category:Images of Gil-galad">Images of Gil-galad</a></td></tr></tbody></table>
+{{short description|Last High King of the Noldor}}
 
-<center><div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>Gil-galad was an Elven-king<br/>Of him the harpers sadly sing<br/>The last whose realm was fair and free<br/>Between the Mountains and the Sea.
-</p>
-<p class="tg-quote-footer"><cite>From <i><a href="../T/The_Fall_of_Gil-galad.md" title="The Fall of Gil-galad">The Fall of Gil-galad</a></i>, as translated by <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a></cite></p>
-</blockquote><div class="tg-section-divider"></div></div></center>
+> Reference: {{App|B1}}, second paragraph
 
-**Ereinion Gil-galad** was the fourth and last [High King of the Noldor](../H/High_King_of_the_Noldor.md) in [Middle-earth](../M/Middle-earth.md).
+<br>[King of the Noldor](/wiki/King_of_the_Noldor)
 
-## History {#History}
+> Reference: {{NM|P2iv}}, p. 186
 
-### First Age {#First_Age}
+<center>{{quote|Gil-galad was an Elven-king<br/>Of him the harpers sadly sing<br/>The last whose realm was fair and free<br/>Between the Mountains and the Sea.|From *[The Fall of Gil-galad](/wiki/The_Fall_of_Gil-galad)*, as translated by [Bilbo Baggins](/wiki/Bilbo_Baggins)}}</center>
 
-Gil-galad was *either*<sup><a href="#Parentage">NB</a></sup> the son of [Orodreth](../O/Orodreth.md) and grandson of [Angrod](../A/Angrod.md) and [Eldalótë](../E/Eldalótë.md),<sup id="cite_ref-Galad_3-0" class="reference"><a href="#cite_note-Galad-3">[3]</a></sup> or the son of [Fingon](../F/Fingon.md) and thus grandson of [Fingolfin](../F/Fingolfin.md),<sup id="cite_ref-Fingon_4-0" class="reference"><a href="#cite_note-Fingon-4">[4]</a></sup> since there were different accounts about his actual parentage, while the precise year and place of his birth invariably remained murky (see *[below](#Other_versions_of_the_legendarium)*).
+**Ereinion Gil-galad** was the fourth and last [High King of the Noldor](/wiki/High_King_of_the_Noldor) in [Middle-earth](/wiki/Middle-earth).
 
-In any case, he was still an [elven-child](../E/Elven_life_cycle.md) at the time of the [Dagor Bragollach](../D/Dagor_Bragollach.md) when [Morgoth](../M/Morgoth.md) broke the [Siege of Angband](../S/Siege_of_Angband.md) in [F.A.](../F/First_Age.md) [455](../F/First_Age_455.md). As a result, shortly after the [fall of Fingolfin](../F/Fall_of_Fingolfin.md) a [year later](../F/First_Age_456.md), his father sent his wife and son to [Círdan](../C/Círdan.md) at the [Havens of the Falas](../H/Havens_of_the_Falas.md) for safekeeping. After the capture of [Minas Tirith](<../M/Minas_Tirith_(Beleriand).md>) by the forces of [Sauron](../S/Sauron.md), the [Pass of Sirion](../P/Pass_of_Sirion.md) was open to Morgoth's hosts, although they were still kept at bay by the still mighty realm of [Hithlum](../H/Hithlum.md) and also the power of [Nargothrond](../N/Nargothrond.md).<sup id="cite_ref-Fingon_4-1" class="reference"><a href="#cite_note-Fingon-4">[4]</a></sup><sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>
+## History
 
-But at the [Nirnaeth Arnoediad](../N/Nirnaeth_Arnoediad.md) in [F.A.](../F/First_Age.md) [472](../F/First_Age_472.md), the [Union of Maedhros](../U/Union_of_Maedhros.md) was utterly defeated and [Fingon](../F/Fingon.md), High King of the Noldor, slain by [Gothmog](<Gothmog_(balrog).md>) the Lord of [Balrogs](../B/Balrogs.md), so the crown passed to Fingon's brother [Turgon](../T/Turgon.md) in [Gondolin](Gondolin.md). After Hithlum was destroyed and occupied by the [Easterlings](<../E/Easterlings_(First_Age).md>), there was no power left that could withstand the enemies, and the ports at the Falas were [besieged and captured](../F/Fall_of_the_Falas.md) by the [Orcs](../O/Orcs.md) in [473](../F/First_Age_473.md). Yet Círdan, Gil-galad, and many other Elves could flee from death on ship and established a refuge upon the [Isle of Balar](../I/Isle_of_Balar.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup><sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup>
+### First Age
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/6/66/Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg/250px-Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg" decoding="async" loading="lazy" width="250" height="319" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/6/66/Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg/375px-Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/6/66/Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg/500px-Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg 2x" data-file-width="783" data-file-height="1000"/></a><figcaption><i>Gil-galad and Idril with Eärendil</i> by <a href="../M/Marya_Filatova.md" title="Marya Filatova">Marya Filatova</a></figcaption></figure>
+Gil-galad was *either*<sup>[[#Parentage|NB]]</sup> the son of [Orodreth](/wiki/Orodreth) and grandson of [Angrod](/wiki/Angrod) and [Eldalótë](/wiki/Eldalótë),
 
-Gil-galad finally received the [Kingship of the Noldor](../H/High_King_of_the_Noldor.md) in [F.A.](../F/First_Age.md) [510](../F/First_Age_510.md), when Gondolin [was lost](../F/Fall_of_Gondolin.md) and Turgon died.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup> Beside the refuge upon Balar, he and Círdan also maintained the small, hidden port at the [Mouths of Sirion](../M/Mouths_of_Sirion.md), where many refugees from Nargothrond, [Doriath](../D/Doriath.md), and Gondolin were sheltered, until the [War of Wrath](../W/War_of_Wrath.md) ravaged between [545](../F/First_Age_545.md) and [587](../F/First_Age_587.md) at the very end of the [First Age](../F/First_Age.md).<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup><sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup>
+> Reference: {{PM|Finwe}}, pp. 346-8 & 364
 
-### Second Age {#Second_Age}
+or the son of [Fingon](/wiki/Fingon) and thus grandson of [Fingolfin](/wiki/Fingolfin),
 
-After the destruction of [Beleriand](../B/Beleriand.md) during the War of Wrath, which marked the beginning of the [Second Age](../S/Second_Age.md), Gil-galad founded a kingdom in [Lindon](../L/Lindon.md) in the far north-west of Middle-earth, roughly between the [Blue Mountains](../B/Blue_Mountains.md) and the [Great Sea](../B/Belegaer.md) around the [Gulf of Lhûn](Gulf_of_Lhûn.md) and the havens of [Forlond](../F/Forlond.md), [Harlond](<../H/Harlond_(Lindon).md>), and [Mithlond](../M/Mithlond.md) were founded in [S.A.](../S/Second_Age.md) [1](../S/Second_Age_1.md). Gil-galad was the last heir of the kings of the Noldor in [exile](../E/Exile_of_the_Noldor.md), and acknowledged as High King of the Elves of the West. Many Elves, both the [Sindar](../S/Sindar.md) and the [Noldor](../N/Noldor.md), joined him. But soon, there was again unrest among the Noldor, and many of them left Lindon. Led by [Celebrimbor](../C/Celebrimbor.md), grandson of [Fëanor](../F/Fëanor.md), they founded the realm of [Eregion](../E/Eregion.md), probably also stirred up by the finding of *[mithril](../M/Mithril.md)* in [Khazad-dûm](../M/Moria.md), in c. [750](../S/Second_Age_750.md). Also, some of the Sindar and many of the [Nandor](../N/Nandor.md) did not wish to live alongside the Noldor, who had done them a [great evil](../S/Second_Kinslaying.md), and migrated eastwards to [Lothlórien](../L/Lothlórien.md) or [Greenwood the Great](../M/Mirkwood.md).<sup id="cite_ref-Rings_11-0" class="reference"><a href="#cite_note-Rings-11">[11]</a></sup><sup id="cite_ref-SA_12-0" class="reference"><a href="#cite_note-SA-12">[12]</a></sup>
+> Reference: {{S|Fingolfin}}
 
-When Prince [Aldarion](../T/Tar-Aldarion.md) of [Númenor](../N/Númenor.md) came to [Middle-earth](../M/Middle-earth.md), they established friendship with the [Elves](../E/Elves.md). In [S.A.](../S/Second_Age.md) [882](../S/Second_Age_882.md) Gil-galad gave him [a letter for his father](Gil-galad's_letter.md), the [King of Númenor](../K/King_of_Númenor.md), [Tar-Meneldur](../T/Tar-Meneldur.md). He warned him that a new shadow had arisen in the [East](../E/East.md) and besought him for aid.<sup id="cite_ref-Aldarion_13-0" class="reference"><a href="#cite_note-Aldarion-13">[13]</a></sup>
+since there were different accounts about his actual parentage, while the precise year and place of his birth invariably remained murky (see *[[#Other versions of the legendarium|below]]*).
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/I/Irsanna_-_Gil-galad.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/2/2a/Irsanna_-_Gil-galad.jpg/250px-Irsanna_-_Gil-galad.jpg" decoding="async" loading="lazy" width="250" height="223" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/2a/Irsanna_-_Gil-galad.jpg/375px-Irsanna_-_Gil-galad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/2/2a/Irsanna_-_Gil-galad.jpg/500px-Irsanna_-_Gil-galad.jpg 2x" data-file-width="947" data-file-height="844"/></a><figcaption><i>Gil-galad</i> by <a href="../../category/I/Images_by_Irsanna.md" title="Category:Images by Irsanna">Irsanna</a></figcaption></figure>
+In any case, he was still an [elven-child](/wiki/Elven_life_cycle) at the time of the [Dagor Bragollach](/wiki/Dagor_Bragollach) when [Morgoth](/wiki/Morgoth) broke the [Siege of Angband](/wiki/Siege_of_Angband) in {{FA|455}}. As a result, shortly after the [fall of Fingolfin](/wiki/fall_of_Fingolfin) a [year later](/wiki/First_Age_456), his father sent his wife and son to [Círdan](/wiki/Círdan) at the [Havens of the Falas](/wiki/Havens_of_the_Falas) for safekeeping. After the capture of [Minas Tirith](/wiki/Minas_Tirith_(Beleriand)) by the forces of [Sauron](/wiki/Sauron), the [Pass of Sirion](/wiki/Pass_of_Sirion) was open to Morgoth's hosts, although they were still kept at bay by the still mighty realm of [Hithlum](/wiki/Hithlum) and also the power of [Nargothrond](/wiki/Nargothrond).
 
-Around [S.A.](../S/Second_Age.md) [1000](../S/Second_Age_1000.md), [Sauron](../S/Sauron.md) tried to make contact with the Elves under the name of [Annatar](../S/Sauron.md#Other_names), the "*Lord of Gifts*", but Gil-galad and Círdan did not trust him and rejected his proposals. However, Sauron was welcomed in Eregion and the [Rings of Power](../R/Rings_of_Power.md) were forged. Around [S.A.](../S/Second_Age.md) [1600](../S/Second_Age_1600.md), Sauron forged [the One Ring](../T/The_One_Ring.md) in secret, and then the Elves of Eregion found out that they were betrayed. Sauron demanded the Rings, and when they refused, in [S.A.](../S/Second_Age.md) [1693](../S/Second_Age_1693.md) the [War of the Elves and Sauron](../W/War_of_the_Elves_and_Sauron.md) began. Celebrimbor had rescued the [Three Rings](../T/Three_Rings.md) of the Elves in time, sending [Vilya](../V/Vilya.md) and [Narya](../N/Narya.md) to Gil-galad and [Círdan](../C/Círdan.md) in Lindon, respectively, while the third ring [Nenya](../N/Nenya.md) was given to [Galadriel](Galadriel.md).
+> Reference: <ref>{{GA|145-59}}, pp. 52-6
 
-As Sauron invaded [Eriador](../E/Eriador.md), Gil-galad sent [Elrond](../E/Elrond.md) to aid Eregion and also called on Númenor for aid. Elrond was unable to avert Sauron and retreated to [Imladris](../I/Imladris.md) with some survivors. Eriador was being overrun until a great fleet of the [Númenóreans](../N/Númenóreans.md) sent by [Tar-Minastir](../T/Tar-Minastir.md) arrived at Lindon. With united forces, Sauron's army was driven back and defeated in [S.A.](../S/Second_Age.md) [1701](../S/Second_Age_1701.md). After this war, the Elves were not further troubled by Sauron for a long time, and Gil-galad appointed Elrond as his vice-regent, passing the ring Vilya to him.<sup id="cite_ref-Rings_11-1" class="reference"><a href="#cite_note-Rings-11">[11]</a></sup><sup id="cite_ref-SA_12-1" class="reference"><a href="#cite_note-SA-12">[12]</a></sup><sup id="cite_ref-Vilya_14-0" class="reference"><a href="#cite_note-Vilya-14">[14]</a></sup>
+But at the [Nirnaeth Arnoediad](/wiki/Nirnaeth_Arnoediad) in {{FA|472}}, the [Union of Maedhros](/wiki/Union_of_Maedhros) was utterly defeated and [Fingon](/wiki/Fingon), High King of the Noldor, slain by [Gothmog](/wiki/Gothmog_(balrog)) the Lord of [Balrogs](/wiki/Balrogs), so the crown passed to Fingon's brother [Turgon](/wiki/Turgon) in [Gondolin](/wiki/Gondolin). After Hithlum was destroyed and occupied by the [Easterlings](/wiki/Easterlings_(First_Age)), there was no power left that could withstand the enemies, and the ports at the Falas were [besieged and captured](/wiki/Fall_of_the_Falas) by the [Orcs](/wiki/Orcs) in {{FA|473|n}}. Yet Círdan, Gil-galad, and many other Elves were able to escape by ship and established a refuge upon the [Isle of Balar](/wiki/Isle_of_Balar).
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/5/5d/Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg/250px-Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg" decoding="async" loading="lazy" width="250" height="359" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/5d/Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg/375px-Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/5/5d/Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg/500px-Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg 2x" data-file-width="756" data-file-height="1087"/></a><figcaption><i>Gil-galad was an Elvenking</i> by <a href="../J/Jenny_Dolfen.md" title="Jenny Dolfen">Jenny Dolfen</a></figcaption></figure>
+> Reference: {{S|Fifth}}
 
-When [Ar-Pharazôn](../A/Ar-Pharazôn.md) captured Sauron and took him to Númenor in [S.A.](../S/Second_Age.md) [3262](../S/Second_Age_3262.md), the [Westlands](../W/Westlands.md) at last found peace, and Gil-galad was free to extend his dominion to the north, south, and east beyond the [Anduin](../A/Anduin.md).
+> Reference: {{GA|217-57}}, pp. 71-80
 
-After the [Downfall of Númenor](../D/Downfall_of_Númenor.md) in [3319](../S/Second_Age_3319.md), [Elendil](../E/Elendil.md) and his sons came to Middle-earth and founded the realms of [Gondor](Gondor.md) in the south and [Arnor](../A/Arnor.md) in the north. To honour Elendil, Gil-galad built the [White Towers](../W/White_Towers.md), which housed [one of](../E/Elostirion-stone.md) the *[Palantíri](../P/Palantíri.md)*.
+[250px|thumb|left|*Gil-galad and Idril with Eärendil* by [[Marya Filatova](/wiki/File:Marya_Filatova_-_Gil-galad_and_Idril_with_Earendil.jpg)]]
 
-But Sauron also escaped, and Gondor was soon attacked; Elendil's son [Isildur](../I/Isildur.md) had to flee, and sailed north to his father. Elendil and Gil-galad then formed the [Last Alliance of Elves and Men](../L/Last_Alliance_of_Elves_and_Men.md) against Sauron in [S.A.](../S/Second_Age.md) [3431](../S/Second_Age_3431.md).<sup id="cite_ref-Rings_11-2" class="reference"><a href="#cite_note-Rings-11">[11]</a></sup><sup id="cite_ref-SA_12-2" class="reference"><a href="#cite_note-SA-12">[12]</a></sup> It was said that the hosts of Gil-galad joined Elendil at [Amon Sûl](../W/Weathertop.md).<sup id="cite_ref-Knife_15-0" class="reference"><a href="#cite_note-Knife-15">[15]</a></sup>
+Gil-galad finally received the [Kingship of the Noldor](/wiki/High_King_of_the_Noldor) in {{FA|510}}, when Gondolin [was lost](/wiki/Fall_of_Gondolin) and Turgon died.
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Abe_Papakhian_-_Last_Alliance.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/4/4e/Abe_Papakhian_-_Last_Alliance.jpg/250px-Abe_Papakhian_-_Last_Alliance.jpg" decoding="async" loading="lazy" width="250" height="339" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/4e/Abe_Papakhian_-_Last_Alliance.jpg/375px-Abe_Papakhian_-_Last_Alliance.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/4/4e/Abe_Papakhian_-_Last_Alliance.jpg/500px-Abe_Papakhian_-_Last_Alliance.jpg 2x" data-file-width="1024" data-file-height="1390"/></a><figcaption><i>Last Alliance</i> by <a href="../../category/I/Images_by_Abe_Papakhian.md" title="Category:Images by Abe Papakhian">Abe Papakhian</a></figcaption></figure>
+> Reference: {{S|Gondolin}}
 
-In the following years, the Allies marched to Imladris where they camped for three years. Then they crossed the [Misty Mountains](../M/Misty_Mountains.md) and marched south, where they [defeated](../B/Battle_of_Dagorlad.md) a great army outside [Mordor](../M/Mordor.md). They broke through [Cirith Gorgor](../C/Cirith_Gorgor.md) and besieged [Sauron](../S/Sauron.md)'s [Dark Tower](../B/Barad-dûr.md).<sup id="cite_ref-Rings_11-3" class="reference"><a href="#cite_note-Rings-11">[11]</a></sup><sup id="cite_ref-SA_12-3" class="reference"><a href="#cite_note-SA-12">[12]</a></sup> Gil-galad fought with his long sword and his spear [Aeglos](<../A/Aeglos_(spear).md>) that was much feared by the enemy.<sup id="cite_ref-Knife_15-1" class="reference"><a href="#cite_note-Knife-15">[15]</a></sup><sup id="cite_ref-Council_16-0" class="reference"><a href="#cite_note-Council-16">[16]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:243</sup>
+Beside the refuge upon Balar, he and Círdan also maintained the small, hidden port at the [Mouths of Sirion](/wiki/Mouths_of_Sirion), where many refugees from Nargothrond, [Doriath](/wiki/Doriath), and Gondolin were sheltered, until the [War of Wrath](/wiki/War_of_Wrath) raged between {{FA|545|n}} and {{FA|587|n}} at the very end of the [First Age](/wiki/First_Age).
 
-When the siege had lasted for seven years, it became so pressing that Sauron himself sallied forth. By his power, the siege was broken, and his army advanced to the slopes of [Orodruin](../O/Orodruin.md) in [S.A.](../S/Second_Age.md) [3441](../S/Second_Age_3441.md). There he was engaged by Elendil and Gil-galad in a single combat. In the end of the [Siege of Barad-dûr](../S/Siege_of_Barad-dûr.md), Sauron was defeated but both Gil-galad and Elendil were killed in the act.<sup id="cite_ref-Rings_11-4" class="reference"><a href="#cite_note-Rings-11">[11]</a></sup><sup id="cite_ref-SA_12-4" class="reference"><a href="#cite_note-SA-12">[12]</a></sup> In the [Scroll](../S/Scroll_of_Isildur.md) he wrote in [Minas Anor](../M/Minas_Tirith.md) before riding north, Isildur wrote that Gil-galad was killed by the heat of [Enemy's](../D/Dark_Lord.md) fiery hand.<sup id="cite_ref-Council_16-1" class="reference"><a href="#cite_note-Council-16">[16]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:253</sup>
+> Reference: {{S|Earendil}}
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/6/63/Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg/250px-Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg" decoding="async" loading="lazy" width="250" height="223" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/6/63/Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg/375px-Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/6/63/Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg/500px-Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg 2x" data-file-width="700" data-file-height="625"/></a><figcaption><i>Elrond Recalls the Host of Gilgalad</i> by <a href="../../category/I/Images_by_Michael_Kaluta.md" title="Category:Images by Michael Kaluta">Michael Kaluta</a></figcaption></figure>
+> Reference: {{WJ|Years}}, p. 346
 
-Thus died the last High King of Noldor, and this title was never claimed by any other Noldo of Middle-earth.<sup id="cite_ref-17" class="reference"><a href="#cite_note-17">[17]</a></sup>
+### Second Age
 
-## Etymology {#Etymology}
+After the destruction of [Beleriand](/wiki/Beleriand) during the War of Wrath, which marked the beginning of the [Second Age](/wiki/Second_Age), Gil-galad founded a kingdom in [Lindon](/wiki/Lindon) in the far north-west of Middle-earth, roughly between the [Blue Mountains](/wiki/Blue_Mountains) and the [Great Sea](/wiki/Belegaer) around the [Gulf of Lhûn](/wiki/Gulf_of_Lhûn), and the havens of [Forlond](/wiki/Forlond), [Harlond](/wiki/Harlond_(Lindon)), and [Mithlond](/wiki/Mithlond) were founded in {{SA|1}}. Gil-galad was the last heir of the kings of the Noldor in [exile](/wiki/Exile_of_the_Noldor), and was acknowledged as High King of the Elves of the West. Many Elves, both the [Sindar](/wiki/Sindar) and the [Noldor](/wiki/Noldor), joined him. But soon, there was again unrest among the Noldor, and many of them left Lindon. Led by [Celebrimbor](/wiki/Celebrimbor), grandson of [Fëanor](/wiki/Fëanor), they founded the realm of [Eregion](/wiki/Eregion), probably also stirred up by the finding of *[mithril](/wiki/mithril)* in [Khazad-dûm](/wiki/Moria), in c. {{SA|750|n}}. Also, some of the Sindar and many of the [Nandor](/wiki/Nandor) did not wish to live alongside the Noldor, who had done them a [great evil](/wiki/Second_Kinslaying), and migrated eastwards to [Lothlórien](/wiki/Lothlórien) or [Greenwood the Great](/wiki/Mirkwood).
 
-<div style="right: 0px; clear: right; float:right; margin: 0px 0px 10px 10px;">
-<table style="border:var(--tg-border-base); background-color:var(--tg-color-surface-2); font-size: 0.8em; line-height: 1.5;border-radius:var(--tg-border-radius-large);" width="275px">
-<tbody><tr>
-<td style="text-align:center; padding-bottom:3px" colspan="2"></td>
-</tr>
-<tr>
-<td rowspan="2"><span class="plainlinks"><span typeof="mw:File"><a href="../../file/E/Ereinion_Gil-galad.mp3.md" title="File:Ereinion Gil-galad.mp3"><img src="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/38px-Sound-icon.png" decoding="async" loading="lazy" width="38" height="29" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/57px-Sound-icon.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/76px-Sound-icon.png 2x" data-file-width="128" data-file-height="96"/></a></span></span></td>
-<td style="text-align:center"><b><a href="../../file/E/Ereinion_Gil-galad.mp3.md" title="File:Ereinion Gil-galad.mp3">File:Ereinion Gil-galad.mp3</a></b></td>
-</tr>
-<tr>
-<td style="font-size: small; padding-bottom: 3px; text-align:center;">By <a href="https://tolkiengateway.net/wiki/User:Ardamir" title="User:Ardamir">Ardamir</a>. (<a class="extiw" href="http://en.wikipedia.org/wiki/Media_help" title="wikipedia:Media help">Media help</a>)</td>
-</tr>
-</tbody></table>
-</div>
+> Reference: {{S|Rings}}
 
-*Gil-galad* is a [Sindarin](../S/Sindarin.md) name, meaning "Star of Radiance",<sup id="cite_ref-Finwain_2-1" class="reference"><a href="#cite_note-Finwain-2">[2]</a></sup><sup id="cite_ref-Galad_3-1" class="reference"><a href="#cite_note-Galad-3">[3]</a></sup> "Starlight"<sup id="cite_ref-Knife_15-2" class="reference"><a href="#cite_note-Knife-15">[15]</a></sup> or "Star of bright light". The name consists of the elements *[gil](Gil.md)* ("star") + *[galad](Galad.md)* ("radiance").<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[18]</a></sup>
+> Reference: {{App|SA}}, pp. 1082-4
 
-According to early version, 'Gil-galad' was in fact his [mother-name](../A/Amilessë.md).<sup id="cite_ref-Parentage_19-0" class="reference"><a href="#cite_note-Parentage-19">[19]</a></sup> However, later version explains it was an [epessë](../E/Epessë.md) given to him because his armour and shield were overlaid with silver and set with a device of white stars, shone from afar like a star in sunlight or moonlight and could be seen by Elvish eyes at a great distance if he stood upon a height; by this name he was chiefly remembered in legend.<sup id="cite_ref-Galad_3-2" class="reference"><a href="#cite_note-Galad-3">[3]</a></sup>
+When Prince [Aldarion](/wiki/Tar-Aldarion) of [Númenor](/wiki/Númenor) came to [Middle-earth](/wiki/Middle-earth), they established friendship with the [Elves](/wiki/Elves). In {{SA|882}} Gil-galad gave him [a letter for his father](/wiki/Gil-galad's_letter), the [King of Númenor](/wiki/King_of_Númenor), [Tar-Meneldur](/wiki/Tar-Meneldur). He warned him that a new shadow had arisen in the [East](/wiki/East) and besought him for aid.
 
-*Gil-galad* already appears in *[The Etymologies](../T/The_Etymologies.md)* as [Noldorin](../N/Noldorin.md) for "Starlight".<sup id="cite_ref-20" class="reference"><a href="#cite_note-20">[20]</a></sup>
+> Reference: {{UT|Wife}}, pp. 218-20
 
-## Other names {#Other_names}
+[250px|thumb|*Gil-galad* by [[:Category:Images by Irsanna|Irsanna](/wiki/File:Irsanna_-_Gil-galad.jpg)]]
 
-As a descendant of kings, the Sindarin [birth name](../F/Father-name.md) of Gil-galad was <i><b>Ereinion</b></i> ("Scion of Kings"),<sup id="cite_ref-Galad_3-3" class="reference"><a href="#cite_note-Galad-3">[3]</a></sup><sup id="cite_ref-21" class="reference"><a href="#cite_note-21">[21]</a></sup> from plural *[aran](../A/Aran.md)* ("king") + *[-ion](../_/-ion.md)* (patronymic suffix).<sup id="cite_ref-22" class="reference"><a href="#cite_note-22">[22]</a></sup>
+Around {{SA|1000}}, [Sauron](/wiki/Sauron) tried to make contact with the Elves under the name of [Annatar](/wiki/Sauron#Other_names), the "*Lord of Gifts*", but Gil-galad and Círdan did not trust him and rejected his proposals. However, Sauron was welcomed in Eregion and the [Rings of Power](/wiki/Rings_of_Power) were forged. Around {{SA|1600}}, Sauron forged [the One Ring](/wiki/the_One_Ring) in secret, and then the Elves of Eregion found out that they were betrayed. Sauron demanded the Rings, and when they refused, in {{SA|1693}} the [War of the Elves and Sauron](/wiki/War_of_the_Elves_and_Sauron) began. Celebrimbor had rescued the [Three Rings](/wiki/Three_Rings) of the Elves in time, sending [Vilya](/wiki/Vilya) and [Narya](/wiki/Narya) to Gil-galad and [Círdan](/wiki/Círdan) in Lindon, respectively, while the third ring [Nenya](/wiki/Nenya) was given to [Galadriel](/wiki/Galadriel).
 
-According to early version, Gil-galad's [Quenya](../Q/Quenya.md) father-name was <i><b>Artanáro</b></i>, or in Sindarin <i><b>Rodnor</b></i>.<sup id="cite_ref-Parentage_19-1" class="reference"><a href="#cite_note-Parentage-19">[19]</a></sup> [Paul Strack](../P/Paul_Strack.md) explains it can be translated as "Noble Fire".<sup id="cite_ref-23" class="reference"><a href="#cite_note-23">[23]</a></sup>
+As Sauron invaded [Eriador](/wiki/Eriador), Gil-galad sent [Elrond](/wiki/Elrond) to aid Eregion and also called on Númenor for aid. Elrond was unable to avert Sauron and retreated to [Imladris](/wiki/Imladris) with some survivors. Eriador was being overrun until a great fleet of the [Númenóreans](/wiki/Númenóreans) sent by [Tar-Minastir](/wiki/Tar-Minastir) arrived at Lindon. With united forces, Sauron's army was driven back and defeated in {{SA|1701}}. After this war, the Elves were not further troubled by Sauron for a long time, and Gil-galad appointed Elrond as his vice-regent, passing the ring Vilya to him.
 
-An unclear name is <i><b>Finellach</b></i>, which was included in [Gil-galad's letter](Gil-galad's_letter.md) to [Tar-Meneldur](../T/Tar-Meneldur.md) (but omitted by [Christopher Tolkien](../C/Christopher_Tolkien.md)).<sup id="cite_ref-Aldarion_13-1" class="reference"><a href="#cite_note-Aldarion-13">[13]</a></sup><sup id="cite_ref-Parentage_19-2" class="reference"><a href="#cite_note-Parentage-19">[19]</a></sup> [David Salo](../D/David_Salo.md) explains it can mean "Flame of Hair and Eye".<sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[24]</a></sup> Alternatively, it can mean something like "Flame-eyed Fin(wë)".
+> Reference: <ref name="SA" /><ref name="Vilya">{{UT|Concerning}}, 257-61
 
-Another isolated name was <i><b>Finwain</b></i>,<sup id="cite_ref-Finwain_2-2" class="reference"><a href="#cite_note-Finwain-2">[2]</a></sup> clearly Sindarin, a combination of *fin* (Sindarin for *[Finwë](../F/Finwë.md)*) + <i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Gwain&amp;action=edit&amp;redlink=1" title="Gwain (page does not exist)">(g)wain</a></i> ("young").<sup id="cite_ref-25" class="reference"><a href="#cite_note-25">[25]</a></sup>
+[250px|thumb|left|*Gil-galad was an Elvenking* by [[Jenny Dolfen](/wiki/File:Jenny_Dolfen_-_Gil-galad_was_an_Elvenking.jpg)]]
 
-## Revised genealogy {#Revised_genealogy}
+When [Ar-Pharazôn](/wiki/Ar-Pharazôn) captured Sauron and took him to Númenor in {{SA|3262}}, the [Westlands](/wiki/Westlands) at last found peace, and Gil-galad was free to extend his dominion to the north, south, and east beyond the [Anduin](/wiki/Anduin).
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/J.R.R._Tolkien_-_Gil-galad_heraldic_device_(I).jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/a/a4/J.R.R._Tolkien_-_Gil-galad_heraldic_device_%28I%29.jpg/100px-J.R.R._Tolkien_-_Gil-galad_heraldic_device_%28I%29.jpg" decoding="async" loading="lazy" width="100" height="100" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/a/a4/J.R.R._Tolkien_-_Gil-galad_heraldic_device_%28I%29.jpg/150px-J.R.R._Tolkien_-_Gil-galad_heraldic_device_%28I%29.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/a/a4/J.R.R._Tolkien_-_Gil-galad_heraldic_device_%28I%29.jpg/200px-J.R.R._Tolkien_-_Gil-galad_heraldic_device_%28I%29.jpg 2x" data-file-width="1344" data-file-height="1344"/></a><figcaption>Gil-galad&#39;s heraldic device by <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a></figcaption></figure>
+After the [Downfall of Númenor](/wiki/Downfall_of_Númenor) in {{SA|3319|n}}, [Elendil](/wiki/Elendil) and his sons came to Middle-earth and founded the realms of [Gondor](/wiki/Gondor) in the south and [Arnor](/wiki/Arnor) in the north. To honour Elendil, Gil-galad built the [White Towers](/wiki/White_Towers), which housed [one of](/wiki/Elostirion-stone) the *[Palantíri](/wiki/Palantíri)*.
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Finwë.md" title="Finwë">Finwë</a><br/><small><i>d. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1495.md" title="Year of the Trees 1495">1495</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../I/Indis.md" title="Indis">Indis</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../O/Olwë.md" title="Olwë">Olwë</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Findis.md" title="Findis">Findis</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Fingolfin.md" title="Fingolfin">Fingolfin</a><br/><small><i><a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1190.md" title="Year of the Trees 1190">1190</a> - <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_456.md" title="First Age 456">456</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../_/Írimë.md" title="Írimë">Írimë</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Finarfin.md" title="Finarfin">Finarfin</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1230.md" title="Year of the Trees 1230">1230</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Eärwen.md" title="Eärwen">Eärwen</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><i>unknown sons</i></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Finrod.md" title="Finrod">Finrod</a><br/><small><i><a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1300.md" title="Year of the Trees 1300">1300</a> - <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_465.md" title="First Age 465">465</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Angrod.md" title="Angrod">Angrod</a><br/><small><i>d. <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_455.md" title="First Age 455">455</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Eldalótë.md" title="Eldalótë">Eldalótë</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../A/Aegnor.md" title="Aegnor">Aegnor</a><br/><small><i>d. <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_455.md" title="First Age 455">455</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Galadriel.md" title="Galadriel">Galadriel</a><br/><small><i>b. <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1362.md" title="Year of the Trees 1362">1362</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../C/Celeborn.md" title="Celeborn">Celeborn</a><br/><small><i>b. <a href="../F/First_Age.md" title="First Age">F.A.</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../O/Orodreth.md" title="Orodreth">Orodreth</a><sup><a href="#Parentage">NB</a></sup><br/><small><i>d. <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_495.md" title="First Age 495">495</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../E/Elrond.md" title="Elrond">Elrond</a><br/><small><i>b. <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_532.md" title="First Age 532">532</a></i></small></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../C/Celebrían.md" title="Celebrían">Celebrían</a><br/><small><i>b. <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_300.md" title="Second Age 300">300</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td colspan="2"><div style="width: 2em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Finduilas.md" title="Finduilas">Finduilas</a><sup><a href="../F/Finduilas.md#Notes" title="Finduilas">NB</a></sup><br/><small><i><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_272.md" title="First Age 272">272</a> - <a href="../F/First_Age_495.md" title="First Age 495">495</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>GIL-GALAD</b><br/><small><i>d. <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-</tbody></table></div>
+But Sauron also escaped, and Gondor was soon attacked; Elendil's son [Isildur](/wiki/Isildur) had to flee, and sailed north to his father. Elendil and Gil-galad then formed the [Last Alliance of Elves and Men](/wiki/Last_Alliance_of_Elves_and_Men) against Sauron in {{SA|3431}}.
 
-## Other versions of the legendarium {#Other_versions_of_the_legendarium}
+> Reference: <ref name="SA" /> It was said that the hosts of Gil-galad joined Elendil at [Amon Sûl](/wiki/Weathertop).<ref name="Knife">{{FR|Knife}}, p. 185
 
-### Earlier versions {#Earlier_versions}
+[250px|thumb|*Last Alliance* by [[:Category:Images by Abe Papakhian|Abe Papakhian](/wiki/File:Abe_Papakhian_-_Last_Alliance.jpg)]]
 
-Gil-galad appears for the first time in the second version of *[The Fall of Númenor](<../T/The_Fall_of_Númenor_(chapter).md>)* written c. [1937](../_/1937.md), along with Elendil (in the previous conception, Elrond is the leader of the Elves who remained behind). Both characters create a great league of Elves and Men and fight [Thû](../T/Thû.md) in Mordor, but both are slain by him. In that text he is mentioned as a descendant of [Fëanor](../F/Fëanor.md) and an Elven king of Beleriand.<sup id="cite_ref-26" class="reference"><a href="#cite_note-26">[26]</a></sup>
+In the following years, the Allies marched to Imladris where they camped for three years. Then they crossed the [Misty Mountains](/wiki/Misty_Mountains) and marched south, where they [defeated](/wiki/Battle_of_Dagorlad) a great army outside [Mordor](/wiki/Mordor). They broke through [Cirith Gorgor](/wiki/Cirith_Gorgor) and besieged [Sauron](/wiki/Sauron)'s [Dark Tower](/wiki/Barad-dûr).
 
-In a marginal note of §28 of the conclusion of *[Quenta Silmarillion](<../Q/Quenta_Silmarillion_(Lost_Road).md>)*, [J.R.R. Tolkien](../J/J.R.R._Tolkien.md) pencilled the names *Gilgalad* and *Lindon*.<sup id="cite_ref-27" class="reference"><a href="#cite_note-27">[27]</a></sup> This note was probably used by [Christopher Tolkien](../C/Christopher_Tolkien.md) to introduce Gil-galad at the end of [chapter 24](../O/Of_the_Voyage_of_Eärendil_and_the_War_of_Wrath.md) of the published version of *[The Silmarillion](../T/The_Silmarillion.md)*, beside Círdan, Celeborn, and Galadriel.<sup id="cite_ref-28" class="reference"><a href="#cite_note-28">[28]</a></sup>
+> Reference: <ref name="SA" /> Gil-galad fought with his long sword and his spear [Aeglos](/wiki/Aeglos_(spear)) that was much feared by the enemy.<ref name="Knife" /><ref name="Council">{{FR|Council}}
 
-### Parentage {#Parentage}
+{{rp|243}}
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/K/Karolina_Węgrzyn_-_Scion_of_Kings_son_of_Orodreth_(colored).jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/9/95/Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Orodreth_%28colored%29.jpg/225px-Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Orodreth_%28colored%29.jpg" decoding="async" loading="lazy" width="225" height="300" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/95/Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Orodreth_%28colored%29.jpg/338px-Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Orodreth_%28colored%29.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/9/95/Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Orodreth_%28colored%29.jpg/450px-Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Orodreth_%28colored%29.jpg 2x" data-file-width="800" data-file-height="1068"/></a><figcaption><i>Scion of Kings son of Orodreth</i> by <a href="https://tolkiengateway.net/wiki/User:Sirielle" title="User:Sirielle">Karolina Węgrzyn</a></figcaption></figure>
+When the siege had lasted for seven years, it became so pressing that Sauron himself sallied forth. By his power, the siege was broken, and his army advanced to the slopes of [Orodruin](/wiki/Orodruin) in {{SA|3441}}. There he was engaged by Elendil and Gil-galad in a single combat. In the end of the [Siege of Barad-dûr](/wiki/Siege_of_Barad-dûr), Sauron was defeated but both Gil-galad and Elendil were killed in the act.
 
-In the initial drafts of *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)*, Tolkien still considered Gil-galad to be a descendant of Fëanor.<sup id="cite_ref-29" class="reference"><a href="#cite_note-29">[29]</a></sup>
+> Reference: <ref name="SA" /> In the [Scroll](/wiki/Scroll_of_Isildur) he wrote in [Minas Anor](/wiki/Minas_Tirith) before riding north, Isildur wrote that Gil-galad was killed by the heat of [Enemy's](/wiki/Dark_Lord) fiery hand.<ref name="Council" />{{rp|253}}
 
-Later, through the further writing of *The Lord of the Rings*, Tolkien reconsidered Gil-galad to be a son of [Finrod Felagund](../F/Finrod.md). In additions of uncertain date made to the [later *Quenta Silmarillion*](../L/Later_Quenta_Silmarillion.md) it was told that Felagund sent away both his [wife](<../M/Meril_(mother_of_Gil-galad).md>) and son from Nargothrond to the Havens of the Falas for their safety.<sup id="cite_ref-30" class="reference"><a href="#cite_note-30">[30]</a></sup> In the late 1950s, he decided that Felagund was unmarried and childless, since [Amarië](../A/Amarië.md) the [Vanya](../V/Vanyar.md) whom he loved remained in the [West](../A/Aman.md), and suggested in a marginal note to the *[Grey Annals](../T/The_Grey_Annals.md)* that Gil-galad *might be* the son of [Fingon](../F/Fingon.md) (under the name *Findor*).<sup id="cite_ref-31" class="reference"><a href="#cite_note-31">[31]</a></sup>
+[250px|thumb|left|*Elrond Recalls the Host of Gilgalad* by [[:Category:Images by Michael Kaluta|Michael Kaluta](/wiki/File:Michael_Kaluta_-_Elrond_Recalls_the_Host_of_Gilgalad.jpg)]]
 
-However, in the early 60s, Tolkien returned to an idea of Finrod having a wife<sup id="cite_ref-32" class="reference"><a href="#cite_note-32">[32]</a></sup> and child, and thus he moved Orodreth down a generation, making him Finrod's son instead of his brother. Apparently recalling the story in the *Grey Annals*,<sup id="cite_ref-33" class="reference"><a href="#cite_note-33">[33]</a></sup> Tolkien spotted the contradiction and moved Orodreth to become in the same generation the son of Finrod’s brother Angrod (who with [Aegnor](../A/Aegnor.md) held the heights of [Dorthonion](../D/Dorthonion.md) and was slain in the [Battle of Sudden Flame](../D/Dagor_Bragollach.md)), changing his Quenya name from *Artanáro* to *Artaresto*. Finally in [August](../A/August.md) [1965](../_/1965.md), Tolkien concluded that the best solution to the problem of Gil-galad's parentage was to shift him into the son of Orodreth who escaped in Nargothrond after Angrod was slain and dwelt there with his uncle Finrod, later succeeding him. Orodreth married a Sindarin lady of the [North](../N/Northlands.md), and their children were [Finduilas](../F/Finduilas.md) and Gil-galad.<sup id="cite_ref-Parentage_19-3" class="reference"><a href="#cite_note-Parentage-19">[19]</a></sup>
+Thus died the last High King of Noldor, and this title was never claimed by any other Noldo of Middle-earth.<ref>{{App|Numenor}}, p. 1034
 
-Tolkien's son and literary executor Christopher Tolkien had no doubt that this was his father's last word on the subject, but since nothing of this late and radically altered conception ever touched the existing narratives, he made the editorial decision not to incorporate this revision into the published version of *The Silmarillion* and chose instead to present Gil-galad as a son of Fingon; otherwise, all aspects of the move would have required considerable reworking of the story. For a consistency with the published *Silmarillion*, Christopher also edited a line in *[Aldarion and Erendis: The Mariner's Wife](../A/Aldarion_and_Erendis%253A_The_Mariner's_Wife.md)* that originally referred to Gil-galad as a dynast of the [House of Finarfin](../H/House_of_Finarfin.md).<sup id="cite_ref-Aldarion_13-2" class="reference"><a href="#cite_note-Aldarion-13">[13]</a></sup>
+## Etymology
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/K/Karolina_Węgrzyn_-_Scion_of_Kings_son_of_Fingon_(colored).jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/c/c2/Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Fingon_%28colored%29.jpg/225px-Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Fingon_%28colored%29.jpg" decoding="async" loading="lazy" width="225" height="300" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c2/Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Fingon_%28colored%29.jpg/338px-Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Fingon_%28colored%29.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/c2/Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Fingon_%28colored%29.jpg/450px-Karolina_W%C4%99grzyn_-_Scion_of_Kings_son_of_Fingon_%28colored%29.jpg 2x" data-file-width="800" data-file-height="1068"/></a><figcaption><i>Scion of Kings son of Fingon</i> by Karolina Węgrzyn</figcaption></figure>
+{{Pronounce|J.R.R. Tolkien - The Fall of Gil-galad.mp3|J.R.R. Tolkien reads The Fall of Gil-galad}}
 
-Many years later in *[The Peoples of Middle-earth](../T/The_Peoples_of_Middle-earth.md)* he regretted about his past decision and stated it was a mistake on his part and did not in fact represent his father's conception of the character, suggesting that it would have been better to have left Gil-galad's parentage **obscure** in *The Silmarillion*.<sup id="cite_ref-Parentage_19-4" class="reference"><a href="#cite_note-Parentage-19">[19]</a></sup>
+*Gil-galad* is a [Sindarin](/wiki/Sindarin) name, meaning "Star of Radiance",
 
-[Renée Vink](../R/Renée_Vink.md) of the [Dutch Tolkien Society](../U/Unquendor.md) suggests that the only good reason for making Gil-galad son of Fingon is the correspondence of the colours, blue and silver, of Gil-galad's heraldic device and Fingolfin's banner, noting that the publication of *The Silmarillion*, based on a limited "grasp of the material", created a "virtually unshakeable" tradition for this parentage. She argues that Orodreth has a better claim to paternity, for several reasons: the crown of the Noldor in exile (in Middle-earth) then comes to a descendant of [Finarfin](../F/Finarfin.md), king of the Noldor in [Valinor](../V/Valinor.md); a descendant of Finarfin would fight Sauron to avenge Finarfin's son Finrod; and as a brother to Finduilas, he (alone of the Noldorin Kings) would fight with a spear, the weapon that killed his sister.<sup id="cite_ref-34" class="reference"><a href="#cite_note-34">[34]</a></sup>
+> Reference: <ref name="Galad" /> "Starlight"<ref name="Knife" /> or "Star of bright light". The name consists of the elements *[gil](/wiki/gil)* ("star") + *[galad](/wiki/galad)* ("radiance").<ref>{{RGEO|Notes}}, note 1, p. 65
 
-### Date of birth {#Date_of_birth}
+According to early version, 'Gil-galad' was in fact his [mother-name](/wiki/Amilessë).
 
-In a [1959](../_/1959.md) manuscript on chronology published in *[The Nature of Middle-earth](../T/The_Nature_of_Middle-earth.md)*, Tolkien contemplated various revisions to the years of birth of various characters in the [legendarium](../L/Legendarium.md) in accord with a new conception of how Elves aged over time. In a rough note appended to this manuscript, he suggested that "Gilgalad" became King in Lindon "under" Galadriel c. S.A. 10-20, and that in order to be of suitable age to rule he must have been born in YT 1481/V.Y. 4981 in Aman.<sup id="cite_ref-35" class="reference"><a href="#cite_note-35">[35]</a></sup> This would be incompatible with the later revision of Gil-galad's genealogy made in August 1965, since his mother is explicitly mentioned to be a Sindarin lady, as described above in the previous section.<sup id="cite_ref-Parentage_19-5" class="reference"><a href="#cite_note-Parentage-19">[19]</a></sup>
+> Reference: {{PM|Gil-galad}}, pp. 349-51
 
-## Portrayals in adaptations {#Portrayals_in_adaptations}
+However, later version explains it was an [epessë](/wiki/epessë) given to him because his armour and shield were overlaid with silver and set with a device of white stars, shone from afar like a star in sunlight or moonlight and could be seen by Elvish eyes at a great distance if he stood upon a height; by this name he was chiefly remembered in legend.
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg.md" title="Gil-galad in The Lord of the Rings: The Fellowship of the Ring"><img alt="Gil-galad in The Lord of the Rings: The Fellowship of the Ring" src="https://tolkiengateway.net/w/images/thumb/f/f1/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg/124px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg" decoding="async" loading="lazy" width="124" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f1/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg/186px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/f/f1/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg/248px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gil-galad.jpg 2x" data-file-width="590" data-file-height="713"/></a></span></div>
-			<div class="gallerytext">
-<p>Gil-galad in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Gil-galad.jpg.md" title="Gil-galad in The Lord of the Rings Online"><img alt="Gil-galad in The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/e/ea/The_Lord_of_the_Rings_Online_-_Gil-galad.jpg/75px-The_Lord_of_the_Rings_Online_-_Gil-galad.jpg" decoding="async" loading="lazy" width="75" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/ea/The_Lord_of_the_Rings_Online_-_Gil-galad.jpg/112px-The_Lord_of_the_Rings_Online_-_Gil-galad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/e/ea/The_Lord_of_the_Rings_Online_-_Gil-galad.jpg/150px-The_Lord_of_the_Rings_Online_-_Gil-galad.jpg 2x" data-file-width="540" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p>Gil-galad in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 285px">
-			<div class="thumb" style="width: 280px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Rings_of_Power_(TV_series)_-_High_King_Gil-galad.jpg.md" title="High King Gil-galad in The Lord of the Rings: The Rings of Power"><img alt="High King Gil-galad in The Lord of the Rings: The Rings of Power" src="https://tolkiengateway.net/w/images/thumb/7/7a/The_Rings_of_Power_%28TV_series%29_-_High_King_Gil-galad.jpg/250px-The_Rings_of_Power_%28TV_series%29_-_High_King_Gil-galad.jpg" decoding="async" loading="lazy" width="250" height="125" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/7a/The_Rings_of_Power_%28TV_series%29_-_High_King_Gil-galad.jpg/375px-The_Rings_of_Power_%28TV_series%29_-_High_King_Gil-galad.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/7/7a/The_Rings_of_Power_%28TV_series%29_-_High_King_Gil-galad.jpg/500px-The_Rings_of_Power_%28TV_series%29_-_High_King_Gil-galad.jpg 2x" data-file-width="1200" data-file-height="600"/></a></span></div>
-			<div class="gallerytext">
-<p>High King Gil-galad in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Rings_of_Power.md" title="The Lord of the Rings: The Rings of Power">The Lord of the Rings: The Rings of Power</a></i>
-</p>
-			</div>
-		</li>
-</ul>
-
-### Films {#Films}
-
-<b>2001: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>:</b>
-
-<dl><dd>In the prologue, Gil-galad is shown as one of the bearers of the <a href="../T/Three_Rings.md" title="Three Rings">three Elven rings</a>. Later, he is present at the <a href="../S/Siege_of_Barad-dûr.md" title="Siege of Barad-dûr">Battle</a> of the <a href="../L/Last_Alliance_of_Elves_and_Men.md" title="Last Alliance of Elves and Men">Last Alliance of Elves and Men</a> wielding his spear <a href="../A/Aeglos_(spear).md" title="Aeglos (spear)">Aeglos</a>. His death is not shown, and he does not take down <a href="../S/Sauron.md" title="Sauron">Sauron</a>. He is played by <a href="../M/Mark_Ferguson.md" title="Mark Ferguson">Mark Ferguson</a>.</dd>
-<dd>The bodies of Gil-galad and Elendil can be seen on <a href="../../file/T/The_Lord_of_the_Rings_(film_series)_-_Isildur_mural.jpg.md" title="File:The Lord of the Rings (film series) - Isildur mural.jpg">the mural depicting the Siege</a> in the <a class="mw-redirect" href="../H/House_of_Elrond.md" title="House of Elrond">House of Elrond</a>.</dd></dl>
-
-### Television {#Television}
-
-<b>2022: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Rings_of_Power.md" title="The Lord of the Rings: The Rings of Power">The Lord of the Rings: The Rings of Power</a></i>:</b>
-
-<dl><dd><b>September 1: <i><a href="../A/A_Shadow_of_the_Past.md" title="A Shadow of the Past">A Shadow of the Past</a></i>:</b>
-<dl><dd>High King Gil-galad (Portrayed by <a href="../B/Benjamin_Walker.md" title="Benjamin Walker">Benjamin Walker</a>)<sup id="cite_ref-36" class="reference"><a href="#cite_note-36">[36]</a></sup> first appears during a ceremony in <a href="../L/Lindon.md" title="Lindon">Lindon</a>, giving a speech to honor the survivors of <a href="Galadriel.md" title="Galadriel">Galadriel&#39;s</a> company of <a href="../E/Elves.md" title="Elves">Elves</a> who were attacked by a <a href="../S/Snow-trolls.md" title="Snow-trolls">Snow-troll</a> in <a href="../D/Dúrnost.md" title="Dúrnost">Dúrnost</a>. He announces that they are going to go home to the <a href="../A/Aman.md" title="Aman">Undying Lands</a> for them to dwell for all eternity. However, later on, he revealed to <a href="../E/Elrond.md" title="Elrond">Elrond</a> that his true purpose in doing this was so that Galadriel did not become the very evil that she sought to destroy.</dd></dl></dd></dl>
-
-### Games {#Games}
-
-<b>2002: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md" title="The Lord of the Rings: The Two Towers (video game)">The Lord of the Rings: The Two Towers (video game)</a></i>:</b>
-
-<dl><dd>Gil-galad appears briefly in the game&#39;s first level as a non-playable character, where he has the likeness of <a href="../P/Peter_Jackson.md" title="Peter Jackson">Peter Jackson</a>&#39;s <a href="../T/The_Lord_of_the_Rings_(film_series).md" title="The Lord of the Rings (film series)">movie counterpart</a>.</dd></dl>
-
-<b>2007: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
-
-<dl><dd>Gil-galad appears in several flashbacks depicting the the <a href="../W/War_of_the_Last_Alliance.md" title="War of the Last Alliance">War of the Last Alliance</a>. His ultimate fate is more accurate to the books than the film version, showing <a href="../E/Elendil.md" title="Elendil">Elendil</a> and Gil-galad both battling and defeating Sauron at the cost of their lives.</dd></dl>
-
-<b>2010: <i><a class="mw-redirect" href="../L/Lego_The_Lord_of_the_Rings.md" title="Lego The Lord of the Rings">Lego The Lord of the Rings</a></i>:</b>
-
-<dl><dd>Gil-galad appears in the prologue holding one of the Elf-rings. He is also an unlockable character, despite never playing into the storyline. He can be found in a cave in south-west <a class="mw-redirect" href="Gorgoroth.md" title="Gorgoroth">Gorgoroth</a>. His gear is not accurate, however; he wields an Elven sword (instead of Aeglos) and golden shield in the game, though <i>The Fall of Gil-Galad</i> describes a silver shield.</dd></dl>
-
-### Radio {#Radio}
-
-<b>1979: <i><a href="../T/The_Lord_of_the_Rings_(1979_radio_series).md" title="The Lord of the Rings (1979 radio series)">The Lord of the Rings</a></i> by The Mind&#39;s Eye</b>
-
-<dl><dd>Gil-galad, referred to only as “the elven-king” in the first reference to him, is credited solely with the defeat of Sauron and with cutting the One Ring from the Dark Lord’s hand. Later, he is referenced again at Weathertop in dialogue that more accurately follows the book.</dd></dl>
-
-<span></span>
-
-## References {#References}
-
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, second paragraph</span>
-</li>
-<li id="cite_note-Finwain-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Finwain_2-0">2.0</a></sup> <sup><a href="#cite_ref-Finwain_2-1">2.1</a></sup> <sup><a href="#cite_ref-Finwain_2-2">2.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a> (ed.), “Part Two. Body, Mind and Spirit: IV. Hair,” in <i><a href="../T/The_Nature_of_Middle-earth.md" title="The Nature of Middle-earth">The Nature of Middle-earth</a></i> (<a href="../H/HarperCollins.md" title="HarperCollins">HarperCollins</a>, 2021)
-, p. 186</span>
-</li>
-<li id="cite_note-Galad-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Galad_3-0">3.0</a></sup> <sup><a href="#cite_ref-Galad_3-1">3.1</a></sup> <sup><a href="#cite_ref-Galad_3-2">3.2</a></sup> <sup><a href="#cite_ref-Galad_3-3">3.3</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;XI. <a href="../T/The_Shibboleth_of_Fëanor.md" title="The Shibboleth of Fëanor">The Shibboleth of Fëanor</a>&#34;, &#34;The names of Finwë&#39;s descendants&#34;, pp. 346-8 &amp; 364</span>
-</li>
-<li id="cite_note-Fingon-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Fingon_4-0">4.0</a></sup> <sup><a href="#cite_ref-Fingon_4-1">4.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_the_Ruin_of_Beleriand_and_the_Fall_of_Fingolfin.md" title="Of the Ruin of Beleriand and the Fall of Fingolfin">Of the Ruin of Beleriand and the Fall of Fingolfin</a>&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;:  §145-59, pp. 52-6</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_the_Fifth_Battle%253A_Nirnaeth_Arnoediad.md" title="Of the Fifth Battle: Nirnaeth Arnoediad">Of the Fifth Battle: Nirnaeth Arnoediad</a>&#34;</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;:  §217-57, pp. 71-80</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_Tuor_and_the_Fall_of_Gondolin.md" title="Of Tuor and the Fall of Gondolin">Of Tuor and the Fall of Gondolin</a>&#34;</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_the_Voyage_of_Eärendil_and_the_War_of_Wrath.md" title="Of the Voyage of Eärendil and the War of Wrath">Of the Voyage of Eärendil and the War of Wrath</a>&#34;</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Three. The Wanderings of Húrin and Other Writings not forming part of the <i>Quenta Silmarillion</i>: V. <a href="../T/The_Tale_of_Years_(The_War_of_the_Jewels).md" title="The Tale of Years (The War of the Jewels)">The Tale of Years</a>&#34;, p. 346</span>
-</li>
-<li id="cite_note-Rings-11"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Rings_11-0">11.0</a></sup> <sup><a href="#cite_ref-Rings_11-1">11.1</a></sup> <sup><a href="#cite_ref-Rings_11-2">11.2</a></sup> <sup><a href="#cite_ref-Rings_11-3">11.3</a></sup> <sup><a href="#cite_ref-Rings_11-4">11.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<a href="../O/Of_the_Rings_of_Power_and_the_Third_Age.md" title="Of the Rings of Power and the Third Age">Of the Rings of Power and the Third Age</a>&#34;</span>
-</li>
-<li id="cite_note-SA-12"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-SA_12-0">12.0</a></sup> <sup><a href="#cite_ref-SA_12-1">12.1</a></sup> <sup><a href="#cite_ref-SA_12-2">12.2</a></sup> <sup><a href="#cite_ref-SA_12-3">12.3</a></sup> <sup><a href="#cite_ref-SA_12-4">12.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, pp. 1082-4</span>
-</li>
-<li id="cite_note-Aldarion-13"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Aldarion_13-0">13.0</a></sup> <sup><a href="#cite_ref-Aldarion_13-1">13.1</a></sup> <sup><a href="#cite_ref-Aldarion_13-2">13.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>,  &#34;<a href="../A/Aldarion_and_Erendis%253A_The_Mariner&#39;s_Wife.md" title="Aldarion and Erendis: The Mariner&#39;s Wife">Aldarion and Erendis: The Mariner&#39;s Wife</a>&#34;, pp. 218-20</span>
-</li>
-<li id="cite_note-Vilya-14"><span class="mw-cite-backlink"><a href="#cite_ref-Vilya_14-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_History_of_Galadriel_and_Celeborn.md" title="The History of Galadriel and Celeborn">The History of Galadriel and Celeborn</a>&#34;, &#34;Concerning Galadriel and Celeborn&#34;, 257-61</span>
-</li>
-<li id="cite_note-Knife-15"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Knife_15-0">15.0</a></sup> <sup><a href="#cite_ref-Knife_15-1">15.1</a></sup> <sup><a href="#cite_ref-Knife_15-2">15.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Knife_in_the_Dark.md" title="A Knife in the Dark">A Knife in the Dark</a>&#34;, p. 185</span>
-</li>
-<li id="cite_note-Council-16"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Council_16-0">16.0</a></sup> <sup><a href="#cite_ref-Council_16-1">16.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Council_of_Elrond.md" title="The Council of Elrond">The Council of Elrond</a>&#34;</span>
-</li>
-<li id="cite_note-17"><span class="mw-cite-backlink"><a href="#cite_ref-17">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Númenor&#34;, p. 1034</span>
-</li>
-<li id="cite_note-18"><span class="mw-cite-backlink"><a href="#cite_ref-18">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, “<a class="new" href="https://tolkiengateway.net/w/index.php?title=Notes_and_Translations&amp;action=edit&amp;redlink=1" title="Notes and Translations (page does not exist)">Notes and Translations</a>,” in <i><a href="../T/The_Road_Goes_Ever_On_(book).md" title="The Road Goes Ever On (book)">The Road Goes Ever On</a></i>, note 1, p. 65</span>
-</li>
-<li id="cite_note-Parentage-19"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Parentage_19-0">19.0</a></sup> <sup><a href="#cite_ref-Parentage_19-1">19.1</a></sup> <sup><a href="#cite_ref-Parentage_19-2">19.2</a></sup> <sup><a href="#cite_ref-Parentage_19-3">19.3</a></sup> <sup><a href="#cite_ref-Parentage_19-4">19.4</a></sup> <sup><a href="#cite_ref-Parentage_19-5">19.5</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;XI. <a href="../T/The_Shibboleth_of_Fëanor.md" title="The Shibboleth of Fëanor">The Shibboleth of Fëanor</a>&#34;, &#34;The parentage of Gil-galad&#34;, pp. 349-51</span>
-</li>
-<li id="cite_note-20"><span class="mw-cite-backlink"><a href="#cite_ref-20">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, Part Three: &#34;<a href="../T/The_Etymologies.md" title="The Etymologies">The Etymologies</a>&#34;, entry &#34;GIL&#34;</span>
-</li>
-<li id="cite_note-21"><span class="mw-cite-backlink"><a href="#cite_ref-21">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;Index of Names&#34;, entry &#34;Gil-galad&#34;</span>
-</li>
-<li id="cite_note-22"><span class="mw-cite-backlink"><a href="#cite_ref-22">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;Appendix: Elements in Quenya and Sindarin Names&#34;, entry <i>ar(a)</i></span>
-</li>
-<li id="cite_note-23"><span class="mw-cite-backlink"><a href="#cite_ref-23">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Paul Strack</span>. <span class="cite-web-article"><a class="external text" href="http://eldamo.org/content/words/word-1045550461.html" rel="noreferrer noopener" target="_blank">&#34;Q. <i>Artanáro</i> m.&#34;</a></span>. <span class="cite-web-website"><a href="../E/Eldamo.md" title="Eldamo">Eldamo - An Elvish Lexicon</a></span>. <span class="cite-web-accessed">Retrieved 5 November 2020</span></cite></span>
-</li>
-<li id="cite_note-24"><span class="mw-cite-backlink"><a href="#cite_ref-24">↑</a></span> <span class="reference-text"><a href="../D/David_Salo.md" title="David Salo">David Salo</a> (<a href="../_/2004.md" title="2004">2004</a>), <i><a href="../A/A_Gateway_to_Sindarin.md" title="A Gateway to Sindarin">A Gateway to Sindarin</a></i>, p. 349</span>
-</li>
-<li id="cite_note-25"><span class="mw-cite-backlink"><a href="#cite_ref-25">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Paul Strack</span>. <span class="cite-web-article"><a class="external text" href="https://eldamo.org/content/words/word-2061796837.html" rel="noreferrer noopener" target="_blank">&#34;Q. <i>Finwain</i> m.&#34;</a></span>. <span class="cite-web-website"><a href="../E/Eldamo.md" title="Eldamo">Eldamo - An Elvish Lexicon</a></span>. <span class="cite-web-accessed">Retrieved 23 June 2025</span></cite></span>
-</li>
-<li id="cite_note-26"><span class="mw-cite-backlink"><a href="#cite_ref-26">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, &#34;Part One: II. <a href="../T/The_Fall_of_Númenor_(chapter).md" title="The Fall of Númenor (chapter)">The Fall of Númenor, (iii) The second version of The Fall of Númenor</a>&#34;, pp. 28-9 &amp; 31</span>
-</li>
-<li id="cite_note-27"><span class="mw-cite-backlink"><a href="#cite_ref-27">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, &#34;Part Two: Valinor and Middle-earth before <i>The Lord of the Rings</i>, VI. <a href="../Q/Quenta_Silmarillion_(Lost_Road).md" title="Quenta Silmarillion (Lost Road)"><i>Quenta Silmarillion</i></a>&#34;, p. 337</span>
-</li>
-<li id="cite_note-28"><span class="mw-cite-backlink"><a href="#cite_ref-28">↑</a></span> <span class="reference-text"><a href="../D/Douglas_C._Kane.md" title="Douglas C. Kane">Douglas C. Kane</a>, <i><a href="../A/Arda_Reconstructed%253A_The_Creation_of_the_Published_Silmarillion.md" title="Arda Reconstructed: The Creation of the Published Silmarillion">Arda Reconstructed: The Creation of the Published Silmarillion</a></i>, Part II: <i>Quenta Silmarillion</i> (The History of the Silmarils), Chapter 23 &#34;Of Tuor and the Fall of Gondolin&#34;, p. 235</span>
-</li>
-<li id="cite_note-29"><span class="mw-cite-backlink"><a href="#cite_ref-29">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Return_of_the_Shadow.md" title="The Return of the Shadow">The Return of the Shadow</a></i>, &#34;The First Phase: XII. <a href="../A/At_Rivendell.md" title="At Rivendell">At Rivendell</a>&#34;, pp. 215-7</span>
-</li>
-<li id="cite_note-30"><span class="mw-cite-backlink"><a href="#cite_ref-30">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Of the Ruin of Beleriand and the Fall of Fingolfin (Chapter 15)&#34;, p. 242-3</span>
-</li>
-<li id="cite_note-31"><span class="mw-cite-backlink"><a href="#cite_ref-31">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;:  §157, p. 56</span>
-</li>
-<li id="cite_note-32"><span class="mw-cite-backlink"><a href="#cite_ref-32">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;X. <a href="../O/Of_Dwarves_and_Men.md" title="Of Dwarves and Men">Of Dwarves and Men</a>&#34;, &#34;Notes&#34;, Note 7, pp. 317-8: &#34;<i>During their dwelling in Nargothrond as refugees </i>[Celebrimbor]<i> had grown to love Finrod and </i>[…]<i> his wife.</i>&#34;</span>
-</li>
-<li id="cite_note-33"><span class="mw-cite-backlink"><a href="#cite_ref-33">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part One. <a href="../T/The_Grey_Annals.md" title="The Grey Annals">The Grey Annals</a>&#34;:  §108-9, p. 44</span>
-</li>
-<li id="cite_note-34"><span class="mw-cite-backlink"><a href="#cite_ref-34">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Renée Vink</span>. <span class="cite-web-article"><a class="external text" href="https://www.academia.edu/13554329" rel="noreferrer noopener" target="_blank">&#34;The Parentage of Gil-galad: A Textual History&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="https://www.academia.edu" rel="noreferrer noopener" target="_blank">Academia.edu</a></span>. <span class="cite-web-accessed">Retrieved 2013</span></cite></span>
-</li>
-<li id="cite_note-35"><span class="mw-cite-backlink"><a href="#cite_ref-35">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a> (ed.), “Part One. Time and Ageing: XI. Ageing of Elves,” in <i><a href="../T/The_Nature_of_Middle-earth.md" title="The Nature of Middle-earth">The Nature of Middle-earth</a></i> (<a href="../H/HarperCollins.md" title="HarperCollins">HarperCollins</a>, 2021)
-, p. 82</span>
-</li>
-<li id="cite_note-36"><span class="mw-cite-backlink"><a href="#cite_ref-36">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Amy Ratcliffe (30 June 2022)</span>. <span class="cite-web-article"><a class="external text" href="https://nerdist.com/article/lord-of-the-rings-the-rings-of-power-who-is-gil-galad-benjamin-walker-interview-exclusive-images/" rel="noreferrer noopener" target="_blank">&#34;Meet High King Gil-galad From THE LORD OF THE RINGS: THE RINGS OF POWER&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="https://www.nerdist.com" rel="noreferrer noopener" target="_blank">Nerdist</a></span>. <span class="cite-web-accessed">Retrieved 9 July 2022</span></cite></span>
-</li>
-</ol></div>
-
-<div class="tg-seq"><table class="tg-seq-table wikitable wikitable--border">
-<tbody><tr class="tg-seq-head"><td><div class="tg-seq-label">Born</div><div class="tg-seq-value">Before <a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_455.md" title="First Age 455">455</a></div></td><td><div class="tg-seq-title">Gil-galad</div><div class="tg-seq-label"><a href="../H/House_of_Finarfin.md" title="House of Finarfin">House of Finarfin</a><small><br/>Cadet branch of <a href="../H/House_of_Finwë.md" title="House of Finwë">House of Finwë</a></small></div></td><td><div class="tg-seq-label">Died</div><div class="tg-seq-value"><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../T/Turgon.md" title="Turgon">Turgon</a></div></td><td width="45%"><div class="tg-seq-value">4th <a href="../H/High_King_of_the_Noldor.md" title="High King of the Noldor">High King of the Noldor</a></div><div class="tg-seq-label"><a href="../F/First_Age.md" title="First Age">F.A.</a> <a href="../F/First_Age_510.md" title="First Age 510">510</a> - <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></div></td><td width="27.5%"><div class="tg-seq-value">None</div><div class="tg-seq-label">Title abandoned</div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-value">None</div><div class="tg-seq-label"><i><a href="../C/Celebrimbor.md" title="Celebrimbor">Celebrimbor</a>, as its creator</i></div></td><td width="45%"><div class="tg-seq-value"><a href="../T/Three_Keepers.md" title="Three Keepers">Keeper</a> of <a href="../V/Vilya.md" title="Vilya">Vilya</a></div><div class="tg-seq-label">c. <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_1600.md" title="Second Age 1600">1600</a> - <a href="../S/Second_Age_1701.md" title="Second Age 1701">1701</a></div></td><td width="27.5%"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../E/Elrond.md" title="Elrond">Elrond</a></div></td></tr>
-</tbody></table></div>
+> Reference: *Gil-galad* already appears in *[The Etymologies](/wiki/The_Etymologies)* as [Noldorin](/wiki/Noldorin) for "Starlight".<ref>{{LR|Etymologies}}, entry "GIL"
+
+## Other names
+
+As a descendant of kings, the Sindarin [birth name](/wiki/Father-name) of Gil-galad was ***Ereinion*** ("Scion of Kings"),
+
+> Reference: <ref>{{S|Index}}, entry "Gil-galad"
+
+from plural *[aran](/wiki/aran)* ("king") + *[-ion](/wiki/-ion)* (patronymic suffix).
+
+> Reference: {{S|Appendix}}, entry *ar(a)*
+
+According to early version, Gil-galad's [Quenya](/wiki/Quenya) father-name was ***Artanáro***, or in Sindarin ***Rodnor***.
+
+> Reference: [Paul Strack](/wiki/Paul_Strack) explains it can be translated as "Noble Fire".<ref>{{webcite|author=Paul Strack|articleurl=http://eldamo.org/content/words/word-1045550461.html|articlename=Q. *Artanáro* m.|website=Eldamo|accessed=5 November 2020}}
+
+An unclear name is ***Finellach***, which was included in [Gil-galad's letter](/wiki/Gil-galad's_letter) to [Tar-Meneldur](/wiki/Tar-Meneldur) (but omitted by [Christopher Tolkien](/wiki/Christopher_Tolkien)).
+
+> Reference: <ref name="Parentage" /> [David Salo](/wiki/David_Salo) explains it can mean "Flame of Hair and Eye".<ref>{{HM|GS}}, p. 349
+
+Alternatively, it can mean something like "Flame-eyed Fin(wë)".
+
+Another isolated name was ***Finwain***,
+
+> Reference: clearly Sindarin, a combination of *fin* (Sindarin for *[Finwë](/wiki/Finwë)*) + *[(g)wain](/wiki/gwain)* ("young").<ref>{{webcite|author=Paul Strack|articleurl=https://eldamo.org/content/words/word-2061796837.html|articlename=Q. *Finwain* m.|website=Eldamo|accessed=23 June 2025}}
+
+## Revised genealogy
+
+[100px|thumb|Gil-galad's heraldic device by [[J.R.R. Tolkien](/wiki/File:J.R.R._Tolkien_-_Gil-galad_heraldic_device_(I).jpg)]]
+
+{{familytree/start}}
+
+{{familytree| | | | | FIN |y| IND | | | | | | | | OLW | | | | | | | |MIR=[Míriel](/wiki/Míriel)<br/><small>*d. {{YT|1170}}*</small>|FIN=[Finwë](/wiki/Finwë)<br/><small>*d. {{YT|1495}}*</small>|IND=[Indis](/wiki/Indis)<br/><small>*b. {{YT}}*</small>|OLW=[Olwë](/wiki/Olwë)<br/><small>*b. {{YT}}*</small>}}
+
+{{familytree| |,|-|-|-|v|-|^|-|v|-|-|-|.| | | |,|-|^|-|.| | | | | | |}}
+
+{{familytree| FDS | | FNG | | IRM | | FRF |y| EAW | | SON | | | | | |FDS=[Findis](/wiki/Findis)<br/><small>*b. {{YT}}*</small>|FNG=[Fingolfin](/wiki/Fingolfin)<br/><small>*{{YT|1190}} - {{FA|456}}*</small>|IRM=[Írimë](/wiki/Írimë)<br/><small>*b. {{YT}}*</small>|FRF=[Finarfin](/wiki/Finarfin)<br/><small>*b. {{YT|1230}}*</small>|EAW=[Eärwen](/wiki/Eärwen)<br/><small>*b. {{YT}}*</small>|SON=*unknown sons*}}
+
+{{familytree| |,|-|-|-|v|-|-|-|-|-|-|-|v|-|^|-|.| | | | | | |}}
+
+{{familytree| FRD | | ANG |y| ELD | | AEG | | GAL |y| CEL | |FRD=[Finrod](/wiki/Finrod)<br/><small>*{{YT|1300}} - {{FA|465}}*</small>|ANG=[Angrod](/wiki/Angrod)<br/><small>*d. {{FA|455}}*</small>|AEG=[Aegnor](/wiki/Aegnor)<br/><small>*d. {{FA|455}}*</small>|GAL=[Galadriel](/wiki/Galadriel)<br/><small>*b. {{YT|1362}}*</small>|ELD=[Eldalótë](/wiki/Eldalótë)<br/><small>*b. {{YT}}*</small>|CEL=[Celeborn](/wiki/Celeborn)<br/><small>*b. {{FA}}*</small>}}
+
+{{familytree| | | | | | | |!| | | | | | | | | | | |!| | | | |}}
+
+{{familytree| | | | | | | ORO | | | | | | ELR |~| CLB | | | |ORO=[Orodreth](/wiki/Orodreth)<sup>[[#Parentage|NB]]</sup><br/><small>*d. {{FA|495}}*</small>|CLB=[Celebrían](/wiki/Celebrían)<br/><small>*b. {{SA|300}}*</small>|ELR=[Elrond](/wiki/Elrond)<br/><small>*b. {{FA|532}}*</small>}}
+
+{{familytree| | | | | |,|-|^|-|.| | | | | |}}
+
+{{familytree| | | | | FIL | | GIL | | | | | | |FIL=[Finduilas](/wiki/Finduilas)<sup>[NB](/wiki/Finduilas#Notes)</sup><br/><small>*{{FA|272}} - {{FA|495|n}}*</small>|GIL=**GIL-GALAD**<br/><small>*d. {{SA|3441}}*</small>}}
+
+{{familytree/end}}
+
+## Other versions of the legendarium
+
+### Earlier versions
+
+Gil-galad appears for the first time in the second version of *[The Fall of Númenor](/wiki/The_Fall_of_Númenor_(chapter))* written c. [1937](/wiki/1937), along with Elendil (in the previous conception, Elrond is the leader of the Elves who remained behind). Both characters create a great league of Elves and Men and fight [Thû](/wiki/Thû) in Mordor, but both are slain by him. In that text he is mentioned as a descendant of [Fëanor](/wiki/Fëanor) and an Elven king of Beleriand.
+
+> Reference: {{LR|P1II3}}, pp. 28-9 & 31
+
+In a marginal note of §28 of the conclusion of *[Quenta Silmarillion](/wiki/Quenta_Silmarillion_(Lost_Road))*, [J.R.R. Tolkien](/wiki/J.R.R._Tolkien) pencilled the names *Gilgalad* and *Lindon*.
+
+> Reference: {{LR|Quenta}}, p. 337
+
+This note was probably used by [Christopher Tolkien](/wiki/Christopher_Tolkien) to introduce Gil-galad at the end of [chapter 24](/wiki/Of_the_Voyage_of_Eärendil_and_the_War_of_Wrath) of the published version of *[The Silmarillion](/wiki/The_Silmarillion)*, beside Círdan, Celeborn, and Galadriel.
+
+> Reference: [Douglas C. Kane](/wiki/Douglas_C._Kane), *[Arda Reconstructed: The Creation of the Published Silmarillion](/wiki/Arda_Reconstructed:_The_Creation_of_the_Published_Silmarillion)*, Part II: *Quenta Silmarillion* (The History of the Silmarils), Chapter 23 "Of Tuor and the Fall of Gondolin", p. 235
+
+### Parentage
+
+[225px|thumb|left|*Scion of Kings son of Orodreth* by [[:User:Sirielle|Karolina Węgrzyn](/wiki/File:Karolina_Węgrzyn_-_Scion_of_Kings_son_of_Orodreth_(colored).jpg)]]
+
+In the initial drafts of *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)*, Tolkien still considered Gil-galad to be a descendant of Fëanor.
+
+> Reference: {{RS|Rivendell}}, pp. 215-7
+
+Later, through the further writing of *The Lord of the Rings*, Tolkien reconsidered Gil-galad to be a son of [Finrod Felagund](/wiki/Finrod) once again. In additions of uncertain date made to the [later *Quenta Silmarillion*](/wiki/Later_Quenta_Silmarillion) it was told that Felagund sent away both his [wife](/wiki/Meril_(mother_of_Gil-galad)) and son from Nargothrond to the Havens of the Falas for their safety.
+
+> Reference: {{WJ|Ruin}}, p. 242-3
+
+In the late 1950s, he decided that Felagund was unmarried and childless, since [Amarië](/wiki/Amarië) the [Vanya](/wiki/Vanyar) whom he loved remained in the [West](/wiki/Aman), and suggested in a marginal note to the *[Grey Annals](/wiki/The_Grey_Annals)* that Gil-galad is the son of [Fingon](/wiki/Fingon) (under the name *Findor*).
+
+> Reference: {{GA|157}}, p. 56
+
+However, in the early 60s, Tolkien returned to an idea of Finrod having a wife
+
+> Reference: {{PM|XNotes}}, Note 7, pp. 317-8: "*During their dwelling in Nargothrond as refugees *[Celebrimbor]* had grown to love Finrod and *[…]* his wife.*"
+
+and child, and thus he moved Orodreth down a generation, making him Finrod's son instead of his brother. Apparently recalling the story in the *Grey Annals*,
+
+> Reference: {{GA|108-9}}, p. 44
+
+Tolkien spotted the contradiction and moved Orodreth to become in the same generation the son of Finrod’s brother Angrod (who with [Aegnor](/wiki/Aegnor) held the heights of [Dorthonion](/wiki/Dorthonion) and was slain in the [Battle of Sudden Flame](/wiki/Dagor_Bragollach)), changing his Quenya name from *Artanáro* to *Artaresto*. Finally in [August](/wiki/August) [1965](/wiki/1965), Tolkien concluded that the best solution to the problem of Gil-galad's parentage was to shift him into the son of Orodreth who escaped in Nargothrond after Angrod was slain and dwelt there with his uncle Finrod, later succeeding him. Orodreth married a Sindarin lady of the [North](/wiki/Northlands), and their children were [Finduilas](/wiki/Finduilas) and Gil-galad.
+
+> Reference: Tolkien's son and literary executor Christopher Tolkien had no doubt that this was his father's last word on the subject, but since nothing of this late and radically altered conception ever touched the existing narratives, he made the editorial decision not to incorporate this revision into the published version of *The Silmarillion* and chose instead to present Gil-galad as a son of Fingon; otherwise, all aspects of the move would have required considerable reworking of the story. For a consistency with the published *Silmarillion*, Christopher also edited a line in *[Aldarion and Erendis: The Mariner's Wife](/wiki/Aldarion_and_Erendis:_The_Mariner's_Wife)* that originally referred to Gil-galad as a dynast of the [House of Finarfin](/wiki/House_of_Finarfin).<ref name="Aldarion" />
+
+[225px|thumb|*Scion of Kings son of Fingon* by Karolina Węgrzyn](/wiki/File:Karolina_Węgrzyn_-_Scion_of_Kings_son_of_Fingon_(colored).jpg)
+
+Nonetheless, two decades later in *[The Peoples of Middle-earth](/wiki/The_Peoples_of_Middle-earth)* he regretted about his past decision and stated it was a mistake on his part and did not in fact represent his father's conception of the character, suggesting that it would have been better to have left Gil-galad's parentage **obscure** in *The Silmarillion*.<ref name="Parentage" />
+
+[Renée Vink](/wiki/Renée_Vink) of the [Dutch Tolkien Society](/wiki/Unquendor) suggests that the only good reason for making Gil-galad son of Fingon is the correspondence of the colours, blue and silver, of Gil-galad's heraldic device and Fingolfin's banner, noting that the publication of *The Silmarillion*, based on a limited "grasp of the material", created a "virtually unshakeable" tradition for this parentage. She argues that Orodreth has a better claim to paternity, for several reasons: the crown of the Noldor in exile (in Middle-earth) then comes to a descendant of [Finarfin](/wiki/Finarfin), king of the Noldor in [Valinor](/wiki/Valinor); a descendant of Finarfin would fight Sauron to avenge Finarfin's son Finrod; and as a brother to Finduilas, he (alone of the Noldorin Kings) would fight with a spear, the weapon that killed his sister.<ref>{{webcite|author=Renée Vink|articleurl=https://www.academia.edu/13554329|articlename=The Parentage of Gil-galad: A Textual History|website=Academia|accessed=2013}}
+
+### Date of birth
+
+In a [1959](/wiki/1959) manuscript on chronology published in *[The Nature of Middle-earth](/wiki/The_Nature_of_Middle-earth)*, Tolkien contemplated various revisions to the years of birth of various characters in the [legendarium](/wiki/legendarium) in accord with a new conception of how Elves aged over time. In a rough note appended to this manuscript, he suggested that "Gilgalad" became King in Lindon "under" Galadriel c. S.A. 10-20, and that in order to be of suitable age to rule he must have been born in YT 1481/V.Y. 4981 in Aman.
+
+> Reference: {{NM|P1xi}}, p. 82
+
+This would be incompatible with the later revision of Gil-galad's genealogy made in August 1965, since his mother is explicitly mentioned to be a Sindarin lady, as described above in the previous section.
+
+> Reference: ==Portrayals in adaptations==
+
+<gallery mode="traditional" widths="250px" heights="150px">
+
+File:The Lord of the Rings - The Fellowship of the Ring - Gil-galad.jpg|Gil-galad in *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*
+
+File:The Lord of the Rings Online - Gil-galad.jpg|Gil-galad in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+File:The Rings of Power (TV series) - High King Gil-galad.jpg|High King Gil-galad in *[The Lord of the Rings: The Rings of Power](/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power)*
+
+</gallery>
+
+### Films
+
+**2001: *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*:**
+
+:In the prologue, Gil-galad is shown as one of the bearers of the [three Elven rings](/wiki/Three_Rings). Later, he is present at the [Battle](/wiki/Siege_of_Barad-dûr) of the [Last Alliance of Elves and Men](/wiki/Last_Alliance_of_Elves_and_Men) wielding his spear [Aeglos](/wiki/Aeglos_(spear)). His death is not shown, and he does not take down [Sauron](/wiki/Sauron). He is played by [Mark Ferguson](/wiki/Mark_Ferguson).
+
+:The bodies of Gil-galad and Elendil can be seen on [the mural depicting the Siege](/wiki/:File:The_Lord_of_the_Rings_(film_series)_-_Isildur_mural.jpg) in the [House of Elrond](/wiki/House_of_Elrond).
+
+### Television
+
+**2022: *[The Lord of the Rings: The Rings of Power](/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power)*:**
+
+:**September 1: *[A Shadow of the Past](/wiki/A_Shadow_of_the_Past)*:**
+
+::High King Gil-galad (Portrayed by [Benjamin Walker](/wiki/Benjamin_Walker))<ref>{{webcite|author=Amy Ratcliffe|articleurl=https://nerdist.com/article/lord-of-the-rings-the-rings-of-power-who-is-gil-galad-benjamin-walker-interview-exclusive-images/|articlename=Meet High King Gil-galad From THE LORD OF THE RINGS: THE RINGS OF POWER|dated=30-June-2022|website=[https://www.nerdist.com Nerdist]|accessed=09-July-2022}}
+
+first appears during a ceremony in [Lindon](/wiki/Lindon), giving a speech to honor the survivors of [Galadriel's](/wiki/Galadriel) company of [Elves](/wiki/Elves) who were attacked by a [Snow-troll](/wiki/Snow-trolls) in [Dúrnost](/wiki/Dúrnost). He announces that they are going to go home to the [Undying Lands](/wiki/Aman) for them to dwell for all eternity. However, later on, he revealed to [Elrond](/wiki/Elrond) that his true purpose in doing this was so that Galadriel did not become the very evil that she sought to destroy.
+
+### Games
+
+**2002: *[The Lord of the Rings: The Two Towers (video game)](/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game))*:**
+
+:Gil-galad appears briefly in the game's first level as a non-playable character, where he has the likeness of [Peter Jackson](/wiki/Peter_Jackson)'s [movie counterpart](/wiki/The_Lord_of_the_Rings_(film_series)).
+
+**2007: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:Gil-galad appears in several flashbacks depicting the [War of the Last Alliance](/wiki/War_of_the_Last_Alliance). His ultimate fate is more accurate to the books than the film version, showing [Elendil](/wiki/Elendil) and Gil-galad both battling and defeating Sauron at the cost of their lives.
+
+**2010: *[Lego The Lord of the Rings](/wiki/Lego_The_Lord_of_the_Rings)*:**
+
+:Gil-galad appears in the prologue holding one of the Elf-rings. He is also an unlockable character, despite never playing into the storyline. He can be found in a cave in south-west [Gorgoroth](/wiki/Gorgoroth). His gear is not accurate, however; he wields an Elven sword (instead of Aeglos) and golden shield in the game, though *The Fall of Gil-Galad* describes a silver shield.
+
+### Radio
+
+**1979: *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings_(1979_radio_series))* by The Mind's Eye**
+
+:Gil-galad, referred to only as “the elven-king” in the first reference to him, is credited solely with the defeat of Sauron and with cutting the One Ring from the Dark Lord’s hand. Later, he is referenced again at Weathertop in dialogue that more accurately follows the book.
+
+{{references}}
+
+{{seq-start}}
+
+{{seq-head
+
+{{seq
+
+{{seq
+
+{{seq
+
+{{seq-end}}
+
+[de:Gil-galad](/wiki/de:Gil-galad)
+
+[fi:Gil-galad](/wiki/fi:Gil-galad)
+
+[fr:encyclo/personnages/elfes/noldor/gil-galad](/wiki/fr:encyclo/personnages/elfes/noldor/gil-galad)
+
+[ru:Гиль-галад](/wiki/ru:Гиль-галад)

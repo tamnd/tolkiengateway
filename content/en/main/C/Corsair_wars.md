@@ -2,110 +2,133 @@
 title: "Corsair wars"
 page_id: 19751
 namespace: 0
-revision_id: 405134
-timestamp: "2024-08-23T02:46:24Z"
+revision_id: 449188
 source_url: "https://tolkiengateway.net/wiki/Corsair_wars"
-content_sha256: c1790aa607d8c09b0fd7a275af8db90a01cf3e74ccf9dd6f855fb487213ae96d
+content_sha256: b67a040ed0df9160f4dc92e11e91aa57904fd66ec724e24b701bbece4c8a2c89
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "Nameless"
-  - "Conflicts of the Third Age"
-  - "Wars"
-images:
-  - "CdxIconInfoFilled.svg"
-  - "Angus_McBride_-_Corsairs.gif"
-  - "CdxIconArticle.svg"
 ---
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/7/73/CdxIconInfoFilled.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">This article describes a concept which is mentioned in <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>&#39;s works, but was never given a definite name.
-</div></div>
+categories:
+  - "Conflicts of the Third Age"
+  - "Wars"
 
-<table class="tginfobox" border="1" cellspacing="0" cellpadding="4" style="border-collapse:collapse; font-size:95%; float:right; margin: 0 0 1em 1em; clear:right;"> <tbody><tr><td colspan="2"><small><b>Previous war</b>: <a href="../K/Kin-strife~3650.md" title="Kin-strife">Kin-strife</a></small></td></tr> <tr><td colspan="2"><small><b>Next war</b>: <a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a></small></td></tr> <tr><th colspan="2" style="text-align: center; background:var(--tg-color-surface-3)"><b>Corsair wars</b></th></tr> <tr><td colspan="2" style="font-size: 90%; text-align: center; padding: 0;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/A/Angus_McBride_-_Corsairs.gif.md"><img src="https://tolkiengateway.net/w/images/thumb/7/7e/Angus_McBride_-_Corsairs.gif/300px-Angus_McBride_-_Corsairs.gif" decoding="async" loading="lazy" width="300" height="308" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/7e/Angus_McBride_-_Corsairs.gif/450px-Angus_McBride_-_Corsairs.gif 1.5x, https://tolkiengateway.net/w/images/7/7e/Angus_McBride_-_Corsairs.gif 2x" data-file-width="475" data-file-height="488"/></a></span></td></tr> <tr><td><small><b>Beginning</b>: <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_1448.md" title="Third Age 1448">1448</a></small></td><td><small><b>End</b>: Reign of <a class="mw-redirect" href="../A/Aragorn_II_Elessar.md" title="Aragorn II Elessar">Elessar</a><sup id="cite_ref-annals_1-0" class="reference"><a href="#cite_note-annals-1">[1]</a></sup></small></td></tr> <tr><td colspan="2"><small><b>Place</b>: The coastal lands of the <a href="../B/Bay_of_Belfalas.md" title="Bay of Belfalas">Bay of Belfalas</a></small></td></tr> <tr><td colspan="2"><small><b>Outcome</b>: Victory for the <a href="../G/Gondorians.md" title="Gondorians">Gondorians</a>
-</small><ul><small></small><li><small>Corsair state subdued<sup id="cite_ref-annals_1-1" class="reference"><a href="#cite_note-annals-1">[1]</a></sup></small></li></ul></td></tr> <tr><td colspan="2"><small><b>Major battles</b>: Battle of Pelargir, <a class="mw-redirect" href="../S/Surprise_Attack_on_Umbar~64111.md" title="Surprise Attack on Umbar">Surprise Attack on Umbar</a></small></td></tr> <tr><th colspan="2" style="text-align: center; background:var(--tg-color-surface-3)">Combatants</th></tr> <tr><td width="50%" valign="top"><small>
-<p><a href="../G/Gondorians.md" title="Gondorians">Gondorians</a>
-</p>
-</small></td><td width="50%" valign="top"><small>
-<p><a href="Corsairs_of_Umbar.md" title="Corsairs of Umbar">Corsairs of Umbar</a><br/><a href="../H/Haradrim.md" title="Haradrim">Haradrim</a>
-</p>
-</small></td></tr> <tr><th colspan="2" style="text-align: center; background:var(--tg-color-surface-3)">Commanders</th></tr> <tr><td width="50%" valign="top"><small>
-<p><a href="../E/Eldacar_(King_of_Gondor).md" title="Eldacar (King of Gondor)">Eldacar</a>
-<br/><a href="../A/Aldamir.md" title="Aldamir">Aldamir</a> †
-<br/><a href="../M/Minardil.md" title="Minardil">Minardil</a> † 
-<br/><a href="../T/Telumehtar_Umbardacil.md" title="Telumehtar Umbardacil">Telumehtar</a>
-<br/><a href="../A/Aragorn.md" title="Aragorn">Elessar</a>/<a href="../T/Thorongil.md" title="Thorongil">Thorongil</a>
-<br/><a href="../B/Beren_(Steward_of_Gondor).md" title="Beren (Steward of Gondor)">Beren</a>
-<br/><a href="../B/Beregond.md" title="Beregond">Beregond</a>
-<br/><a href="../E/Ecthelion_II.md" title="Ecthelion II">Ecthelion II</a>
-<br/><a href="../D/Denethor.md" title="Denethor">Denethor II</a>
-</p>
-</small></td><td width="50%" valign="top"><small>
-<p><a href="../A/Angamaitë.md" title="Angamaitë">Angamaitë</a>
-<br/><a href="../S/Sangahyando.md" title="Sangahyando">Sangahyando</a>
-<br/><a href="Captain_of_the_Haven.md" title="Captain of the Haven">Captain of the Haven</a> †
-</p>
-</small></td></tr></tbody></table>
+{{unnamed}}
 
-The **Corsair wars** were a long, predominately naval struggle between the [Kings](../K/King_of_Gondor.md) and [Stewards of Gondor](../R/Ruling_Stewards.md) and the rebellious [Corsairs of Umbar](Corsairs_of_Umbar.md).
+{{war
 
-## Background {#Background}
+*Corsair state subdued
 
-The fortress haven of [Umbar](../U/Umbar.md) was founded by Númenórean colonists during the Second Age during the peak of Númenorean power and eventually fell under the control of the [King's Men](../K/King's_Men.md). These King's Men eventually became the [Black Númenóreans](../B/Black_Númenóreans.md) who submitted to Sauron and served him gladly in [Middle-earth](../M/Middle-earth.md).<sup id="cite_ref-rings_2-0" class="reference"><a href="#cite_note-rings-2">[2]</a></sup><sup id="cite_ref-window_3-0" class="reference"><a href="#cite_note-window-3">[3]</a></sup> Even after the [Downfall of Númenor](../D/Downfall_of_Númenor.md), the Black Númenóreans held control of Umbar and showed great antipathy to the [Exiles of Númenor](../E/Exiles_of_Númenor.md).<sup id="cite_ref-annals_1-2" class="reference"><a href="#cite_note-annals-1">[1]</a></sup>
+> Reference: {{App|Gondor}}
 
-The hatred between Umbar and Gondor simmered for a while; however, in [T.A.](../T/Third_Age.md) [933](../T/Third_Age_933.md), [King](../K/Kings_of_Gondor.md) [Eärnil I](../E/Eärnil_I.md) captured [Umbar](../U/Umbar.md), driving the lords of Umbar into exile. 82 years later, in [1015](../T/Third_Age_1015.md), these lords lead the [Haradrim](../H/Haradrim.md) to re-take the fortress and slew King [Ciryandil](Ciryandil.md), son of Eärnil I. This caused his son to conquer [Harad](../H/Harad.md) and eventually take the name [Hyarmendacil I](../H/Hyarmendacil_I.md) and Umbar became a great haven of Gondor.<sup id="cite_ref-annals_1-3" class="reference"><a href="#cite_note-annals-1">[1]</a></sup>
+> Reference: {{App|Gondor}}
 
-## History {#History}
+[Eldacar](/wiki/Eldacar_(King_of_Gondor))
 
-### Prelude {#Prelude}
+<br>[Aldamir](/wiki/Aldamir) †
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/9/9c/CdxIconArticle.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content"><i>Main article:</i> <b><a href="../K/Kin-strife~3650.md" title="Kin-strife">Kin-strife</a></b></div></div>
+<br>[Minardil](/wiki/Minardil) †
 
-Umbar was securely held by Gondor until the aftermath of the [Kin-strife](../K/Kin-strife~3650.md) in [1447](../T/Third_Age_1447.md). The great civil conflict between [Eldacar](<../E/Eldacar_(King_of_Gondor).md>) and the usurper [Castamir](Castamir.md) resulted in Castamir's death and his sons fleeing to Umbar. There they established an independent lordship in opposition to Gondor and continued to clash with Gondor for centuries to come.<sup id="cite_ref-annals_1-4" class="reference"><a href="#cite_note-annals-1">[1]</a></sup>
+<br>[Telumehtar](/wiki/Telumehtar_Umbardacil)
 
-### Conflicts {#Conflicts}
+<br>[Elessar](/wiki/Aragorn)/[Thorongil](/wiki/Thorongil)
 
-Since [1448](../T/Third_Age_1448.md), the people who fled with the descendants of Castamir became known as the "[Corsairs of Umbar](Corsairs_of_Umbar.md)" causing Gondor to lose power over the southern realm and in regular conflict with it. Umbar welcomed enemies of Gondor, contested the possession of the fief [South Gondor](../S/South_Gondor.md), and absorbed tributaries to Gondor in Harad.<sup id="cite_ref-annals_1-5" class="reference"><a href="#cite_note-annals-1">[1]</a></sup><sup id="cite_ref-Elendil_4-0" class="reference"><a href="#cite_note-Elendil-4">[4]</a></sup>
+<br>[Beren](/wiki/Beren_(Steward_of_Gondor))
 
-In [1540](../T/Third_Age_1540.md), King [Aldamir](../A/Aldamir.md) was slain in battle against the Corsairs who allied with the kings of [Harad](../H/Harad.md), but was avenged by his son [Hyarmendacil II](../H/Hyarmendacil_II.md) in [1551](../T/Third_Age_1551.md).<sup id="cite_ref-Elendil_4-1" class="reference"><a href="#cite_note-Elendil-4">[4]</a></sup><sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>
+<br>[Beregond](/wiki/Beregond)
 
-In [1634](../T/Third_Age_1634.md), learning through spies that King [Minardil](../M/Minardil.md) was at [Pelargir](../P/Pelargir.md), Castamir's great-grandsons [Angamaitë](../A/Angamaitë.md) and [Sangahyando](../S/Sangahyando.md), and thus the leaders of the Corsairs, raided the haven and killed the King. His heir [Telemnar](../T/Telemnar.md) prepared a fleet against Umbar but could not retaliate as the kingdom was ravaged by the [Great Plague](../G/Great_Plague.md) of [1636](../T/Third_Age_1636.md).<sup id="cite_ref-annals_1-6" class="reference"><a href="#cite_note-annals-1">[1]</a></sup><sup id="cite_ref-Elendil_4-2" class="reference"><a href="#cite_note-Elendil-4">[4]</a></sup>
+<br>[Ecthelion II](/wiki/Ecthelion_II)
 
-By [1810](../T/Third_Age_1810.md) the Corsairs raided as far as [Anfalas](../A/Anfalas.md), and Minardil's great-grandnephew [Telumehtar](../T/Telumehtar.md) punished them. In an attack, he took the fortress and haven of the Corsairs, killing Castamir's last descendants. After this victory, he renamed himself [Umbardacil](../U/Umbardacil.md) and Umbar fell under the power of Gondor once more.<sup id="cite_ref-annals_1-7" class="reference"><a href="#cite_note-annals-1">[1]</a></sup>
+<br>[Denethor II](/wiki/Denethor)
 
-Gondorian control of Umbar lasted for another 46 years until the attacks of the [Wainriders](../W/Wainriders.md), in which Umbar was again lost and fell under the power of the [Haradrim](../H/Haradrim.md).<sup id="cite_ref-annals_1-8" class="reference"><a href="#cite_note-annals-1">[1]</a></sup>
+[Angamaitë](/wiki/Angamaitë)
 
-In some unknown conflict against the Corsairs in [2746](../T/Third_Age_2746.md), the fifteenth [Prince of Dol Amroth](../P/Prince_of_Dol_Amroth.md) was killed.<sup id="cite_ref-Elendil_4-3" class="reference"><a href="#cite_note-Elendil-4">[4]</a></sup>
+<br>[Sangahyando](/wiki/Sangahyando)
 
-After nearly a century of preparation, the Corsairs of Umbar assembled three strong fleets, which they sent northward to harry the coasts of [Gondor](../G/Gondor.md); one of these fleets passed so far north that it reached the mouths of the river [Isen](../I/Isen.md). These attacks were launched during the [Long Winter](../L/Long_Winter.md), but in the following spring, [Steward](../S/Steward.md) [Beregond](<../B/Beregond_(Steward_of_Gondor).md>) was able to launch his own fleet, driving the Corsairs of Umbar back.<sup id="cite_ref-Stewards_6-0" class="reference"><a href="#cite_note-Stewards-6">[6]</a></sup>
+<br>[Captain of the Haven](/wiki/Captain_of_the_Haven) †
 
-29 years later, Umbar's fleet was largely destroyed when [Thorongil](../T/Thorongil.md), in the service of the [Ecthelion II](../E/Ecthelion_II.md), led a task force south and burned them, overthrowing the [Captain of the Haven](Captain_of_the_Haven.md) in the process.<sup id="cite_ref-Stewards_6-1" class="reference"><a href="#cite_note-Stewards-6">[6]</a></sup>
+The **Corsair wars** were a long, predominately naval struggle between the [Kings](/wiki/King_of_Gondor) and [Stewards of Gondor](/wiki/Ruling_Stewards) and the rebellious [Corsairs of Umbar](/wiki/Corsairs_of_Umbar).
 
-During the [War of the Ring](../W/War_of_the_Ring.md), Umbar had not fully recovered from [surprise attack](../S/Surprise_Attack_on_Umbar~64111.md), but could still send a massive force: 50 "great ships" and a number of smaller vessels "beyond count" to raid the coastlands of Gondor and draw off major forces from the defence of [Minas Tirith](../M/Minas_Tirith.md).<sup id="cite_ref-Debate_7-0" class="reference"><a href="#cite_note-Debate-7">[7]</a></sup> They were once again defeated by [Aragorn](../A/Aragorn.md), [Angbor](../A/Angbor.md), and the [Army of the Dead](../O/Oathbreakers.md).
+## Background
 
-It was only during the reign of [High King](<../H/High_King_(Dúnedain).md>) [Elessar](../A/Aragorn_II_Elessar.md) that the [Corsairs](Corsairs.md) were completely subdued, thus putting an end to the centuries-long conflict and the rebel status of [Umbar](../U/Umbar.md).<sup id="cite_ref-annals_1-9" class="reference"><a href="#cite_note-annals-1">[1]</a></sup>
+The fortress haven of [Umbar](/wiki/Umbar) was founded by [Númenórean](/wiki/Númenóreans) colonists during the Second Age during the peak of Númenorean power and eventually fell under the control of the [King's Men](/wiki/King's_Men). These King's Men eventually became the [Black Númenóreans](/wiki/Black_Númenóreans) who submitted to Sauron and served him gladly in [Middle-earth](/wiki/Middle-earth).
 
-## See also {#See_also}
+> Reference: {{S|Rings}}
 
-- [Corsairs of Umbar](Corsairs_of_Umbar.md)
-- [Kin-strife](../K/Kin-strife~3650.md)
+> Reference: {{TT|Window}}
 
-<span></span>
+Even after the [Downfall of Númenor](/wiki/Downfall_of_Númenor), the Black Númenóreans held control of Umbar and showed great antipathy to the [Exiles of Númenor](/wiki/Exiles_of_Númenor).
 
-## References {#References}
+> Reference: {{App|Gondor}}
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-annals-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-annals_1-0">1.0</a></sup> <sup><a href="#cite_ref-annals_1-1">1.1</a></sup> <sup><a href="#cite_ref-annals_1-2">1.2</a></sup> <sup><a href="#cite_ref-annals_1-3">1.3</a></sup> <sup><a href="#cite_ref-annals_1-4">1.4</a></sup> <sup><a href="#cite_ref-annals_1-5">1.5</a></sup> <sup><a href="#cite_ref-annals_1-6">1.6</a></sup> <sup><a href="#cite_ref-annals_1-7">1.7</a></sup> <sup><a href="#cite_ref-annals_1-8">1.8</a></sup> <sup><a href="#cite_ref-annals_1-9">1.9</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;</span>
-</li>
-<li id="cite_note-rings-2"><span class="mw-cite-backlink"><a href="#cite_ref-rings_2-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<a href="../O/Of_the_Rings_of_Power_and_the_Third_Age.md" title="Of the Rings of Power and the Third Age">Of the Rings of Power and the Third Age</a>&#34;</span>
-</li>
-<li id="cite_note-window-3"><span class="mw-cite-backlink"><a href="#cite_ref-window_3-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Window_on_the_West.md" title="The Window on the West">The Window on the West</a>&#34;</span>
-</li>
-<li id="cite_note-Elendil-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Elendil_4-0">4.0</a></sup> <sup><a href="#cite_ref-Elendil_4-1">4.1</a></sup> <sup><a href="#cite_ref-Elendil_4-2">4.2</a></sup> <sup><a href="#cite_ref-Elendil_4-3">4.3</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;VII. <a href="../T/The_Heirs_of_Elendil.md" title="The Heirs of Elendil">The Heirs of Elendil</a>&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;</span>
-</li>
-<li id="cite_note-Stewards-6"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Stewards_6-0">6.0</a></sup> <sup><a href="#cite_ref-Stewards_6-1">6.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, &#34;The Stewards&#34;</span>
-</li>
-<li id="cite_note-Debate-7"><span class="mw-cite-backlink"><a href="#cite_ref-Debate_7-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Last_Debate.md" title="The Last Debate">The Last Debate</a>&#34;</span>
-</li>
-</ol></div>
+The hatred between Umbar and Gondor simmered for a while; however, in {{TA|933}}, [King](/wiki/Kings_of_Gondor) [Eärnil I](/wiki/Eärnil_I) captured [Umbar](/wiki/Umbar), driving the lords of Umbar into exile. 82 years later, in {{TA|1015|n}}, these lords lead the [Haradrim](/wiki/Haradrim) to re-take the fortress and slew King [Ciryandil](/wiki/Ciryandil), son of Eärnil I. This caused his son to conquer [Harad](/wiki/Harad) and eventually take the name [Hyarmendacil I](/wiki/Hyarmendacil_I) and Umbar became a great haven of Gondor.
+
+> Reference: {{App|Gondor}}
+
+## History
+
+### Prelude
+
+See also: [Kin-strife](/wiki/Kin-strife).
+
+Umbar was securely held by Gondor until the aftermath of the [Kin-strife](/wiki/Kin-strife) in {{TA|1447|n}}. The great civil conflict between [Eldacar](/wiki/Eldacar_(King_of_Gondor)) and the usurper [Castamir](/wiki/Castamir) resulted in Castamir's death and his sons fleeing to Umbar. There they established an independent lordship in opposition to Gondor and continued to clash with Gondor for centuries to come.
+
+> Reference: {{App|Gondor}}
+
+### Conflicts
+
+Since {{TA|1448|n}}, the people who fled with the descendants of Castamir became known as the "[Corsairs of Umbar](/wiki/Corsairs_of_Umbar)" causing Gondor to lose power over the southern realm and in regular conflict with it. Umbar welcomed enemies of Gondor, contested the possession of the fief [South Gondor](/wiki/South_Gondor), and absorbed tributaries to Gondor in Harad.
+
+> Reference: {{App|Gondor}}
+
+> Reference: {{PM|Elendil}}
+
+In {{TA|1540|n}}, King [Aldamir](/wiki/Aldamir) was slain in battle against the Corsairs who allied with the kings of [Harad](/wiki/Harad), but was avenged by his son [Hyarmendacil II](/wiki/Hyarmendacil_II) in {{TA|1551|n}}.
+
+> Reference: {{PM|Elendil}}
+
+> Reference: {{App|B2}}
+
+In {{TA|1634|n}}, learning through spies that King [Minardil](/wiki/Minardil) was at [Pelargir](/wiki/Pelargir), Castamir's great-grandsons [Angamaitë](/wiki/Angamaitë) and [Sangahyando](/wiki/Sangahyando), and thus the leaders of the Corsairs, raided the haven and killed the King. His heir [Telemnar](/wiki/Telemnar) prepared a fleet against Umbar but could not retaliate as the kingdom was ravaged by the [Great Plague](/wiki/Great_Plague) of {{TA|1636|n}}.
+
+> Reference: {{App|Gondor}}
+
+> Reference: {{PM|Elendil}}
+
+By {{TA|1810|n}} the Corsairs raided as far as [Anfalas](/wiki/Anfalas), and Minardil's great-grandnephew [Telumehtar](/wiki/Telumehtar) punished them. In an attack, he took the fortress and haven of the Corsairs, killing Castamir's last descendants. After this victory, he renamed himself [Umbardacil](/wiki/Umbardacil) and Umbar fell under the power of Gondor once more.
+
+> Reference: {{App|Gondor}}
+
+Gondorian control of Umbar lasted for another 46 years until the attacks of the [Wainriders](/wiki/Wainriders), in which Umbar was again lost and fell under the power of the [Haradrim](/wiki/Haradrim).
+
+> Reference: {{App|Gondor}}
+
+In some unknown conflict against the Corsairs in {{TA|2746|n}}, the fifteenth [Prince of Dol Amroth](/wiki/Prince_of_Dol_Amroth) was killed.
+
+> Reference: {{PM|Elendil}}
+
+After nearly a century of preparation, the Corsairs of Umbar assembled three strong fleets, which they sent northward to harry the coasts of [Gondor](/wiki/Gondor); one of these fleets passed so far north that it reached the mouths of the river [Isen](/wiki/Isen). These attacks were launched during the [Long Winter](/wiki/Long_Winter), but in the following spring, [Steward](/wiki/Steward) [Beregond](/wiki/Beregond_(Steward_of_Gondor)) was able to launch his own fleet, driving the Corsairs of Umbar back.
+
+> Reference: {{App|Stewards}}
+
+29 years later, Umbar's fleet was largely destroyed when [Thorongil](/wiki/Thorongil), in the service of the [Ecthelion II](/wiki/Ecthelion_II), led a task force south and burned them, overthrowing the [Captain of the Haven](/wiki/Captain_of_the_Haven) in the process.
+
+> Reference: {{App|Stewards}}
+
+During the [War of the Ring](/wiki/War_of_the_Ring), Umbar had not fully recovered from [surprise attack](/wiki/Surprise_Attack_on_Umbar), but could still send a massive force: 50 "great ships" and a number of smaller vessels "beyond count" to raid the coastlands of Gondor and draw off major forces from the defence of [Minas Tirith](/wiki/Minas_Tirith).
+
+> Reference: {{RK|Debate}}
+
+They were once again defeated by [Aragorn](/wiki/Aragorn), [Angbor](/wiki/Angbor), and the [Army of the Dead](/wiki/Oathbreakers).
+
+It was only during the reign of [High King](/wiki/High_King_(Dúnedain)) [Elessar](/wiki/Aragorn_II_Elessar) that the [Corsairs](/wiki/Corsairs) were completely subdued, thus putting an end to the centuries-long conflict and the rebel status of [Umbar](/wiki/Umbar).
+
+> Reference: {{App|Gondor}}
+
+## See also
+
+* [Corsairs of Umbar](/wiki/Corsairs_of_Umbar)
+
+* [Kin-strife](/wiki/Kin-strife)
+
+{{references}}

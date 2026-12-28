@@ -2,100 +2,92 @@
 title: "Elves of Rivendell"
 page_id: 66262
 namespace: 0
-revision_id: 417362
-timestamp: "2025-01-24T11:15:47Z"
+revision_id: 449097
 source_url: "https://tolkiengateway.net/wiki/Elves_of_Rivendell"
-content_sha256: d317024054147f6ac330dea4af8ad6fb384c08ae2a3588360f0a61c30e93d8f2
+content_sha256: d2b400f65708b7575695d3977e2dd316da41c079e24e7e30d1a6085d359bca60
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "Sourceless"
-  - "Articles needing expansion"
-  - "Nameless"
-  - "Elven peoples"
-images:
-  - "CdxIconReference.svg"
-  - "CdxIconEdit.svg"
-  - "CdxIconInfoFilled.svg"
 ---
 
-<div class="t-maintenance metadata t-maintenance--yellow"><div class="ext-floatingui-reference"><div class="t-maintenance-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c9/CdxIconReference.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="t-maintenance-label">Sources</div></div><div class="ext-floatingui-content">This article or section needs more/new/more-detailed <b><a href="../../help/R/References.md" title="Help:References">sources</a></b> to conform to a higher standard and to provide proof for claims made.<blockquote class="tg-quote noexcerpt">
-<p>Who told you, and who sent you?
-</p>
-<p class="tg-quote-footer"><cite><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a></cite></p>
-</blockquote></div></div>
+categories:
+  - "Elven peoples"
 
-<div class="t-maintenance metadata"><div class="ext-floatingui-reference"><div class="t-maintenance-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/e/e2/CdxIconEdit.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="t-maintenance-label">Expansion</div></div><div class="ext-floatingui-content">This article or section needs <b>expansion</b> and/or modification. Please help the wiki by <a class="external text" href="https://tolkiengateway.net/w/index.php?title=Elves_of_Rivendell&amp;action=edit" rel="noreferrer noopener" target="_blank">expanding it</a>.<blockquote class="tg-quote noexcerpt">
-<p>...It is a long tale...
-</p>
-<p class="tg-quote-footer"><cite><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a></cite></p>
-</blockquote></div></div>
+{{sources}}
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/7/73/CdxIconInfoFilled.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">This article describes a concept which is mentioned in <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>&#39;s works, but was never given a definite name.
-</div></div>
+{{expansion}}
 
-The **Elves of Rivendell** were [Elves](Elves.md) who dwelt in [Rivendell](../R/Rivendell.md) between its founding in the [Second Age](../S/Second_Age.md) and abandonment in the early [Fourth Age](../F/Fourth_Age.md). Most of them were [Noldor](../N/Noldor.md).<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>
+{{unnamed}}
 
-## History {#History}
+The **Elves of Rivendell** were [Elves](/wiki/Elves) who dwelt in [Rivendell](/wiki/Rivendell) between its founding in the [Second Age](/wiki/Second_Age) and abandonment in the early [Fourth Age](/wiki/Fourth_Age). Most of them were [Noldor](/wiki/Noldor).
 
-### Second Age {#Second_Age}
+> Reference: {{RGEO|Notes}}, p. 64
 
-Previously having been affiliated with either the [Elves of Lindon](Elves_of_Lindon.md) or the [Elves of Eregion](Elves_of_Eregion.md), the original Elves of Rivendell came together during the [War of the Elves and Sauron](../W/War_of_the_Elves_and_Sauron.md).
+## History
 
-Around the year [S.A.](../S/Second_Age.md) [750](../S/Second_Age_750.md) the realm of [Eregion](Eregion.md) was founded<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup> primarily, but not solely by [Noldor](../N/Noldor.md) [Elves](Elves.md)<sup id="cite_ref-UTC_3-0" class="reference"><a href="#cite_note-UTC-3">[3]</a></sup>.
+### Second Age
 
-In [S.A.](../S/Second_Age.md) [1695](../S/Second_Age_1695.md), the forces of [Sauron](../S/Sauron.md) invaded [Eriador](Eriador.md). In response, King [Gil-galad](../G/Gil-galad.md) sent a host of Elves under the command of [Elrond](Elrond.md) from [Lindon](../L/Lindon.md) to the help of the Elves of Eregion.<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[4]</a></sup> A force of Elves led by [Celeborn](../C/Celeborn.md) sortied from Eregion, drove back the scouts and vanguard of the army of Sauron and joined the host of Elves of Elrond. However, they were not able to retreat to Eregion, because Sauron's army held them off and besieged Eregion.<sup id="cite_ref-UTC_3-1" class="reference"><a href="#cite_note-UTC-3">[3]</a></sup>
+Previously having been affiliated with either the [Elves of Lindon](/wiki/Elves_of_Lindon) or the [Elves of Eregion](/wiki/Elves_of_Eregion), the original Elves of Rivendell came together during the [War of the Elves and Sauron](/wiki/War_of_the_Elves_and_Sauron).
 
-At last, in [S.A.](../S/Second_Age.md) [1697](../S/Second_Age_1697.md)<sup id="cite_ref-UTC_3-2" class="reference"><a href="#cite_note-UTC-3">[3]</a></sup><sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>, the forces of Sauron broke into Eregion and [sacked](../S/Sack_of_Eregion.md) it. Sauron took the [Nine Rings](../N/Nine_Rings.md), captured [Celebrimbor](../C/Celebrimbor.md), the Lord of Eregion, and tortured him to divulge where the [Seven Rings](../S/Seven_Rings.md) had been bestowed. He then attacked the host of Elrond who had assembled the few Elves that had been able to escape from Eregion. A force of [Dwarves](../D/Dwarves.md) from [Moria](../M/Moria.md) and Elves from [Lothlórien](../L/Lothlórien.md) led by [Amroth](../A/Amroth.md) sallied from Moria and attacked the rear of Sauron's army. Elrond was driven to the north and the [Dwarves of Moria](../D/Dwarves_of_Khazad-dûm.md) and the [Elves of Lothlórien](../G/Galadhrim.md) had to retreat into Moria and shut the [Doors of Durin](../D/Doors_of_Durin.md). Elrond and his forces retreated to the valley of Rivendell, where Elrond oversaw the creation of a refuge as a stronghold of the Elves in the east of Eriador.<sup id="cite_ref-UTC_3-3" class="reference"><a href="#cite_note-UTC-3">[3]</a></sup>
+Around the year {{SA|750}} the realm of [Eregion](/wiki/Eregion) was founded
 
-In [S.A.](../S/Second_Age.md) [1700](../S/Second_Age_1700.md), a fleet from [Númenor](../N/Númenor.md) landed in Lindon and at the mouth of the [Gwathló](../G/Gwathló.md). Subsequently, the [Númenóreans](../N/Númenóreans.md) and the Elves of Lindon defeated the army of Sauron in three battles at the River [Lhûn](../L/Lhûn.md), at [Sarn Ford](../S/Sarn_Ford.md) and at the [Gwathló](../B/Battle_of_the_Gwathló.md). After that, the force of Sauron that was besieging Rivendell was attacked on two fronts by the forces of Gil-galad and Elrond and annihilated. It was decided that Rivendell rather than Eregion should be an Elvish stronghold in the east of Eriador. Gil-galad appointed Elrond as his vice-regent in Eriador and gave [Vilya](../V/Vilya.md), one of the [Three Rings](../T/Three_Rings.md) [of Power](../R/Rings_of_Power.md) of the Elves, to him.<sup id="cite_ref-UTC_3-4" class="reference"><a href="#cite_note-UTC-3">[3]</a></sup>
+> Reference: {{App|SA}}, entry for the year 750, p. 1083
 
-More than 1,700 years later, in [S.A.](../S/Second_Age.md) [3431](../S/Second_Age_3431.md) the hosts of Gil-galad and [Elendil](Elendil.md) of [Arnor](../A/Arnor.md) joined together in the [Last Alliance of Elves and Men](../L/Last_Alliance_of_Elves_and_Men.md) and journeyed to Rivendell where they spent three years to prepare for war before continuing their march to [Mordor](../M/Mordor.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup>
+primarily, but not solely by [Noldor](/wiki/Noldor) [Elves](/wiki/Elves)
 
-### Third Age {#Third_Age}
+> Reference: {{UT|Concerning}}
 
-The Elves of Rivendell lived in peace for more than 1,300 years. Around [T.A.](../T/Third_Age.md) [1300](../T/Third_Age_1300.md), [Sauron's](../S/Sauron.md) [shadow](../S/Shadow.md) became stronger and evil things multiplied, heralded by the reappearance of the [Nazgûl](../N/Nazgûl.md).<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup> The [lord of the Nazgûl](../W/Witch-king.md) came north and established the evil realm of [Angmar](../A/Angmar.md) between the [Ettenmoors](Ettenmoors.md) and the [Mountains of Angmar](../M/Mountains_of_Angmar.md) on both sides of the [Misty Mountains](../M/Misty_Mountains.md), because he intended to destroy the [Dúnedain of the North](../D/Dúnedain_of_the_North.md) and to exploit the disunity of the splinter realms of [Arthedain](../A/Arthedain.md), [Cardolan](../C/Cardolan.md) and [Rhudaur](../R/Rhudaur.md). He gathered many evil Men, Orcs and other fell creatures in Angmar and became known as the Witch-king of Angmar, but it was not known at that time that he was the lord of the Nazgûl.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup>
+.
 
-It is said that sometime between [T.A.](../T/Third_Age.md) [1356](../T/Third_Age_1356.md) and [1409](../T/Third_Age_1409.md) Rivendell was under a siege.<sup id="cite_ref-ArvelegI_9-0" class="reference"><a href="#cite_note-ArvelegI-9">[9]</a></sup> The identity of the besiegers is unknown, but it is possible that they were forces from Angmar. Eventually the forces of Angmar were subdued for a while by Elves from Lindon and Elves from Rivendell aided by [Elves from Lothlórien](../G/Galadhrim.md).<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup>
+In {{SA|1695}}, the forces of [Sauron](/wiki/Sauron) invaded [Eriador](/wiki/Eriador). In response, King [Gil-galad](/wiki/Gil-galad) sent a host of Elves under the command of [Elrond](/wiki/Elrond) from [Lindon](/wiki/Lindon) to the help of the Elves of Eregion.
 
-In the autumn of [T.A.](../T/Third_Age.md) [1973](../T/Third_Age_1973.md), the kingdom of [Gondor](../G/Gondor.md) received messages that Arthedain was in great danger, because the Witch-king of Angmar was preparing an attack against it. In response, King [Eärnil II](Eärnil_II.md) of Gondor sent his son [Eärnur](Eärnur.md) north with a fleet as fast as he was able.<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup> Before the end of the winter of [1974](../T/Third_Age_1974.md), Angmar invaded Arthedain from the north.<sup id="cite_ref-Arvedui_12-0" class="reference"><a href="#cite_note-Arvedui-12">[12]</a></sup> The Witch-king overran Arthedain and conquered [Fornost](../F/Fornost.md) before the end of the year<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[13]</a></sup> and drove away most of the remaining [Dúnedain](../D/Dúnedain.md) over the River<sup id="cite_ref-UTC_3-5" class="reference"><a href="#cite_note-UTC-3">[3]</a></sup> [Lhûn](../L/Lhûn.md), including the sons of the king.<sup id="cite_ref-Arvedui_12-1" class="reference"><a href="#cite_note-Arvedui-12">[12]</a></sup> King [Arvedui](../A/Arvedui.md) of Arthedain defended the North Downs as long as he could until he had to flee to the north with some of his guards on horses. Arvedui hid in tunnels of old dwarf-mines at the northern end of the [Blue Mountains](../B/Blue_Mountains.md) until his supplies ran out and then fled to a camp of the [Lossoth](../L/Lossoth.md) at the southern shore of the [Icebay of Forochel](../I/Icebay_of_Forochel.md) where he was forced to wait. The Elves of Lindon heard of the flight of Arvedui to the north and sent a ship to rescue him, but it sank shortly after retrieving Arvedui in the bay of [Forochel](../F/Forochel.md) when the ship was driven back to the ice by a storm and was crushed by further ice that was piled up against it in March<sup id="cite_ref-Arvedui_12-2" class="reference"><a href="#cite_note-Arvedui-12">[12]</a></sup> of [T.A.](../T/Third_Age.md) [1975](../T/Third_Age_1975.md).<sup id="cite_ref-TA1975_14-0" class="reference"><a href="#cite_note-TA1975-14">[14]</a></sup>
+> Reference: {{App|SA}}, entry for the year 1695, p. 1083
 
-When Prince Eärnur of Gondor arrived with his fleet at the havens of [Lindon](../L/Lindon.md) in [T.A.](../T/Third_Age.md) [1975](../T/Third_Age_1975.md)<sup id="cite_ref-TA1975_14-1" class="reference"><a href="#cite_note-TA1975-14">[14]</a></sup> it was too late, because Arthedain had already been conquered and King Arvedui was already dead. [Círdan](../C/Círdan.md) gathered a force from [Lindon](../L/Lindon.md) and [Arnor](../A/Arnor.md) and the combined forces of Lindon, Arnor and Gondor, which included tall and fair riders, princes from Rhovanion and horses from the [Vales of Anduin](../V/Vales_of_Anduin.md) crossed the River Lhûn and marched north. The Witch-king came from Fornost with the forces of Angmar to meet them, but was defeated in a battle on the plain between [Lake Evendim](../L/Lake_Evendim.md) and the North Downs. The Witch-king fled northwards with a remnant of his forces in the direction of Angmar, but his forces were overtaken by the cavalry of Gondor and by forces led by the Elf-lord [Glorfindel](../G/Glorfindel.md) who came north from Rivendell before they could reach the shelter of [Carn Dûm](../C/Carn_Dûm.md). The Witch-king was able to escape from the north on a black horse, but the realm of Angmar was utterly defeated so that no Men and Orcs of Angmar remained on the west side of the Misty Mountains.<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup>
+A force of Elves led by [Celeborn](/wiki/Celeborn) sortied from Eregion, drove back the scouts and vanguard of the army of Sauron and joined the host of Elves of Elrond. However, they were not able to retreat to Eregion, because Sauron's army held them off and besieged Eregion.
 
-<span></span>
+> Reference: At last, in {{SA|1697}}<ref name="UTC" /><ref>{{App|SA}}, entry for the year 1697, p. 1083
 
-## References {#References}
+, the forces of Sauron broke into Eregion and [sacked](/wiki/Sack_of_Eregion) it. Sauron took the [Nine Rings](/wiki/Nine_Rings), captured [Celebrimbor](/wiki/Celebrimbor), the Lord of Eregion, and tortured him to divulge where the [Seven Rings](/wiki/Seven_Rings) had been bestowed. He then attacked the host of Elrond who had assembled the few Elves that had been able to escape from Eregion. A force of [Dwarves](/wiki/Dwarves) from [Moria](/wiki/Moria) and Elves from [Lothlórien](/wiki/Lothlórien) led by [Amroth](/wiki/Amroth) sallied from Moria and attacked the rear of Sauron's army. Elrond was driven to the north and the [Dwarves of Moria](/wiki/Dwarves_of_Khazad-dûm) and the [Elves of Lothlórien](/wiki/Galadhrim) had to retreat into Moria and shut the [Doors of Durin](/wiki/Doors_of_Durin). Elrond and his forces retreated to the valley of Rivendell, where Elrond oversaw the creation of a refuge as a stronghold of the Elves in the east of Eriador.
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, “<a class="new" href="https://tolkiengateway.net/w/index.php?title=Notes_and_Translations&amp;action=edit&amp;redlink=1" title="Notes and Translations (page does not exist)">Notes and Translations</a>,” in <i><a href="../T/The_Road_Goes_Ever_On_(book).md" title="The Road Goes Ever On (book)">The Road Goes Ever On</a></i>, p. 64</span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, entry for the year 750, p. 1083</span>
-</li>
-<li id="cite_note-UTC-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-UTC_3-0">3.0</a></sup> <sup><a href="#cite_ref-UTC_3-1">3.1</a></sup> <sup><a href="#cite_ref-UTC_3-2">3.2</a></sup> <sup><a href="#cite_ref-UTC_3-3">3.3</a></sup> <sup><a href="#cite_ref-UTC_3-4">3.4</a></sup> <sup><a href="#cite_ref-UTC_3-5">3.5</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_History_of_Galadriel_and_Celeborn.md" title="The History of Galadriel and Celeborn">The History of Galadriel and Celeborn</a>&#34;, &#34;Concerning Galadriel and Celeborn&#34;</span>
-</li>
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, entry for the year 1695, p. 1083</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, entry for the year 1697, p. 1083</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;, entries for they years 3431 and 3433, p. 1084</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year <i>c.</i> 1300, p. 1086</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Eriador, Arnor, and the Heirs of Isildur&#34;, entry about King Malvegil, p. 1040</span>
-</li>
-<li id="cite_note-ArvelegI-9"><span class="mw-cite-backlink"><a href="#cite_ref-ArvelegI_9-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Eriador, Arnor, and the Heirs of Isildur&#34;, entry for King Arveleg I, p. 1040</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Eriador, Arnor, and the Heirs of Isildur&#34;, entry for King Araphor, p. 1041</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, entry about King Eärnil II, p. 1050</span>
-</li>
-<li id="cite_note-Arvedui-12"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Arvedui_12-0">12.0</a></sup> <sup><a href="#cite_ref-Arvedui_12-1">12.1</a></sup> <sup><a href="#cite_ref-Arvedui_12-2">12.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Eriador, Arnor, and the Heirs of Isildur&#34;, entry about King Arvedui, pp. 1041-43</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year 1974, p. 1086</span>
-</li>
-<li id="cite_note-TA1975-14"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-TA1975_14-0">14.0</a></sup> <sup><a href="#cite_ref-TA1975_14-1">14.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;, entry for the year 1975, p. 1086</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, entry about King Ondoher, p. 1049 and entry about King Eärnil II, pp. 1049-51</span>
-</li>
-</ol></div>
+> Reference: In {{SA|1700}}, a fleet from [Númenor](/wiki/Númenor) landed in Lindon and at the mouth of the [Gwathló](/wiki/Gwathló). Subsequently, the [Númenóreans](/wiki/Númenóreans) and the Elves of Lindon defeated the army of Sauron in three battles at the River [Lhûn](/wiki/Lhûn), at [Sarn Ford](/wiki/Sarn_Ford) and at the [Gwathló](/wiki/Battle_of_the_Gwathló). After that, the force of Sauron that was besieging Rivendell was attacked on two fronts by the forces of Gil-galad and Elrond and annihilated. It was decided that Rivendell rather than Eregion should be an Elvish stronghold in the east of Eriador. Gil-galad appointed Elrond as his vice-regent in Eriador and gave [Vilya](/wiki/Vilya), one of the [Three Rings](/wiki/Three_Rings) [of Power](/wiki/Rings_of_Power) of the Elves, to him.<ref name="UTC" />
+
+More than 1,700 years later, in {{SA|3431}} the hosts of Gil-galad and [Elendil](/wiki/Elendil) of [Arnor](/wiki/Arnor) joined together in the [Last Alliance of Elves and Men](/wiki/Last_Alliance_of_Elves_and_Men) and journeyed to Rivendell where they spent three years to prepare for war before continuing their march to [Mordor](/wiki/Mordor).<ref>{{App|SA}}, entries for they years 3431 and 3433, p. 1084
+
+### Third Age
+
+The Elves of Rivendell lived in peace for more than 1,300 years. Around {{TA|1300}}, [Sauron's](/wiki/Sauron) [shadow](/wiki/shadow) became stronger and evil things multiplied, heralded by the reappearance of the [Nazgûl](/wiki/Nazgûl).
+
+> Reference: {{App|TA}}, entry for the year *c.* 1300, p. 1086
+
+The [lord of the Nazgûl](/wiki/Witch-king) came north and established the evil realm of [Angmar](/wiki/Angmar) between the [Ettenmoors](/wiki/Ettenmoors) and the [Mountains of Angmar](/wiki/Mountains_of_Angmar) on both sides of the [Misty Mountains](/wiki/Misty_Mountains), because he intended to destroy the [Dúnedain of the North](/wiki/Dúnedain_of_the_North) and to exploit the disunity of the splinter realms of [Arthedain](/wiki/Arthedain), [Cardolan](/wiki/Cardolan) and [Rhudaur](/wiki/Rhudaur). He gathered many evil Men, Orcs and other fell creatures in Angmar and became known as the Witch-king of Angmar, but it was not known at that time that he was the lord of the Nazgûl.
+
+> Reference: {{App|Eriador}}, entry about King Malvegil, p. 1040
+
+It is said that sometime between {{TA|1356}} and {{TA|1409|n}} Rivendell was under a siege.
+
+> Reference: {{App|Eriador}}, entry for King Arveleg I, p. 1040
+
+The identity of the besiegers is unknown, but it is possible that they were forces from Angmar. Eventually the forces of Angmar were subdued for a while by Elves from Lindon and Elves from Rivendell aided by [Elves from Lothlórien](/wiki/Galadhrim).
+
+> Reference: {{App|Eriador}}, entry for King Araphor, p. 1041
+
+In the autumn of {{TA|1973}}, the kingdom of [Gondor](/wiki/Gondor) received messages that Arthedain was in great danger, because the Witch-king of Angmar was preparing an attack against it. In response, King [Eärnil II](/wiki/Eärnil_II) of Gondor sent his son [Eärnur](/wiki/Eärnur) north with a fleet as fast as he was able.
+
+> Reference: {{App|Gondor}}, entry about King Eärnil II, p. 1050
+
+Before the end of the winter of {{TA|1974|n}}, Angmar invaded Arthedain from the north.
+
+> Reference: {{App|Eriador}}, entry about King Arvedui, pp. 1041-43
+
+The Witch-king overran Arthedain and conquered [Fornost](/wiki/Fornost) before the end of the year
+
+> Reference: {{App|TA}}, entry for the year 1974, p. 1086
+
+and drove away most of the remaining [Dúnedain](/wiki/Dúnedain) over the River
+
+> Reference: [Lhûn](/wiki/Lhûn), including the sons of the king.<ref name="Arvedui" /> King [Arvedui](/wiki/Arvedui) of Arthedain defended the [North Downs](/wiki/North_Downs) as long as he could until he had to flee to the north with some of his guards on horses. Arvedui hid in tunnels of old dwarf-mines at the northern end of the [Blue Mountains](/wiki/Blue_Mountains) until his supplies ran out and then fled to a camp of the [Lossoth](/wiki/Lossoth) at the southern shore of the [Icebay of Forochel](/wiki/Icebay_of_Forochel) where he was forced to wait. The Elves of Lindon heard of the flight of Arvedui to the north and sent a ship to rescue him, but it sank shortly after retrieving Arvedui in the bay of [Forochel](/wiki/Forochel) when the ship was driven back to the ice by a storm and was crushed by further ice that was piled up against it in March<ref name="Arvedui" /> of {{TA|1975}}.<ref name="TA1975">{{App|TA}}, entry for the year 1975, p. 1086
+
+When Prince Eärnur of Gondor arrived with his fleet at the havens of [Lindon](/wiki/Lindon) in {{TA|1975}}
+
+> Reference: it was too late, because Arthedain had already been conquered and King Arvedui was already dead. [Círdan](/wiki/Círdan) gathered a force from [Lindon](/wiki/Lindon) and [Arnor](/wiki/Arnor) and the combined forces of Lindon, Arnor and Gondor, which included tall and fair riders, princes from Rhovanion and horses from the [Vales of Anduin](/wiki/Vales_of_Anduin) crossed the River Lhûn and marched north. The Witch-king came from Fornost with the forces of Angmar to meet them, but was defeated in a battle on the plain between [Lake Evendim](/wiki/Lake_Evendim) and the North Downs. The Witch-king fled northwards with a remnant of his forces in the direction of Angmar, but his forces were overtaken by the cavalry of Gondor and by forces led by the Elf-lord [Glorfindel](/wiki/Glorfindel) who came north from Rivendell before they could reach the shelter of [Carn Dûm](/wiki/Carn_Dûm). The Witch-king was able to escape from the north on a black horse, but the realm of Angmar was utterly defeated so that no Men and Orcs of Angmar remained on the west side of the Misty Mountains.<ref>{{App|Gondor}}, entry about King Ondoher, p. 1049 and entry about King Eärnil II, pp. 1049-51
+
+{{references}}

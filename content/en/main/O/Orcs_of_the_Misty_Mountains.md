@@ -2,134 +2,121 @@
 title: "Orcs of the Misty Mountains"
 page_id: 21854
 namespace: 0
-revision_id: 421203
-timestamp: "2025-06-12T12:59:10Z"
+revision_id: 449126
 source_url: "https://tolkiengateway.net/wiki/Orcs_of_the_Misty_Mountains"
-content_sha256: 844a79169df2fd0ad42da6cd624794400f24534e6876b75f291d64829106a03e
+content_sha256: 533c96a26880e9b6ae491f6d9eda1c3630f4c4c299fba7f0b1d20d2b4a47dec9
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-categories:
-  - "Articles needing citation"
-  - "Orcs"
-  - "Servants of Sauron"
-images:
-  - "Alan_Lee_-_The_Great_Goblin.jpg"
-  - "Mikel_Janin_-_Battle_of_Azanulbizar.jpeg"
-  - "Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg"
-infobox:
-  - label: "Other names"
-    value: "Northerners, Orcs of the Mountains"
-  - label: "Origins"
-    value: "A mix Orcs of Morgoth fleeing the War of Wrath and Orcs sent by Sauron"
-  - label: "Locations"
-    value: "Goblin-town, Moria, Mount Gundabad"
-  - label: "Affiliation"
-    value: "Sauron"
-  - label: "Rivalries"
-    value: "Númenóreans, Dwarves of Erebor, Beornings, Eagles"
-  - label: "Languages"
-    value: "Orcish dialects"
-  - label: "Members"
-    value: "Great Goblin, Azog, Bolg"
 ---
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Alan_Lee_-_The_Great_Goblin.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/8/80/Alan_Lee_-_The_Great_Goblin.jpg/320px-Alan_Lee_-_The_Great_Goblin.jpg" decoding="async" loading="lazy" width="320" height="464" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/80/Alan_Lee_-_The_Great_Goblin.jpg/480px-Alan_Lee_-_The_Great_Goblin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/8/80/Alan_Lee_-_The_Great_Goblin.jpg/640px-Alan_Lee_-_The_Great_Goblin.jpg 2x" data-file-width="1413" data-file-height="2048"/></a><figcaption>&#34;The Great Goblin&#34; by <a href="../A/Alan_Lee.md" title="Alan Lee">Alan Lee</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle">People</td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Orcs of the Misty Mountains</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>General Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data">Northerners, Orcs of the Mountains</td></tr><tr><th scope="row" class="tg-infobox-label">Origins</th><td class="tg-infobox-data">A mix <a href="Orcs.md" title="Orcs">Orcs</a> of <a href="../M/Morgoth.md" title="Morgoth">Morgoth</a> fleeing the <a href="../W/War_of_Wrath.md" title="War of Wrath">War of Wrath</a> and Orcs sent by <a href="../S/Sauron.md" title="Sauron">Sauron</a></td></tr><tr><th scope="row" class="tg-infobox-label">Locations</th><td class="tg-infobox-data"><a href="../G/Goblin-town.md" title="Goblin-town">Goblin-town</a>, <a href="../M/Moria.md" title="Moria">Moria</a>, <a class="mw-redirect" href="../M/Mount_Gundabad.md" title="Mount Gundabad">Mount Gundabad</a></td></tr><tr><th scope="row" class="tg-infobox-label">Affiliation</th><td class="tg-infobox-data">Sauron</td></tr><tr><th scope="row" class="tg-infobox-label">Rivalries</th><td class="tg-infobox-data"><a href="../N/Númenóreans.md" title="Númenóreans">Númenóreans</a>, <a href="../D/Dwarves_of_Erebor.md" title="Dwarves of Erebor">Dwarves of Erebor</a>, <a href="../B/Beornings.md" title="Beornings">Beornings</a>, <a class="mw-redirect" href="../E/Eagles.md" title="Eagles">Eagles</a></td></tr><tr><th scope="row" class="tg-infobox-label">Languages</th><td class="tg-infobox-data"><a class="mw-redirect" href="Orcish.md" title="Orcish">Orcish</a> dialects</td></tr><tr><th scope="row" class="tg-infobox-label">Members</th><td class="tg-infobox-data"><a href="../G/Great_Goblin.md" title="Great Goblin">Great Goblin</a>, <a href="../A/Azog.md" title="Azog">Azog</a>, <a href="../B/Bolg.md" title="Bolg">Bolg</a></td></tr></tbody></table>
+categories:
+  - "Orcs"
+  - "Servants of Sauron"
 
-The **Orcs of the [Misty Mountains](../M/Misty_Mountains.md)** were tribes of [Orcs](Orcs.md) settled in the tunnels in or under the mountains. They served [Sauron](../S/Sauron.md) since early on, guarding the passes and troubling the folk of [Eriador](../E/Eriador.md). These Orcs were also responsible for the death of [Isildur](../I/Isildur.md) and the loss of the [One Ring](One_Ring.md). Later on, though they harassed the peoples and regions around them on their own for a time, their bond to Sauron remained strong and even though he commanded from the far main dominions of [Dol Guldur](../D/Dol_Guldur.md) and [Mordor](../M/Mordor.md) they still carried out his will, occupying [Moria](../M/Moria.md) and barring the paths through the mountains.
+{{people infobox
 
-## History {#History}
+The **Orcs of the [Misty Mountains](/wiki/Misty_Mountains)** were tribes of [Orcs](/wiki/Orcs) settled in the tunnels in or under the mountains. They served [Sauron](/wiki/Sauron) since early on, guarding the passes and troubling the folk of [Eriador](/wiki/Eriador). These Orcs were also responsible for the death of [Isildur](/wiki/Isildur) and the loss of the [One Ring](/wiki/One_Ring). Later on, though they harassed the peoples and regions around them on their own for a time, their bond to Sauron remained strong and even though he commanded from the far main dominions of [Dol Guldur](/wiki/Dol_Guldur) and [Mordor](/wiki/Mordor) they still carried out his will, occupying [Moria](/wiki/Moria) and barring the paths through the mountains.
 
-Their origin, and when they settled those tunnels is not known. However, they recognised and hated the [Gondolin](../G/Gondolin.md)-forged blades [Orcrist](Orcrist.md) and [Glamdring](../G/Glamdring.md), so this may indicate some awareness of the [Elder Days](../E/Elder_Days.md).
+## History
 
-### Second Age {#Second_Age}
+Their origin, and when they settled those tunnels is not known. However, they recognised and hated the [Gondolin](/wiki/Gondolin)-forged blades [Orcrist](/wiki/Orcrist) and [Glamdring](/wiki/Glamdring), so this may indicate some awareness of the [Elder Days](/wiki/Elder_Days).
 
-Orcs who survived the [War of Wrath](../W/War_of_Wrath.md) fled to the East and harassed the [Dwarves](../D/Dwarves.md) south of the <a class="mw-redirect mw-disambig" href="../F/Forodwaith.md" title="Forodwaith">Forodwaith</a>. By the [Dark Years](../D/Dark_Years.md), when [Moria](../M/Moria.md) closed its gates the Orcs reinforced and commanded by servants of [Sauron](../S/Sauron.md) invaded the mountains again. It is said that [Gundabad](../G/Gundabad.md) [was re-taken](../F/Fall_of_Mount_Gundabad.md) (suggesting that it was again occupied by Orcs in the past).<sup id="cite_ref-pmd_1-0" class="reference"><a href="#cite_note-pmd-1">[1]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:p. 305</sup>
+### Second Age
 
-Much later Sauron, knowing of the [Last Alliance](../L/Last_Alliance.md), sent many [Orcs of Mordor](Orcs_of_Mordor.md) to harry the Allied forces who would attempt to cross the Mountains. However, the main might of [Gil-galad](../G/Gil-galad.md) and [Isildur](../I/Isildur.md) who crossed the [Pass of Imladris](../P/Pass_of_Imladris.md) and the [Pass of Caradhras](../P/Pass_of_Caradhras.md) made the Orcs to hide themselves; even [Thranduil](../T/Thranduil.md)'s diminished army was far too strong. The Orcs bided their time mostly hidden in [Mirkwood](../M/Mirkwood.md) or along the river-banks, remaining alert and watchful for companies of [Elves](../E/Elves.md) or [Men](../M/Men.md) that they could outnumber. After the [War of the Last Alliance](../W/War_of_the_Last_Alliance.md), these Orcs would have no news of its outcome and Sauron's fall and they'd probably think that he won. The small detachment was eventually forgotten.<sup id="cite_ref-glad_2-0" class="reference"><a href="#cite_note-glad-2">[2]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:Note 20</sup>
+Orcs who survived the [War of Wrath](/wiki/War_of_Wrath) fled to the East and harassed the [Dwarves](/wiki/Dwarves) south of the [Forodwaith](/wiki/Forodwaith). By the [Dark Years](/wiki/Dark_Years), when [Moria](/wiki/Moria) closed its gates the Orcs reinforced and commanded by servants of [Sauron](/wiki/Sauron) invaded the mountains again. It is said that [Gundabad](/wiki/Gundabad) [was re-taken](/wiki/Fall_of_Mount_Gundabad) (suggesting that it was again occupied by Orcs in the past).
 
-### Third Age {#Third_Age}
+> Reference: {{PM|Dwarves}}
 
-It was under the command of such Orc-chiefs from [Barad-dûr](../B/Barad-dûr.md) they ambushed and killed [Isildur](../I/Isildur.md) at the [Disaster of the Gladden Fields](../D/Disaster_of_the_Gladden_Fields.md) in early [Third Age](../T/Third_Age.md), their fierceness probably caused by the presence of the [One Ring](One_Ring.md).<sup id="cite_ref-glad_2-1" class="reference"><a href="#cite_note-glad-2">[2]</a></sup>
+{{rp|p. 305}}
 
-In [T.A.](../T/Third_Age.md) [1300](../T/Third_Age_1300.md), the Orcs started increasing and harassing the [Dwarves](../D/Dwarves.md) again.<sup id="cite_ref-B2_3-0" class="reference"><a href="#cite_note-B2-3">[3]</a></sup>
+Much later Sauron, knowing of the [Last Alliance](/wiki/Last_Alliance), sent many [Orcs of Mordor](/wiki/Orcs_of_Mordor) to harry the Allied forces who would attempt to cross the Mountains. However, the main might of [Gil-galad](/wiki/Gil-galad) and [Isildur](/wiki/Isildur) who crossed the [Pass of Imladris](/wiki/Pass_of_Imladris) and the [Pass of Caradhras](/wiki/Pass_of_Caradhras) made the Orcs to hide themselves; even [Thranduil](/wiki/Thranduil)'s diminished army was far too strong. The Orcs bided their time mostly hidden in [Mirkwood](/wiki/Mirkwood) or along the river-banks, remaining alert and watchful for companies of [Elves](/wiki/Elves) or [Men](/wiki/Men) that they could outnumber. After the [War of the Last Alliance](/wiki/War_of_the_Last_Alliance), these Orcs would have no news of its outcome and Sauron's fall and they'd probably think that he won. The small detachment was eventually forgotten.
 
-The awakening of [Durin's Bane](../D/Durin's_Bane.md) drove the Dwarves from [Moria](../M/Moria.md) in [T.A.](../T/Third_Age.md) [1981](../T/Third_Age_1981.md), and Orcs of the Misty Mountains entered and occupied its ruins.<sup id="cite_ref-A_4-0" class="reference"><a href="#cite_note-A-4">[4]</a></sup> Around [2480](../T/Third_Age_2480.md), after mighty black [Uruks](../U/Uruk-hai.md) issued from [Mordor](../M/Mordor.md) and devastated [Ithilien](../I/Ithilien.md) in [2475](../T/Third_Age_2475.md),<sup id="cite_ref-Stewards_5-0" class="reference"><a href="#cite_note-Stewards-5">[5]</a></sup> Sauron started to populate Moria with his creatures, and in the same time the Orcs begun to make secret strongholds in the Mountains so as to bar all the passes into [Eriador](../E/Eriador.md).<sup id="cite_ref-B2_3-1" class="reference"><a href="#cite_note-B2-3">[3]</a></sup> In [2509](../T/Third_Age_2509.md), on a trip to [Lórien](../L/Lothlórien.md) to visit her parents, [Celebrian](../C/Celebrian.md) was waylaid by Orcs in the [Redhorn Pass](../C/Caradhras.md#The_Redhorn_Gate). She was captured and tormented, receiving a poisoned wound until her [two](../E/Elladan.md) [sons](../E/Elrohir.md) rescued her.<sup id="cite_ref-B2_3-2" class="reference"><a href="#cite_note-B2-3">[3]</a></sup>
+> Reference: {{rp|Note 20}}
 
-Apparently Sauron forged an alliance between the Orcs and the [Balchoth](../B/Balchoth.md), a tribe of [Easterlings](../E/Easterlings.md); in the spring of [T.A.](../T/Third_Age.md) [2510](../T/Third_Age_2510.md), Orcs and Balchoth overran [Calenardhon](../C/Calenardhon.md).<sup id="cite_ref-B2_3-3" class="reference"><a href="#cite_note-B2-3">[3]</a></sup> The [Gondorian](../G/Gondorian.md) army moved against the Balchoth north of the [Limlight](../L/Limlight.md), when a horde of Orcs from the Mountains suddenly attacked and surrounded them. The Gondorians were pressed towards [Anduin](../A/Anduin.md) until the [Éothéod](../_/Éothéod.md) came to their rescue.<sup id="cite_ref-B2_3-4" class="reference"><a href="#cite_note-B2-3">[3]</a></sup><sup id="cite_ref-Stewards_5-1" class="reference"><a href="#cite_note-Stewards-5">[5]</a></sup>
+### Third Age
 
-Around [2740](../T/Third_Age_2740.md), the Orcs became more bold, daring to invade Eriador. The [Rangers of the North](../R/Rangers_of_the_North.md) fought many battles with the sons of Elrond trying to hold them back, but one party managed to reach [the Shire](../T/The_Shire.md) in [2747](../T/Third_Age_2747.md). They were fought off by a party of brave Hobbits under [Bandobras Took](../B/Bandobras_Took.md), who killed their leader [Golfimbul](../G/Golfimbul.md) in the [Battle of Greenfields](../B/Battle_of_Greenfields.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup><sup id="cite_ref-Eriador_7-0" class="reference"><a href="#cite_note-Eriador-7">[7]</a></sup>
+It was under the command of such Orc-chiefs from [Barad-dûr](/wiki/Barad-dûr) they ambushed and killed [Isildur](/wiki/Isildur) at the [Disaster of the Gladden Fields](/wiki/Disaster_of_the_Gladden_Fields) in early [Third Age](/wiki/Third_Age), their fierceness probably caused by the presence of the [One Ring](/wiki/One_Ring).<ref name="glad">{{UT|Gladden}}
 
-#### War with the Dwarves {#War_with_the_Dwarves}
+In {{TA|1300}}, the Orcs started increasing and harassing the [Dwarves](/wiki/Dwarves) again.
 
-It seems that some Dwarves, either before or after the War of the Dwarves and Orcs, dwelt on the eastern side of the mountains near [Goblin-town](../G/Goblin-town.md).<sup class="noprint" style="line-height: 0.4em;">[<a href="../../help/R/References.md" title="Help:References"><i>source?</i></a>]</sup>
+> Reference: The awakening of [Durin's Bane](/wiki/Durin's_Bane) drove the Dwarves from [Moria](/wiki/Moria) in {{TA|1981}}, and Orcs of the Misty Mountains entered and occupied its ruins.<ref name="A">{{App|A}}
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Mikel_Janin_-_Battle_of_Azanulbizar.jpeg.md"><img src="https://tolkiengateway.net/w/images/thumb/4/47/Mikel_Janin_-_Battle_of_Azanulbizar.jpeg/300px-Mikel_Janin_-_Battle_of_Azanulbizar.jpeg" decoding="async" loading="lazy" width="300" height="209" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/47/Mikel_Janin_-_Battle_of_Azanulbizar.jpeg/450px-Mikel_Janin_-_Battle_of_Azanulbizar.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/4/47/Mikel_Janin_-_Battle_of_Azanulbizar.jpeg/600px-Mikel_Janin_-_Battle_of_Azanulbizar.jpeg 2x" data-file-width="800" data-file-height="556"/></a><figcaption><i>The Battle of Azanulbizar</i> by Mikel Janin</figcaption></figure>
+Around {{TA|2480|n}}, after mighty black [Uruks](/wiki/Uruk-hai) issued from [Mordor](/wiki/Mordor) and devastated [Ithilien](/wiki/Ithilien) in {{TA|2475|n}},
 
-Long afterwards, Moria became the seat of an Orc-chieftain named [Azog](../A/Azog.md) who slew King [Thrór](../T/Thrór.md) of the [Longbeards](../D/Durin's_Folk~15256.md), beginning the [War of the Dwarves and Orcs](../W/War_of_the_Dwarves_and_Orcs.md). In [2793](../T/Third_Age_2793.md) the Dwarves sought revenge, assailing and sacking one by one all the Orc-holds they could from [sacking](../S/Second_Sacking_of_Gundabad.md) [Mount Gundabad](../G/Gundabad.md) in the north, to the [Gladden Fields](../G/Gladden_Fields.md) in the south. Most of the war was fought underground, in the mines, halls, and other dwellings the Orcs had occupied or created. The war ended with the [Battle of Azanulbizar](../B/Battle_of_Azanulbizar.md) where Azog himself was slain,<sup id="cite_ref-A_4-1" class="reference"><a href="#cite_note-A-4">[4]</a></sup> causing thousands of Orcs to flee south through [Rohan](../R/Rohan.md), who found refuge in the [White Mountains](../W/White_Mountains.md), troubling the Rohirrim for two generations.
+> Reference: {{App|Stewards}}, p. 1053
 
-The Orcs of the Misty Mountains virtually disappeared as a threat for [Eriador](../E/Eriador.md) and [Wilderland](../R/Rhovanion.md), but the Dwarves were unable to reclaim Moria.
+Sauron started to populate Moria with his creatures, and in the same time the Orcs begun to make secret strongholds in the Mountains so as to bar all the passes into [Eriador](/wiki/Eriador).
 
-[Gandalf](../G/Gandalf.md) believed that the Orcs drove the [bears](../B/Bears.md), as well as [Beorn](../B/Beorn.md)'s people, from their home in the mountains. Beorn promised that one time he would return.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup>
+> Reference: {{App|B2}}
 
-#### Quest for Erebor and beyond {#Quest_for_Erebor_and_beyond}
+In {{TA|2509|n}}, on a trip to [Lórien](/wiki/Lothlórien) to visit her parents, [Celebrian](/wiki/Celebrian) was waylaid by Orcs in the [Redhorn Pass](/wiki/Caradhras#The_Redhorn_Gate). She was captured and tormented, receiving a poisoned wound until her [two](/wiki/Elladan) [sons](/wiki/Elrohir) rescued her.
 
-The [Goblin-town](../G/Goblin-town.md) had a main gate in one of the passes of the Mountains from which they assaulted travellers. As that way was eventually too dangerous and abandoned, by [2941](../T/Third_Age_2941.md) travellers took the (seemingly safer) [High Pass](../H/High_Pass.md), so the goblins opened the [Front Porch](../F/Front_Porch.md) as an alternate means to snatch people.<sup id="cite_ref-h6_9-0" class="reference"><a href="#cite_note-h6-9">[9]</a></sup>
+> Reference: Apparently Sauron forged an alliance between the Orcs and the [Balchoth](/wiki/Balchoth), a tribe of [Easterlings](/wiki/Easterlings); in the spring of {{TA|2510}}, Orcs and Balchoth overran [Calenardhon](/wiki/Calenardhon).<ref name="B2" /> The [Gondorian](/wiki/Gondorian) army moved against the Balchoth north of the [Limlight](/wiki/Limlight), when a horde of Orcs from the Mountains suddenly attacked and surrounded them. The Gondorians were pressed towards [Anduin](/wiki/Anduin) until the [Éothéod](/wiki/Éothéod) came to their rescue.<ref name="B2" /><ref name="Stewards"/>
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/C/Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/8/8d/Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg/300px-Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg" decoding="async" loading="lazy" width="300" height="223" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/8d/Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg/450px-Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/8/8d/Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg/600px-Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg 2x" data-file-width="721" data-file-height="535"/></a><figcaption><i>The Battle of Five Armies</i> by Capucine Mazille</figcaption></figure>
+Around {{TA|2740|n}}, the Orcs became more bold, daring to invade Eriador. The [Rangers of the North](/wiki/Rangers_of_the_North) fought many battles with the sons of [Elrond](/wiki/Elrond) trying to hold them back, but one party managed to reach [the Shire](/wiki/the_Shire) in {{TA|2747|n}}. They were fought off by a party of brave Hobbits under [Bandobras Took](/wiki/Bandobras_Took), who killed their leader [Golfimbul](/wiki/Golfimbul) in the [Battle of Greenfields](/wiki/Battle_of_Greenfields).<ref>{{H|1}}
 
-A group of Orcs under the leadership of the [Great Goblin](../G/Great_Goblin.md), started planning a joint raid with the [Wargs](../W/Wargs.md) against the [Woodmen](../W/Woodmen.md) to capture slaves.<sup id="cite_ref-h6_9-1" class="reference"><a href="#cite_note-h6-9">[9]</a></sup> When they discovered [Thorin and Company](../T/Thorin_and_Company.md), they thought they were spies of those woodmen and hunted them down, fearing they would warn their people. They escaped with [Gandalf](../G/Gandalf.md)'s help, killing the Great Goblin in the process.<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup>
+> Reference: {{App|Eriador}}
 
-Furious, the Orcs gathered at Mount [Gundabad](../G/Gundabad.md) under the command of [Bolg](../B/Bolg.md) to seek revenge and secure domination of the North. The goblins were about to sweep southward when they learned of the death of Smaug and marched by night through the mountains and appeared unexpectedly at [Erebor](../L/Lonely_Mountain.md), almost immediately after the arrival of [Dáin Ironfoot](../D/Dáin_Ironfoot.md), and participated the [Battle of Five Armies](../B/Battle_of_Five_Armies.md).<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup> It ended in defeat for the Orcs (three fourths of their entire population killed), and left the Misty Mountains free of them for many years afterwards.<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup>
+#### War with the Dwarves
 
-In [2989](../T/Third_Age_2989.md), [Balin](../B/Balin.md) left the [Lonely Mountain](../L/Lonely_Mountain.md) and entered Moria with [other Dwarves](../B/Balin's_folk.md) to start a colony and restore Khazad-dûm. The company had a great battle near [Mirrormere](../M/Mirrormere.md) where the great chieftain was killed, allowing them to settle in Moria and explore. But the Orcs later counter-attacked, and in [2994](../T/Third_Age_2994.md), the entire expeditionary force was [besieged](../B/Battle_of_the_Second_Hall.md) and [destroyed](../L/Last_stand_of_Balin's_folk.md).<sup id="cite_ref-B2_3-5" class="reference"><a href="#cite_note-B2-3">[3]</a></sup><sup id="cite_ref-Bridge_13-0" class="reference"><a href="#cite_note-Bridge-13">[13]</a></sup>
+It seems that some Dwarves, either before or after the War of the Dwarves and Orcs, dwelt on the eastern side of the mountains near [Goblin-town](/wiki/Goblin-town).{{fact}}
 
-#### War of the Ring {#War_of_the_Ring}
+[left|thumb|*The Battle of Azanulbizar* by Mikel Janin](/wiki/File:Mikel_Janin_-_Battle_of_Azanulbizar.jpeg)
 
-By the time of the [War of the Ring](../W/War_of_the_Ring.md), the [Beornings](../B/Beornings.md) under [Grimbeorn](../G/Grimbeorn.md) kept open the [High Pass](../H/High_Pass.md) and the [Ford of Carrock](../F/Ford_of_Carrock.md) and no Orc or [Wolf](../W/Wargs.md) dared to enter his land.<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup> The Orcs of the Mountains though permanently depleted, reclaimed Moria though returning to the service of the Dark Lord Sauron.
+Long afterwards, Moria became the seat of an Orc-chieftain named [Azog](/wiki/Azog) who slew King [Thrór](/wiki/Thrór) of the [Longbeards](/wiki/Durin's_Folk), beginning the [War of the Dwarves and Orcs](/wiki/War_of_the_Dwarves_and_Orcs). In {{TA|2793|n}} the Dwarves sought revenge, assailing and sacking one by one all the Orc-holds they could from [sacking](/wiki/Second_Sacking_of_Gundabad) [Mount Gundabad](/wiki/Gundabad) in the north, to the [Gladden Fields](/wiki/Gladden_Fields) in the south. Most of the war was fought underground, in the mines, halls, and other dwellings the Orcs had occupied or created. The war ended with the [Battle of Azanulbizar](/wiki/Battle_of_Azanulbizar) where Azog himself was slain,
 
-Sauron's turncoat servant, the fallen [Wizard](../W/Wizard.md) [Saruman](../S/Saruman.md) also stirred up the Orcs tribes in the Mountains, gathering [some](Orcs_of_Isengard.md) of the forces he used against the kingdom of [Rohan](../R/Rohan.md) from there.<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup> When the [Fellowship of the Ring](../F/Fellowship_of_the_Ring.md) travelled through [Moria](../M/Moria.md) many Orcs, including some large [Uruks](../U/Uruk-hai.md) of [Mordor](../M/Mordor.md) pursued them to the [Chamber of Mazarbul](../C/Chamber_of_Mazarbul.md). Some Orcs breached the door of the chamber and attacked the fellowship in the [Battle of the Chamber of Mazarbul](../B/Battle_of_the_Chamber_of_Mazarbul.md).<sup id="cite_ref-Bridge_13-1" class="reference"><a href="#cite_note-Bridge-13">[13]</a></sup> Following them, a band of Orcs crossed the [Nimrodel](<../N/Nimrodel_(river).md>), but they were destroyed by a regiment of the [Galadhrim](../G/Galadhrim.md).<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[16]</a></sup> A company of Orcs from the Mountains joined the parties led by [Uglúk](../U/Uglúk.md) and [Grishnákh](../G/Grishnákh.md) in ambushing the Fellowship at [Amon Hen](../A/Amon_Hen.md), but were later slain at night near the eaves of Fangorn by the Rohirrim.<sup id="cite_ref-17" class="reference"><a href="#cite_note-17">[17]</a></sup>
+> Reference: causing thousands of Orcs to flee south through [Rohan](/wiki/Rohan), who found refuge in the [White Mountains](/wiki/White_Mountains), troubling the Rohirrim for two generations.
 
-### Fourth Age {#Fourth_Age}
+The Orcs of the Misty Mountains virtually disappeared as a threat for [Eriador](/wiki/Eriador) and [Wilderland](/wiki/Rhovanion), but the Dwarves were unable to reclaim Moria.
 
-The [Longbeards](../D/Durin's_Folk~15256.md) under [Durin VII](../D/Durin_VII.md) eventually succeeded in recapturing Moria in the [Fourth Age](../F/Fourth_Age.md),<sup id="cite_ref-pmd_1-1" class="reference"><a href="#cite_note-pmd-1">[1]</a></sup> which suggests that the Orcs of the Misty Mountains diminished.
+[Gandalf](/wiki/Gandalf) believed that the Orcs drove the [bears](/wiki/bears), as well as [Beorn](/wiki/Beorn)'s people, from their home in the mountains. Beorn promised that one time he would return.<ref>{{H|7}}
 
-<span></span>
+#### Quest for Erebor and beyond
 
-## References {#References}
+The [Goblin-town](/wiki/Goblin-town) had a main gate in one of the passes of the Mountains from which they assaulted travellers. As that way was eventually too dangerous and abandoned, by {{TA|2941|n}} travellers took the (seemingly safer) [High Pass](/wiki/High_Pass), so the goblins opened the [Front Porch](/wiki/Front_Porch) as an alternate means to snatch people.
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-pmd-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-pmd_1-0">1.0</a></sup> <sup><a href="#cite_ref-pmd_1-1">1.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;<a href="Of_Dwarves_and_Men.md" title="Of Dwarves and Men">Of Dwarves and Men</a>&#34;</span>
-</li>
-<li id="cite_note-glad-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-glad_2-0">2.0</a></sup> <sup><a href="#cite_ref-glad_2-1">2.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Disaster_of_the_Gladden_Fields.md" title="The Disaster of the Gladden Fields">The Disaster of the Gladden Fields</a>&#34;</span>
-</li>
-<li id="cite_note-B2-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-B2_3-0">3.0</a></sup> <sup><a href="#cite_ref-B2_3-1">3.1</a></sup> <sup><a href="#cite_ref-B2_3-2">3.2</a></sup> <sup><a href="#cite_ref-B2_3-3">3.3</a></sup> <sup><a href="#cite_ref-B2_3-4">3.4</a></sup> <sup><a href="#cite_ref-B2_3-5">3.5</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;</span>
-</li>
-<li id="cite_note-A-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-A_4-0">4.0</a></sup> <sup><a href="#cite_ref-A_4-1">4.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>: <i>Annals of the Kings and Rulers</i></span>
-</li>
-<li id="cite_note-Stewards-5"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Stewards_5-0">5.0</a></sup> <sup><a href="#cite_ref-Stewards_5-1">5.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, &#34;The Stewards&#34;, p. 1053</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/An_Unexpected_Party.md" title="An Unexpected Party">An Unexpected Party</a>&#34;</span>
-</li>
-<li id="cite_note-Eriador-7"><span class="mw-cite-backlink"><a href="#cite_ref-Eriador_7-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Eriador, Arnor, and the Heirs of Isildur&#34;</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../Q/Queer_Lodgings.md" title="Queer Lodgings">Queer Lodgings</a>&#34;</span>
-</li>
-<li id="cite_note-h6-9"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-h6_9-0">9.0</a></sup> <sup><a href="#cite_ref-h6_9-1">9.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="Out_of_the_Frying-Pan_into_the_Fire.md" title="Out of the Frying-Pan into the Fire">Out of the Frying-Pan into the Fire</a>&#34;</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="Over_Hill_and_Under_Hill.md" title="Over Hill and Under Hill">Over Hill and Under Hill</a>&#34;</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Clouds_Burst.md" title="The Clouds Burst">The Clouds Burst</a>&#34;</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Return_Journey.md" title="The Return Journey">The Return Journey</a>&#34;</span>
-</li>
-<li id="cite_note-Bridge-13"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Bridge_13-0">13.0</a></sup> <sup><a href="#cite_ref-Bridge_13-1">13.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../M/Many_Meetings.md" title="Many Meetings">Many Meetings</a>&#34;</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The House of Eorl&#34;, p. 1070</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../L/Lothlórien_(chapter).md" title="Lothlórien (chapter)">Lothlórien</a>&#34;</span>
-</li>
-<li id="cite_note-17"><span class="mw-cite-backlink"><a href="#cite_ref-17">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Uruk-hai.md" title="The Uruk-hai">The Uruk-hai</a>&#34;</span>
-</li>
-</ol></div>
+> Reference: {{H|6}}
+
+[thumb|*The Battle of Five Armies* by Capucine Mazille](/wiki/File:Capucine_Mazille_-_The_Battle_of_Five_Armies.jpg)
+
+A group of Orcs under the leadership of the [Great Goblin](/wiki/Great_Goblin), started planning a joint raid with the [Wargs](/wiki/Wargs) against the [Woodmen](/wiki/Woodmen) to capture slaves.
+
+> Reference: When they discovered [Thorin and Company](/wiki/Thorin_and_Company), they thought they were spies of those woodmen and hunted them down, fearing they would warn their people. They escaped with [Gandalf](/wiki/Gandalf)'s help, killing the Great Goblin in the process.<ref>{{H|Hill}}
+
+Furious, the Orcs gathered at Mount [Gundabad](/wiki/Gundabad) under the command of [Bolg](/wiki/Bolg) to seek revenge and secure domination of the North. The goblins were about to sweep southward when they learned of the death of Smaug and marched by night through the mountains and appeared unexpectedly at [Erebor](/wiki/Lonely_Mountain), almost immediately after the arrival of [Dáin Ironfoot](/wiki/Dáin_Ironfoot), and participated the [Battle of Five Armies](/wiki/Battle_of_Five_Armies).
+
+> Reference: {{H|Burst}}
+
+It ended in defeat for the Orcs (three fourths of their entire population killed), and left the Misty Mountains free of them for many years afterwards.
+
+> Reference: {{H|Return}}
+
+In {{TA|2989|n}}, [Balin](/wiki/Balin) left the [Lonely Mountain](/wiki/Lonely_Mountain) and entered Moria with [other Dwarves](/wiki/Balin's_folk) to start a colony and restore Khazad-dûm. The company had a great battle near [Mirrormere](/wiki/Mirrormere) where the great chieftain was killed, allowing them to settle in Moria and explore. But the Orcs later counter-attacked, and in {{TA|2994|n}}, the entire expeditionary force was [besieged](/wiki/Battle_of_the_Second_Hall) and [destroyed](/wiki/last_stand_of_Balin's_folk).
+
+> Reference: <ref name="Bridge">{{FR|Bridge}}
+
+#### War of the Ring
+
+By the time of the [War of the Ring](/wiki/War_of_the_Ring), the [Beornings](/wiki/Beornings) under [Grimbeorn](/wiki/Grimbeorn) kept open the [High Pass](/wiki/High_Pass) and the [Ford of Carrock](/wiki/Ford_of_Carrock) and no Orc or [Wolf](/wiki/Wargs) dared to enter his land.
+
+> Reference: {{FR|Meetings}}
+
+The Orcs of the Mountains though permanently depleted, reclaimed Moria though returning to the service of the Dark Lord Sauron.
+
+Sauron's turncoat servant, the fallen [Wizard](/wiki/Wizard) [Saruman](/wiki/Saruman) also stirred up the Orcs tribes in the Mountains, gathering [some](/wiki/Orcs_of_Isengard) of the forces he used against the kingdom of [Rohan](/wiki/Rohan) from there.
+
+> Reference: {{App|Eorl}}, p. 1070
+
+When the [Fellowship of the Ring](/wiki/Fellowship_of_the_Ring) travelled through [Moria](/wiki/Moria) many Orcs, including some large [Uruks](/wiki/Uruk-hai) of [Mordor](/wiki/Mordor) pursued them to the [Chamber of Mazarbul](/wiki/Chamber_of_Mazarbul). Some Orcs breached the door of the chamber and attacked the fellowship in the [Battle of the Chamber of Mazarbul](/wiki/Battle_of_the_Chamber_of_Mazarbul).
+
+> Reference: Following them, a band of Orcs crossed the [Nimrodel](/wiki/Nimrodel_(river)), but they were destroyed by a regiment of the [Galadhrim](/wiki/Galadhrim).<ref>{{FR|II6}}
+
+A company of Orcs from the Mountains joined the parties led by [Uglúk](/wiki/Uglúk) and [Grishnákh](/wiki/Grishnákh) in ambushing the Fellowship at [Amon Hen](/wiki/Amon_Hen), but were later slain at night near the eaves of Fangorn by the Rohirrim.
+
+> Reference: {{TT|Uruk}}
+
+### Fourth Age
+
+The [Longbeards](/wiki/Durin's_Folk) under [Durin VII](/wiki/Durin_VII) eventually succeeded in recapturing Moria in the [Fourth Age](/wiki/Fourth_Age),<ref name="pmd" /> which suggests that the Orcs of the Misty Mountains diminished.
+
+{{References}}

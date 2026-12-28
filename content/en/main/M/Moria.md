@@ -2,398 +2,294 @@
 title: "Moria"
 page_id: 3609
 namespace: 0
-revision_id: 431160
-timestamp: "2026-01-23T15:13:19Z"
+revision_id: 449505
 source_url: "https://tolkiengateway.net/wiki/Moria"
-content_sha256: da45b20d00fa2f352757837615581c273e9a66390b1a1c7c0166de96a549a235
+content_sha256: 3aedc1fd2f90af092b1eecccd13a54ef7fa87e960762a118178c4e291bda63ab
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-short_description: "Khazad-dûm, Mansion of the Dwarves"
-categories:
-  - "Sourceless"
-  - "Mines"
-  - "Cities, towns and villages"
-  - "Moria"
-  - "Evil realms"
-  - "Sindarin locations"
-hidden_categories:
-  - "Pages with short description"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Khazad-dûm"
-    url: "https://www.ardapedia.org/wiki/Khazad-d%C3%BBm"
-  - lang: "fi"
-    name: "suomi"
-    title: "Moria"
-    url: "https://kontu.wiki/Moria"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo/geographie/villes tours et forteresses/monts brumeux/khazad-dum"
-    url: "https://www.tolkiendil.com/encyclo/geographie/villes_tours_et_forteresses/monts_brumeux/khazad-dum"
-images:
-  - "Alan_Lee_-_The_Eastern_Arches.jpg"
-  - "The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg"
-  - "The_Lord_of_the_Rings_Online_-_Moria_map.jpg"
-  - "The_Rings_of_Power_(TV_series)_-_Khazad-dûm.png"
-  - "CdxIconArticleDisambiguation.svg"
-  - "Anke_Eißmann_-_The_Doors_of_Durin.jpg"
-  - "Joona_Kujanen_-_Battle_for_Moria.jpg"
-  - "CdxIconReference.svg"
-  - "Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg"
-infobox:
-  - label: "Other names"
-    value: "Khazad-dûm (K), Casarrondo (Q), Hadhodrond (S), Phurunargian (W), Dwarrowdelf, The Black Chasm, The Black Pit, Mansion of the Khazâd"
-  - label: "Location"
-    value: "Middle of the Misty Mountains, beneath Celebdil, Caradhras and Fanuidhol"
-  - label: "Population"
-    value: "Primarily Dwarves"
-  - label: "Language"
-    value: "Khuzdul, Sindarin, Westron"
-  - label: "Governance"
-    value: "King of Khazad-dûm; Lord of Moria (T.A. 2989-2994)"
-  - label: "Founded"
-    value: "Between Y.T. 1050; and Y.T. 1300"
-  - label: "Abandoned"
-    value: "T.A. 1981"
-  - label: "Reclaimed by Balin"
-    value: "T.A. 2989"
-  - label: "Colony destroyed"
-    value: "T.A. 2994"
-  - label: "Refounded"
-    value: "After Fo.A. 171"
-  - label: "Followed By"
-    value: "Lonely Mountain"
-  - label: "Gallery"
-    value: "Images of Moria"
 ---
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">The name <b>Moria</b> refers to more than one character, item or concept. For a list of other meanings, see <b><a class="mw-disambig" href="Moria_(disambiguation).md" title="Moria (disambiguation)">Moria (disambiguation)</a></b>.</div></div>
+categories:
+  - "Cities, towns and villages"
+  - "Evil realms"
+  - "Mines"
+  - "Moria"
+  - "Sindarin locations"
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">The name <b>The Mines of Moria</b> refers to more than one character, item or concept. For a list of other meanings, see <b><a class="mw-disambig" href="../T/The_Mines_of_Moria_(disambiguation).md" title="The Mines of Moria (disambiguation)">The Mines of Moria (disambiguation)</a></b>.</div></div>
+{{short description|Khazad-dûm, Mansion of the Dwarves}}
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Alan_Lee_-_The_Eastern_Arches.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/d/df/Alan_Lee_-_The_Eastern_Arches.jpg/296px-Alan_Lee_-_The_Eastern_Arches.jpg" decoding="async" loading="lazy" width="296" height="480" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/df/Alan_Lee_-_The_Eastern_Arches.jpg/445px-Alan_Lee_-_The_Eastern_Arches.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/d/df/Alan_Lee_-_The_Eastern_Arches.jpg/593px-Alan_Lee_-_The_Eastern_Arches.jpg 2x" data-file-width="700" data-file-height="1133"/></a><figcaption>&#34;The Eastern Arches&#34; by <a href="../A/Alan_Lee.md" title="Alan Lee">Alan Lee</a></figcaption></figure></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Moria</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>General Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data"><i><a class="mw-redirect" href="../K/Khazad-dûm.md" title="Khazad-dûm">Khazad-dûm</a></i> (<a href="../K/Khuzdul.md" title="Khuzdul">K</a>), <i>Casarrondo</i> (<a href="../Q/Quenya.md" title="Quenya">Q</a>), <i>Hadhodrond</i> (<a href="../S/Sindarin.md" title="Sindarin">S</a>), <i>Phurunargian</i> (<a href="../W/Westron.md" title="Westron">W</a>), Dwarrowdelf, The Black Chasm, The Black Pit, Mansion of the Khazâd</td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data">Middle of the <a href="Misty_Mountains.md" title="Misty Mountains">Misty Mountains</a>, beneath <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>, <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> and <a href="../F/Fanuidhol.md" title="Fanuidhol">Fanuidhol</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>People</span></th></tr><tr><th scope="row" class="tg-infobox-label">Population</th><td class="tg-infobox-data">Primarily <a href="../D/Dwarves_of_Khazad-dûm.md" title="Dwarves of Khazad-dûm">Dwarves</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../K/Khuzdul.md" title="Khuzdul">Khuzdul</a>, <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a>, <a href="../W/Westron.md" title="Westron">Westron</a></td></tr><tr><th scope="row" class="tg-infobox-label">Governance</th><td class="tg-infobox-data"><a class="mw-redirect" href="../K/King_of_Khazad-dûm.md" title="King of Khazad-dûm">King of Khazad-dûm</a><br/><a href="../L/Lord_of_Moria.md" title="Lord of Moria">Lord of Moria</a> (<a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2989.md" title="Third Age 2989">2989</a>-<a href="../T/Third_Age_2994.md" title="Third Age 2994">2994</a>)</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>History</span></th></tr><tr><th scope="row" class="tg-infobox-label">Founded</th><td class="tg-infobox-data">Between <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1050.md" title="Year of the Trees 1050">1050</a><br/>and <a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a> <a href="../Y/Year_of_the_Trees_1300.md" title="Year of the Trees 1300">1300</a><sup id="cite_ref-Sindar_1-0" class="reference"><a href="#cite_note-Sindar-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Abandoned</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_1981.md" title="Third Age 1981">1981</a></td></tr><tr><th scope="row" class="tg-infobox-label">Reclaimed by <a href="../B/Balin.md" title="Balin">Balin</a></th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2989.md" title="Third Age 2989">2989</a></td></tr><tr><th scope="row" class="tg-infobox-label">Colony destroyed</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2994.md" title="Third Age 2994">2994</a></td></tr><tr><th scope="row" class="tg-infobox-label">Refounded</th><td class="tg-infobox-data">After <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_171.md" title="Fourth Age 171">171</a></td></tr><tr><th scope="row" class="tg-infobox-label">Followed By</th><td class="tg-infobox-data"><a href="../L/Lonely_Mountain.md" title="Lonely Mountain">Lonely Mountain</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Moria.md" title="Category:Images of Moria">Images of Moria</a></td></tr></tbody></table>
+{{disambig-more|Moria|[Moria (disambiguation)](/wiki/Moria_(disambiguation))}}{{disambig-more|The Mines of Moria|[The Mines of Moria (disambiguation)](/wiki/The_Mines_of_Moria_(disambiguation))}}
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>Greatest of all the mansions of the Dwarves was Khazad-dûm, the Dwarrowdelf, Hadhodrond in the Elvish tongue, that was afterwards in the days of its darkness called Moria.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>, &#34;<a href="../O/Of_the_Sindar.md" title="Of the Sindar">Of the Sindar</a>&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+{{kingdom
 
-**Khazad-dûm**, latterly known as **Moria** ([Sindarin](../S/Sindarin.md), "The Black Chasm", "The Black Pit"), was the grandest and most famous of the mansions of the [Dwarves](../D/Dwarves.md). There, for many thousands of years, a thriving [Dwarvish community](../D/Dwarf_realms.md) created the greatest city ever known.
+> Reference: {{S|Sindar}}
 
-It lay in the central parts of the [Misty Mountains](Misty_Mountains.md), tunnelled and carved through the living rock of the mountains themselves. By the [Second Age](../S/Second_Age.md) a traveller could pass through it from the west of the range to the east.
+{{quote|Greatest of all the mansions of the Dwarves was Khazad-dûm, the Dwarrowdelf, Hadhodrond in the Elvish tongue, that was afterwards in the days of its darkness called Moria.|*[Quenta Silmarillion](/wiki/Quenta_Silmarillion)*, "[Of the Sindar](/wiki/Of_the_Sindar)"}}
 
-## History {#History}
+**Khazad-dûm**, latterly known as **Moria** ([Sindarin](/wiki/Sindarin), "The Black Chasm", "The Black Pit"), was the grandest and most famous of the mansions of the [Dwarves](/wiki/Dwarves). There, for many thousands of years, a thriving [Dwarvish community](/wiki/Dwarf_realms) created the greatest city ever known.
 
-### Elder Days {#Elder_Days}
+It lay in the central parts of the [Misty Mountains](/wiki/Misty_Mountains), tunnelled and carved through the living rock of the mountains themselves. By the [Second Age](/wiki/Second_Age) a traveller could pass through it from the west of the range to the east.
 
-It was founded in very ancient days by [Durin](../D/Durin_I.md) who awoke at [Mount Gundabad](../G/Gundabad.md) in the [Misty Mountains](Misty_Mountains.md). He came upon the valley [Azanulbizar](../A/Azanulbizar.md) beneath the mountains. He looked into a shimmering lake and saw a [crown of stars](../D/Durin's_Crown.md) reflected in its waters. He named that lake [Kheled-zâram](../K/Kheled-zâram.md), the [Mirrormere](Mirrormere.md) and it remained a revered place among Dwarves of all houses ever afterwards, and the [Durin's Stone](../D/Durin's_Stone.md) was erected on the location of that event.<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup>
+## History
 
-There, in the caves above, Durin and [his people](../L/Longbeards.md) started the delving and building of the [Great Gates](../G/Great_Gates.md) of Khazad-dûm, and the [First Hall](../F/First_Hall.md) leading to a [bridge over a chasm](../B/Bridge_of_Khazad-dûm.md). From there began the expansion, both to *Levels* above and to *Deeps* below, and mines expanding out from the inhabited areas of the city proper.
+### Elder Days
 
-As the centuries passed, the realm of Durin became the greatest of all their mansions, and became famous even to the distant west; the [Elves](../E/Elves.md) of [Beleriand](../B/Beleriand.md), heard its rumour from the [Dwarves of the Blue Mountains](../D/Dwarves_of_the_Blue_Mountains.md) on their borders.<sup id="cite_ref-Sindar_1-1" class="reference"><a href="#cite_note-Sindar-1">[1]</a></sup>
+It was founded in very ancient days by [Durin](/wiki/Durin_I) who awoke at [Mount Gundabad](/wiki/Gundabad) in the [Misty Mountains](/wiki/Misty_Mountains). He came upon the valley [Azanulbizar](/wiki/Azanulbizar) beneath the mountains. He looked into a shimmering lake and saw a [crown of stars](/wiki/Durin's_Crown) reflected in its waters. He named that lake [Kheled-zâram](/wiki/Kheled-zâram), the [Mirrormere](/wiki/Mirrormere) and it remained a revered place among Dwarves of all houses ever afterwards, and the [Durin's Stone](/wiki/Durin's_Stone) was erected on the location of that event.
 
-Durin the Deathless died before the end of the First Age, and was buried in a tomb in Khazad-dûm<sup id="cite_ref-Durin_3-0" class="reference"><a href="#cite_note-Durin-3">[3]</a></sup> and his descendants continued to rule.
+> Reference: {{FR|Lorien}}
 
-### Second Age {#Second_Age}
+There, in the caves above, Durin and [his people](/wiki/Longbeards) started the delving and building of the [Great Gates](/wiki/Great_Gates) of Khazad-dûm, and the [First Hall](/wiki/First_Hall) leading to a [bridge over a chasm](/wiki/Bridge_of_Khazad-dûm). From there began the expansion, both to *Levels* above and to *Deeps* below, and mines expanding out from the inhabited areas of the city proper.
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>After the end of the <a href="../F/First_Age.md" title="First Age">First Age</a> the power and wealth of Khazad-dûm was much increased; for it was enriched by many people and much lore and craft...
-</p>
-<p class="tg-quote-footer"><cite><a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a></cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+As the centuries passed, the realm of Durin became the greatest of all their mansions, and became famous even to the distant west; the [Elves](/wiki/Elves) of [Beleriand](/wiki/Beleriand), heard its rumour from the [Dwarves of the Blue Mountains](/wiki/Dwarves_of_the_Blue_Mountains) on their borders.
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Anke_Eißmann_-_The_Doors_of_Durin.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/e/e5/Anke_Ei%C3%9Fmann_-_The_Doors_of_Durin.jpg/300px-Anke_Ei%C3%9Fmann_-_The_Doors_of_Durin.jpg" decoding="async" loading="lazy" width="300" height="421" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e5/Anke_Ei%C3%9Fmann_-_The_Doors_of_Durin.jpg/450px-Anke_Ei%C3%9Fmann_-_The_Doors_of_Durin.jpg 1.5x, https://tolkiengateway.net/w/images/e/e5/Anke_Ei%C3%9Fmann_-_The_Doors_of_Durin.jpg 2x" data-file-width="510" data-file-height="716"/></a><figcaption><i>The Doors of Durin</i> by <a href="../A/Anke_Eißmann.md" title="Anke Eißmann">Anke Eißmann</a></figcaption></figure>
+> Reference: Durin the Deathless died before the end of the First Age, and was buried in a tomb in Khazad-dûm<ref name=Durin>{{App|A3}}
 
-In c. [S.A.](../S/Second_Age.md) [40](../S/Second_Age_40.md), most of the [Dwarves of the Blue Mountains](../D/Dwarves_of_the_Blue_Mountains.md) began leaving en masse from their now ruined cities for Khazad-dûm. The city was enriched not just in numbers, but in the western Houses' skills in smithing, crafting and masonry. All these factors created a renaissance for Khazad-dûm, and brought its prosperity to its zenith.<sup id="cite_ref-B1_4-0" class="reference"><a href="#cite_note-B1-4">[4]</a></sup>
+and his descendants continued to rule.
 
-Khazad-dûm had expanded so much that it completely traversed the Mountains from east to west, ending to the western rocky cliffs at their base, the [Walls of Moria](../W/Walls_of_Moria.md).<sup id="cite_ref-Journey_5-0" class="reference"><a href="#cite_note-Journey-5">[5]</a></sup> [Narvi](../N/Narvi.md) with the [Lord of Eregion](../L/Lord_of_Eregion.md), [Celebrimbor](../C/Celebrimbor.md), constructed the magical [West-gate of Moria](../D/Doors_of_Durin.md).<sup id="cite_ref-Durin_3-1" class="reference"><a href="#cite_note-Durin-3">[3]</a></sup>
+### Second Age
 
-The friendship of Khazad-dûm and [Eregion](../E/Eregion.md) came to a sudden end, however, in [S.A.](../S/Second_Age.md) [1697](../S/Second_Age_1697.md). [Sauron](../S/Sauron.md) [overran](../S/Sack_of_Eregion.md) the country of the Elves. Durin's warriors withdrew from the Gates, and they shut them against Sauron, also secluding the kingdom off from the outside world.<sup id="cite_ref-TA_6-0" class="reference"><a href="#cite_note-TA-6">[6]</a></sup>
+{{quote|After the end of the [First Age](/wiki/First_Age) the power and wealth of Khazad-dûm was much increased; for it was enriched by many people and much lore and craft...|[Appendix A](/wiki/Appendix_A)}}
 
-It was also during this time that the Orcs reinvaded the mountains and made war on the Dwarves, [taking](../F/First_Sacking_of_Gundabad.md) [Mount Gundabad](../G/Gundabad.md) from the Kingdom of Durin.
+[thumb|left|*The Doors of Durin* by [[Anke Eißmann](/wiki/File:Anke_Eißmann_-_The_Doors_of_Durin.jpg)]]
 
-### Third Age {#Third_Age}
+In c. {{SA|40}}, most of the [Dwarves of the Blue Mountains](/wiki/Dwarves_of_the_Blue_Mountains) began leaving en masse from their now ruined cities for Khazad-dûm. The city was enriched not just in numbers, but in the western Houses' skills in smithing, crafting and masonry. All these factors created a renaissance for Khazad-dûm, and brought its prosperity to its zenith.
 
-#### Demise {#Demise}
+> Reference: {{App|B1}}
 
-Most of its great wealth was based on the rare *[Mithril](Mithril.md)* that was found in its mines, and as the centuries passed, the Dwarves mined deeper and deeper for the precious metal. In the year [T.A.](../T/Third_Age.md) [1980](../T/Third_Age_1980.md), their deep digging unleashed a nameless terror, a [Balrog](../B/Balrog.md) from the [Elder Days](../E/Elder_Days.md), that wreaked dreadful destruction, and in slaying the King, [Durin VI](../D/Durin_VI.md), became known as [Durin's Bane](../D/Durin's_Bane.md). In the following year, Durin's son, [Náin I](../N/Náin_I.md), was also lost, and the Dwarves fled their ancient home.
+Khazad-dûm had expanded so much that it completely traversed the Mountains from east to west, ending to the western rocky cliffs at their base, the [Walls of Moria](/wiki/Walls_of_Moria).
 
-After millennia as one of the richest cities in [Middle-earth](Middle-earth.md), Khazad-dûm stood dark and empty, but for the brooding menace the Dwarves had released. In that time it was given a new name, Moria, the **Black Pit**.
+> Reference: {{FR|II4}}
 
-The monster - a Balrog of [Morgoth](Morgoth.md), as was later known - lurked alone in Moria for nearly five hundred years. After that time, around [T.A.](../T/Third_Age.md) [2480](../T/Third_Age_2480.md) [Orcs](../O/Orcs_of_the_Misty_Mountains.md) made secret strongholds in the Mountains and [Sauron](../S/Sauron.md) started to populate the old city of Khazad-dûm with his creatures.<sup id="cite_ref-TA_6-1" class="reference"><a href="#cite_note-TA-6">[6]</a></sup> Orcs from the North began to enter the abandoned city to raid its treasuries, and occupy it. Though the orcs' numbers were greatly reduced in the [Battle of Nanduhirion](../B/Battle_of_Azanulbizar.md), fought in the valley beneath Moria's [East-gate](../G/Great_Gates.md) in [2799](../T/Third_Age_2799.md), the Balrog could not be bested, and Khazad-dûm remained a place of darkness.
+[Narvi](/wiki/Narvi) with the [Lord of Eregion](/wiki/Lord_of_Eregion), [Celebrimbor](/wiki/Celebrimbor), constructed the magical [West-gate of Moria](/wiki/Doors_of_Durin).
 
-At some point between [2845](../T/Third_Age_2845.md) and [2850](../T/Third_Age_2850.md) the [Wizard](../W/Wizards.md) [Gandalf](../G/Gandalf.md) entered the city looking for King [Thráin II](../T/Thráin_II.md) who had disappeared on journey to Erebor.<sup id="cite_ref-Journey_5-1" class="reference"><a href="#cite_note-Journey-5">[5]</a></sup>
+> Reference: The friendship of Khazad-dûm and [Eregion](/wiki/Eregion) came to a sudden end, however, in {{SA|1697}}. [Sauron](/wiki/Sauron) [overran](/wiki/Sack_of_Eregion) the country of the Elves. Durin's warriors withdrew from the Gates, and they shut them against Sauron, also sealing the kingdom off from the outside world.<ref name=TA>{{App|TA}}
 
-<h4><span id="Balin.27s_Colony"></span><span class="mw-headline" id="Balin&#39;s_Colony">Balin&#39;s Colony</span></h4>
+It was also during this time that the Orcs reinvaded the mountains and made war on the Dwarves, [taking](/wiki/First_Sacking_of_Gundabad) [Mount Gundabad](/wiki/Gundabad) from the Kingdom of Durin.
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/Joona_Kujanen_-_Battle_for_Moria.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/f/f3/Joona_Kujanen_-_Battle_for_Moria.jpg/200px-Joona_Kujanen_-_Battle_for_Moria.jpg" decoding="async" loading="lazy" width="200" height="245" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f3/Joona_Kujanen_-_Battle_for_Moria.jpg/300px-Joona_Kujanen_-_Battle_for_Moria.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/f/f3/Joona_Kujanen_-_Battle_for_Moria.jpg/400px-Joona_Kujanen_-_Battle_for_Moria.jpg 2x" data-file-width="800" data-file-height="981"/></a><figcaption><i>Battle for Moria</i> by <a href="../../category/I/Images_by_Joona_Kujanen.md" title="Category:Images by Joona Kujanen">Joona Kujanen</a></figcaption></figure>
+### Third Age
 
-In [2989](../T/Third_Age_2989.md), there was an attempt by the Longbeards to reclaim their ancient home. The [expedition](../B/Balin's_Colony~64118.md) was led by [Balin](../B/Balin.md), who had accompanied [Bilbo Baggins](../B/Bilbo_Baggins.md) on the [Quest of Erebor](../Q/Quest_of_Erebor.md). He led a [colony](../B/Balin's_Colony~64118.md) of Dwarves there from [Erebor](../L/Lonely_Mountain.md). The Colony was successful at first, killing a considerable number of Orcs, taking many of the Eastern halls and finding many lost treasures such as [Durin's Axe](../D/Durin's_Axe.md). They were however [defeated and slain](../L/Last_stand_of_Balin's_folk.md) by the Orcs in [2994](../T/Third_Age_2994.md).
+#### Demise
 
-At some point either before or after the colony, [Aragorn](../A/Aragorn.md), [Chieftain of the Dúnedain](../C/Chieftain_of_the_Dúnedain.md), entered Moria for some unknown purpose.
+Most of its great wealth was based on the rare *[Mithril](/wiki/Mithril)* that was found in its mines, and as the centuries passed, the Dwarves mined deeper and deeper for the precious metal. In the year {{TA|1980}}, their deep digging unleashed a nameless terror, a [Balrog](/wiki/Balrog) from the [Elder Days](/wiki/Elder_Days), that wreaked dreadful destruction, and in slaying the  King, [Durin VI](/wiki/Durin_VI), became known as [Durin's Bane](/wiki/Durin's_Bane). In the following year, Durin's son, [Náin I](/wiki/Náin_I), was also lost, and the Dwarves fled their ancient home.
 
-<h4><span id="The_Fellowship.27s_passage"></span><span class="mw-headline" id="The_Fellowship&#39;s_passage">The Fellowship&#39;s passage</span></h4>
+After millennia as one of the richest cities in [Middle-earth](/wiki/Middle-earth), Khazad-dûm stood dark and empty, but for the brooding menace the Dwarves had released. In that time it was given a new name, Moria, the **Black Pit**.
 
-When [Frodo Baggins](../F/Frodo_Baggins.md) set out from [Rivendell](../R/Rivendell.md) with the [Fellowship](../F/Fellowship_of_the_Ring.md), they at first planned to travel over the Misty Mountains. When they were stopped by heavy snow on [Mount Caradhras](../C/Caradhras.md), they found themselves pursued by wolves and Orcs, and fled into Moria, so as to go under the mountains. There, they found Balin's journal in the [Book of Mazarbul](../B/Book_of_Mazarbul.md) and learned the fate of his expedition. They were then set upon by a host of [Trolls](../T/Trolls.md) and Orcs, and they discovered that the terror was, in fact, a [Balrog](../B/Balrogs.md) of [Morgoth](Morgoth.md). Gandalf fought the Balrog on a narrow bridge and succeeded in destroying a section of bridge to make the Balrog fall. As it fell, the Balrog snagged Gandalf's leg with its whip of thongs and pulled him after it, sending them both plunging into the abyss spanned by the bridge. The rest of the Fellowship managed to escape Moria and reach [Lórien](../L/Lothlórien.md) mostly unharmed.
+The monster - a Balrog of [Morgoth](/wiki/Morgoth), as was later known - lurked alone in Moria for nearly five hundred years. After that time, around {{TA|2480}} [Orcs](/wiki/Orcs_of_the_Misty_Mountains) made secret strongholds in the Mountains and [Sauron](/wiki/Sauron) started to populate the old city of Khazad-dûm with his creatures.
 
-Unknown to the Fellowship, both Gandalf and the Balrog survived the fall and fought a ferocious battle from the depths of Moria to the mountains above, demolishing the top of the legendary [Endless Stair](../E/Endless_Stair.md) and a part of the surrounding mountain peak in the process. Gandalf cast down the Balrog upon the mountainside and lived just long enough to see it die, but his story was not yet ended.
+> Reference: Orcs from the North began to enter the abandoned city to raid its treasuries, and occupy it. Though the orcs' numbers were greatly reduced in the [Battle of Nanduhirion](/wiki/Battle_of_Azanulbizar), fought in the valley beneath Moria's [East-gate](/wiki/Great_Gates) in {{TA|2799|n}}, the Balrog could not be bested, and Khazad-dûm remained a place of darkness.
 
-While Gandalf had felled the Balrog, Moria remained a place of evil creatures until the Fourth Age.<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup>
+At some point between {{TA|2845|n}} and [2850](/wiki/Third_Age_2850) the [Wizard](/wiki/Wizards) [Gandalf](/wiki/Gandalf) entered the city looking for King [Thráin II](/wiki/Thráin_II) who had disappeared on journey to Erebor.<ref name=Journey/>
 
-### Later history {#Later_history}
+#### Balin's Colony
 
-Though little information is given, the retaking of Khazad-dûm by [Durin VII](../D/Durin_VII.md) seems to have occurred sometime after [Fo.A.](../F/Fourth_Age.md) [171](../F/Fourth_Age_171.md).<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[note 1]</a></sup> As the [King of Durin's Folk](../K/King_of_Durin's_Folk~7047.md), he led a final return to the city. He was successful; the [House of Durin](../H/House_of_Durin.md) reclaimed their inheritance and the hammers rang again in their great halls beneath the Misty Mountains until the race of Dwarves ended.<sup id="cite_ref-Fourth_9-0" class="reference"><a href="#cite_note-Fourth-9">[8]</a></sup>
+[thumb|200px|right|*Battle for Moria* by [[:Category:Images by Joona Kujanen|Joona Kujanen](/wiki/File:Joona_Kujanen_-_Battle_for_Moria.jpg)]]
 
-## Layout {#Layout}
+In {{TA|2989|n}}, there was an attempt by the Longbeards to reclaim their ancient home. The [expedition](/wiki/Balin's_Colony) was led by [Balin](/wiki/Balin), who had accompanied [Bilbo Baggins](/wiki/Bilbo_Baggins) on the [Quest of Erebor](/wiki/Quest_of_Erebor). He led a [colony](/wiki/Balin's_Colony) of Dwarves there from [Erebor](/wiki/Lonely_Mountain). The Colony was successful at first, killing a considerable number of Orcs, taking many of the Eastern halls and finding many lost treasures such as [Durin's Axe](/wiki/Durin's_Axe). They were however [defeated and slain](/wiki/Last_stand_of_Balin's_folk) by the Orcs in {{TA|2994|n}}.
 
-<div class="t-maintenance metadata t-maintenance--yellow"><div class="ext-floatingui-reference"><div class="t-maintenance-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c9/CdxIconReference.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="t-maintenance-label">Sources</div></div><div class="ext-floatingui-content">This article or section needs more/new/more-detailed <b><a href="../../help/R/References.md" title="Help:References">sources</a></b> to conform to a higher standard and to provide proof for claims made.<blockquote class="tg-quote noexcerpt">
-<p>Who told you, and who sent you?
-</p>
-<p class="tg-quote-footer"><cite><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a></cite></p>
-</blockquote></div></div>
+At some point either before or after the colony, [Aragorn](/wiki/Aragorn), [Chieftain of the Dúnedain](/wiki/Chieftain_of_the_Dúnedain), entered Moria for some unknown purpose.
 
-Khazad-dûm was a huge array of chambers, passages, mines, halls, stores and pits. In general, areas were either classed as the *Mines of Moria*<sup id="cite_ref-Mines_10-0" class="reference"><a href="#cite_note-Mines-10">[9]</a></sup> or the *city*.<sup id="cite_ref-City_11-0" class="reference"><a href="#cite_note-City-11">[10]</a></sup> The mines were the working sections of Khazad-dûm whilst the city contained the habitable parts. The city of Moria was located close to the eastern end of Moria.<sup id="cite_ref-City_11-1" class="reference"><a href="#cite_note-City-11">[10]</a></sup> The distance from the west gate of Moria to the East-gate of Moria was at least forty miles.<sup id="cite_ref-Mines_10-1" class="reference"><a href="#cite_note-Mines-10">[9]</a></sup>
+#### The Fellowship's passage
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/P/Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/f/f5/Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg/300px-Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg" decoding="async" loading="lazy" width="300" height="154" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f5/Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg/450px-Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/f/f5/Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg/600px-Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg 2x" data-file-width="1945" data-file-height="1001"/></a><figcaption><i>The Bridge of Khazad-dum</i> by <a href="../../category/I/Images_by_Paul_Monteagle.md" title="Category:Images by Paul Monteagle">Paul Monteagle</a></figcaption></figure>
+When [Frodo Baggins](/wiki/Frodo_Baggins) set out from [Rivendell](/wiki/Rivendell) with the [Fellowship](/wiki/Fellowship_of_the_Ring), they at first planned to travel over the Misty Mountains. When they were stopped by heavy snow on [Mount Caradhras](/wiki/Caradhras), they found themselves pursued by wolves and Orcs, and fled into Moria, so as to go under the mountains. There, they found Balin's journal in the [Book of Mazarbul](/wiki/Book_of_Mazarbul) and learned the fate of his expedition. They were then set upon by a host of [Trolls](/wiki/Trolls) and Orcs, and they discovered that the terror was, in fact, a [Balrog](/wiki/Balrogs) of [Morgoth](/wiki/Morgoth). Gandalf fought the Balrog on a narrow bridge and succeeded in destroying a section of bridge to make the Balrog fall. As it fell, the Balrog snagged Gandalf's leg with its whip of thongs and pulled him after it, sending them both plunging into the abyss spanned by the bridge. The rest of the Fellowship managed to escape Moria and reach [Lórien](/wiki/Lothlórien) mostly unharmed.
 
-The city areas of Khazad-dûm were located in the east. Old Moria, the oldest mansions and passages,<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[11]</a></sup> were located close to the [Great Gates](../G/Great_Gates.md).<sup id="cite_ref-OldMoria_13-0" class="reference"><a href="#cite_note-OldMoria-13">[12]</a></sup> The North end was the part of Moria that had been excavated north of the older halls and the Great Gates<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[13]</a></sup> and included the twenty first hall and the [Chamber of Mazarbul](../C/Chamber_of_Mazarbul.md) with the [tomb](../B/Balin's_Tomb.md) of [Balin](../B/Balin.md).<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[14]</a></sup> They were structured into seven Levels and seven Deeps. The Levels stretched above the Great Gates with the First Level being on the same level as the Great Gates<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[15]</a></sup> whilst the Deeps were set deeper within the mountain below the level of the Great Gates with the First Deep being immediately below the Great Gates. The First Deep included the Second Hall, which was no more than a quarter of a mile from the East-gate and a part of Old Moria. The eastern end was the part of Moria, which was just west of the East-gate. The First Hall was located on the same level as the East-gate<sup id="cite_ref-OldMoria_13-1" class="reference"><a href="#cite_note-OldMoria-13">[12]</a></sup> and had high windows on its eastern side, which allowed bright daylight to illuminate the hall.<sup id="cite_ref-FirstHall_17-0" class="reference"><a href="#cite_note-FirstHall-17">[16]</a></sup> Immediately to the east of the hall was the East-gate.<sup id="cite_ref-FirstHall_17-1" class="reference"><a href="#cite_note-FirstHall-17">[16]</a></sup>
+Unknown to the Fellowship, both Gandalf and the Balrog survived the fall and fought a ferocious battle from the depths of Moria to the mountains above, demolishing the top of the legendary [Endless Stair](/wiki/Endless_Stair) and a part of the surrounding mountain peak in the process. Gandalf cast down the Balrog upon the mountainside and lived just long enough to see it die, but his story was not yet ended.
 
-The eastern section of the city spaces had also been delved in such a manner as to have light shafts to illuminate their chambers. One example of this is the [Chamber of Mazarbul](../C/Chamber_of_Mazarbul.md) which was located on the eastern edge of the [Seventh Level](../S/Seventh_Level.md).
+While Gandalf had felled the Balrog, Moria remained a place of evil creatures until the [Fourth Age](/wiki/Fourth_Age).<ref>{{SD|XI2}}, p. 122
 
-The mine areas of Khazad-dûm were interlaced with the city spaces, but spread also westward toward the [Doors of Durin](../D/Doors_of_Durin.md). The mines ran deeper and further than any other tunnels within Khazad-dûm, and it is possible that more of the lower Deeps were given over to mining, although this is only conjecture.
+### Later history
 
-The defined change between *mines* and *city* can be seen when the [Fellowship](../F/Fellowship_of_the_Ring.md) pass through Moria - there is a marked difference between the early passages and chambers and those of the city structures illuminated by Gandalf.
+Though little information is given, the retaking of Khazad-dûm by [Durin VII](/wiki/Durin_VII) seems to have occurred sometime after {{FoA|171}}.
 
-Far below Moria, there are abysses, spaces and tunnels not known even by the Dwarves, but known by the Balrog. [Nameless things](../N/Nameless_things.md) gnaw the earth and make them, far from the knowledge of any lore.
+> Reference: The mention of Durin's name as a prophecy in the [Appendix A](/wiki/Appendix_A), and considering that the Appendix derives from the [Red Book](/wiki/Red_Book) (copied {{FoA|171}}), seems to suggest that he was probably born, or emerged, after that date.
 
-## Etymology {#Etymology}
+As the [King of Durin's Folk](/wiki/King_of_Durin's_Folk), he led a final return to the city. He was successful; the [House of Durin](/wiki/House_of_Durin) reclaimed their inheritance and the hammers rang again in their great halls beneath the Misty Mountains until the race of Dwarves ended.
 
-*Moria* is [Sindarin](../S/Sindarin.md) for "Black Chasm"<sup id="cite_ref-Letter_18-0" class="reference"><a href="#cite_note-Letter-18">[17]</a></sup><sup id="cite_ref-19" class="reference"><a href="#cite_note-19">[18]</a></sup> or "Black Pit",<sup id="cite_ref-20" class="reference"><a href="#cite_note-20">[19]</a></sup><sup id="cite_ref-PE17_21-0" class="reference"><a href="#cite_note-PE17-21">[20]</a></sup> being a combination of the elements *[mor(n)](Morn.md)* ("black") + *[iâ](../I/Iâ.md)* ("void, abyss").<sup id="cite_ref-Letter_18-1" class="reference"><a href="#cite_note-Letter-18">[17]</a></sup><sup id="cite_ref-PE17_21-1" class="reference"><a href="#cite_note-PE17-21">[20]</a></sup><sup id="cite_ref-22" class="reference"><a href="#cite_note-22">[21]</a></sup> The name was given by the [Elves](../E/Elves.md) "without love", because they preferred to live above ground.<sup id="cite_ref-Translation_23-0" class="reference"><a href="#cite_note-Translation-23">[22]</a></sup>
+> Reference: {{PM|Aiv}}, p. 278
 
-The presence of the name *Moria* on the [West-gate of Moria](../W/West-gate_of_Moria.md) is often seen as an [inconsistency](../P/Possible_inconsistencies_in_the_legendarium.md#Doors_of_Durin), but as just explained, the name had not necessarily bad connotations.<sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[23]</a></sup>
+## Layout
 
-In the [Noldorin](../N/Noldorin.md) phase of the [Elvish](../E/Elvish.md) language, *Moria* was glossed as "Black Gulf".<sup id="cite_ref-25" class="reference"><a href="#cite_note-25">[24]</a></sup>
+{{sources}}
 
-## Other names {#Other_names}
+Khazad-dûm was a huge array of chambers, passages, mines, halls, stores and pits. In general, areas were either classed as the *Mines of Moria*
 
-The name *Khazad-dûm* in [Khuzdul](../K/Khuzdul.md) means "Dwarves' Mansion(s)". *Khazâd* being the plural of *[khuzd](../K/Khuzd.md)* "Dwarves" while *[dûm](../D/Dûm.md)* (or possibly rather *tûm*) a word for "excavation(s), hall(s), mansion(s)" (it is not clear if the second word is in singular or plural form).<sup id="cite_ref-26" class="reference"><a href="#cite_note-26">[25]</a></sup>
+> Reference: {{FR|Journey}}, p. 310
 
-**Nornhabar** is a Sindarin name of Moria in [The Later Quenta Silmarillion](../T/The_Later_Quenta_Silmarillion.md).<sup id="cite_ref-27" class="reference"><a href="#cite_note-27">[26]</a></sup> Later on, in the essay *[Quendi and Eldar](../Q/Quendi_and_Eldar.md)*, *Nornhabar* was replaced by <i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Hadhodr%C3%BBd&amp;action=edit&amp;redlink=1" title="Hadhodrûd (page does not exist)">Hadhodrûd</a></i> which was quite immediately changed to *Hadhodrond,* a form that entered into the printed Silmarillion.<sup id="cite_ref-28" class="reference"><a href="#cite_note-28">[27]</a></sup> The elements of the [Sindarin](../S/Sindarin.md) name are likely *Norno* "Dwarf" \[[*source?*](../../help/R/References.md)\] and *[sabar](../H/Habar.md)* "mine".
+or the *city*.
 
-The [Sindar](../S/Sindar.md) translated the Khuzdul name by sense into [Sindarin](../S/Sindarin.md) as <i><b>Hadhodrond</b></i>,<sup id="cite_ref-WJp389_29-0" class="reference"><a href="#cite_note-WJp389-29">[28]</a></sup> which is a a compound of *[hadhod](../H/Hadhod.md)* (an attempt by the Sindar to render *[Khazâd](../K/Khazâd.md)*, the Dwarves' name for their own kind, into Sindarin sounds) ("Dwarf")<sup id="cite_ref-WJp388_30-0" class="reference"><a href="#cite_note-WJp388-30">[29]</a></sup> and *[rond](../R/Rond.md)* ("vault", "high roofed cavern").<sup id="cite_ref-Author_31-0" class="reference"><a href="#cite_note-Author-31">[30]</a></sup>
+> Reference: {{FR|Journey}}, p. 315
 
-The [Noldor](../N/Noldor.md) translated the Sindarin name into [Quenya](../Q/Quenya.md) as <i><b>Casarrondo</b></i> ("Dwarrowvault"),<sup id="cite_ref-WJp389_29-1" class="reference"><a href="#cite_note-WJp389-29">[28]</a></sup> which is a compound of *casar* (an attempt by the Noldor to render *Khazâd* into Quenya sounds)<sup id="cite_ref-WJp388_30-1" class="reference"><a href="#cite_note-WJp388-30">[29]</a></sup> ("Dwarf")<sup id="cite_ref-32" class="reference"><a href="#cite_note-32">[31]</a></sup> and *rondo* ("vaulted hall", "cave").<sup id="cite_ref-Author_31-1" class="reference"><a href="#cite_note-Author-31">[30]</a></sup><sup id="cite_ref-33" class="reference"><a href="#cite_note-33">[32]</a></sup>
+The mines were the working sections of Khazad-dûm whilst the city contained the habitable parts. The city of Moria was located close to the eastern end of Moria.
 
-<i><b>Phurunargian</b></i> meaning "**Dwarrowdelf**" or "Dwarf-delving" was the [Westron](../W/Westron.md) name for Khazad-dûm.<sup id="cite_ref-AppF2_34-0" class="reference"><a href="#cite_note-AppF2-34">[33]</a></sup><sup id="cite_ref-PEPhurunargian_35-0" class="reference"><a href="#cite_note-PEPhurunargian-35">[34]</a></sup> The word derives from the [root](../S/Sundocarme.md) PHUR ("to delve") and <i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Narag&amp;action=edit&amp;redlink=1" title="Narag (page does not exist)">narag</a></i> ("dwarf").<sup id="cite_ref-PEPhurunargian_35-1" class="reference"><a href="#cite_note-PEPhurunargian-35">[34]</a></sup> [Tolkien](../J/J.R.R._Tolkien.md) noted that the form *Phurunargian* was "archaic" Westron although he did not mention the elements that make it archaic (over a possible vernacular form).<sup id="cite_ref-AppF2_34-1" class="reference"><a href="#cite_note-AppF2-34">[33]</a></sup><sup id="cite_ref-36" class="reference"><a href="#cite_note-36">[35]</a></sup> The word "**dwarrow**(**s**)" is the "expected" Modern English reflex of the Old English "dweorgas" (dwarfs/ves) before syntactic leveling produced "dwarfs".
+> Reference: The distance from the west gate of Moria to the East-gate of Moria was at least forty miles.<ref name=Mines/>
 
-The [Primitive Elvish](../P/Primitive_Elvish.md) form of *Moria* was *Mornyā*.<sup id="cite_ref-37" class="reference"><a href="#cite_note-37">[36]</a></sup>
+[thumb|*The Bridge of Khazad-dum* by [[:Category:Images by Paul Monteagle|Paul Monteagle](/wiki/File:Paul_Monteagle_-_The_Bridge_of_Khazad-dum.jpg)]]
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+The city areas of Khazad-dûm were located in the east. Old Moria, the oldest mansions and passages,<ref>{{HM|UI}}, entry *Old Moria*, p. 294
 
-### Moria in adaptations {#Moria_in_adaptations}
+were located close to the [Great Gates](/wiki/Great_Gates).
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg.md" title="Moria as seen in The Lord of the Rings: The Fellowship of the Ring"><img alt="Moria as seen in The Lord of the Rings: The Fellowship of the Ring" src="https://tolkiengateway.net/w/images/thumb/e/e4/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg/200px-The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg" decoding="async" loading="lazy" width="200" height="133" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e4/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg/300px-The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/e/e4/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg/400px-The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Moria.jpg 2x" data-file-width="1000" data-file-height="667"/></a></span></div>
-			<div class="gallerytext">
-<p>Moria as seen in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Moria_map.jpg.md" title="Map of Moria from The Lord of the Rings Online"><img alt="Map of Moria from The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/f/f6/The_Lord_of_the_Rings_Online_-_Moria_map.jpg/188px-The_Lord_of_the_Rings_Online_-_Moria_map.jpg" decoding="async" loading="lazy" width="188" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f6/The_Lord_of_the_Rings_Online_-_Moria_map.jpg/281px-The_Lord_of_the_Rings_Online_-_Moria_map.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/f/f6/The_Lord_of_the_Rings_Online_-_Moria_map.jpg/375px-The_Lord_of_the_Rings_Online_-_Moria_map.jpg 2x" data-file-width="1280" data-file-height="1024"/></a></span></div>
-			<div class="gallerytext">
-<p>Map of Moria from <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Rings_of_Power_(TV_series)_-_Khazad-dûm.png.md" title="Khazad-dûm as seen in The Lord of the Rings: The Rings of Power"><img alt="Khazad-dûm as seen in The Lord of the Rings: The Rings of Power" src="https://tolkiengateway.net/w/images/thumb/8/89/The_Rings_of_Power_%28TV_series%29_-_Khazad-d%C3%BBm.png/200px-The_Rings_of_Power_%28TV_series%29_-_Khazad-d%C3%BBm.png" decoding="async" loading="lazy" width="200" height="83" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/89/The_Rings_of_Power_%28TV_series%29_-_Khazad-d%C3%BBm.png/300px-The_Rings_of_Power_%28TV_series%29_-_Khazad-d%C3%BBm.png 1.5x, https://tolkiengateway.net/w/images/thumb/8/89/The_Rings_of_Power_%28TV_series%29_-_Khazad-d%C3%BBm.png/400px-The_Rings_of_Power_%28TV_series%29_-_Khazad-d%C3%BBm.png 2x" data-file-width="1000" data-file-height="414"/></a></span></div>
-			<div class="gallerytext">
-<p>Khazad-dûm as seen in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Rings_of_Power.md" title="The Lord of the Rings: The Rings of Power">The Lord of the Rings: The Rings of Power</a></i>
-</p>
-			</div>
-		</li>
-</ul>
-
-<b>1978: <i><a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)">The Lord of the Rings (1978 film)</a></i>:</b>
-
-<dl><dd>Moria is portrayed prominently in the film.</dd></dl>
-
-<b>2001: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>:</b>
-
-<dl><dd>Moria is portrayed prominently in the Theatrical Edition, while Extended Edition gives it even more attention - notably, Mithril is introduced to the audience properly.</dd></dl>
-
-<b>2002: <a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(video_game).md" title="The Lord of the Rings: The Fellowship of the Ring (video game)"><i>The Lord of the Rings: The Fellowship of the Ring</i> (video game)</a>:</b>
-
-<dl><dd>During the Moria levels the player for the most part controls Gandalf, only once is focus switched to Frodo instead.</dd></dl>
-
-<b>2004: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Battle_for_Middle-earth.md" title="The Lord of the Rings: The Battle for Middle-earth">The Lord of the Rings: The Battle for Middle-earth</a></i>:</b>
-
-<dl><dd>The entire journey through Moria takes place in one level, which can be completed in several minutes. The iconic location are portrayed immediately next to each other and in the end, Gandalf defeats the Balrog and continues journey with the Fellowship.</dd></dl>
-
-<b>2008: <i><a href="../T/The_Lord_of_the_Rings_Online%253A_Mines_of_Moria.md" title="The Lord of the Rings Online: Mines of Moria">The Lord of the Rings Online: Mines of Moria</a></i>:</b>
-
-<dl><dd><i>Mines of Moria</i> was the first major expansion of the game, released in November 2008. Almost the entirety of Moria is present in the game, with players able to freely journey from the West Gate to the East Gate and from the Cliffs of Zirakzigil to the very Foundations of Stone where nameless things dwell.</dd></dl>
-
-<dl><dd>Moria is divided into several major sub-areas, depicted on the map to the right. <b>The Great Delving</b> lies directly next to the West Gate and links ancient Dwarven mines to palaces, academies and foundries founded during Khazad-dum&#39;s glory days. <b>Durin&#39;s Way</b> is the area, where, according to legend, Durin himself first braved the mines before bringing his folk in there. <b>Zelem-Melek</b> is home to both numerous <a href="../O/Orcs.md" title="Orcs">Orc</a> encampments and the famed <a href="../T/Twenty-first_Hall.md" title="Twenty-first Hall">Twenty-first Hall</a>. <b>Silvertine Lodes</b> refers to the mining area located directly under <a href="../C/Celebdil.md" title="Celebdil">Silvertine</a>, much like the <b>Redhorn Lodes</b> are the mining area under the peaks of <a href="../C/Caradhras.md#The_Redhorn_Gate" title="Caradhras">Redhorn</a>. <b>The Water-Works</b> hosts both a large underground lake and ancient Dwarven gears, wheels and devices that delivered the fresh water throughout the whole kingdom once. <b>The Flaming Deeps</b> is an area that reeks with fire and where few could survive for long - it appears that <a href="../D/Durin&#39;s_Bane.md" title="Durin&#39;s Bane">Durin&#39;s Bane</a> resided there following his reawakening. <b>Nud-Melek</b> mostly consists of the <a href="../S/Second_Hall.md" title="Second Hall">Second Hall</a> and the <a href="../F/First_Hall.md" title="First Hall">First Hall</a>. The <b>Foundations of Stone</b> are located below the deepest delving of the Dwarves; no light has ever shined there and, as Gandalf recounted, nameless things older than the world gnaw at the roots of the mountains.</dd></dl>
-
-<dl><dd>Surprisingly for those seeing it for the first time, Moria in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i> is very much inhabited. In an original storyline by Turbine, Dwarves from the <a href="../I/Iron_Hills.md" title="Iron Hills">Iron Hills</a> sent by <a href="../D/Dáin_Ironfoot.md" title="Dáin Ironfoot">Dáin Ironfoot</a> arrive in Moria shortly after the Fellowship to learn the fate of <a href="../B/Balin.md" title="Balin">Balin</a>&#39;s expedition. With Durin&#39;s Bane recently gone, the Orcs and Goblins of Moria are in great disarray, which allows the Dwarves to move in and establish encampments at all major crossroads. Fresh supplies are coming from both East and West gates, preventing the Iron Hill Garrison from being cut off like Balin was. Shortly after the defeat of Sauron at the end of the Third Age, the Iron Garrison was expelled from Moria by overwhelming numbers of orcs and evil creatures.</dd></dl>
-
-<b>2009: <i><a href="../T/The_Lord_of_the_Rings%253A_Conquest.md" title="The Lord of the Rings: Conquest">The Lord of the Rings: Conquest</a></i>:</b>
-
-<dl><dd>Several levels of both good and evil campaigns take place in Moria.</dd></dl>
-
-<b>2022: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Rings_of_Power.md" title="The Lord of the Rings: The Rings of Power">The Lord of the Rings: The Rings of Power</a></i>:</b>
-
-<dl><dd>Moria, under the name Khazad-dûm, is featured in the first season of the show, with <a href="../E/Elrond.md" title="Elrond">Elrond</a> travelling there in order to encourage the relationships between Elves and Dwarves.</dd></dl>
-
-## Notes {#Notes}
-
-<span><div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text">The mention of Durin&#39;s name as a prophecy in the <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, and considering that the Appendix derives from the <a class="mw-redirect" href="../R/Red_Book.md" title="Red Book">Red Book</a> (copied <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_171.md" title="Fourth Age 171">171</a>), seems to suggest that he was probably born, or emerged, after that date.</span>
-</li>
-</ol></div></span>
-
-## References {#References}
-
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-Sindar-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Sindar_1-0">1.0</a></sup> <sup><a href="#cite_ref-Sindar_1-1">1.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../Q/Quenta_Silmarillion.md" title="Quenta Silmarillion">Quenta Silmarillion</a></i>: <a href="../O/Of_the_Sindar.md" title="Of the Sindar">Of the Sindar</a>&#34;</span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../L/Lothlórien_(chapter).md" title="Lothlórien (chapter)">Lothlórien</a>&#34;</span>
-</li>
-<li id="cite_note-Durin-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Durin_3-0">3.0</a></sup> <sup><a href="#cite_ref-Durin_3-1">3.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;Durin&#39;s Folk&#34;</span>
-</li>
-<li id="cite_note-B1-4"><span class="mw-cite-backlink"><a href="#cite_ref-B1_4-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Second Age&#34;</span>
-</li>
-<li id="cite_note-Journey-5"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Journey_5-0">5.0</a></sup> <sup><a href="#cite_ref-Journey_5-1">5.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Journey_in_the_Dark.md" title="A Journey in the Dark">A Journey in the Dark</a>&#34;</span>
-</li>
-<li id="cite_note-TA-6"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-TA_6-0">6.0</a></sup> <sup><a href="#cite_ref-TA_6-1">6.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../S/Sauron_Defeated.md" title="Sauron Defeated">Sauron Defeated</a></i>, &#34;Part One: The End of the Third Age: XI. The Epilogue: The second version&#34;, p. 122</span>
-</li>
-<li id="cite_note-Fourth-9"><span class="mw-cite-backlink"><a href="#cite_ref-Fourth_9-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;IX. <a href="../T/The_Making_of_Appendix_A.md" title="The Making of Appendix A">The Making of Appendix A</a>&#34;: (iv) &#34;<a href="../T/The_Making_of_Appendix_A.md#Durin&#39;s_Folk" title="The Making of Appendix A">Durin&#39;s Folk</a>&#34;, p. 278</span>
-</li>
-<li id="cite_note-Mines-10"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Mines_10-0">9.0</a></sup> <sup><a href="#cite_ref-Mines_10-1">9.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Journey_in_the_Dark.md" title="A Journey in the Dark">A Journey in the Dark</a>&#34;, p. 310</span>
-</li>
-<li id="cite_note-City-11"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-City_11-0">10.0</a></sup> <sup><a href="#cite_ref-City_11-1">10.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Journey_in_the_Dark.md" title="A Journey in the Dark">A Journey in the Dark</a>&#34;, p. 315</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="../U/Unfinished_index.md" title="Unfinished index">Unfinished index for <i>The Lord of the Rings</i></a>&#34;, in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, entry <i>Old Moria</i>, p. 294</span>
-</li>
-<li id="cite_note-OldMoria-13"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-OldMoria_13-0">12.0</a></sup> <sup><a href="#cite_ref-OldMoria_13-1">12.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;, pp. 328-9</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="../U/Unfinished_index.md" title="Unfinished index">Unfinished index for <i>The Lord of the Rings</i></a>&#34;, in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, entry <i>North end</i>, p. 291</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;, p. 321</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;, p. 323</span>
-</li>
-<li id="cite_note-FirstHall-17"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-FirstHall_17-0">16.0</a></sup> <sup><a href="#cite_ref-FirstHall_17-1">16.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;, pp. 331-2</span>
-</li>
-<li id="cite_note-Letter-18"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Letter_18-0">17.0</a></sup> <sup><a href="#cite_ref-Letter_18-1">17.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_297.md" title="Letter 297">Letter 297</a>, (dated <a href="../A/August.md" title="August">August</a> <a href="../_/1967.md" title="1967">1967</a>), pp. 382-3</span>
-</li>
-<li id="cite_note-19"><span class="mw-cite-backlink"><a href="#cite_ref-19">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), p. 40</span>
-</li>
-<li id="cite_note-20"><span class="mw-cite-backlink"><a href="#cite_ref-20">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Ring_Goes_South.md" title="The Ring Goes South">The Ring Goes South</a>&#34;, p. 283</span>
-</li>
-<li id="cite_note-PE17-21"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-PE17_21-0">20.0</a></sup> <sup><a href="#cite_ref-PE17_21-1">20.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), p. 35</span>
-</li>
-<li id="cite_note-22"><span class="mw-cite-backlink"><a href="#cite_ref-22">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;Appendix: Elements in Quenya and Sindarin Names&#34;, entries <i>mor</i> and <i>iâ</i></span>
-</li>
-<li id="cite_note-Translation-23"><span class="mw-cite-backlink"><a href="#cite_ref-Translation_23-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_F.md" title="Appendix F">Appendix F</a>, &#34;On Translation&#34;, p. 1137</span>
-</li>
-<li id="cite_note-24"><span class="mw-cite-backlink"><a href="#cite_ref-24">↑</a></span> <span class="reference-text"><a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, pp. 281-2</span>
-</li>
-<li id="cite_note-25"><span class="mw-cite-backlink"><a href="#cite_ref-25">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, Part Three: &#34;<a href="../T/The_Etymologies.md" title="The Etymologies">The Etymologies</a>&#34;, entry &#34;<a class="new" href="https://tolkiengateway.net/w/index.php?title=YAG&amp;action=edit&amp;redlink=1" title="YAG (page does not exist)">YAG</a>&#34;</span>
-</li>
-<li id="cite_note-26"><span class="mw-cite-backlink"><a href="#cite_ref-26">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry below K <b>Kibil-nâla</b>, p. 35</span>
-</li>
-<li id="cite_note-27"><span class="mw-cite-backlink"><a href="#cite_ref-27">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Concerning the Dwarves (Chapter 13)&#34;, pp. 206, 209</span>
-</li>
-<li id="cite_note-28"><span class="mw-cite-backlink"><a href="#cite_ref-28">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Two. The Later <i>Quenta Silmarillion</i>: Concerning the Dwarves (Chapter 13)&#34;, pp. 386, 419, note 21</span>
-</li>
-<li id="cite_note-WJp389-29"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-WJp389_29-0">28.0</a></sup> <sup><a href="#cite_ref-WJp389_29-1">28.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Four. <a href="../Q/Quendi_and_Eldar.md" title="Quendi and Eldar">Quendi and Eldar</a>: Appendix B. Elvish names for the Dwarves&#34;, p. 389</span>
-</li>
-<li id="cite_note-WJp388-30"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-WJp388_30-0">29.0</a></sup> <sup><a href="#cite_ref-WJp388_30-1">29.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Four. <a href="../Q/Quendi_and_Eldar.md" title="Quendi and Eldar">Quendi and Eldar</a>: Appendix B. Elvish names for the Dwarves&#34;, p. 388</span>
-</li>
-<li id="cite_note-Author-31"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Author_31-0">30.0</a></sup> <sup><a href="#cite_ref-Author_31-1">30.1</a></sup></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Jewels.md" title="The War of the Jewels">The War of the Jewels</a></i>, &#34;Part Four. <a href="../Q/Quendi_and_Eldar.md" title="Quendi and Eldar">Quendi and Eldar</a>: Author&#39;s Notes to Quendi and Eldar&#34;, note 26, p. 414</span>
-</li>
-<li id="cite_note-32"><span class="mw-cite-backlink"><a href="#cite_ref-32">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry S <b>nogoth</b>, p. 45</span>
-</li>
-<li id="cite_note-33"><span class="mw-cite-backlink"><a href="#cite_ref-33">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry S <i>Felagund</i>, p. 117</span>
-</li>
-<li id="cite_note-AppF2-34"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-AppF2_34-0">33.0</a></sup> <sup><a href="#cite_ref-AppF2_34-1">33.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_F.md" title="Appendix F">Appendix F</a>, &#34;On Translation&#34;</span>
-</li>
-<li id="cite_note-PEPhurunargian-35"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-PEPhurunargian_35-0">34.0</a></sup> <sup><a href="#cite_ref-PEPhurunargian_35-1">34.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), p. 137</span>
-</li>
-<li id="cite_note-36"><span class="mw-cite-backlink"><a href="#cite_ref-36">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="../G/Guide_to_the_Names_in_The_Lord_of_the_Rings.md" title="Guide to the Names in The Lord of the Rings">Nomenclature of <i>The Lord of the Rings</i></a>&#34; in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, p. 769</span>
-</li>
-<li id="cite_note-37"><span class="mw-cite-backlink"><a href="#cite_ref-37">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Peoples_of_Middle-earth.md" title="The Peoples of Middle-earth">The Peoples of Middle-earth</a></i>, &#34;II. <a href="../T/The_Appendix_on_Languages.md" title="The Appendix on Languages">The Appendix on Languages</a>&#34;, p. 45</span>
-</li>
-</ol></div>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>
-</th></tr>
-<tr>
-<td style="margin: 0; padding: 0px;">
-<table style="margin: 0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a>, <a href="../G/Gimli.md" title="Gimli">Gimli</a> and <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a class="mw-selflink selflink">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../P/Paths_of_the_Dead.md" title="Paths of the Dead">Paths of the Dead</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../H/Hill_of_Erech.md" title="Hill of Erech">Hill of Erech</a> · <a href="../L/Lamedon.md" title="Lamedon">Lamedon</a> · <a href="../L/Linhir.md" title="Linhir">Linhir</a> · <a href="../L/Lebennin.md" title="Lebennin">Lebennin</a> · <a href="../P/Pelargir.md" title="Pelargir">Pelargir</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a class="mw-selflink selflink">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>†
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a class="mw-selflink selflink">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../D/Dead_Marshes.md" title="Dead Marshes">Dead Marshes</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../H/Henneth_Annûn.md" title="Henneth Annûn">Henneth Annûn</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="Morgul_Vale.md" title="Morgul Vale">Morgul Vale</a> · <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a> · <a href="../C/Cirith_Ungol.md" title="Cirith Ungol">Cirith Ungol</a> · <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> · <a href="../T/Tower_of_Cirith_Ungol.md" title="Tower of Cirith Ungol">Tower of Cirith Ungol</a> · <a href="Mordor.md" title="Mordor">Mordor</a> · <a href="Morgai.md" title="Morgai">Morgai</a> · <a href="../P/Plateau_of_Gorgoroth.md" title="Plateau of Gorgoroth">Plateau of Gorgoroth</a> · <a href="Mount_Doom.md" title="Mount Doom">Mount Doom</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3)"><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a class="mw-selflink selflink">Moria</a> · <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>† · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a class="mw-selflink selflink">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../D/Drúadan_Forest.md" title="Drúadan Forest">Drúadan Forest</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a class="mw-selflink selflink">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)"><a href="../K/Kings_of_Durin&#39;s_Folk.md" title="Kings of Durin&#39;s Folk">Kings</a> of <a href="../D/Durin&#39;s_Folk~15256.md" title="Durin&#39;s Folk">Durin&#39;s Folk</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a href="../D/Durin_I.md" title="Durin I">Durin I</a>* <i>(<a href="../Y/Years_of_the_Trees.md" title="Years of the Trees">Y.T.</a>)</i> · <a href="../D/Durin_II.md" title="Durin II">Durin II</a>* · <a href="../D/Durin_III.md" title="Durin III">Durin III</a>* <i>(fl. <a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_1600.md" title="Second Age 1600">1600</a>)</i> · <a href="../D/Durin_IV.md" title="Durin IV">Durin IV</a>* · <a href="../D/Durin_V.md" title="Durin V">Durin V</a>* · <a href="../D/Durin_VI.md" title="Durin VI">Durin VI</a>* <i>(until <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_1980.md" title="Third Age 1980">1980</a>)</i> · <a href="../N/Náin_I.md" title="Náin I">Náin I</a>* <i>(<a href="../T/Third_Age_1980.md" title="Third Age 1980">1980</a> - <a href="../T/Third_Age_1981.md" title="Third Age 1981">1981</a>)</i> · <a href="../T/Thráin_I.md" title="Thráin I">Thráin I</a><sup>†</sup> <i>(<a href="../T/Third_Age_1981.md" title="Third Age 1981">1981</a> - <a href="../T/Third_Age_2190.md" title="Third Age 2190">2190</a>)</i> · <a href="../T/Thorin_I.md" title="Thorin I">Thorin I</a><sup>†</sup> <i>(<a href="../T/Third_Age_2190.md" title="Third Age 2190">2190</a> - <a href="../T/Third_Age_2289.md" title="Third Age 2289">2289</a>)</i> · <a href="../G/Glóin_(King_of_Durin&#39;s_Folk).md" title="Glóin (King of Durin&#39;s Folk)">Glóin</a> <i>(<a href="../T/Third_Age_2289.md" title="Third Age 2289">2289</a> - <a href="../T/Third_Age_2385.md" title="Third Age 2385">2385</a>)</i> · <a href="../_/Óin_(King_of_Durin&#39;s_Folk).md" title="Óin (King of Durin&#39;s Folk)">Óin</a> <i>(<a href="../T/Third_Age_2385.md" title="Third Age 2385">2385</a> - <a href="../T/Third_Age_2488.md" title="Third Age 2488">2488</a>)</i> · <a href="../N/Náin_II.md" title="Náin II">Náin II</a> <i>(<a href="../T/Third_Age_2488.md" title="Third Age 2488">2488</a> - <a href="../T/Third_Age_2585.md" title="Third Age 2585">2585</a>)</i> · <a href="../D/Dáin_I.md" title="Dáin I">Dáin I</a> <i>(<a href="../T/Third_Age_2585.md" title="Third Age 2585">2585</a> - <a href="../T/Third_Age_2589.md" title="Third Age 2589">2589</a>)</i> · <a href="../T/Thrór.md" title="Thrór">Thrór</a><sup>†</sup> <i>(<a href="../T/Third_Age_2585.md" title="Third Age 2585">2585</a> - <a href="../T/Third_Age_2790.md" title="Third Age 2790">2790</a>)</i> · <a href="../T/Thráin.md" title="Thráin">Thráin II</a> <i>(<a href="../T/Third_Age_2790.md" title="Third Age 2790">2790</a> - captured <a href="../T/Third_Age_2845.md" title="Third Age 2845">2845</a>, d. <a href="../T/Third_Age_2850.md" title="Third Age 2850">2850</a>)</i> · <a href="../T/Thorin.md" title="Thorin">Thorin II <i>Oakenshield</i></a><sup>†</sup> <i>(after <a href="../T/Third_Age_2845.md" title="Third Age 2845">2845</a> - <a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a>)</i> · <a href="../D/Dáin_Ironfoot.md" title="Dáin Ironfoot">Dáin II <i>Ironfoot</i></a><sup>†</sup> <i>(<a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a> - <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a>)</i> · <a href="../T/Thorin_Stonehelm.md" title="Thorin Stonehelm">Thorin III <i>Stonehelm</i></a><sup>†</sup> <i>(<a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fourth Age</a>)</i> · <a href="../D/Durin_VII.md" title="Durin VII">Durin VII</a> <i>(<a href="../F/Fourth_Age.md" title="Fourth Age">Fourth Age</a>)</i>*
-</td></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-3);font-size: 90%;" colspan="2">* <a href="../K/Kings_of_Khazad-dûm.md" title="Kings of Khazad-dûm">Kings</a> of <a class="mw-selflink selflink">Khazad-dûm</a> · <sup>†</sup> <a href="../K/King_under_the_Mountain.md" title="King under the Mountain">Kings</a> under <a href="../L/Lonely_Mountain.md" title="Lonely Mountain">the Mountain</a>
-</td></tr></tbody></table>
+> Reference: {{FR|Bridge}}, pp. 328-9
+
+The North end was the part of Moria that had been excavated north of the older halls and the Great Gates
+
+> Reference: {{HM|UI}}, entry *North end*, p. 291
+
+and included the twenty first hall and the [Chamber of Mazarbul](/wiki/Chamber_of_Mazarbul) with the [tomb](/wiki/Balin's_Tomb) of [Balin](/wiki/Balin).
+
+> Reference: {{FR|Bridge}}, p. 321
+
+They were structured into seven Levels and seven Deeps. The Levels stretched above the Great Gates with the First Level being on the same level as the Great Gates
+
+> Reference: {{FR|Bridge}}, p. 323
+
+whilst the Deeps were set deeper within the mountain below the level of the Great Gates with the [First Deep](/wiki/First_Deep) being immediately below the Great Gates. The First Deep included the Second Hall, which was no more than a quarter of a mile from the East-gate and a part of Old Moria. The eastern end was the part of Moria, which was just west of the East-gate. The First Hall was located on the same level as the East-gate
+
+> Reference: and had high windows on its eastern side, which allowed bright daylight to illuminate the hall.<ref name=FirstHall>{{FR|Bridge}}, pp. 331-2
+
+Immediately to the east of the hall was the East-gate.
+
+> Reference: The eastern section of the city spaces had also been delved in such a manner as to have light shafts to illuminate their chambers. One example of this is the [Chamber of Mazarbul](/wiki/Chamber_of_Mazarbul) which was located on the eastern edge of the [Seventh Level](/wiki/Seventh_Level).
+
+The mine areas of Khazad-dûm were interlaced with the city spaces, but spread also westward toward the [Doors of Durin](/wiki/Doors_of_Durin). The mines ran deeper and further than any other tunnels within Khazad-dûm, and it is possible that more of the lower Deeps were given over to mining, although this is only conjecture.
+
+The defined change between *mines* and *city* can be seen when the [Fellowship](/wiki/Fellowship_of_the_Ring) pass through Moria - there is a marked difference between the early passages and chambers and those of the city structures illuminated by Gandalf.
+
+Far below Moria, there are abysses, spaces and tunnels not known even by the Dwarves, but known by the Balrog. [Nameless things](/wiki/Nameless_things) gnaw the earth and make them, far from the knowledge of any lore.
+
+## Etymology
+
+*Moria* is [Sindarin](/wiki/Sindarin) for "Black Chasm"<ref name=Letter>{{L|297}}, pp. 382-3
+
+> Reference: {{PE|17}}, p. 40
+
+or "Black Pit",
+
+> Reference: {{FR|South}}, p. 283
+
+> Reference: {{PE|17}}, p. 35
+
+being a combination of the elements *[mor(n)](/wiki/morn)* ("black") + *[iâ](/wiki/iâ)* ("void, abyss").
+
+> Reference: <ref name=PE17/><ref>{{S|Elements}}, entries *mor* and *iâ*
+
+The name was given by the [Elves](/wiki/Elves) "without love", because they preferred to live above ground.
+
+> Reference: {{App|Translation}}, p. 1137
+
+The presence of the name *Moria* on the [West-gate of Moria](/wiki/West-gate_of_Moria) is often seen as an [inconsistency](/wiki/Possible_inconsistencies_in_the_legendarium#Doors_of_Durin), but as just explained, the name had not necessarily bad connotations.
+
+> Reference: {{HM|RC}}, pp. 281-2
+
+In the [Noldorin](/wiki/Noldorin) phase of the [Elvish](/wiki/Elvish) language, *Moria* was glossed as "Black Gulf".
+
+> Reference: {{LR|Etymologies}}, entry "[YAG](/wiki/YAG)"
+
+## Other names
+
+The name *Khazad-dûm* in [Khuzdul](/wiki/Khuzdul) means "Dwarves' Mansion(s)". *Khazâd* being the plural of *[khuzd](/wiki/khuzd)* "Dwarves" while *[dûm](/wiki/dûm)* (or possibly rather *tûm*) a word for "excavation(s), hall(s), mansion(s)" (it is not clear if the second word is in singular or plural form).
+
+> Reference: {{PE|17}}, entry below K **Kibil-nâla**, p. 35
+
+**Nornhabar** is a Sindarin name of Moria in [The Later Quenta Silmarillion](/wiki/The_Later_Quenta_Silmarillion).
+
+> Reference: [J.R.R. Tolkien](/wiki/J.R.R._Tolkien), [Christopher Tolkien](/wiki/Christopher_Tolkien) (ed.), *[The War of the Jewels](/wiki/The_War_of_the_Jewels)*, "Part Two. The Later *Quenta Silmarillion*: Concerning the Dwarves (Chapter 13)", pp. 206, 209
+
+Later on, in the essay *[Quendi and Eldar](/wiki/Quendi_and_Eldar)*, *Nornhabar* was replaced by *[Hadhodrûd](/wiki/Hadhodrûd)* which was quite immediately changed to *Hadhodrond,* a form that entered into the printed Silmarillion.
+
+> Reference: [J.R.R. Tolkien](/wiki/J.R.R._Tolkien), [Christopher Tolkien](/wiki/Christopher_Tolkien) (ed.), *[The War of the Jewels](/wiki/The_War_of_the_Jewels)*, "Part Two. The Later *Quenta Silmarillion*: Concerning the Dwarves (Chapter 13)", pp. 386, 419, note 21
+
+The elements of the [Sindarin](/wiki/Sindarin) name are likely *Norno* "Dwarf" [<nowiki/>[*source?*](/wiki/Help:References)] and *[sabar](/wiki/Habar)* "mine".
+
+The [Sindar](/wiki/Sindar) translated the Khuzdul name by sense into [Sindarin](/wiki/Sindarin) as ***Hadhodrond***,
+
+> Reference: {{WJ|AB}}, p. 389
+
+which is a a compound of *[hadhod](/wiki/hadhod)* (an attempt by the Sindar to render *[Khazâd](/wiki/Khazâd)*, the Dwarves' name for their own kind, into Sindarin sounds) ("Dwarf")
+
+> Reference: {{WJ|AB}}, p. 388
+
+and *[rond](/wiki/rond)* ("vault", "high roofed cavern").
+
+> Reference: {{WJ|Author}}, note 26, p. 414
+
+The [Noldor](/wiki/Noldor) translated the Sindarin name into [Quenya](/wiki/Quenya) as ***Casarrondo*** ("Dwarrowvault"),
+
+> Reference: which is a compound of *casar* (an attempt by the Noldor to render *Khazâd* into Quenya sounds)<ref name="WJp388" /> ("Dwarf")<ref>{{PE|17}}, entry S **nogoth**, p. 45
+
+and *rondo* ("vaulted hall", "cave").
+
+> Reference: <ref>{{PE|17}}, entry S *Felagund*, p. 117
+
+***Phurunargian*** meaning "**Dwarrowdelf**" or "Dwarf-delving" was the [Westron](/wiki/Westron) name for Khazad-dûm.
+
+> Reference: {{App|F2}}
+
+> Reference: The word derives from the [root](/wiki/Sundocarme) PHUR ("to delve") and *[narag](/wiki/narag)* ("dwarf").<ref name=PEPhurunargian>{{PE|17}}, p. 137
+
+[Tolkien](/wiki/J.R.R._Tolkien) noted that the form *Phurunargian* was "archaic" Westron although he did not mention the elements that make it archaic (over a possible vernacular form).
+
+> Reference: <ref>{{HM|N}}, p. 769
+
+The word "**dwarrow**(**s**)" is the "expected" Modern English reflex of the Old English "dweorgas" (dwarfs/ves) before syntactic leveling produced "dwarfs".
+
+The [Primitive Elvish](/wiki/Primitive_Elvish) form of *Moria* was *Mornyā*.
+
+> Reference: {{PM|II}}, p. 45
+
+## Portrayal in adaptations
+
+### Moria in adaptations
+
+<gallery mode="traditional" widths="200px" heights="150px">
+
+File:The Lord of the Rings - The Motion Picture Trilogy - Moria.jpg|Moria as seen in *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*
+
+File:The Lord of the Rings Online - Moria map.jpg|Map of Moria from *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+File:The Rings of Power (TV series) - Khazad-dûm.png|Khazad-dûm as seen in *[The Lord of the Rings: The Rings of Power](/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power)*
+
+</gallery>
+
+**1978: *[The Lord of the Rings (1978 film)](/wiki/The_Lord_of_the_Rings_(1978_film))*:**
+
+:Moria is portrayed prominently in the film.
+
+**2001: *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*:**
+
+:Moria is portrayed prominently in the Theatrical Edition, while Extended Edition gives it even more attention - notably, Mithril is introduced to the audience properly.
+
+**2002: [*The Lord of the Rings: The Fellowship of the Ring* (video game)](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring_(video_game)):**
+
+:During the Moria levels the player for the most part controls Gandalf, only once is focus switched to Frodo instead.
+
+**2004: *[The Lord of the Rings: The Battle for Middle-earth](/wiki/The_Lord_of_the_Rings:_The_Battle_for_Middle-earth)*:**
+
+:The entire journey through Moria takes place in one level, which can be completed in several minutes. The iconic location are portrayed immediately next to each other and in the end, Gandalf defeats the Balrog and continues journey with the Fellowship.
+
+**2008: *[The Lord of the Rings Online: Mines of Moria](/wiki/The_Lord_of_the_Rings_Online:_Mines_of_Moria)*:**
+
+:*Mines of Moria* was the first major expansion of the game, released in November 2008. Almost the entirety of Moria is present in the game, with players able to freely journey from the West Gate to the East Gate and from the Cliffs of Zirakzigil to the very Foundations of Stone where nameless things dwell.
+
+:Moria is divided into several major sub-areas, depicted on the map to the right. **The Great Delving** lies directly next to the West Gate and links ancient Dwarven mines to palaces, academies and foundries founded during Khazad-dum's glory days. **Durin's Way** is the area, where, according to legend, Durin himself first braved the mines before bringing his folk in there. **Zelem-Melek** is home to both numerous [Orc](/wiki/Orcs) encampments and the famed [Twenty-first Hall](/wiki/Twenty-first_Hall). **Silvertine Lodes** refers to the mining area located directly under [Silvertine](/wiki/Celebdil), much like the **Redhorn Lodes** are the mining area under the peaks of [Redhorn](/wiki/Caradhras#The_Redhorn_Gate). **The Water-Works** hosts both a large underground lake and ancient Dwarven gears, wheels and devices that delivered the fresh water throughout the whole kingdom once. **The Flaming Deeps** is an area that reeks with fire and where few could survive for long - it appears that [Durin's Bane](/wiki/Durin's_Bane) resided there following his reawakening. **Nud-Melek** mostly consists of the [Second Hall](/wiki/Second_Hall) and the [First Hall](/wiki/First_Hall). The **Foundations of Stone** are located below the deepest delving of the Dwarves; no light has ever shined there and, as Gandalf recounted, nameless things older than the world gnaw at the roots of the mountains.
+
+:Surprisingly for those seeing it for the first time, Moria in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)* is very much inhabited. In an original storyline by Turbine, Dwarves from the [Iron Hills](/wiki/Iron_Hills) sent by [Dáin Ironfoot](/wiki/Dáin_Ironfoot) arrive in Moria shortly after the Fellowship to learn the fate of [Balin](/wiki/Balin)'s expedition. With Durin's Bane recently gone, the Orcs and Goblins of Moria are in great disarray, which allows the Dwarves to move in and establish encampments at all major crossroads. Fresh supplies are coming from both East and West gates, preventing the Iron Hill Garrison from being cut off like Balin was. Shortly after the defeat of Sauron at the end of the Third Age, the Iron Garrison was expelled from Moria by overwhelming numbers of orcs and evil creatures.
+
+**2009: *[The Lord of the Rings: Conquest](/wiki/The_Lord_of_the_Rings:_Conquest)*:**
+
+:Several levels of both good and evil campaigns take place in Moria.
+
+**2022: *[The Lord of the Rings: The Rings of Power](/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power)*:**
+
+:Moria, under the name Khazad-dûm, is featured in the first season of the show, with [Elrond](/wiki/Elrond) travelling there in order to encourage the relationships between Elves and Dwarves.
+
+{{references|notes}}
+
+{{FellowshipRoute}}
+
+{{durinskings}}
+
+[de:Khazad-dûm](/wiki/de:Khazad-dûm)
+
+[fi:Moria](/wiki/fi:Moria)
+
+[fr:encyclo/geographie/villes tours et forteresses/monts brumeux/khazad-dum](/wiki/fr:encyclo/geographie/villes_tours_et_forteresses/monts_brumeux/khazad-dum)

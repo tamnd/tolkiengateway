@@ -2,54 +2,61 @@
 title: "Maggie Burns"
 page_id: 44383
 namespace: 0
-revision_id: 233280
-timestamp: "2013-09-16T12:00:34Z"
+revision_id: 449073
 source_url: "https://tolkiengateway.net/wiki/Maggie_Burns"
-content_sha256: 9bc63ffe54ab161523d742cb601eb2002903911ea973ad4f3004b9eeb6426d02
+content_sha256: cc7ea2be9297d86bb841b11644d02c44f901259fadfcaa1f2148fc7f775ddf9c
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
   - "Authors"
   - "British people"
   - "Librarians"
   - "People by name"
-sort_keys:
-  "Authors": "Burns, Maggie"
-  "British people": "Burns, Maggie"
-  "Librarians": "Burns, Maggie"
-  "People by name": "Burns, Maggie"
----
 
-**Maggie Burns** ([1954](../_/1954.md)–[2012](../_/2012.md)) was a British writer and librarian (at the Local Studies and History department of the Central Library in Birmingham, England). Her main interest in Tolkien studies was on the young [Tolkien](../J/J.R.R._Tolkien.md)'s life in [Birmingham](../B/Birmingham.md), with a special focus on Tolkien's time at [King Edward's School](../K/King_Edward's_School.md) and the history of the Tolkien and Suffield families. Burns was working on a book about the Tolkien and Suffield families at the time of her death.<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>
+**Maggie Burns** ([1954](/wiki/1954)–[2012](/wiki/2012)) was a British writer and librarian (at the Local Studies and History department of the Central Library in Birmingham, England). Her main interest in Tolkien studies was on the young [Tolkien](/wiki/J.R.R._Tolkien)'s life in [Birmingham](/wiki/Birmingham), with a special focus on Tolkien's time at [King Edward's School](/wiki/King_Edward's_School) and the history of the Tolkien and [Suffield](/wiki/Suffield_Family) families. Burns was working on a book about the Tolkien and Suffield families at the time of her death.
 
-## Bibliography, selected {#Bibliography,_selected}
+> Reference: {{TS|10}}, "In Memoriam: Maggie Burns"
 
-### Articles {#Articles}
+## Bibliography, selected
 
-- [2006](../_/2006.md): [*Amon Hen* 201](../A/Amon_Hen_201.md)
-    - "They slept in beauty"
-- [2007](../_/2007.md): [*Amon Hen* 203](../A/Amon_Hen_203.md)
-    - "Report: Frankfurt - there and back again"
-- [2008](../_/2008.md): [*Mallorn* 45](Mallorn_45.md)
-    - "John Ronald's Schooldays"
-- [2008](../_/2008.md): [*Mallorn* 46](Mallorn_46.md)
-    - "[The Battle of the Eastern Field](../T/The_Battle_of_the_Eastern_Field.md)" (commentary)
-- [2009](../_/2009.md): [*Amon Hen* 216](../A/Amon_Hen_216.md)
-    - "Prosperous bourgeoisie of Birmingham"
-- [2009](../_/2009.md): [*Amon Hen* 219](../A/Amon_Hen_219.md)
-    - "Shire Education"
-- [2009](../_/2009.md): [*Mallorn* 48](Mallorn_48.md)
-    - "The desire of a tale-teller"
-- [2010](../_/2010.md): [*Mallorn* 49](Mallorn_49.md)
-    - "'An unlettered peasant boy' of 'sordid character' - Shakespeare, Suffield and Tolkien"
-- [2010](../_/2010.md): [*Mallorn* 50](Mallorn_50.md)
-    - "'... A local habitation and a name'"
+### Articles
 
-<span></span>
+*[2006](/wiki/2006): [*Amon Hen* 201](/wiki/Amon_Hen_201)
 
-## References {#References}
+**"They slept in beauty"
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text">’<i><a href="../T/Tolkien_Studies_(journal).md" title="Tolkien Studies (journal)">Tolkien Studies</a></i>, <a href="../T/Tolkien_Studies%253A_Volume_10.md" title="Tolkien Studies: Volume 10">Vol. X</a> (eds. <a href="../D/David_Bratman.md" title="David Bratman">David Bratman</a>, <a href="Michael_D.C._Drout.md" title="Michael D.C. Drout">Michael D.C. Drout</a>, <a href="../V/Verlyn_Flieger.md" title="Verlyn Flieger">Verlyn Flieger</a>), &#34;In Memoriam: Maggie Burns&#34;</span>
-</li>
-</ol></div>
+*[2007](/wiki/2007): [*Amon Hen* 203](/wiki/Amon_Hen_203)
+
+**"Report: Frankfurt - there and back again"
+
+*[2008](/wiki/2008): [*Mallorn* 45](/wiki/Mallorn_45)
+
+**"John Ronald's Schooldays"
+
+*[2008](/wiki/2008): [*Mallorn* 46](/wiki/Mallorn_46)
+
+**"[The Battle of the Eastern Field](/wiki/The_Battle_of_the_Eastern_Field)" (commentary)
+
+*[2009](/wiki/2009): [*Amon Hen* 216](/wiki/Amon_Hen_216)
+
+**"Prosperous bourgeoisie of Birmingham"
+
+*[2009](/wiki/2009): [*Amon Hen* 219](/wiki/Amon_Hen_219)
+
+**"Shire Education"
+
+*[2009](/wiki/2009): [*Mallorn* 48](/wiki/Mallorn_48)
+
+**"The desire of a tale-teller"
+
+*[2010](/wiki/2010): [*Mallorn* 49](/wiki/Mallorn_49)
+
+**"'An unlettered peasant boy' of 'sordid character' - Shakespeare, Suffield and Tolkien"
+
+*[2010](/wiki/2010): [*Mallorn* 50](/wiki/Mallorn_50)
+
+**"'... A local habitation and a name'"
+
+{{references}}

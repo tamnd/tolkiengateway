@@ -2,143 +2,95 @@
 title: "Qenya"
 page_id: 7982
 namespace: 0
-revision_id: 384977
-timestamp: "2024-01-20T22:36:55Z"
+revision_id: 449159
 source_url: "https://tolkiengateway.net/wiki/Qenya"
-content_sha256: cb964a9c1b98d7570233d2c55e8e9ecd497c1624ba099de0ad4da951439e0b48
+content_sha256: 6ca8bcda609e211f57c11ea85478d13496237a8e84752da295e527008aae30b4
 license: CC BY-SA 4.0
 source: Tolkien Gateway
+---
+
 categories:
-  - "Articles needing expansion"
-  - "Articles with IPA"
   - "Languages in The Book of Lost Tales"
   - "Qenya"
   - "Qenya nouns"
   - "Quenya"
-images:
-  - "CdxIconEdit.svg"
----
 
-<div class="t-maintenance metadata"><div class="ext-floatingui-reference"><div class="t-maintenance-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/e/e2/CdxIconEdit.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="t-maintenance-label">Expansion</div></div><div class="ext-floatingui-content">This article or section needs <b>expansion</b> and/or modification. Please help the wiki by <a class="external text" href="https://tolkiengateway.net/w/index.php?title=Qenya&amp;action=edit" rel="noreferrer noopener" target="_blank">expanding it</a>.<blockquote class="tg-quote noexcerpt">
-<p>...It is a long tale...
-</p>
-<p class="tg-quote-footer"><cite><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a></cite></p>
-</blockquote></div></div>
+{{short description|Earliest external form of the Elvish language Quenya}}
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>Man kiluva lómi sangane,<br/>telume lungane<br/>tollalinta ruste,<br/>vea qalume,<br/>mandu yáme,<br/>aira móre ala tinwi<br/>lante no lanta-mindon?
-</p>
-<p class="tg-quote-footer"><cite>Early version of <i><a href="../O/Oilima_Markirya.md" title="Oilima Markirya">Oilima Markirya</a></i></cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+{{Expansion}}{{quote|Man kiluva lómi sangane,<br>telume lungane<br>tollalinta ruste,<br>vea qalume,<br>mandu yáme,<br>aira móre ala tinwi<br>lante no lanta-mindon?|Early version of *[Oilima Markirya](/wiki/Oilima_Markirya)*}}
 
-**Qenya** (pronounced \[KWEN-ya\])<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup> was the original name of the High-Elven tongue which gradually would change into [Quenya](Quenya.md) of the *[Lord of the Rings](../T/The_Lord_of_the_Rings.md)*.
+**Qenya** (pronounced [KWEN-ya])
 
-In the earliest versions of the [legendarium](../L/Legendarium.md), Qenya (as every [Elvish](../E/Elvish.md) language) belonged to the [Oromean](../O/Oromëan.md) phylum, derived from the language [Orome](../O/Oromë.md) taught the [Quendi](Quendi.md). It was the language of the First Tribe of the [Elves](../E/Elves.md), the [Lindar](../L/Lindar.md) ([Vanyar](../V/Vanyar.md) in the later legendarium) and for this it was also called **Lindarin**.<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[2]</a></sup> In Gnomish the name of the language was **Cweneglin** or **Cwedhrin**.<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup> In the [Qenya Lexicon (QL)](Qenyaqetsa.md), the name **Eldarissa** appears glossed as "*language of the Eldar*" with no explanation for the etymology, though [Christopher Tolkien](../C/Christopher_Tolkien.md) speculated the possibility that the final element -issa may have been derived from the root ISI, which includes the following derivations: *[ista-](../I/Ista-.md)* ("know"), *[-issë](../_/-issë.md)* ("knowledge, lore"), or <i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Iswa&amp;action=edit&amp;redlink=1" title="Iswa (page does not exist)">iswa</a></i>/<i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Isqa&amp;action=edit&amp;redlink=1" title="Isqa (page does not exist)">isqa</a></i> ("wise").<sup id="cite_ref-Appendix_4-0" class="reference"><a href="#cite_note-Appendix-4">[4]</a></sup> [Eldamo](../E/Eldamo.md) suggests that the final element means language.<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>
+> Reference: [John D. Rateliff](/wiki/John_D._Rateliff), [Jason Fisher](/wiki/Jason_Fisher), [Patrick H. Wynne](/wiki/Patrick_H._Wynne), et al. (mailing list discussion), "a quick question" (#[http://groups.yahoo.com/group/mythsoc/message/24071 24071] and related messages; dated 29 January 2013), [http://groups.yahoo.com/group/mythsoc/ Mytsoc mailing list] (accessed 30 January 2012)
 
-## History {#History}
+was the original name of the High-Elven tongue which gradually would change into [Quenya](/wiki/Quenya) of the *[Lord of the Rings](/wiki/The_Lord_of_the_Rings)*.
 
-Qenya goes back to at least [1915](../_/1915.md) when Tolkien compiled the "[Qenya Lexicon](Qenya_Lexicon.md)". Qenya thus predates the [legendarium](../L/Legendarium.md), although the Lexicon was used in parallel to *[The Book of Lost Tales](../T/The_Book_of_Lost_Tales.md)* a couple of years later.<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup> According to Tolkien, his [secondary world](../S/Secondary_world.md) was created primarily for the need to make his constructed languages usable.<sup id="cite_ref-External_7-0" class="reference"><a href="#cite_note-External-7">[7]</a></sup>
+In the earliest versions of the [legendarium](/wiki/legendarium), Qenya (as every [Elvish](/wiki/Elvish) language) belonged to the [Oromean](/wiki/Oromëan) phylum, derived from the language [Orome](/wiki/Oromë) taught the [Quendi](/wiki/Quendi). It was the language of the First Tribe of the [Elves](/wiki/Elves), the [Lindar](/wiki/Lindar) ([Vanyar](/wiki/Vanyar) in the later legendarium) and for this it was also called **Lindarin**.
 
-Qenya was started by Tolkien who wished to emulate the phonoesthetics of the Finnish language. Early Qenya has been reported to have much more Finnish influences, compared to the later stages.<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup>
+> Reference: {{LR|Lhammas}}
 
-During that time, Tolkien used to write the sound <span title="Pronunciation in IPA" class="IPA">[kʷ]</span> simply as a single *q*. Therefore both spellings Qenya and Quenya are always supposed to be pronounced the same (<span title="Pronunciation in IPA" class="IPA">[ˈkʷeɲa]</span>). While writing the *Lord of the Rings*, Tolkien decided to adopt the romanized spelling *qu* and replace *k* with *c*. These changes were mainly aesthetic in order to accentuate the role of Quenya as an "<a class="new" href="https://tolkiengateway.net/w/index.php?title=Elf-latin&amp;action=edit&amp;redlink=1" title="Elf-latin (page does not exist)">Elf-latin</a>". This does not alter the pronunciation.
+In Gnomish the name of the language was **Cweneglin** or **Cwedhrin**.
 
-## Difference between Qenya and Quenya {#Difference_between_Qenya_and_Quenya}
+> Reference: {{webcite|author=[Helge Fauskanger](/wiki/Helge_Fauskanger)|website=Arda|articleurl=http://folk.uib.no/hnohf/quenya.htm|articlename=Quenya|accessed=6 March 2015}}
 
-Although widely consistent in phonology, the early stage of Qenya displayed some differences, with words such as *ektar* (*kt* is not allowed in later Quenya) and words ending in consonant clusters, such as *nelt, imbilink, mandl, koisimatl* etc. The later phonology rules of Quenya would not allow such words.<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup>
+In the [Qenya Lexicon (QL)](/wiki/Qenyaqetsa), the name **Eldarissa** appears glossed as "*language of the Eldar*" with no explanation for the etymology, though [Christopher Tolkien](/wiki/Christopher_Tolkien) speculated the possibility that the final element -issa may have been derived from the root ISI, which includes the following derivations: *[ista-](/wiki/ista-)* ("know"), *[-issë](/wiki/-issë)* ("knowledge, lore"), or *[iswa](/wiki/iswa)*/*[isqa](/wiki/isqa)* ("wise").
 
-Since the High-Elven language changed throughout Tolkien's lifetime from its conception until late in his life, some [Tolkienists](../T/Tolkienist.md) and linguists deliberately use the spelling "Qenya" (without "u") to differentiate the early version of this language from the later.
+> Reference: {{LT2|Appendix}}, entry "Eldarissa"
 
-Such Tolkien linguists note "*a dramatic change*" after which the language somehow stabilized after [1940](../_/1940.md). One of such changes was that later Quenya does not display the "*number of borrowings and obvious influences of real-world languages*" that Qenya did.<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup>
+[Eldamo](/wiki/Eldamo) suggests that the final element means language.
 
-[Helge Fauskanger](../H/Helge_Fauskanger.md) used to refer to the early stage(s) of Quenya as "immature Qenya".<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[note 1]</a></sup>
+> Reference: {{webcite|author=|website=[Eldamo](/wiki/Eldamo)|articleurl=https://eldamo.org/content/words/word-808968399.html|articlename=EQ. Eldarissa n.|accessed=}}
 
-The differentiation between Qenya and Quenya has been criticized as artificial, since it neglects the continuity and gradual evolution of the language; although Tolkien replaced old ideas with newer ones, there is no indication that he divided his conception into stages, and no definite point which separates Qenya from Quenya can be traced. Also, the term "immature" was considered controversial and derogatory.<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[11]</a></sup>
+## History
 
-## See also {#See_also}
+Qenya goes back to at least [1915](/wiki/1915) when Tolkien compiled the "[Qenya Lexicon](/wiki/Qenya_Lexicon)". Qenya thus predates the [legendarium](/wiki/legendarium), although the Lexicon was used in parallel to *[The Book of Lost Tales](/wiki/The_Book_of_Lost_Tales)* a couple of years later.
 
-- [Category:Qenya words](../../category/Q/Qenya_words.md)
-- [Goldogrin](../G/Goldogrin.md)/[Noldorin](../N/Noldorin.md)
-- [The Tree of Tongues](../T/The_Tree_of_Tongues.md)
+> Reference: {{LT1|Appendix}}
 
-## External links {#External_links}
+According to Tolkien, his [secondary world](/wiki/secondary_world) was created primarily for the need to make his constructed languages usable.
 
-- [Thorsten Renk](../T/Thorsten_Renk.md), <a class="external text" href="http://www.science-and-fiction.org/elvish/eqg.html" rel="noreferrer noopener" target="_blank">Early Qenya grammar</a> (includes comparisons with later Quenya elements)
-- <a class="external text" href="http://glaemscrafu.jrrvf.com/english/qenya.html" rel="noreferrer noopener" target="_blank">Texts and sound samples</a> at [Glǽmscrafu](../G/Glǽmscrafu.md)
+> Reference: {{webcite|author=[Helge Fauskanger](/wiki/Helge_Fauskanger)|website=Arda|articleurl=http://folk.uib.no/hnohf/quenya.htm#Heading4|articlename=External history of Quenya|accessed=31 August 2014}}
 
-## Notes {#Notes}
+Qenya was started by Tolkien who wished to emulate the phonoesthetics of the Finnish language. Early Qenya has been reported to have much more Finnish influences, compared to the later stages.
 
-<span><div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text">The term &#34;early Q(u)enya&#34; was also used, but it was ambiguous as the words &#34;early&#34; and &#34;later&#34; are also used in respect to the fictional timeline of Arda. The above phrase would be understood either as the early version of the language (from Tolkien&#39;s youth), or an archaic form of <a class="mw-redirect" href="../V/Valinorean.md" title="Valinorean">Valinorean</a> Quenya of the <a href="../F/First_Age.md" title="First Age">First Age</a> (vs. the later, <a href="../E/Exilic_Quenya.md" title="Exilic Quenya">Exilic Quenya</a> of the <a href="../T/Third_Age.md" title="Third Age">Third Age</a>). To resolve the ambiguity, the words &#34;immature&#34; and &#34;mature&#34; were used, from the point of view of Tolkien&#39;s lifetime (from youth to maturity).</span>
-</li>
-</ol></div></span>
+> Reference: {{webcite|author=Harri Perala|articleurl=http://www.sci.fi/~alboin/finn_que.htm#external|articlename=History of Quenya From Our Point of View|website=Are High Elves Finno-Ugric?|accessed=31 August 2014}}
 
-## References {#References}
+During that time, Tolkien used to write the sound {{IPA|[kʷ]}} simply as a single *q*. Therefore both spellings Qenya and Quenya are always supposed to be pronounced the same ({{IPA|[ˈkʷeɲa]}}). While writing the *Lord of the Rings*, Tolkien decided to adopt the romanized spelling *qu* and replace *k* with *c*. These changes were mainly aesthetic in order to accentuate the role of Quenya as an "[Elf-latin](/wiki/Elf-latin)". This does not alter the pronunciation.
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/John_D._Rateliff.md" title="John D. Rateliff">John D. Rateliff</a>, <a href="../J/Jason_Fisher.md" title="Jason Fisher">Jason Fisher</a>, <a href="../P/Patrick_H._Wynne.md" title="Patrick H. Wynne">Patrick H. Wynne</a>, et al. (mailing list discussion), &#34;a quick question&#34; (#<a class="external text" href="http://groups.yahoo.com/group/mythsoc/message/24071" rel="noreferrer noopener" target="_blank">24071</a> and related messages; dated 29 January 2013), <a class="external text" href="http://groups.yahoo.com/group/mythsoc/" rel="noreferrer noopener" target="_blank">Mytsoc mailing list</a> (accessed 30 January 2012)</span>
-</li>
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Lost_Road_and_Other_Writings.md" title="The Lost Road and Other Writings">The Lost Road and Other Writings</a></i>, &#34;Part Two: Valinor and Middle-earth before <i>The Lord of the Rings</i>, V. <a href="../T/The_Lhammas.md" title="The Lhammas">The <i>Lhammas</i></a>&#34;</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../H/Helge_Fauskanger.md" title="Helge Fauskanger">Helge Fauskanger</a></span>. <span class="cite-web-article"><a class="external text" href="http://folk.uib.no/hnohf/quenya.htm" rel="noreferrer noopener" target="_blank">&#34;Quenya&#34;</a></span>. <span class="cite-web-website">Arda</span>. <span class="cite-web-accessed">Retrieved 6 March 2015</span></cite></span>
-</li>
-<li id="cite_note-Appendix-4"><span class="mw-cite-backlink"><a href="#cite_ref-Appendix_4-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a class="mw-redirect" href="../T/The_Book_of_Lost_Tales_Part_Two.md" title="The Book of Lost Tales Part Two">The Book of Lost Tales Part Two</a></i>, &#34;Appendix: Names in the <i>Lost Tales</i> – Part II&#34;, entry &#34;Eldarissa&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-article"><a class="external text" href="https://eldamo.org/content/words/word-808968399.html" rel="noreferrer noopener" target="_blank">&#34;EQ. Eldarissa n.&#34;</a></span>. <span class="cite-web-website"><a href="../E/Eldamo.md" title="Eldamo">Eldamo - An Elvish Lexicon</a></span></cite></span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a class="mw-redirect" href="../T/The_Book_of_Lost_Tales_Part_One.md" title="The Book of Lost Tales Part One">The Book of Lost Tales Part One</a></i>, Appendix: Names in the <i>Lost Tales</i> – Part I</span>
-</li>
-<li id="cite_note-External-7"><span class="mw-cite-backlink"><a href="#cite_ref-External_7-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../H/Helge_Fauskanger.md" title="Helge Fauskanger">Helge Fauskanger</a></span>. <span class="cite-web-article"><a class="external text" href="http://folk.uib.no/hnohf/quenya.htm#Heading4" rel="noreferrer noopener" target="_blank">&#34;External history of Quenya&#34;</a></span>. <span class="cite-web-website">Arda</span>. <span class="cite-web-accessed">Retrieved 31 August 2014</span></cite></span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author">Harri Perala</span>. <span class="cite-web-article"><a class="external text" href="http://www.sci.fi/~alboin/finn_que.htm#external" rel="noreferrer noopener" target="_blank">&#34;History of Quenya From Our Point of View&#34;</a></span>. <span class="cite-web-website">Are High Elves Finno-Ugric?</span>. <span class="cite-web-accessed">Retrieved 31 August 2014</span></cite></span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../D/David_Salo.md" title="David Salo">David Salo</a> (2 August 2013)</span>. <span class="cite-web-article"><a class="external text" href="https://tolkienlistsearch.herokuapp.com/message/5e9c3601df6700ce9c85c121" rel="noreferrer noopener" target="_blank">&#34;Quenya and Qenya phonology compared (365.90)&#34;</a></span>. <span class="cite-web-website"><a href="../E/Elfling.md" title="Elfling">Elfling</a></span>. <span class="cite-web-accessed">Retrieved 3 August 2013</span></cite></span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../D/David_Salo.md" title="David Salo">David Salo</a> (16 July 2012)</span>. <span class="cite-web-article"><a class="external text" href="https://tolkienlistsearch.herokuapp.com/message/5e9c3600df6700ce9c85bfff" rel="noreferrer noopener" target="_blank">&#34;Re: Bringlast and mustard (362.98)&#34;</a></span>. <span class="cite-web-website"><a href="../E/Elfling.md" title="Elfling">Elfling</a></span>. <span class="cite-web-accessed">Retrieved 16 July 2012</span></cite></span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a class="mw-redirect" href="../P/Patrick_Wynne.md" title="Patrick Wynne">Patrick Wynne</a>, <a class="external text" href="http://www.elvish.org/Tengwestie/editorials/20040404.phtml" rel="noreferrer noopener" target="_blank">Are Goldogrin and Qenya &#34;primitive&#34;?</a></span>
-</li>
-</ol></div>
+## Difference between Qenya and Quenya
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5);" colspan="2"><a href="../L/Languages.md" title="Languages">Languages</a> and scripts in <a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">Tolkien</a>&#39;s works
-</th></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;"><a href="../E/Elvish.md" title="Elvish">Elvish</a>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Angerthas.md" title="Angerthas">Angerthas</a> (<a href="../A/Angerthas_Daeron.md" title="Angerthas Daeron">Angerthas Daeron</a>) · <a href="../A/Avarin.md" title="Avarin">Avarin</a> (<a class="mw-redirect" href="../E/East_Avarin.md" title="East Avarin">East</a> · <a class="mw-redirect" href="../N/North_Avarin.md" title="North Avarin">North</a> · <a class="mw-redirect" href="../W/West_Avarin.md" title="West Avarin">West</a>) · <a href="../C/Cirth.md" title="Cirth">Cirth</a> (<a href="../C/Certhas_Daeron.md" title="Certhas Daeron">Certhas Daeron</a>) · <a href="../C/Common_Eldarin.md" title="Common Eldarin">Common Eldarin</a> · <a href="../M/Mátengwië.md" title="Mátengwië">Mátengwië</a> · <a href="../M/Moon-letters.md" title="Moon-letters">Moon-letters</a> · <a class="mw-redirect" href="../N/Nandorin.md" title="Nandorin">Nandorin</a> · <a href="../P/Primitive_Quendian.md" title="Primitive Quendian">Primitive Quendian</a> · <a href="Quenya.md" title="Quenya">Quenya</a> (<a href="../E/Exilic_Quenya.md" title="Exilic Quenya">Exilic</a> · <a href="../V/Valinorean_Quenya.md" title="Valinorean Quenya">Valinorean</a> · <a class="mw-redirect" href="../V/Vanyarin_Quenya.md" title="Vanyarin Quenya">Vanyarin</a>) · <a href="../S/Sarati.md" title="Sarati">Sarati</a> · <a href="../S/Silvan_Elvish.md" title="Silvan Elvish">Silvan Elvish</a> · <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a> (<a href="../D/Doriathrin.md" title="Doriathrin">Doriathrin</a> · <a href="../F/Falathrin.md" title="Falathrin">Falathrin</a> · <a href="../N/Númenórean_Sindarin.md" title="Númenórean Sindarin">Númenórean</a> · <a href="../N/North_Sindarin.md" title="North Sindarin">Mithrimin</a> · <a href="../O/Old_Sindarin.md" title="Old Sindarin">Old</a>) · <a href="../T/Telerin.md" title="Telerin">Telerin</a> (<a href="../C/Common_Telerin.md" title="Common Telerin">Common</a>) · <a href="../T/Tengwar.md" title="Tengwar">Tengwar</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;"><a href="../M/Mannish.md" title="Mannish">Mannish</a>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Adûnaic.md" title="Adûnaic">Adûnaic</a> · <a href="../D/Drúadan_language.md" title="Drúadan language">Drúadan</a> · <a href="../D/Dunlendish.md" title="Dunlendish">Dunlendish</a> · <a href="../H/Halethian.md" title="Halethian">Halethian</a> · <a href="../N/Northern_Mannish.md" title="Northern Mannish">Northern Mannish</a> (<a href="../L/Language_of_Dale.md" title="Language of Dale">Language of Dale</a> · <a href="../R/Rohanese.md" title="Rohanese">Rohanese</a>) · <a href="../P/Pre-Númenórean.md" title="Pre-Númenórean">Pre-Númenórean</a> · <a href="../T/Taliska.md" title="Taliska">Taliska</a> · <a class="new" href="https://tolkiengateway.net/w/index.php?title=Skirditaila&amp;action=edit&amp;redlink=1" title="Skirditaila (page does not exist)">Taliskan skirditaila</a> · <a href="../W/Westron.md" title="Westron">Westron</a> (<a href="../B/Bucklandish.md" title="Bucklandish">Bucklandish</a> · <a href="../H/Hobbitish.md" title="Hobbitish">Hobbitish</a>)
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Dwarvish
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Angerthas.md" title="Angerthas">Angerthas</a> (<a href="../A/Angerthas_Erebor.md" title="Angerthas Erebor">Erebor</a> · <a href="../A/Angerthas_Moria.md" title="Angerthas Moria">Moria</a>) · <a href="../A/Aulëan.md" title="Aulëan">Aulëan</a> · <a href="../I/Iglishmêk.md" title="Iglishmêk">Iglishmêk</a> · <a href="../K/Khuzdul.md" title="Khuzdul">Khuzdul</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Other
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../B/Black_Speech.md" title="Black Speech">Black Speech</a> · <a href="../M/Melkian.md" title="Melkian">Melkian</a> · <a href="../E/Entish.md" title="Entish">Old Entish</a> · <a href="../O/Orkish.md" title="Orkish">Orkish</a> · <a href="../V/Valarin.md" title="Valarin">Valarin</a> · <a href="../W/Wolf-language.md" title="Wolf-language">Wolf-language</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Earlier legendarium
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../G/Gnomish.md" title="Gnomish">Gnomish</a> · <a href="../G/Gnomic_Letters.md" title="Gnomic Letters">Gnomic Letters</a> · <a href="../G/Gondolinic_Runes.md" title="Gondolinic Runes">Gondolinic Runes</a> · <a href="../I/Ilkorin.md" title="Ilkorin">Ilkorin</a> · <a href="../K/Keladian.md" title="Keladian">Keladian</a> · <a href="../N/Noldorin.md" title="Noldorin">Noldorin</a> (<a href="../F/Fëanorian_dialect.md" title="Fëanorian dialect">Fëanorian dialect</a> · <a href="../K/Kornoldorin.md" title="Kornoldorin">Kornoldorin</a>) · <a href="../O/Oromëan.md" title="Oromëan">Oromëan</a> · <a class="mw-selflink selflink">Qenya</a> · <a href="../V/Valmaric_script.md" title="Valmaric script">Valmaric script</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Outside the legendarium
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../A/Animalic.md" title="Animalic">Animalic</a> · <a href="../A/Arktik.md" title="Arktik">Arktik</a> · <a href="../G/Gautisk.md" title="Gautisk">Gautisk</a> · <a href="../G/Goblin_Alphabet.md" title="Goblin Alphabet">Goblin Alphabet</a> · <a href="../M/Mágol.md" title="Mágol">Mágol</a> · <a href="../N/Naffarin.md" title="Naffarin">Naffarin</a> · <a href="../N/New_English_Alphabet.md" title="New English Alphabet">New English Alphabet</a> · <a href="../N/Nevbosh.md" title="Nevbosh">Nevbosh</a> · <a href="../P/Privata_Kodo_Skauta.md" title="Privata Kodo Skauta">Privata Kodo Skauta</a>
-</td></tr>
-<tr>
-<th align="right" style="background: var(--tg-color-surface-3); padding-right: 4px;">Real-world
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../C/Celtic.md" title="Celtic">Celtic</a> · <a href="../M/Modern_English.md" title="Modern English">English</a> (<a href="../O/Old_English.md" title="Old English">Old</a> · <a href="../M/Middle_English.md" title="Middle English">Middle</a> · <a href="../A/AB_language.md" title="AB language">AB</a>) · <a href="../F/Finnish.md" title="Finnish">Finnish</a> · <a href="../N/North_Germanic_languages.md" title="North Germanic languages">Germanic</a> · <a href="../G/Gothic.md" title="Gothic">Gothic</a> · <a href="../H/Hebrew.md" title="Hebrew">Hebrew</a> · <a href="../L/Latin.md" title="Latin">Latin</a> · <a href="../R/Runes.md" title="Runes">Runic alphabet</a> · <a href="../W/Welsh.md" title="Welsh">Welsh</a>
-</td></tr>
-<tr>
-<td align="center" style="background: var(--tg-color-surface-3); font-size: 90%;" colspan="2"><i><a href="../A/Alphabet_of_Fëanor%253A_Numenian,_or_Westron,_Mode.md" title="Alphabet of Fëanor: Numenian, or Westron, Mode">Alphabet of Fëanor: Numenian, or Westron, Mode</a></i> · &#34;<a href="../A/A_Secret_Vice.md" title="A Secret Vice">A Secret Vice</a>&#34; (<i><a class="mw-redirect" href="../A/A_Secret_Vice_(book).md" title="A Secret Vice (book)">book</a></i>) · &#34;<a href="../T/The_Lhammas.md" title="The Lhammas">The Lhammas</a>&#34; · &#34;<a href="../T/The_Tree_of_Tongues.md" title="The Tree of Tongues">The Tree of Tongues</a>&#34; · <a href="../S/Sub-creation.md" title="Sub-creation">Sub-creation</a>
-</td></tr></tbody></table>
+Although widely consistent in phonology, the early stage of Qenya displayed some differences, with words such as *ektar* (*kt* is not allowed in later Quenya) and words ending in consonant clusters, such as *nelt, imbilink, mandl, koisimatl* etc. The later phonology rules of Quenya would not allow such words.
+
+> Reference: {{webcite|author=[David Salo](/wiki/David_Salo)|articleurl=https://tolkienlistsearch.herokuapp.com/message/5e9c3601df6700ce9c85c121|articlename=Quenya and Qenya phonology compared (365.90)|dated=2 August 2013|website=[Elfling](/wiki/Elfling)|accessed=3 August 2013}}
+
+Since the High-Elven language changed throughout Tolkien's lifetime from its conception until late in his life, some [Tolkienist](/wiki/Tolkienist)s and linguists deliberately use the spelling "Qenya" (without "u") to differentiate the early version of this language from the later.
+
+Such Tolkien linguists note "*a dramatic change*" after which the language somehow stabilized after [1940](/wiki/1940). One of such changes was that later Quenya does not display the "*number of borrowings and obvious influences of real-world languages*" that Qenya did.
+
+> Reference: {{webcite|author=[David Salo](/wiki/David_Salo)|articleurl=https://tolkienlistsearch.herokuapp.com/message/5e9c3600df6700ce9c85bfff|articlename=Re: Bringlast and mustard (362.98)|dated=16 July 2012|website=[Elfling](/wiki/Elfling)|accessed=16 July 2012}}
+
+[Helge Fauskanger](/wiki/Helge_Fauskanger) used to refer to the early stage(s) of Quenya as "immature Qenya".
+
+> Reference: The term "early Q(u)enya" was also used, but it was ambiguous as the words "early" and "later" are also used in respect to the fictional timeline of Arda. The above phrase would be understood either as the early version of the language (from Tolkien's youth), or an archaic form of [Valinorean](/wiki/Valinorean) Quenya of the [First Age](/wiki/First_Age) (vs. the later, [Exilic Quenya](/wiki/Exilic_Quenya) of the [Third Age](/wiki/Third_Age)). To resolve the ambiguity, the words "immature" and "mature" were used, from the point of view of Tolkien's lifetime (from youth to maturity).
+
+The differentiation between Qenya and Quenya has been criticized as artificial, since it neglects the continuity and gradual evolution of the language; although Tolkien replaced old ideas with newer ones, there is no indication that he divided his conception into stages, and no definite point which separates Qenya from Quenya can be traced. Also, the term "immature" was considered controversial and derogatory.
+
+> Reference: [Patrick Wynne](/wiki/Patrick_Wynne), [http://www.elvish.org/Tengwestie/editorials/20040404.phtml Are Goldogrin and Qenya "primitive"?]
+
+## See also
+
+* [Category:Qenya words](/wiki/:Category:Qenya_words)
+
+* [Goldogrin](/wiki/Goldogrin)/[Noldorin](/wiki/Noldorin)
+
+* [The Tree of Tongues](/wiki/The_Tree_of_Tongues)
+
+## External links
+
+* [Thorsten Renk](/wiki/Thorsten_Renk), [http://www.science-and-fiction.org/elvish/eqg.html Early Qenya grammar] (includes comparisons with later Quenya elements)
+
+* [http://glaemscrafu.jrrvf.com/english/qenya.html Texts and sound samples] at [Glǽmscrafu](/wiki/Glǽmscrafu)
+
+{{references|n}}
+
+{{languages}}

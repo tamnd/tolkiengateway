@@ -2,16 +2,14 @@
 title: "Gandalf"
 page_id: 2585
 namespace: 0
-revision_id: 442028
-timestamp: "2026-09-08T17:49:09Z"
+revision_id: 449163
 source_url: "https://tolkiengateway.net/wiki/Gandalf"
-content_sha256: 8f6d5db149bd5bcb58cdf758170d0892fc34426459e51254179494e714a5dc07
+content_sha256: 02da4f023786be55973059fc79415c1b916e4d2d48bbf4591c28cb7ba85d831a
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-short_description: "Wizard of the Istari"
+---
+
 categories:
-  - "Pronounced articles"
-  - "Articles with IPA"
   - "Characters in The Hobbit"
   - "Characters in The Lord of the Rings"
   - "Characters in The Silmarillion"
@@ -20,1273 +18,861 @@ categories:
   - "Norse names"
   - "Third Age characters"
   - "Wizards"
-hidden_categories:
-  - "Pages with short description"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Gandalf"
-    url: "https://www.ardapedia.org/wiki/Gandalf"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo:personnages:ainur:maiar:istari:gandalf"
-    url: "https://www.tolkiendil.com/encyclo:personnages:ainur:maiar:istari:gandalf"
-  - lang: "fi"
-    name: "suomi"
-    title: "Gandalf"
-    url: "https://kontu.wiki/Gandalf"
-images:
-  - "Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg"
-  - "The_Hobbit_(1967_film)_-_Gandalf.png"
-  - "Sagan_om_Ringen_-_Gandalf.png"
-  - "The_Hobbit_(1977_film)_-_Gandalf.jpg"
-  - "The_Lord_of_the_Rings_(1978_film)_-_Gandalf.jpg"
-  - "The_Lord_of_the_Rings_(1978_film)_-_Gandalf_the_White.jpg"
-  - "The_Return_of_the_King_(1980_film)_-_Gandalf_the_Grey.png"
-  - "The_Return_of_the_King_(1980_film)_-_Gandalf_the_White.jpeg"
-  - "War_in_Middle_Earth_-_Gandalf_and_three_hobbits.png"
-  - "David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg"
-  - "LOTR-Gandalf_1990-1--1-.png"
-  - "LOTR_vol._1_SNES_Gandalf_in_the_Shire.png"
-  - "1121208-ror_010-1-.png"
-  - "Lord_of_the_Rings_Adventure_Game_-_Gandalf.jpeg"
-  - "The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg"
-  - "The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg"
-  - "The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_(video_game)_-_Gandalf.JPG"
-  - "The_Lord_of_the_Rings_-_The_Two_Towers_(video_game)_-_Gandalf.png"
-  - "The_Lord_of_the_Rings-_The_Two_Towers_GBA_-_Gandalf,_Frodo_and_Legolas.png"
-  - "The_Hobbit_(2003)_Gandalf.JPG"
-  - "The_Lord_of_the_Rings_-_The_Return_of_the_King_(video_game)_-_Gandalf.png"
-  - "The_Lord_of_the_Rings-_The_Return_of_the_King_GBA_-_Gandalf.png"
-  - "The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png"
-  - "The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg"
-  - "The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png"
-  - "The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png"
-  - "Aragorn's_Quest_-_Gandalf_the_White.jpg"
-  - "Gandalf_in_LOTR-_War_in_the_North-1.png"
-  - "Lego_-_Gandalf_the_Grey_mini_figure.png"
-  - "Guardians_of_Middle-earth_-_Gandalf_Icon.jpg"
-  - "The_Hobbit_(film_series)_-_Gandalf.jpg"
-  - "The_Lord_of_the_Rings_Gollum_-_Gandalf's_description.jpeg"
-  - "Tales_of_the_Shire_-_Gandalf.png"
-  - "CdxIconArticleDisambiguation.svg"
-  - "Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg"
-  - "John_Howe_-_Gandalf_the_Grey.jpg"
-  - "John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg"
-  - "Miriam_Ellis_-_The_Long_Winter,_1158_-_Gandalf_Helps_the_Hobbits.jpeg"
-  - "David_T._Wenzel_-_Good_Morning_Mr._Baggins.jpg"
-  - "Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg"
-  - "Michele_Mantoani_-_Gandalf.jpg"
-  - "Alan_Lee_-_The_Shadow_of_the_Past.jpg"
-  - "Ted_Nasmith_-_Gandalf_Escapes_Upon_Gwaihir.jpg"
-  - "Eric_Velhagen_-_Encounter_at_Amon_Sûl.jpg"
-  - "John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg"
-  - "Ted_Nasmith_-_Gandalf_Returns.jpg"
-  - "Donato_Giancola_-_The_White_Rider.jpeg"
-  - "Ted_Nasmith_-_The_Shadow_of_Sauron.jpg"
-  - "The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg"
-  - "Roger_Garland_-_Gandalf.jpg"
-  - "J.R.R._Tolkien_-_G_for_Gandalf.png"
-  - "John_Howe_-_Gandalf_the_Grey_02.jpg"
-  - "Roger_Thomasson_-_Gandalf_the_Grey.jpg"
-  - "Sound-icon.png"
-  - "Gandalf.mp3"
-  - "Quenya_-_Olórin.mp3"
-  - "Georg_von_Rosen_-_Oden_som_vandringsman,_1886_(Odin,_the_Wanderer).jpg"
-  - "Josef_Madlener_-_Der_Berggeist.jpg"
 infobox:
-  - label: "Other names"
-    value: "Olórin (Q); Mithrandir (S); Incánus (H); Tharkûn (K); (See below)"
-  - label: "Titles"
-    value: "Guardian of the Third Age; The Grey; The White; White Rider; White Pilgrim"
-  - label: "Location"
-    value: "No fixed abode"
-  - label: "Affiliation"
-    value: "Five Guardians, Order of Wizards, White Council, Thorin and Company, Fellowship of the Ring"
-  - label: "Language"
-    value: "Valarin, Elvish, Westron, Hobbitish"
-  - label: "Birth"
-    value: "Creation of the Ainur; Timeless Halls"
-  - label: "Sailed west"
-    value: "29 September, T.A. 3021; Grey Havens"
-  - label: "Gender"
-    value: "Male"
-  - label: "Height"
-    value: "At least 5'6\""
-  - label: "Hair colour"
-    value: "Long white, silver beard"
-  - label: "Eye colour"
-    value: "Black that could become red"
-  - label: "Clothing"
-    value: "Grey robes (later white), blue hat, grey scarf, black boots"
-  - label: "Weaponry"
-    value: "Staff; Glamdring; Narya"
-  - label: "Steed"
-    value: "Shadowfax"
-  - label: "Gallery"
-    value: "Images of Gandalf"
----
+  affiliation: "[[Five Guardians]], [[Order of Wizards]], [[White Council]], [[Thorin and Company]], [[Fellowship of the Ring]]"
+  birth: "[[Creation of the Ainur]]"
+  birthlocation: "[[Timeless Halls]]"
+  caption: "\"A Light in the Dark\" by [[Matt Stewart]]"
+  clothing: "Grey robes (later white), blue hat, grey scarf, black boots<ref name=\"Party\"/>"
+  eyes: "Black that could become red"
+  gender: "Male"
+  hair: "Long white, silver beard<ref name=\"Meetings\">{{FR|Meetings}}</ref>"
+  height: "At least 5'6\"<ref>{{NM|Descriptions}}: Gandalf even bent must have been at least 5 ft. 6</ref>"
+  image: "Matt Stewart - Gandalf - A Light in the Dark.jpg"
+  language: "[[Valarin]], [[Elvish]], [[Westron]], [[Hobbitish]]"
+  location: "No fixed abode"
+  name: "Gandalf"
+  othernames: "''Olórin'' ([[Quenya|Q]])<br>''Mithrandir'' ([[Sindarin|S]])<br>''Incánus'' ([[Haradrim|H]])<br>''Tharkûn'' ([[Khuzdul|K]])<br/>''([[#Other names|See below]])''"
+  people: "[[Maiar|Maia]] ([[Wizards|Wizard]])"
+  people-duplicated: "[[Maiar|Maia]]"
+  sailedfrom: "[[Grey Havens]]"
+  sailedwest: "[[29 September]], {{TA|3021}}"
+  steed: "[[Shadowfax]]"
+  titles: "Guardian of the Third Age<br>The Grey<br>[[The White]]<br>White Rider<br>White Pilgrim"
+  weapons: "Staff<br/>[[Glamdring]]<br/>[[Narya]]"
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">The name <b>Gandalf</b> refers to more than one character, item or concept. For a list of other meanings, see <b><a class="mw-disambig" href="Gandalf_(disambiguation).md" title="Gandalf (disambiguation)">Gandalf (disambiguation)</a></b>.</div></div>
+{{short description|Wizard of the Istari}}
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/4/42/Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg/320px-Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg" decoding="async" loading="lazy" width="320" height="380" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/42/Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg/480px-Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/4/42/Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg/640px-Matt_Stewart_-_Gandalf_-_A_Light_in_the_Dark.jpg 2x" data-file-width="1212" data-file-height="1440"/></a><figcaption>&#34;A Light in the Dark&#34; by <a href="../M/Matt_Stewart.md" title="Matt Stewart">Matt Stewart</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../M/Maiar.md" title="Maiar">Maia</a> (<a href="../W/Wizards.md" title="Wizards">Wizard</a>)</td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Gandalf</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data"><i>Olórin</i> (<a href="../Q/Quenya.md" title="Quenya">Q</a>)<br/><i>Mithrandir</i> (<a href="../S/Sindarin.md" title="Sindarin">S</a>)<br/><i>Incánus</i> (<a href="../H/Haradrim.md" title="Haradrim">H</a>)<br/><i>Tharkûn</i> (<a href="../K/Khuzdul.md" title="Khuzdul">K</a>)<br/><i>(<a href="#Other_names">See below</a>)</i></td></tr><tr><th scope="row" class="tg-infobox-label">Titles</th><td class="tg-infobox-data">Guardian of the Third Age<br/>The Grey<br/><a href="../T/The_White.md" title="The White">The White</a><br/>White Rider<br/>White Pilgrim</td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data">No fixed abode</td></tr><tr><th scope="row" class="tg-infobox-label">Affiliation</th><td class="tg-infobox-data"><a href="../F/Five_Guardians.md" title="Five Guardians">Five Guardians</a>, <a class="mw-redirect" href="../O/Order_of_Wizards.md" title="Order of Wizards">Order of Wizards</a>, <a href="../W/White_Council.md" title="White Council">White Council</a>, <a href="../T/Thorin_and_Company.md" title="Thorin and Company">Thorin and Company</a>, <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../V/Valarin.md" title="Valarin">Valarin</a>, <a href="../E/Elvish.md" title="Elvish">Elvish</a>, <a href="../W/Westron.md" title="Westron">Westron</a>, <a href="../H/Hobbitish.md" title="Hobbitish">Hobbitish</a></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data"><a href="../C/Creation_of_the_Ainur.md" title="Creation of the Ainur">Creation of the Ainur</a><br/><a href="../T/Timeless_Halls.md" title="Timeless Halls">Timeless Halls</a></td></tr><tr><th scope="row" class="tg-infobox-label">Sailed west</th><td class="tg-infobox-data"><a href="../_/29_September.md" title="29 September">29 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3021.md" title="Third Age 3021">3021</a><br/><a href="Grey_Havens.md" title="Grey Havens">Grey Havens</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male</td></tr><tr><th scope="row" class="tg-infobox-label">Height</th><td class="tg-infobox-data">At least 5&#39;6&#34;<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Hair colour</th><td class="tg-infobox-data">Long white, silver beard<sup id="cite_ref-Meetings_2-0" class="reference"><a href="#cite_note-Meetings-2">[2]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Eye colour</th><td class="tg-infobox-data">Black that could become red</td></tr><tr><th scope="row" class="tg-infobox-label">Clothing</th><td class="tg-infobox-data">Grey robes (later white), blue hat, grey scarf, black boots<sup id="cite_ref-Party_3-0" class="reference"><a href="#cite_note-Party-3">[3]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Weaponry</th><td class="tg-infobox-data">Staff<br/><a href="Glamdring.md" title="Glamdring">Glamdring</a><br/><a href="../N/Narya.md" title="Narya">Narya</a></td></tr><tr><th scope="row" class="tg-infobox-label">Steed</th><td class="tg-infobox-data"><a href="../S/Shadowfax.md" title="Shadowfax">Shadowfax</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Gandalf.md" title="Category:Images of Gandalf">Images of Gandalf</a></td></tr></tbody></table>
+{{disambig-more|Gandalf|[Gandalf (disambiguation)](/wiki/Gandalf_(disambiguation))}}
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>Gandalf was shorter in stature than the <a href="../E/Elrond.md" title="Elrond">other</a> <a href="Glorfindel.md" title="Glorfindel">two</a>; but his long white hair, his sweeping silver beard, and his broad shoulders, made him look like some wise king of ancient legend. In his aged face under great snowy brows his eyes were set like coals that could suddenly burst into fire.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../M/Many_Meetings.md" title="Many Meetings">Many Meetings</a>&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+> Reference: {{NM|Descriptions}}: Gandalf even bent must have been at least 5 ft. 6
 
-**Gandalf** was one of the five [Istari](../O/Order_of_Wizards.md) sent to [Middle-earth](../M/Middle-earth.md) by the [Valar](../V/Valar.md) in the [Third Age](../T/Third_Age.md). In [Valinor](../V/Valinor.md) he was known as Olórin. Gandalf was instrumental in bringing about the demise of [Sauron](../S/Sauron.md) in [T.A.](../T/Third_Age.md) [3019](../T/Third_Age_3019.md), chiefly by encouraging others and dispensing his wisdom at pivotal times. He was originally robed in grey, and second to [Saruman](../S/Saruman.md) in the Order of Wizards. After his fall in [Moria](../M/Moria.md), Gandalf returned to Middle-earth as head of the Order, robed in white. He was noteworthy for his keen interest in [Hobbits](../H/Hobbits.md).
+> Reference: {{FR|Meetings}}
 
-## History {#History}
+> Reference: | weapons=Staff<br/>[Glamdring](/wiki/Glamdring)<br/>[Narya](/wiki/Narya)
 
-### Early history {#Early_history}
+{{Quote|Gandalf was shorter in stature than the [other](/wiki/Elrond) [two](/wiki/Glorfindel); but his long white hair, his sweeping silver beard, and his broad shoulders, made him look like some wise king of ancient legend. In his aged face under great snowy brows his eyes were set like coals that could suddenly burst into fire.|*[The Fellowship of the Ring](/wiki/The_Fellowship_of_the_Ring)*, "[Many Meetings](/wiki/Many_Meetings)"}}
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/K/Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/b0/Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg/300px-Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg" decoding="async" loading="lazy" width="300" height="450" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/b0/Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg/450px-Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/b0/Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg/600px-Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg 2x" data-file-width="1024" data-file-height="1536"/></a><figcaption><i>Olorin in the Gardens of Lorien</i> by <a href="../../category/I/Images_by_Kip_Rasmussen.md" title="Category:Images by Kip Rasmussen">Kip Rasmussen</a></figcaption></figure>
+**Gandalf** was one of the five [Istari](/wiki/Order_of_Wizards) sent to [Middle-earth](/wiki/Middle-earth) by the [Valar](/wiki/Valar) in the [Third Age](/wiki/Third_Age). In [Valinor](/wiki/Valinor) he was known as Olórin. Gandalf was instrumental in bringing about the demise of [Sauron](/wiki/Sauron) in {{TA|3019}}, chiefly by encouraging others and dispensing his wisdom at pivotal times. He was originally robed in grey, and second to [Saruman](/wiki/Saruman) in the Order of Wizards. After his fall in [Moria](/wiki/Moria), Gandalf returned to Middle-earth as head of the Order, robed in white. He was noteworthy for his keen interest in [Hobbits](/wiki/Hobbits).
 
-The wisest of the [Maiar](../M/Maiar.md), Gandalf was created by [Ilúvatar](../I/Ilúvatar.md) before the [Music of the Ainur](../M/Music_of_the_Ainur.md).<sup id="cite_ref-Ainu_4-0" class="reference"><a href="#cite_note-Ainu-4">[4]</a></sup> At the beginning of [Time](../T/Time.md), he was amongst the [Ainur](../A/Ainur.md) who entered into [Eä](../E/Eä.md).<sup id="cite_ref-SVala_5-0" class="reference"><a href="#cite_note-SVala-5">[5]</a></sup> In his "youth" he was known as <i><b>Olórin</b></i> and was a counsellor of [Irmo](../I/Irmo.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup> He lived in [Lórien](<../L/Lórien_(Valinor).md>), yet his ways often took him to Nienna, from whom he learned pity and patience.<sup id="cite_ref-vala_7-0" class="reference"><a href="#cite_note-vala-7">[7]</a></sup> He became one of the [Maiar](../M/Maiar.md) who served [Manwë](../M/Manwë.md), [Varda](../V/Varda.md), [Irmo](../I/Irmo.md), and [Nienna](../N/Nienna.md). He was associated with light and fire, much like [Varda](../V/Varda.md).
+## History
 
-After the Valar discovered the primeval [Elves](../E/Elves.md) at [Cuiviénen](../C/Cuiviénen.md), Olórin was sent there as one of the [Five Guardians](../F/Five_Guardians.md) to guard the Elves from the forces of [Melkor](../M/Melkor.md).<sup id="cite_ref-8" class="reference"><a href="#cite_note-8">[8]</a></sup> It is unclear how long he remained or if he accompanied the [Eldar](../E/Eldar.md) on the [Great Journey](Great_Journey.md). But it is said he loved the Elves, and throughout his early life, he walked [Unseen](../U/Unseen.md) among them, or wore a [Fana](../F/Fana.md) that appeared like an Elf, and he sent them fair visions in their hearts that made them wiser. Throughout his existence, he followed the example of Nienna, taking pity on the sorrows of the [Children of Ilúvatar](../C/Children_of_Ilúvatar.md) and lifting out of despair those who listened to him.<sup id="cite_ref-vala_7-1" class="reference"><a href="#cite_note-vala-7">[7]</a></sup>
+### Early history
 
-### Third Age {#Third_Age}
+[thumb|left|*Olorin in the Gardens of Lorien* by [[:Category:Images by Kip Rasmussen|Kip Rasmussen](/wiki/File:Kip_Rasmussen_-_Olorin_in_the_Gardens_of_Lorien.jpg)]]
 
-#### Arrival in Middle-earth {#Arrival_in_Middle-earth}
+The wisest of the [Maiar](/wiki/Maiar), Gandalf was created by [Ilúvatar](/wiki/Ilúvatar) before the [Music of the Ainur](/wiki/Music_of_the_Ainur).<ref name="Ainu">{{S|Ainu}}
 
-During the [Third Age](../T/Third_Age.md), while [Sauron's](../S/Sauron.md) 'dark spirit of malice' was increasing over [Middle-earth](../M/Middle-earth.md), the Valar chose the [Istari](../I/Istari.md), missionaries from among the Maiar, to go to Middle-earth and help the [peoples](../../portal/C/Characters.md). [Manwë](../M/Manwë.md) selected Olórin, who, at first, did not wish to go, as he feared Sauron. However, Manwë said that it was all the more reason why he should go.<sup id="cite_ref-Istari_9-0" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> Furthermore, [the One Ring](../T/The_One_Ring.md), the location of much of Sauron's power, presumably still existed somewhere in Middle-earth.
+At the beginning of [Time](/wiki/Time), he was amongst the [Ainur](/wiki/Ainur) who entered into [Eä](/wiki/Eä).
 
-Olórin submitted to the will of Manwë and departed Valinor to [Mithlond](../M/Mithlond.md) in the year [T.A.](../T/Third_Age.md) [1000](../T/Third_Age_1000.md).<sup id="cite_ref-Istari_9-1" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> He arrived shortly after two other Istari, [Curumo](../C/Curumo.md) and [Aiwendil](../A/Aiwendil.md), at about the same time the [Necromancer](../N/Necromancer.md) appeared in [Mirkwood](../M/Mirkwood.md). Like the other Wizards, he took the shape of an old man. He was robed in grey.
+> Reference: {{S|Vala}}
 
-At Mithlond, he was welcomed by [Círdan](../C/Círdan.md) the shipwright, who possessed [Narya](../N/Narya.md), one of the [Three](../T/Three_Rings.md) Elven [Rings of Power](../R/Rings_of_Power.md). Círdan divined in Olórin a sense of strength and power despite his appearance as a bent and aged old man. Círdan gave Narya to Olórin with a prediction of his future struggles with evil, and a promise that it would support and aid him in his labours. Then Círdan said "*But as for me, my heart is with the [Sea](../B/Belegaer.md), and I will dwell by the grey shores until the last ship sails. I will await you.*"<sup id="cite_ref-ThirdAge_10-0" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup>
+In his "youth" he was known as ***Olórin*** and was a counsellor of [Irmo](/wiki/Irmo).
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Gandalf_the_Grey.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/a/a6/John_Howe_-_Gandalf_the_Grey.jpg/300px-John_Howe_-_Gandalf_the_Grey.jpg" decoding="async" loading="lazy" width="300" height="416" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/a/a6/John_Howe_-_Gandalf_the_Grey.jpg 1.5x" data-file-width="394" data-file-height="546"/></a><figcaption><i>Gandalf the Grey</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+> Reference: {{MR|P3I1}}
 
-Gandalf then began his sojourn in Middle-earth, going about as a wanderer and counsellor. Unlike Saruman, Gandalf did not take up a single permanent residence. Gandalf never went to the [east](../E/East.md)<sup id="cite_ref-TT_Window_p._670_11-0" class="reference"><a href="#cite_note-TT_Window_p._670-11">[11]</a></sup> and apparently restricted his activities to the [Westlands](../W/Westlands.md) of Middle-earth, where the remnants of the [Dúnedain](../D/Dúnedain.md) and the [Eldar](../E/Eldar.md) remained to oppose Sauron. He was known by many names during the long years he remained in Middle-earth: Elves named him *Mithrandir*, the Grey Pilgrim, while the men of [Arnor](../A/Arnor.md) named him **Gandalf**, which became his most common name. He was also known as *Incánus* in the south, and *Tharkûn* to the [Dwarves](../D/Dwarves.md).<sup id="cite_ref-Istari_9-2" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup>
+He lived in [Lórien](/wiki/Lórien_(Valinor)), yet his ways often took him to Nienna, from whom he learned pity and patience.
 
-A legend says that Gandalf was given the [Elfstone](../E/Elfstone.md) of [Eärendil](../E/Eärendil.md) by [Yavanna](../Y/Yavanna.md) to bring to the peoples of Middle-earth; this was to be a token that the Valar had not forsaken them. He gave it to [Galadriel](Galadriel.md), and remarked prophetically that she would in turn pass it to an individual who would also be called [Elessar](../A/Aragorn.md).<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup>
+> Reference: {{S|IIc}}, p. 316
 
-#### Early vigilance {#Early_vigilance}
+He became one of the [Maiar](/wiki/Maiar) who served [Manwë](/wiki/Manwë), [Varda](/wiki/Varda), [Irmo](/wiki/Irmo), and [Nienna](/wiki/Nienna). He was associated with light and fire, much like [Varda](/wiki/Varda).
 
-Around [T.A.](../T/Third_Age.md) [1100](../T/Third_Age_1100.md),<sup id="cite_ref-ThirdAge_10-1" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> the Istari and the Eldar discovered that some evil entity resided at [Dol Guldur](../D/Dol_Guldur.md) in Mirkwood. Dark shapes moved in the forest and evil began to multiply in the woods. Some thought a [Nazgûl](../N/Nazgûl.md) had returned to torment the world, or some new evil was arising. Gandalf was unsure, and feared that perhaps Sauron himself might have returned.<sup id="cite_ref-Rings_13-0" class="reference"><a href="#cite_note-Rings-13">[13]</a></sup>
+After the Valar discovered the primeval [Elves](/wiki/Elves) at [Cuiviénen](/wiki/Cuiviénen), Olórin was sent there as one of the [Five Guardians](/wiki/Five_Guardians) to guard the Elves from the forces of [Melkor](/wiki/Melkor).
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/d/d0/John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg/300px-John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg" decoding="async" loading="lazy" width="300" height="252" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/d0/John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg/450px-John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg 1.5x, https://tolkiengateway.net/w/images/d/d0/John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg 2x" data-file-width="534" data-file-height="448"/></a><figcaption><i>Pass the Doors of Dol Guldur</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+> Reference: {{NM|P1xiii}}, p. 95
 
-Over the next two hundred years the evil continued to grow, as well as the source directing it. [Orcs](../O/Orcs.md) were multiplying in the [Misty Mountains](../M/Misty_Mountains.md) and elsewhere. The [Witch-king](../W/Witch-king.md), the mightiest of the Nazgûl, had built a fortress in [Angmar](../A/Angmar.md) in the Northern wastelands and waged unending war against the Kingdom of [Arnor](../A/Arnor.md). Meanwhile [Moria](../M/Moria.md) and [Minas Ithil](../M/Minas_Ithil.md) fell under a shadow, while other wars, plagues, and catastrophes occurred across Middle-earth. Gandalf went to Dol Guldur in [2063](../T/Third_Age_2063.md) to discover its secret.<sup id="cite_ref-ThirdAge_10-2" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> An entity known only as the '[Necromancer](../N/Necromancer.md)' fled before him preventing Gandalf from identifying him.<sup id="cite_ref-Rings_13-1" class="reference"><a href="#cite_note-Rings-13">[13]</a></sup> After Gandalf's incursion, the evil there seemed to desist, and its absence allowed for some centuries of calmness.
+It is unclear how long he remained or if he accompanied the [Eldar](/wiki/Eldar) on the [Great Journey](/wiki/Great_Journey). But it is said he loved the Elves, and throughout his early life, he walked [Unseen](/wiki/Unseen) among them, or wore a [Fana](/wiki/Fana) that appeared like an Elf, and he sent them fair visions in their hearts that made them wiser. Throughout his existence, he followed the example of Nienna, taking pity on the sorrows of the [Children of Ilúvatar](/wiki/Children_of_Ilúvatar) and lifting out of despair those who listened to him.
 
-That peaceful period was known as the [Watchful Peace](../W/Watchful_Peace.md) and lasted for almost four hundred years. However, the Nazgûl had used this period to prepare for Sauron's return, which occurred in [2460](../T/Third_Age_2460.md).<sup id="cite_ref-ThirdAge_10-3" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> Realising the returning evil, the [Wise](../W/Wise.md) formed the [White Council](../W/White_Council.md) three years later. [Galadriel](Galadriel.md), bearer of one of the Three Elven Rings and mighty among the Eldar, wished Gandalf to be the chief of the Council, but he refused the position wishing to set down no roots and to maintain his independence; Saruman took this place because of his vast knowledge.<sup id="cite_ref-Rings_13-2" class="reference"><a href="#cite_note-Rings-13">[13]</a></sup>
+> Reference: ===Third Age===
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Miriam_Ellis_-_The_Long_Winter,_1158_-_Gandalf_Helps_the_Hobbits.jpeg.md"><img src="https://tolkiengateway.net/w/images/thumb/f/f5/Miriam_Ellis_-_The_Long_Winter%2C_1158_-_Gandalf_Helps_the_Hobbits.jpeg/250px-Miriam_Ellis_-_The_Long_Winter%2C_1158_-_Gandalf_Helps_the_Hobbits.jpeg" decoding="async" loading="lazy" width="250" height="208" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f5/Miriam_Ellis_-_The_Long_Winter%2C_1158_-_Gandalf_Helps_the_Hobbits.jpeg/375px-Miriam_Ellis_-_The_Long_Winter%2C_1158_-_Gandalf_Helps_the_Hobbits.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/f/f5/Miriam_Ellis_-_The_Long_Winter%2C_1158_-_Gandalf_Helps_the_Hobbits.jpeg/500px-Miriam_Ellis_-_The_Long_Winter%2C_1158_-_Gandalf_Helps_the_Hobbits.jpeg 2x" data-file-width="1000" data-file-height="832"/></a><figcaption><i><a href="../L/Long_Winter.md" title="Long Winter">The Long Winter</a>, <a href="../T/Third_Age_2758.md" title="Third Age 2758">1158</a>: Gandalf Helps the <a href="../H/Hobbits.md" title="Hobbits">Hobbits</a></i> by <a href="../M/Miriam_Ellis.md" title="Miriam Ellis">Miriam Ellis</a></figcaption></figure>
+#### Arrival in Middle-earth
 
-During his wanderings in [Eriador](../E/Eriador.md), Gandalf met and befriended the isolated and secretive people of the [Hobbits](../H/Hobbits.md) in their country, [The Shire](../T/The_Shire.md). During the [Long Winter](../L/Long_Winter.md) of [2758](../T/Third_Age_2758.md) Gandalf came to their aid.<sup id="cite_ref-ThirdAge_10-4" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> It was then when he witnessed and admired the pity and courage the humble Hobbits reserved in their hearts.<sup id="cite_ref-Erebor_14-0" class="reference"><a href="#cite_note-Erebor-14">[14]</a></sup>
+During the [Third Age](/wiki/Third_Age), while [Sauron's](/wiki/Sauron) 'dark spirit of malice' was increasing over [Middle-earth](/wiki/Middle-earth), the Valar chose the [Istari](/wiki/Istari), missionaries from among the Maiar, to go to Middle-earth and help the [peoples](/wiki/Portal:Characters). [Manwë](/wiki/Manwë) selected Olórin, who, at first, did not wish to go, as he feared Sauron. However, Manwë said that it was all the more reason why he should go.<ref name="Istari">{{UT|13}}
 
-When King [Thráin II](../T/Thráin.md), a dwarf of the royal line of [Lonely Mountain](../L/Lonely_Mountain.md), disappeared on a journey to [Erebor](../E/Erebor.md), Gandalf looked for him. At some point after [2845](../T/Third_Age_2845.md) he entered the abandoned city of Khazad-dûm. After his vain search, the Wizard exited through the [Doors of Durin](../D/Doors_of_Durin.md); however this experience did not help him know how to open the doors from the outside.<sup id="cite_ref-journey_15-0" class="reference"><a href="#cite_note-journey-15">[15]</a></sup>
+Furthermore, [the One Ring](/wiki/the_One_Ring), the location of much of Sauron's power, presumably still existed somewhere in Middle-earth.
 
-In [2850](../T/Third_Age_2850.md), his quest led him once more to Dol Guldur, this time in secrecy.<sup id="cite_ref-ThirdAge_10-5" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> He found Thráin in the dungeons, who gave the Wizard his last possessions, the [map](../T/Thrór's_Map.md) and key to Erebor.<sup id="cite_ref-Durin_16-0" class="reference"><a href="#cite_note-Durin-16">[16]</a></sup> Most importantly, Gandalf found that the Necromancer was no Nazgûl, but was Sauron himself, and he had taken [the last](../R/Ring_of_Thrór.md) of the [Seven Rings](../S/Seven_Rings.md) from the Dwarf King. Sauron was gathering the remaining [Rings of Power](../R/Rings_of_Power.md) and possibly searching for his lost [One Ring](../T/The_One_Ring.md).
+Olórin submitted to the will of Manwë and departed from Valinor for [Mithlond](/wiki/Mithlond) in the year {{TA|1000}}.
 
-Gandalf escaped Dol Guldur and returned to the White Council.<sup id="cite_ref-Rings_13-3" class="reference"><a href="#cite_note-Rings-13">[13]</a></sup> After relating his discoveries, he urged the council to attack Sauron while the One Ring was still lost and Sauron's power immature. But Saruman said that it was better to watch and wait, and that the One Ring had long ago rolled from [Anduin](../A/Anduin.md) to the Sea.<sup id="cite_ref-Rings_13-4" class="reference"><a href="#cite_note-Rings-13">[13]</a></sup> The majority of the council agreed with Saruman. [Elrond](../E/Elrond.md) Half-elven, a powerful member of the council, later privately told Gandalf he had a foreboding that the Ring would be found, and that the war to end the [Age](../A/Ages.md) was coming. Indeed, he added, he feared that it would end in darkness and despair. Gandalf encouraged him, saying there were many "strange chances," and that, "*help oft shall come from the hands of the weak when the Wise falter*".<sup id="cite_ref-Rings_13-5" class="reference"><a href="#cite_note-Rings-13">[13]</a></sup> Gandalf did not yet realise that Saruman now wanted the Ring for himself and was secretly searching for it along the banks of the river Anduin.
+> Reference: He arrived shortly after two other Istari, [Curumo](/wiki/Curumo) and [Aiwendil](/wiki/Aiwendil), at about the same time the [Necromancer](/wiki/Necromancer) appeared in [Mirkwood](/wiki/Mirkwood). Like the other Wizards, he took the shape of an old man. He was robed in grey.
 
-#### Quest for Erebor {#Quest_for_Erebor}
+At Mithlond, he was welcomed by [Círdan](/wiki/Círdan) the shipwright, who possessed [Narya](/wiki/Narya), one of the [Three](/wiki/Three_Rings) Elven [Rings of Power](/wiki/Rings_of_Power). Círdan divined in Olórin a sense of strength and power despite his appearance as a bent and aged old man. Círdan gave Narya to Olórin with a prediction of his future struggles with evil, and a promise that it would support and aid him in his labours. Then Círdan said "*But as for me, my heart is with the [Sea](/wiki/Belegaer), and I will dwell by the grey shores until the last ship sails. I will await you.*"<ref name="ThirdAge">{{App|B2}}
 
-Gandalf would visit the Shire occasionally and participate in the [Midsummer](../M/Midsummer.md)-eve parties of the [Old Took](../O/Old_Took.md) where he impressed young Hobbits with his fireworks, and his stories about [Dragons](../D/Dragons.md), [Goblins](../O/Orcs.md#Orcs_and_Goblins) and princesses.<sup id="cite_ref-Erebor_14-1" class="reference"><a href="#cite_note-Erebor-14">[14]</a></sup> He was thus known to be "responsible for so many quiet lads and lasses going off into the Blue for mad adventures". He also met a relatively adventurous Hobbit named [Bilbo Baggins](../B/Bilbo_Baggins.md) although he was far from "adventuresome."<sup id="cite_ref-Party_3-1" class="reference"><a href="#cite_note-Party-3">[3]</a></sup>
+[thumb|*Gandalf the Grey* by [[John Howe](/wiki/File:John_Howe_-_Gandalf_the_Grey.jpg)]]
 
-Gandalf was concerned about the weak state of the North. [Smaug](../S/Smaug.md) the [Dragon](../D/Dragons.md) had destroyed both the [Kingdom under the Mountain](../K/Kingdom_under_the_Mountain.md) and the town of [Dale](../D/Dale.md), and Gandalf feared that [Sauron](../S/Sauron.md) might use the desolation around Erebor to regain the northern passes in the mountains and the old lands of Angmar. Gandalf knew that exiled Dwarf [King of Durin's Folk](../K/King_of_Durin's_Folk~7047.md) [Thorin Oakenshield](../T/Thorin_Oakenshield.md) planned to battle against Smaug, but he knew that it would not be enough. In [2941](../T/Third_Age_2941.md),<sup id="cite_ref-ThirdAge_10-6" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> while staying the night in [Bree](../B/Bree.md), Gandalf happened across the Dwarf King.<sup id="cite_ref-Erebor_14-2" class="reference"><a href="#cite_note-Erebor-14">[14]</a></sup> Thorin initiated conversation; he had been having a strange feeling urging him to seek Gandalf. Gandalf was intrigued, for he had thought to seek Thorin as well. They found they were taking the same road for a while (Thorin passing through [the Shire](../T/The_Shire.md) on his way to the [Ered Luin](../B/Blue_Mountains.md)), and they agreed to travel together. Thorin wanted advice, and Gandalf in turn wanted to discuss the Dragon Smaug with Thorin.
+Gandalf then began his sojourn in Middle-earth, going about as a wanderer and counsellor. Unlike Saruman, Gandalf did not take up a single permanent residence. Gandalf never went to the [east](/wiki/east)
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/D/David_T._Wenzel_-_Good_Morning_Mr._Baggins.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/b5/David_T._Wenzel_-_Good_Morning_Mr._Baggins.jpg/300px-David_T._Wenzel_-_Good_Morning_Mr._Baggins.jpg" decoding="async" loading="lazy" width="300" height="446" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/b/b5/David_T._Wenzel_-_Good_Morning_Mr._Baggins.jpg 1.5x" data-file-width="336" data-file-height="500"/></a><figcaption><i>Good Morning Mr. Baggins</i> by <a href="../D/David_T._Wenzel.md" title="David T. Wenzel">David T. Wenzel</a></figcaption></figure>
+> Reference: {{TT|Window}}, p. 670
 
-Ultimately, Gandalf concocted a plan wherein Thorin could destroy Smaug and recover his family fortune, albeit with a "burglar" of Gandalf's own choosing. Gandalf had a feeling that a Hobbit should be involved, and he remembered Bilbo Baggins. At first he found only [Holman Cotton](../H/Holman_Cotton.md) as Bilbo had left on the occasion of the [Elven new year](../Y/Yestare.md), something that persuaded Gandalf that Bilbo was the right person for the job.<sup id="cite_ref-Erebor_14-3" class="reference"><a href="#cite_note-Erebor-14">[14]</a></sup> He visited Bilbo later, bringing along the kinsmen of Thorin.<sup id="cite_ref-Party_3-2" class="reference"><a href="#cite_note-Party-3">[3]</a></sup> In the end Gandalf convinced the reluctant Baggins to become a burglar for Thorin.
+and apparently restricted his activities to the [Westlands](/wiki/Westlands) of Middle-earth, where the remnants of the [Dúnedain](/wiki/Dúnedain) and the [Eldar](/wiki/Eldar) remained to oppose Sauron. He was known by many names during the long years he remained in Middle-earth: Elves named him *Mithrandir*, the Grey Pilgrim, while the men of [Arnor](/wiki/Arnor) named him **Gandalf**, which became his most common name. He was also known as *Incánus* in the south, and *Tharkûn* to the [Dwarves](/wiki/Dwarves).
 
-Gandalf accompanied [Thorin and Company](../T/Thorin_and_Company.md) to [Rivendell](../R/Rivendell.md). Gandalf saved them from a trio of [Stone-trolls](../S/Stone-trolls.md), and later obtained the legendary sword [Glamdring](Glamdring.md) from their [Troll](../T/Trolls.md)-hoard; Gandalf bore it thenceforth.<sup id="cite_ref-Mutton_17-0" class="reference"><a href="#cite_note-Mutton-17">[17]</a></sup> He also helped Thorin and Company through the [Misty Mountains](../M/Misty_Mountains.md). When they unknowingly camped in the [Front Porch](../F/Front_Porch.md) of the [Goblin-town](Goblin-town.md), the Goblins captured the whole company except Gandalf, who surprised them much later by killing the [Great Goblin](Great_Goblin.md) and then rescuing the Dwarves and leading them to the exit.<sup id="cite_ref-Hill_18-0" class="reference"><a href="#cite_note-Hill-18">[18]</a></sup> It was during this time that Bilbo obtained a "magic ring".<sup id="cite_ref-Riddles_19-0" class="reference"><a href="#cite_note-Riddles-19">[19]</a></sup> The hobbit initially claimed he "won" it from the creature "[Gollum](Gollum.md)" while the company was under the Misty Mountains,<sup id="cite_ref-Pan_20-0" class="reference"><a href="#cite_note-Pan-20">[20]</a></sup> and he kept it secret from Gandalf for some time.
+> Reference: A legend says that Gandalf was given the [Elfstone](/wiki/Elfstone) of [Eärendil](/wiki/Eärendil) by [Yavanna](/wiki/Yavanna) to bring to the peoples of Middle-earth; this was to be a token that the Valar had not forsaken them. He gave it to [Galadriel](/wiki/Galadriel), who "dwelt now under the trees of Greenwood the Great"<ref>{{UT|Elessar}}, p. 255
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/D/Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/6/60/Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg/300px-Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg" decoding="async" loading="lazy" width="300" height="279" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/6/60/Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg/450px-Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/6/60/Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg/600px-Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg 2x" data-file-width="1195" data-file-height="1111"/></a><figcaption><i>The Lord of the Eagles</i> by <a href="../D/Darrell_Sweet.md" title="Darrell Sweet">Darrell Sweet</a></figcaption></figure>
+, and he remarked prophetically that she would in turn pass it to an individual who would also be called [Elessar](/wiki/Aragorn).
 
-On their escape out, the Company was saved by the [Eagles](../E/Eagles.md) of the Misty Mountains; Gandalf once had healed the [Great Eagle](Great_Eagle.md) from a poisoned wound,<sup id="cite_ref-Pan_20-1" class="reference"><a href="#cite_note-Pan-20">[20]</a></sup> and thenceforth they became friends. The Eagles picked them up and flew them to their eyrie. The next day, they dropped them to the other side of the Mountains.<sup id="cite_ref-Pan_20-2" class="reference"><a href="#cite_note-Pan-20">[20]</a></sup>
+> Reference: {{UT|6}}
 
-Gandalf then sought the hospitality of [Beorn](../B/Beorn.md), persuading him to welcome and host the whole Company in his [hall](../B/Beorn's_Hall.md). But then he left the quest prior to its completion; after leading the Company to the outskirts of the [Forest Gate](../F/Forest_Gate.md), he gave them some final advice (but little did he know that the lands had changed by then) before they entered [Mirkwood](../M/Mirkwood.md), and went to attend other obligations.<sup id="cite_ref-21" class="reference"><a href="#cite_note-21">[21]</a></sup> The [White Council](../W/White_Council.md) had met under the gravest of circumstances: Sauron's vast power was returning, even without his Ring. Gandalf at last convinced the Council to attack Dol Guldur, to which even Saruman agreed (as by now he feared Sauron as a rival, and wished to delay his search for the Ring). Gandalf joined his peers in assailing [Dol Guldur](../D/Dol_Guldur.md), ridding [Mirkwood](../M/Mirkwood.md) of the Necromancer's presence, who fled to [Mordor](../M/Mordor.md).<sup id="cite_ref-ThirdAge_10-7" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> When he was about to finish his task, news about what happened to Thorin's Company in Mirkwood reached him, and he realised that the instructions he gave them did not help; they had lost their way, and then vanished from the imprisonment of the [Wood-elves](../S/Silvan_Elves.md), who had captured them. He was anxious to get back to them as soon as possible.<sup id="cite_ref-22" class="reference"><a href="#cite_note-22">[22]</a></sup>
+It is said that only the Wise, who are now gone, could attest to the truth of this conversation.
 
-Meanwhile Thorin's quest was successful: Erebor was retaken and Smaug was killed,<sup id="cite_ref-Fire_23-0" class="reference"><a href="#cite_note-Fire-23">[23]</a></sup> but when Gandalf finally arrived to the area, he found the [Dwarves of Erebor](../D/Dwarves_of_Erebor.md) and [the Iron Hills](../D/Dwarves_of_the_Iron_Hills.md) preparing for an attack by the [Lake-men](../L/Lake-men.md) and the [Elves of Mirkwood](../E/Elves_of_Mirkwood.md). He was with [Bard](../B/Bard.md) and [Thranduil](../T/Thranduil.md) and revealed his presence trying to reason with Thorin. When the attack was beginning, Gandalf halted them, to warn that the [Orcs](../O/Orcs.md) and [Wargs](../W/Wargs.md) were coming to claim the treasure. He invited [Dáin Ironfoot](../D/Dáin_Ironfoot.md) for council, and soon Dwarves, Elves and Men formed an alliance, and defeated the [Orcs of the Misty Mountains](../O/Orcs_of_the_Misty_Mountains.md) in the [Battle of Five Armies](../B/Battle_of_Five_Armies.md).<sup id="cite_ref-Burst_24-0" class="reference"><a href="#cite_note-Burst-24">[24]</a></sup>
+> Reference: {{UT|Elessar}}, p. 268
 
-King Thorin was mortally wounded and after his funeral and the reestablishment of Erebor under Dáin, Bilbo and Gandalf left Erebor for the Shire; on the way, they celebrated [Yule](../Y/Yule.md) at Beorn's, and then returned to Rivendell, where Gandalf discussed with [Elrond](../E/Elrond.md) the events of Dol Guldur and the Lonely Mountain. Gandalf had accomplished his immediate goal, which was to destroy Smaug, who could have been used to disastrous effect by Sauron. A large number of Orcs and Wargs also were killed in the North, removing threats to Rivendell and Lothlórien.<sup id="cite_ref-Erebor_14-4" class="reference"><a href="#cite_note-Erebor-14">[14]</a></sup> But they both agreed that it would be better if the Necromancer were banished from the world altogether.<sup id="cite_ref-H19_25-0" class="reference"><a href="#cite_note-H19-25">[25]</a></sup>
+#### Early vigilance
 
-As Gandalf and Bilbo passed by the site of their former encounter with the stone-trolls, they recovered the gold of the troll-hoard they had buried.<sup id="cite_ref-H19_25-1" class="reference"><a href="#cite_note-H19-25">[25]</a></sup>
+Around {{TA|1100}},
 
-Gandalf was amazed by the hobbit; until then he had paid no attention to hobbits and knew little of them. For the rest of his sojourn in Middle-earth, Gandalf took a special interest in hobbits, and particularly in the Baggins family. [Years later](../T/Third_Age_2949.md), he and Balin paid a visit to Bilbo, discussing the news from Erebor and Dale.<sup id="cite_ref-ThirdAge_10-8" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup><sup id="cite_ref-H19_25-2" class="reference"><a href="#cite_note-H19-25">[25]</a></sup>
+> Reference: the Istari and the Eldar discovered that some evil entity resided at [Dol Guldur](/wiki/Dol_Guldur) in Mirkwood. Dark shapes moved in the forest and evil began to multiply in the woods. Some thought a [Nazgûl](/wiki/Nazgûl) had returned to torment the world, or some new evil was arising.  Gandalf was unsure, and feared that perhaps Sauron himself might have returned.<ref name="Rings">{{S|Rings}}
 
-#### Return of the Shadow {#Return_of_the_Shadow}
+[thumb|left|*Pass the Doors of Dol Guldur* by [[John Howe](/wiki/File:John_Howe_-_Pass_the_Doors_of_Dol_Guldur.jpg)]]
 
-Despite the Council's hopes, Sauron was not weakened by this attack. He had foreseen the move that drove him from Mirkwood, and his retreat was but a feint. Ten years after the attack, Sauron declared himself openly in Mordor in [2951](../T/Third_Age_2951.md) and rebuilt [Barad-dûr](../B/Barad-dûr.md). The White Council met for one last time in [2953](../T/Third_Age_2953.md) to debate about the [Rings of Power](../R/Rings_of_Power.md). Saruman quieted his peers, claiming to have knowledge that the One Ring was lost in the [Belegaer](../B/Belegaer.md). After their meeting, Saruman, jealous and afraid of Gandalf, set spies to watch all his movements; this would affect the peaceful Hobbits, as from this, Saruman discovered their existence and noted Gandalf's interest in the Shire. As a result, he started sending agents to [Bree](../B/Bree.md) and the [Southfarthing](../S/Southfarthing.md).<sup id="cite_ref-ThirdAge_10-9" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup>
+Over the next two hundred years the evil continued to grow, as well as the source directing it. [Orcs](/wiki/Orcs) were multiplying in the [Misty Mountains](/wiki/Misty_Mountains) and elsewhere. The [Witch-king](/wiki/Witch-king), the mightiest of the Nazgûl, had built a fortress in [Angmar](/wiki/Angmar) in the Northern wastelands and waged unending war against the Kingdom of [Arnor](/wiki/Arnor). Meanwhile [Moria](/wiki/Moria) and [Minas Ithil](/wiki/Minas_Ithil) fell under a shadow, while other wars, plagues, and catastrophes occurred across Middle-earth. Gandalf went to Dol Guldur in {{TA|2063|n}} to discover its secret.
 
-[Gollum](Gollum.md) had come to Gandalf's knowledge, having left his hideout. He was looking for the thief of his ring: Bilbo. The [Elves of Mirkwood](../E/Elves_of_Mirkwood.md) had informed Gandalf that Gollum was traversing the forest. Then, coinciding with Sauron's declaration, Gollum apparently turned towards [Mordor](../M/Mordor.md) and was lost. Gandalf neglected the matter because he "had much else to think of at that time" and still trusted Saruman's knowledge. Later, Gandalf would regret this.<sup id="cite_ref-shadow_26-0" class="reference"><a href="#cite_note-shadow-26">[26]</a></sup>
+> Reference: An entity known only as the '[Necromancer](/wiki/Necromancer)' fled before him, preventing Gandalf from identifying him.<ref name="Rings" /> After Gandalf's incursion, the evil there seemed to desist, and its absence allowed for some centuries of calmness.
 
-Meanwhile, Sauron began reassembling his forces for the final blow against the West. [Easterlings](../E/Easterlings.md) from [Khand](../K/Khand.md) and beyond the [Sea of Rhûn](../S/Sea_of_Rhûn.md), joined by men from [Harad](../H/Harad.md) reinforced his stronghold in [Mordor](../M/Mordor.md); Orcs, trolls, and other foul beasts were multiplying while his minions were searching the Anduin for any sign of his precious One Ring.
+That peaceful period was known as the [Watchful Peace](/wiki/Watchful_Peace) and lasted for almost four hundred years. However, the Nazgûl had used this period to prepare for Sauron's return, which occurred in {{TA|2460|n}}.<ref name="ThirdAge" /> Realising the returning evil, the [Wise](/wiki/Wise) formed the [White Council](/wiki/White_Council) three years later. [Galadriel](/wiki/Galadriel), bearer of one of the Three Elven Rings and mighty among the Eldar, wished Gandalf to be the chief of the Council, but he refused the position, wishing to set down no roots and to maintain his independence; Saruman took this place because of his vast knowledge.<ref name="Rings" />
 
-Gandalf met [Aragorn](../A/Aragorn.md), the hidden [Heir of Isildur](../H/Heir_of_Isildur.md) in [2956](../T/Third_Age_2956.md), and soon became friends with him.<sup id="cite_ref-ThirdAge_10-10" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> From that point on, Aragorn and Gandalf often worked together towards a common end - the defeat of Sauron.
+[thumb|250px|left|*[[Long Winter|The Long Winter](/wiki/File:Miriam_Ellis_-_The_Long_Winter,_1158_-_Gandalf_Helps_the_Hobbits.jpeg), [1158](/wiki/Third_Age_2758): Gandalf Helps the [Hobbits](/wiki/Hobbits)* by [Miriam Ellis](/wiki/Miriam_Ellis)]]
 
-He visited [Minas Tirith](../M/Minas_Tirith.md) and was welcomed by [Faramir](../F/Faramir.md), the son of the [Ruling Steward](../R/Ruling_Steward.md) [Denethor](../D/Denethor.md), and taught him from his wisdom. This displeased Denethor, who didn't trust Gandalf.<sup id="cite_ref-27" class="reference"><a href="#cite_note-27">[27]</a></sup>
+During his wanderings in [Eriador](/wiki/Eriador), Gandalf met and befriended the isolated and secretive people of the [Hobbits](/wiki/Hobbits) in their country, [the Shire](/wiki/the_Shire). During the [Long Winter](/wiki/Long_Winter) of {{TA|2758|n}} Gandalf came to their aid.<ref name="ThirdAge" /> It was then that he witnessed and admired the pity and courage the humble Hobbits held in their hearts.<ref name="Erebor" />
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Michele_Mantoani_-_Gandalf.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/c/c8/Michele_Mantoani_-_Gandalf.jpg/300px-Michele_Mantoani_-_Gandalf.jpg" decoding="async" loading="lazy" width="300" height="389" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c8/Michele_Mantoani_-_Gandalf.jpg/450px-Michele_Mantoani_-_Gandalf.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/c8/Michele_Mantoani_-_Gandalf.jpg/600px-Michele_Mantoani_-_Gandalf.jpg 2x" data-file-width="1920" data-file-height="2489"/></a><figcaption><i>Gandalf</i> by <a href="../../category/I/Images_by_Michele_Mantoani.md" title="Category:Images by Michele Mantoani">Michele Mantoani</a></figcaption></figure>
+When King [Thráin II](/wiki/Thráin), a Dwarf of the royal line of the [Lonely Mountain](/wiki/Lonely_Mountain), disappeared on a journey to [Erebor](/wiki/Erebor), Gandalf looked for him. At some point after {{TA|2845|n}} he entered the abandoned city of Khazad-dûm. After his vain search, the Wizard exited through the [Doors of Durin](/wiki/Doors_of_Durin); however, this experience did not help him know how to open the doors from the outside.<ref name="journey">{{FR|Journey}}
 
-During this period Gandalf visited the Shire frequently, especially his friend Bilbo Baggins, and his younger cousin, [Frodo Baggins](../F/Frodo_Baggins.md). He noted Bilbo's unusual youthfulness, despite his advancing age; the suspicious "[magic ring](../T/The_One_Ring.md)" that Bilbo had acquired during his adventure began to weigh on his mind. Gandalf recalled the deceit Bilbo used in originally claiming it for his own — Bilbo had later admitted to stealing it from [Gollum](Gollum.md). Gandalf could see that Bilbo was very preoccupied with the ring. Such un-hobbitlike behaviour aroused his suspicions. In [3001](../T/Third_Age_3001.md) he organised [Bilbo's Farewell Party](../B/Bilbo's_Farewell_Party.md), and before leaving the Shire, he convinced Bilbo to leave the Ring for Frodo. He then emphatically warned Frodo not to use it; Gandalf had begun to suspect that the "magic ring" was indeed a [Ring of Power](../R/Ring_of_Power.md).<sup id="cite_ref-party_28-0" class="reference"><a href="#cite_note-party-28">[28]</a></sup> Around that time, Gandalf became unpopular in the Shire; he was blamed for Bilbo's disappearance, and was even accused of plotting with Frodo to get a hold on Bilbo's wealth.<sup id="cite_ref-shadow_26-1" class="reference"><a href="#cite_note-shadow-26">[26]</a></sup><sup id="cite_ref-party_28-1" class="reference"><a href="#cite_note-party-28">[28]</a></sup>
+In {{TA|2850|n}}, his quest led him once more to Dol Guldur, this time in secrecy.
 
-Gandalf was keen to find out more about Bilbo's ring, so he left the Shire,<sup id="cite_ref-party_28-2" class="reference"><a href="#cite_note-party-28">[28]</a></sup> and resumed his search for Gollum. In this, he sought the help of [Aragorn](../A/Aragorn.md). The [Rangers of the North](../R/Rangers_of_the_North.md) were put to guard the Shire more closely.<sup id="cite_ref-ThirdAge_10-11" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> Gandalf showed up only [three years later](../T/Third_Age_3004.md) to check on Frodo and the Shire, and continued for the next four years always turning up unexpectedly and disappearing before dawn. In [3009](../T/Third_Age_3009.md) he renewed the hunt for [Gollum](Gollum.md) with Aragorn, searching in the [vales of Anduin](../V/Vales_of_Anduin.md), [Mirkwood](../M/Mirkwood.md), [Rhovanion](../R/Rhovanion.md), and even to the edges of Mordor. The search lasted eight years, for Gandalf did not know that Gollum had been captured by Sauron.<sup id="cite_ref-ThirdAge_10-12" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> Gandalf regretted ignoring Gollum for so many years, as his trail had become cold, resulting in many dark and dangerous days for Gandalf.<sup id="cite_ref-shadow_26-2" class="reference"><a href="#cite_note-shadow-26">[26]</a></sup>
+> Reference: He found Thráin in the dungeons, who gave the Wizard his last possessions, the [map](/wiki/Thrór's_Map) and key to Erebor.<ref name="Durin">{{App|Durin}}
 
-Studying the records in [Minas Tirith](../M/Minas_Tirith.md), Gandalf found the [Scroll of Isildur](../S/Scroll_of_Isildur.md) in [3017](../T/Third_Age_3017.md), and from this, pieced together the missing history of the One Ring. On his way back to the Shire, he got word from the [Galadhrim](Galadhrim.md) that Aragorn had finally captured Gollum<sup id="cite_ref-ThirdAge_10-13" class="reference"><a href="#cite_note-ThirdAge-10">[10]</a></sup> and so he went to [Mirkwood](../M/Mirkwood.md) to meet him. For days he interrogated him in order to verify what he already knew. A great fear came over him when he learned that Gollum had been to [Barad-dûr](../B/Barad-dûr.md). Sauron had tortured Gollum and learned of the "magic ring", as well as the names "Shire" and "Baggins". The effects that Gandalf had seen on Gollum and Bilbo convinced him that Bilbo's Ring was not simply one of the [Rings of Power](../R/Rings_of_Power.md): it was the *[One Ruling Ring](../T/The_One_Ring.md)* of Sauron. Gandalf then returned in haste to the Shire.<sup id="cite_ref-shadow_26-3" class="reference"><a href="#cite_note-shadow-26">[26]</a></sup><sup id="cite_ref-council_29-0" class="reference"><a href="#cite_note-council-29">[29]</a></sup>
+Most importantly, Gandalf found that the Necromancer was no Nazgûl, but was Sauron himself, and he had taken [the last](/wiki/Ring_of_Thrór) of the [Seven Rings](/wiki/Seven_Rings) from the Dwarf King. Sauron was gathering the remaining [Rings of Power](/wiki/Rings_of_Power) and possibly searching for his lost [One Ring](/wiki/The_One_Ring).
 
-#### War of the Ring {#War_of_the_Ring}
+Gandalf escaped Dol Guldur and returned to the White Council.
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Alan_Lee_-_The_Shadow_of_the_Past.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/d/d5/Alan_Lee_-_The_Shadow_of_the_Past.jpg/300px-Alan_Lee_-_The_Shadow_of_the_Past.jpg" decoding="async" loading="lazy" width="300" height="491" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/d5/Alan_Lee_-_The_Shadow_of_the_Past.jpg/450px-Alan_Lee_-_The_Shadow_of_the_Past.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/d/d5/Alan_Lee_-_The_Shadow_of_the_Past.jpg/600px-Alan_Lee_-_The_Shadow_of_the_Past.jpg 2x" data-file-width="921" data-file-height="1507"/></a><figcaption><i>The Shadow of the Past</i> by <a href="../A/Alan_Lee.md" title="Alan Lee">Alan Lee</a></figcaption></figure>
+> Reference: After relating his discoveries, he urged the council to attack Sauron while the One Ring was still lost and Sauron's power immature. But Saruman said that it was better to watch and wait, and that the One Ring had long ago rolled from the [Anduin](/wiki/Anduin) to the Sea.<ref name="Rings" /> The majority of the council agreed with Saruman. [Elrond](/wiki/Elrond) Half-elven, a powerful member of the council, later privately told Gandalf he had a foreboding that the Ring would be found, and that the war to end the [Age](/wiki/Ages) was coming. Indeed, he added, he feared that it would end in darkness and despair. Gandalf encouraged him, saying there were many "strange chances," and that, "*help oft shall come from the hands of the weak when the Wise falter*".<ref name="Rings" /> Gandalf did not yet realise that Saruman now wanted the Ring for himself and was secretly searching for it along the banks of the river Anduin.
 
-Gandalf returned to the Shire on [12 April](../_/12_April.md) [T.A.](../T/Third_Age.md) [3018](../T/Third_Age_3018.md) and proved to Frodo that Bilbo's ring was the ancient [One Ring](../O/One_Ring.md) which the Dark Power of [Mordor](../M/Mordor.md) was looking for. He told Frodo that he gathered much of this information by interrogating the creature [Gollum](Gollum.md). Frodo exclaimed that Gollum should have been killed, however Gandalf speculated that perhaps Gollum would have a part to play before the end, and in any case, it was not for Frodo to decide who should live and who should die.<sup id="cite_ref-shadow_26-4" class="reference"><a href="#cite_note-shadow-26">[26]</a></sup>
+#### Quest for Erebor
 
-Gandalf suggested that he should leave the Shire soon and take the Ring to [Rivendell](../R/Rivendell.md). Frodo decided to leave on his next birthday, pretending to be moving to [Buckland](../B/Buckland.md), to which Gandalf agreed. The wizard stayed in the Shire for over two months,<sup id="cite_ref-three_30-0" class="reference"><a href="#cite_note-three-30">[30]</a></sup> during which time, on [1 May](../_/1_May.md) he went to [Sarn Ford](../S/Sarn_Ford.md) and met again Aragorn, informing him of Frodo's plans.<sup id="cite_ref-FR|Strider_31-0" class="reference"><a href="#cite_note-FR|Strider-31">[31]</a></sup> He had a sense of foreboding and heard [disturbing news about war](../S/Sauron's_attack_on_Osgiliath.md) in [Gondor](Gondor.md) and a [Black Shadow](../B/Black_Shadow.md).<sup id="cite_ref-council_29-1" class="reference"><a href="#cite_note-council-29">[29]</a></sup> He decided to leave for the South and left Frodo, promising to return for his birthday-farewell party in autumn, so that they would go to Rivendell together.<sup id="cite_ref-three_30-1" class="reference"><a href="#cite_note-three-30">[30]</a></sup>
+Gandalf would visit the Shire occasionally and participate in the [Midsummer](/wiki/Midsummer)-eve parties of the [Old Took](/wiki/Old_Took), where he impressed young Hobbits with his fireworks, and his stories about [Dragons](/wiki/Dragons), [Goblins](/wiki/Orcs#Orcs_and_goblins) and princesses.<ref name="Erebor" /> He was thus known to be "responsible for so many quiet lads and lasses going off into the Blue for mad adventures". He also met a relatively adventurous Hobbit named [Bilbo Baggins](/wiki/Bilbo_Baggins), although he was far from "adventuresome."<ref name="Party" />
 
-He wandered around [Eriador](../E/Eriador.md) hearing news from the refugees who had a fear they could not speak about, until he met [Radagast](../R/Radagast.md) who brought a message from [Saruman](../S/Saruman.md) that he must seek him at once, and a warning that the [Ringwraiths](../R/Ringwraiths.md) were looking for the Shire.<sup id="cite_ref-council_29-2" class="reference"><a href="#cite_note-council-29">[29]</a></sup> Gandalf went to [the Prancing Pony](../T/The_Prancing_Pony.md) at [Bree](../B/Bree.md). Believing that he would not be able to return to Frodo in time, he wrote [a letter](Gandalf's_letter.md),<sup id="cite_ref-council_29-3" class="reference"><a href="#cite_note-council-29">[29]</a></sup> urging him to move as soon as possible for Rivendell, and seek someone named "Strider", whose real name was Aragorn, with a [riddle](../R/Riddle_of_Strider.md) to identify him; Gandalf would then try to catch up with them when he could. He instructed [Barliman Butterbur](../B/Barliman_Butterbur.md) to send the letter to [Hobbiton](../H/Hobbiton.md) and to expect a Mr. [Baggins](../B/Baggins.md) to arrive at the inn under the name of "[Mr. Underhill](../M/Mr._Underhill.md)". He left the inn, but Barliman would forget to send the letter.<sup id="cite_ref-FR|Strider_31-1" class="reference"><a href="#cite_note-FR|Strider-31">[31]</a></sup>
+Gandalf was concerned about the weak state of the North. [Smaug](/wiki/Smaug) the [Dragon](/wiki/Dragons) had destroyed both the [Kingdom under the Mountain](/wiki/Kingdom_under_the_Mountain) and the town of [Dale](/wiki/Dale), and Gandalf feared that [Sauron](/wiki/Sauron) might use the desolation around Erebor to regain the northern passes in the mountains and the old lands of Angmar. Gandalf knew that exiled Dwarf [King of Durin's Folk](/wiki/King_of_Durin's_Folk) [Thorin Oakenshield](/wiki/Thorin_Oakenshield) planned to battle against Smaug, but he knew that it would not be enough. In {{TA|2941|n}},<ref name="ThirdAge" /> while staying the night in [Bree](/wiki/Bree), Gandalf happened across the Dwarf King.<ref name="Erebor">{{UT|Erebor}}
 
-##### Treachery of Saruman {#Treachery_of_Saruman}
+Thorin initiated conversation; he had been having a strange feeling urging him to seek Gandalf. Gandalf was intrigued, for he had thought to seek Thorin as well. They found they were taking the same road for a while (Thorin passing through [the Shire](/wiki/the_Shire) on his way to the [Ered Luin](/wiki/Blue_Mountains)), and they agreed to travel together. Thorin wanted advice, and Gandalf in turn wanted to discuss the Dragon Smaug with Thorin.
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Gandalf_Escapes_Upon_Gwaihir.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/e/ea/Ted_Nasmith_-_Gandalf_Escapes_Upon_Gwaihir.jpg/300px-Ted_Nasmith_-_Gandalf_Escapes_Upon_Gwaihir.jpg" decoding="async" loading="lazy" width="300" height="408" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/e/ea/Ted_Nasmith_-_Gandalf_Escapes_Upon_Gwaihir.jpg 1.5x" data-file-width="331" data-file-height="450"/></a><figcaption><i>Gandalf Escapes Upon Gwaihir</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|*Good Morning Mr. Baggins* by [[David T. Wenzel](/wiki/File:David_T._Wenzel_-_Good_Morning_Mr._Baggins.jpg)]]
 
-Soon thereafter, Gandalf arrived at Isengard. At their meeting, Saruman at last revealed his desire for the One Ring.<sup id="cite_ref-council_29-4" class="reference"><a href="#cite_note-council-29">[29]</a></sup> He offered to his "*old friend and helper*" that they take the Ring for themselves and seize power from Sauron. Gandalf rejected this with horror, and was imprisoned by Saruman on the pinnacle of [Orthanc](../O/Orthanc.md). [Gwaihir](Gwaihir.md), chief of the Eagles, soon arrived and helped Gandalf escape.<sup id="cite_ref-council_29-5" class="reference"><a href="#cite_note-council-29">[29]</a></sup> Gandalf knew he needed to return quickly to the Shire, as Frodo (and the Ring) were in grave danger from both Sauron's Nazgûl and Saruman's treacherous desire for the Ring.
+Ultimately, Gandalf concocted a plan wherein Thorin could destroy Smaug and recover his family fortune, albeit with a "burglar" of Gandalf's own choosing.  Gandalf had a feeling that a Hobbit should be involved, and he remembered Bilbo Baggins. At first he found only [Holman Cotton](/wiki/Holman_Cotton) as Bilbo had left on the occasion of the [Elven new year](/wiki/Yestare), something that persuaded Gandalf that Bilbo was the right person for the job.
 
-Gandalf hurriedly went to [Rohan](../R/Rohan.md), desiring to find a strong steed; there he obtained [Shadowfax](../S/Shadowfax.md) from King [Théoden](../T/Théoden.md), who later resented the gift.<sup id="cite_ref-council_29-6" class="reference"><a href="#cite_note-council-29">[29]</a></sup> This lord of horses and Gandalf forged a special bond, and Gandalf made quick use of Shadowfax's incredible strength and endurance.
+> Reference: He visited Bilbo later, bringing along the kinsmen of Thorin.<ref name="Party">{{H|Party}}
 
-Gandalf sped to the Shire. Fortunately, Frodo had already left the Shire without waiting for Gandalf,<sup id="cite_ref-council_29-7" class="reference"><a href="#cite_note-council-29">[29]</a></sup> and was seeking [Rivendell](../R/Rivendell.md). Upon his arrival, Gandalf learned that the Nazgûl, arrayed as [Black Riders](../N/Nazgûl.md), had been searching the area. Dismayed, he set out for Bree; Barliman apologised to Gandalf for forgetting to send the letter, and was worried that the hobbits had left with Strider, the suspicious [Ranger](../R/Rangers_of_the_North.md). But for Gandalf, this was a hope which far exceeded his expectations. After congratulating a puzzled Barliman, Gandalf slept the night at the inn and in the morning left for [Weathertop](../W/Weathertop.md), a high point in the region, to observe the surrounding area.<sup id="cite_ref-council_29-8" class="reference"><a href="#cite_note-council-29">[29]</a></sup>
+In the end Gandalf convinced the reluctant Baggins to become a burglar for Thorin.
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/E/Eric_Velhagen_-_Encounter_at_Amon_Sûl.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/0/05/Eric_Velhagen_-_Encounter_at_Amon_S%C3%BBl.jpg/250px-Eric_Velhagen_-_Encounter_at_Amon_S%C3%BBl.jpg" decoding="async" loading="lazy" width="250" height="157" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/05/Eric_Velhagen_-_Encounter_at_Amon_S%C3%BBl.jpg/375px-Eric_Velhagen_-_Encounter_at_Amon_S%C3%BBl.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/05/Eric_Velhagen_-_Encounter_at_Amon_S%C3%BBl.jpg/500px-Eric_Velhagen_-_Encounter_at_Amon_S%C3%BBl.jpg 2x" data-file-width="1800" data-file-height="1133"/></a><figcaption><i>Encounter at <a href="../W/Weathertop.md" title="Weathertop">Amon Sûl</a></i> by <a href="../E/Eric_Velhagen.md" title="Eric Velhagen">Eric Velhagen</a></figcaption></figure>
+Gandalf accompanied [Thorin and Company](/wiki/Thorin_and_Company) to [Rivendell](/wiki/Rivendell). Gandalf saved them from a trio of [Stone-trolls](/wiki/Stone-trolls), and later obtained the legendary sword [Glamdring](/wiki/Glamdring) from their [Troll](/wiki/Trolls)-hoard; Gandalf bore it thenceforth.
 
-There he was assaulted at night by the Nazgûl, but drove them off after a great battle of light and flame.<sup id="cite_ref-B3_32-0" class="reference"><a href="#cite_note-B3-32">[32]</a></sup> These phenomena were seen by Aragorn and the hobbits from afar, although they were unaware that Gandalf was involved.<sup id="cite_ref-33" class="reference"><a href="#cite_note-33">[33]</a></sup> Before leaving Weathertop, he marked some stones with the [certh](../C/Cirth.md) G for them to find. The next day he escaped to the north, followed by four Riders.<sup id="cite_ref-council_29-9" class="reference"><a href="#cite_note-council-29">[29]</a></sup>
+> Reference: {{H|Mutton}}
 
-He then went directly to Rivendell, arriving a few days sooner than [Aragorn](../A/Aragorn.md).<sup id="cite_ref-B3_32-1" class="reference"><a href="#cite_note-B3-32">[32]</a></sup> But when they arrived, Gandalf and Elrond joined their powers to cause a flood in [Bruinen](../B/Bruinen.md) to drown the Riders, allowing Frodo some time to reach Rivendell.<sup id="cite_ref-council_29-10" class="reference"><a href="#cite_note-council-29">[29]</a></sup> Then they welcomed Glorfindel, Aragorn and the hobbits upon their arrival. Frodo was sick with a [Morgul-wound](../M/Morgul-wound.md), but was still in possession of the Ring.
+He also helped Thorin and Company through the [Misty Mountains](/wiki/Misty_Mountains). When they unknowingly camped in the [Front Porch](/wiki/Front_Porch) of [Goblin-town](/wiki/Goblin-town), the Goblins captured the whole company except Gandalf, who surprised them much later by killing the [Great Goblin](/wiki/Great_Goblin) and then rescuing the Dwarves and leading them to the exit.
 
-##### Fellowship of the Ring {#Fellowship_of_the_Ring}
+> Reference: {{H|Hill}}
 
-Elrond called a [Council](../C/Council_of_Elrond.md) after Frodo was healed to consider the momentous decision of what would be done with the Ring. By chance, representatives of most of the free peoples were in Rivendell for various reasons. Elrond and Gandalf advised that the Ring should be destroyed in the fires of [Orodruin](../O/Orodruin.md), where it was made. Others dissented or objected, but they eventually submitted to Gandalf's plan. Ultimately, Elrond appointed the [Fellowship of the Ring](../F/Fellowship_of_the_Ring.md) as nine walkers, numerically set against Sauron's nine Nazgûl. The relatively small number reflected the realisation by Elrond and the other council members that the quest of Mount Doom would not rely upon strength of arms, but on stealth and good fortune. Gandalf was chosen to lead the company, which included [Aragorn](../A/Aragorn.md), [Boromir](../B/Boromir.md), [Legolas](../L/Legolas.md) the Elf, [Gimli](Gimli.md) the Dwarf, and the hobbits Frodo Baggins, who was named the [Ring-bearer](../R/Ring-bearer.md), and [Samwise Gamgee](../S/Samwise_Gamgee.md), [Peregrin Took](../P/Peregrin_Took.md), and [Meriadoc Brandybuck](../M/Meriadoc_Brandybuck.md).<sup id="cite_ref-council_29-11" class="reference"><a href="#cite_note-council-29">[29]</a></sup>
+It was during this time that Bilbo obtained a "magic ring".
 
-Several obstacles stood in the company's way. The vast [Misty Mountains](../M/Misty_Mountains.md) had to be crossed, for Gandalf was determined not to lead the company near [Isengard](../I/Isengard.md). Gandalf decided to take a southern route to the [Redhorn Pass](../R/Redhorn_Pass.md) and there to cross the [Misty Mountains](../M/Misty_Mountains.md) near [Caradhras](../C/Caradhras.md), thereby traversing the mountain range and avoiding Isengard.<sup id="cite_ref-The_Ring_Goes_South,_p._283_34-0" class="reference"><a href="#cite_note-The_Ring_Goes_South,_p._283-34">[34]</a></sup> When this attempt failed due to a terrible storm, he decided to take the Fellowship through the ruins of Moria, where the remains of the great Dwarven city of [Khazad-dûm](../M/Moria.md) were now a labyrinth of tunnels under the mountains. Others in the company were loath to enter the maze, as it was now the lair of orcs and something known only as "Durin's Bane".
+> Reference: {{H|Riddles}}
 
-At the [Doors of Durin](../D/Doors_of_Durin.md) on the west side of the mountains, Gandalf, after some delay, spoke the password and led the company into the dark. Having been in Moria on an earlier perilous errand, he was somewhat familiar with the underground passages. Eventually the party came to the [Chamber of Mazarbul](../C/Chamber_of_Mazarbul.md), where Gandalf read the [Book of Records](../B/Book_of_Mazarbul.md), which revealed the fate of [Balin](../B/Balin.md), the leader of an ill-fated attempt to re-colonise Moria. Soon after, the party was attacked by orcs, and forced to flee the chamber. By then, Gandalf was well aware of their location and he led the party quickly towards the eastern exit.
+The hobbit initially claimed he "won" it from the creature "[Gollum](/wiki/Gollum)" while the company was under the Misty Mountains,
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/f/f9/John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg/300px-John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg" decoding="async" loading="lazy" width="300" height="476" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f9/John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg/450px-John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg 1.5x, https://tolkiengateway.net/w/images/f/f9/John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg 2x" data-file-width="534" data-file-height="848"/></a><figcaption><i>Gandalf Falls with the Balrog</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+> Reference: {{H|Pan}}
 
-However, [Durin's Bane](../D/Durin's_Bane.md) caught up to the group at the [Bridge of Khazad-dûm](../B/Bridge_of_Khazad-dûm.md). Gandalf and Legolas immediately realised what it was: a [Balrog](../B/Balrogs.md) of [Morgoth](../M/Morgoth.md). Gandalf faced the demon and broke the bridge upon which they both stood, leaving the beast to fall into a seemingly bottomless chasm. But the Balrog's whip lashed out, and grasped Gandalf by the knees, causing him to fall into the pit. While falling, Gandalf shouted "Fly, you fools" and vanished into the abyss.<sup id="cite_ref-bridge_35-0" class="reference"><a href="#cite_note-bridge-35">[35]</a></sup>
+and he kept it secret from Gandalf for some time.
 
-Yet Gandalf did not die; he and the Balrog fought long in the bowels and deep places of [Arda](../A/Arda.md). After restless pursuit over the course of eight days, Gandalf and the beast finally came to the summit of the [Endless Stair](../E/Endless_Stair.md) upon the peak of [Celebdil](../C/Celebdil.md). There, he [fought the demon](../B/Battle_of_the_Peak.md) for two days and nights. The Balrog had burst into flame anew when it exited the stairs; ice, wind, and smoke swirled about them as they duelled. Gandalf used his last measure of strength to slay the Balrog, throwing him down the mountainside in ruin. Gandalf's spirit then left his body, having sacrificed himself to save the Fellowship.
+[thumb|*The Lord of the Eagles* by [[Darrell Sweet](/wiki/File:Darrell_Sweet_-_The_Lord_of_the_Eagles.jpg)]]
 
-##### Gandalf the White {#Gandalf_the_White}
+As they escaped, the Company was saved by the [Eagles](/wiki/Eagles) of the Misty Mountains; Gandalf once had healed the [Great Eagle](/wiki/Great_Eagle) from a poisoned wound,
 
-But Gandalf's spirit did not depart Middle-earth forever. As the only one of the five Istari to stay true to his errand, Olórin was sent back to mortal lands by [Eru](../I/Ilúvatar.md), and he became Gandalf once again. Yet, as he was now the sole emissary of the Valar to Middle-earth, he was granted the power to "reveal" more of his inner [Maiar](../M/Maiar.md) strength.<sup id="cite_ref-36" class="reference"><a href="#cite_note-36">[36]</a></sup> This naked power that lay within him was seldom used during the remainder of his time in Middle-earth, as his mission was essentially the same: to support and succour those who opposed Sauron. Nevertheless, when Gandalf's wrath was kindled his "unveiled" strength was such that few of Sauron's servants could withstand him.
+> Reference: and thenceforth they became friends. The Eagles picked them up and flew them to their eyrie. The next day, they dropped them to the other side of the Mountains.<ref name="Pan" />
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Gandalf_Returns.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/7/7e/Ted_Nasmith_-_Gandalf_Returns.jpg/300px-Ted_Nasmith_-_Gandalf_Returns.jpg" decoding="async" loading="lazy" width="300" height="286" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/7e/Ted_Nasmith_-_Gandalf_Returns.jpg/450px-Ted_Nasmith_-_Gandalf_Returns.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/7/7e/Ted_Nasmith_-_Gandalf_Returns.jpg/600px-Ted_Nasmith_-_Gandalf_Returns.jpg 2x" data-file-width="960" data-file-height="915"/></a><figcaption><i>Gandalf Returns</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+Gandalf then sought the hospitality of [Beorn](/wiki/Beorn), persuading him to welcome and host the whole Company in his [hall](/wiki/Beorn's_Hall). But then he left the quest prior to its completion; after leading the Company to the outskirts of the [Forest Gate](/wiki/Forest_Gate), he gave them some final advice (but little did he know that the lands had changed by then) before they entered [Mirkwood](/wiki/Mirkwood), and went to attend other obligations.<ref>{{H|Queer}}
 
-As he lay on the mountaintop, the great eagle [Gwaihir](Gwaihir.md) came up and bore him to [Lothlórien](../L/Lothlórien.md), where he was clothed and replenished, and given a new staff by [Galadriel](Galadriel.md). Gandalf soon learned that Frodo had left the Fellowship and was travelling to Mount Doom. As Frodo was beyond his assistance now, Gandalf promptly went south to [Fangorn Forest](../F/Fangorn_Forest.md), where he met the [Three Hunters](../T/Three_Hunters.md): [Aragorn](../A/Aragorn.md), [Legolas](../L/Legolas.md), and [Gimli](Gimli.md), and gave them messages from Galadriel. From them, he learned that Sam went with Frodo, and he was pleased with this.<sup id="cite_ref-TT_White_37-0" class="reference"><a href="#cite_note-TT_White-37">[37]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:496</sup> Then he called forth [Shadowfax](../S/Shadowfax.md), and rode with them to [Edoras](../E/Edoras.md). There he found that Saruman's spy [Gríma Wormtongue](Gríma.md) had deceived King [Théoden](../T/Théoden.md) into hopeless impotence. Gandalf quickly deposed Wormtongue and encouraged Théoden to ride west to war against [Saruman](../S/Saruman.md). By now, Gandalf was keenly aware that the great war to end the age was beginning; if Saruman conquered Rohan, then Gondor would be alone with enemies on all sides.
+The [White Council](/wiki/White_Council) had met under the gravest of circumstances: Sauron's vast power was returning, even without his Ring. Gandalf at last convinced the Council to attack Dol Guldur, to which even Saruman agreed (as by now he feared Sauron as a rival, and wished to delay his search for the Ring). Gandalf joined his peers in assailing [Dol Guldur](/wiki/Dol_Guldur), ridding [Mirkwood](/wiki/Mirkwood) of the Necromancer's presence, who fled to [Mordor](/wiki/Mordor).
 
-At Gandalf's encouragement, King Théoden went west to Helm's Deep where he was quickly besieged; Gandalf then searched for [Erkenbrand](../E/Erkenbrand.md) and the forces of the [Westfold](../W/Westfold.md), which he later found and led to the Deep, thus breaking the siege. Meanwhile, the [Ents](../E/Ents.md), along with the hobbits Merry and Pippin, moved against Saruman and sent [Huorns](../H/Huorns.md) against the orcs, resulting in the utter ruin of the outer walls of [Isengard](../I/Isengard.md) and the complete annihilation of Saruman's orcs. After the battle, Gandalf went to [Orthanc](../O/Orthanc.md) with Théoden, Aragorn, and a small group. There Saruman rejected Gandalf's offer of forgiveness with contempt. Gandalf then broke Saruman's staff and cast him from the Order and the Council.<sup id="cite_ref-TT_Voice_38-0" class="reference"><a href="#cite_note-TT_Voice-38">[38]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:583</sup> Gandalf imposed a strict watch on Isengard by the Ents and then advised King Théoden to ride to Gondor's defence as soon as possible. The wizard's mind had already turned to Gondor and the coming climactic battle in the east.
+> Reference: {{App|B2}}
 
-##### Siege of Minas Tirith {#Siege_of_Minas_Tirith}
+When he was about to finish his task, news about what happened to Thorin's Company in Mirkwood reached him, and he realised that the instructions he gave them did not help; they had lost their way, and then vanished from the imprisonment of the [Wood-elves](/wiki/Silvan_Elves), who had captured them. He was anxious to get back to them as soon as possible.
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/D/Donato_Giancola_-_The_White_Rider.jpeg.md"><img src="https://tolkiengateway.net/w/images/thumb/7/75/Donato_Giancola_-_The_White_Rider.jpeg/200px-Donato_Giancola_-_The_White_Rider.jpeg" decoding="async" loading="lazy" width="200" height="120" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/75/Donato_Giancola_-_The_White_Rider.jpeg/300px-Donato_Giancola_-_The_White_Rider.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/7/75/Donato_Giancola_-_The_White_Rider.jpeg/400px-Donato_Giancola_-_The_White_Rider.jpeg 2x" data-file-width="800" data-file-height="478"/></a><figcaption><i>The White Rider</i> by <a href="../D/Donato_Giancola.md" title="Donato Giancola">Donato Giancola</a></figcaption></figure>
+> Reference: {{H|Welcome}}
 
-As a 'reward' for Pippin, who had foolishly gazed into a [palantír](../P/Palantíri.md), Gandalf took the Hobbit with him to [Minas Tirith](../M/Minas_Tirith.md), the last bastion of the west. Soon after arriving, Gandalf confronted [Denethor II](../D/Denethor.md), the [Ruling Steward](../R/Ruling_Steward.md), and learned that he was near despair over the death of his eldest son, [Boromir](../B/Boromir.md). Pippin entered the Steward's service in payment of the debt that he and Merry owed: the death of Boromir. Ostensibly they were allies, but the Steward treated him with disrespect and suspicion. When [Faramir](../F/Faramir.md), the Steward's younger son, returned from [Osgiliath](../O/Osgiliath.md) and was attacked by Nazgûl, Gandalf upon Shadowfax drove them away by revealing the power within him. Later, Faramir told him that Frodo and Sam were still alive and headed towards Mordor.<sup id="cite_ref-RK_Siege_39-0" class="reference"><a href="#cite_note-RK_Siege-39">[39]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:812</sup>
+Meanwhile Thorin's quest was successful: Erebor was retaken and Smaug was killed,
 
-The city was soon besieged by a vast force from Mordor, led by the [Witch-king](../W/Witch-king.md). An ill-advised counterattack resulted in Faramir receiving a wound from a poisoned dart; he lay near death inside the Tower. Still, Gandalf encouraged the men of Minas Tirith to have hope, and dispelled the fear of the Ringwraiths by his very presence. But Sauron's catapults hurled flaming bolts upon the city; soon the first circle of the city burned unchecked. Denethor then lost all heart as the city burned and his only remaining son hovered near death. He abandoned his leadership of the city, and Gandalf then took it upon himself to direct the defence of the city. When the gigantic battering ram [Grond](<Grond_(battering_ram).md>) destroyed the ancient entrance to the city, Gandalf placed himself alone at the ruined gateway. The Witch-king then appeared in the midst of the blasted gate upon a black horse and threatened Gandalf with death; but Gandalf did not move — seated upon Shadowfax he defied the mightiest of Sauron's minions. However, the stand-off ended inconclusively, as the morning arrived along with the host of the Rohirrim. Hearing the horns of the [Riders of Rohan](../R/Riders_of_Rohan.md), the Witch-king departed.
+> Reference: {{H|Fire}}
+
+but when Gandalf finally arrived to the area, he found the [Dwarves of Erebor](/wiki/Dwarves_of_Erebor) and [the Iron Hills](/wiki/Dwarves_of_the_Iron_Hills) preparing for an attack by the [Lake-men](/wiki/Lake-men) and the [Elves of Mirkwood](/wiki/Elves_of_Mirkwood). He was with [Bard](/wiki/Bard) and [Thranduil](/wiki/Thranduil) and revealed his presence trying to reason with Thorin. When the attack was beginning, Gandalf halted them, to warn that the [Orcs](/wiki/Orcs) and [Wargs](/wiki/Wargs) were coming to claim the treasure. He invited [Dáin Ironfoot](/wiki/Dáin_Ironfoot) for council, and soon Dwarves, Elves and Men formed an alliance, and defeated the [Orcs of the Misty Mountains](/wiki/Orcs_of_the_Misty_Mountains) in the [Battle of Five Armies](/wiki/Battle_of_Five_Armies).
+
+> Reference: {{H|Burst}}
+
+King Thorin was mortally wounded and after his funeral and the reestablishment of Erebor under Dáin, Bilbo and Gandalf left Erebor for the Shire; on the way, they celebrated [Yule](/wiki/Yule) at Beorn's, and then returned to Rivendell, where Gandalf discussed with [Elrond](/wiki/Elrond) the events of Dol Guldur and the Lonely Mountain. Gandalf had accomplished his immediate goal, which was to destroy Smaug, who could have been used to disastrous effect by Sauron. A large number of Orcs and Wargs also were killed in the North, removing threats to Rivendell and Lothlórien.
+
+> Reference: But they both agreed that it would be better if the Necromancer were banished from the world altogether.<ref name="H19">{{H|19}}
+
+As Gandalf and Bilbo passed by the site of their former encounter with the stone-trolls, they recovered the gold of the troll-hoard they had buried.
+
+> Reference: Gandalf was amazed by the hobbit; until then he had paid no attention to hobbits and knew little of them. For the rest of his sojourn in Middle-earth, Gandalf took a special interest in hobbits, and particularly in the Baggins family. [Years later](/wiki/Third_Age_2949), he and Balin paid a visit to Bilbo, discussing the news from Erebor and Dale.<ref name="ThirdAge" /><ref name="H19" />
+
+#### Return of the Shadow
+
+Despite the Council's hopes, Sauron was not weakened by this attack. He had foreseen the move that drove him from Mirkwood, and his retreat was but a feint. Ten years after the attack, Sauron declared himself openly in Mordor in {{TA|2951|n}} and rebuilt [Barad-dûr](/wiki/Barad-dûr). The White Council met for one last time in {{TA|2953|n}} to debate about the [Rings of Power](/wiki/Rings_of_Power). Saruman quieted his peers, claiming to have knowledge that the One Ring was lost in the [Belegaer](/wiki/Belegaer). After their meeting, Saruman, jealous and afraid of Gandalf, set spies to watch all his movements; this would affect the peaceful Hobbits, as from this, Saruman discovered their existence and noted Gandalf's interest in the Shire. As a result, he started sending agents to [Bree](/wiki/Bree) and the [Southfarthing](/wiki/Southfarthing).<ref name="ThirdAge" />
+
+[Gollum](/wiki/Gollum) had come to Gandalf's knowledge, having left his hideout. He was looking for the thief of his ring: Bilbo. The [Elves of Mirkwood](/wiki/Elves_of_Mirkwood) had informed Gandalf that Gollum was traversing the forest. Then, coinciding with Sauron's declaration, Gollum apparently turned towards [Mordor](/wiki/Mordor) and was lost. Gandalf neglected the matter because he "had much else to think of at that time" and still trusted Saruman's knowledge. Later, Gandalf would regret this.<ref name="shadow" />
+
+Meanwhile, Sauron began reassembling his forces for the final blow against the West. [Easterlings](/wiki/Easterlings) from [Khand](/wiki/Khand) and beyond the [Sea of Rhûn](/wiki/Sea_of_Rhûn), joined by men from [Harad](/wiki/Harad) reinforced his stronghold in [Mordor](/wiki/Mordor); Orcs, trolls, and other foul beasts were multiplying while his minions were searching the Anduin for any sign of his precious One Ring.
+
+Gandalf met [Aragorn](/wiki/Aragorn), the hidden [Heir of Isildur](/wiki/Heir_of_Isildur) in {{TA|2956|n}}, and soon became friends with him.<ref name="ThirdAge" /> From that point on, Aragorn and Gandalf often worked together towards a common end - the defeat of Sauron.
+
+He visited [Minas Tirith](/wiki/Minas_Tirith) and was welcomed by [Faramir](/wiki/Faramir), the son of the [Ruling Steward](/wiki/Ruling_Steward) [Denethor](/wiki/Denethor), and taught him from his wisdom. This displeased Denethor, who didn't trust Gandalf.<ref>{{App|Stewards}}
+
+[thumb|*Gandalf* by [[:Category:Images by Michele Mantoani|Michele Mantoani](/wiki/File:Michele_Mantoani_-_Gandalf.jpg)]]
+
+During this period Gandalf visited the Shire frequently, especially his friend Bilbo Baggins, and his younger cousin, [Frodo Baggins](/wiki/Frodo_Baggins). He noted Bilbo's unusual youthfulness, despite his advancing age; the suspicious "[magic ring](/wiki/The_One_Ring)" that Bilbo had acquired during his adventure began to weigh on his mind. Gandalf recalled the deceit Bilbo used in originally claiming it for his own — Bilbo had later admitted to stealing it from [Gollum](/wiki/Gollum). Gandalf could see that Bilbo was very preoccupied with the ring. Such un-hobbitlike behaviour aroused his suspicions. In {{TA|3001|n}} he organised [Bilbo's Farewell Party](/wiki/Bilbo's_Farewell_Party), and before leaving the Shire, he convinced Bilbo to leave the Ring for Frodo. He then emphatically warned Frodo not to use it; Gandalf had begun to suspect that the "magic ring" was indeed a [Ring of Power](/wiki/Ring_of_Power).
+
+> Reference: {{FR|Party}}
+
+Around that time, Gandalf became unpopular in the Shire; he was blamed for Bilbo's disappearance, and was even accused of plotting with Frodo to get a hold on Bilbo's wealth.
+
+> Reference: {{FR|Shadow}}
+
+> Reference: Gandalf was keen to find out more about Bilbo's ring, so he left the Shire,<ref name="party" /> and resumed his search for Gollum. In this, he sought the help of [Aragorn](/wiki/Aragorn). The [Rangers of the North](/wiki/Rangers_of_the_North) were put to guard the Shire more closely.<ref name="ThirdAge" /> Gandalf showed up only [three years later](/wiki/Third_Age_3004) to check on Frodo and the Shire, and continued for the next four years always turning up unexpectedly and disappearing before dawn. In {{TA|3009|n}} he renewed the hunt for [Gollum](/wiki/Gollum) with Aragorn, searching in the [vales of Anduin](/wiki/vales_of_Anduin), [Mirkwood](/wiki/Mirkwood), [Rhovanion](/wiki/Rhovanion), and even to the edges of Mordor. The search lasted eight years, for Gandalf did not know that Gollum had been captured by Sauron.<ref name="ThirdAge" /> Gandalf regretted ignoring Gollum for so many years, as his trail had become cold, resulting in many dark and dangerous days for Gandalf.<ref name="shadow" />
+
+Studying the records in [Minas Tirith](/wiki/Minas_Tirith), Gandalf found the [Scroll of Isildur](/wiki/Scroll_of_Isildur) in {{TA|3017|n}}, and from this, pieced together the missing history of the One Ring. On his way back to the Shire, he got word from the [Galadhrim](/wiki/Galadhrim) that Aragorn had finally captured Gollum<ref name="ThirdAge" /> and so he went to [Mirkwood](/wiki/Mirkwood) to meet him. For days he interrogated him in order to verify what he already knew. A great fear came over him when he learned that Gollum had been to [Barad-dûr](/wiki/Barad-dûr). Sauron had tortured Gollum and learned of the "magic ring", as well as the names "Shire" and "Baggins". The effects that Gandalf had seen on Gollum and Bilbo convinced him that Bilbo's Ring was not simply one of the [Rings of Power](/wiki/Rings_of_Power): it was the *[One Ruling Ring](/wiki/The_One_Ring)* of Sauron. Gandalf then returned in haste to the Shire.<ref name="shadow" /><ref name="council">{{FR|Council}}
+
+#### War of the Ring
+
+[thumb|*The Shadow of the Past* by [[Alan Lee](/wiki/File:Alan_Lee_-_The_Shadow_of_the_Past.jpg)]]
+
+Gandalf returned to the Shire on [12 April](/wiki/12_April) {{TA|3018}} and proved to Frodo that Bilbo's ring was the ancient [One Ring](/wiki/One_Ring) which the Dark Power of [Mordor](/wiki/Mordor) was looking for. He told Frodo that he gathered much of this information by interrogating the creature [Gollum](/wiki/Gollum). Frodo exclaimed that Gollum should have been killed, however Gandalf speculated that perhaps Gollum would have a part to play before the end, and in any case, it was not for Frodo to decide who should live and who should die.
+
+> Reference: Gandalf suggested that he should leave the Shire soon and take the Ring to [Rivendell](/wiki/Rivendell). Frodo decided to leave on his next birthday, pretending to be moving to [Buckland](/wiki/Buckland), to which Gandalf agreed. The wizard stayed in the Shire for over two months,<ref name="three">{{FR|Three}}
+
+during which time, on [1 May](/wiki/1_May) he went to [Sarn Ford](/wiki/Sarn_Ford) and met again Aragorn, informing him of Frodo's plans.
+
+> Reference: {{FR|Strider}}
+
+He had a sense of foreboding and heard [disturbing news about war](/wiki/Sauron's_attack_on_Osgiliath) in [Gondor](/wiki/Gondor) and a [Black Shadow](/wiki/Black_Shadow).
+
+> Reference: He decided to leave for the South and left Frodo, promising to return for his birthday-farewell party in autumn, so that they would go to Rivendell together.<ref name="three" />
+
+He wandered around [Eriador](/wiki/Eriador) hearing news from the refugees who had a fear they could not speak about, until he met [Radagast](/wiki/Radagast) who brought a message from [Saruman](/wiki/Saruman) that he must seek him at once, and a warning that the [Ringwraiths](/wiki/Ringwraiths) were looking for the Shire.<ref name="council" /> Gandalf went to [the Prancing Pony](/wiki/the_Prancing_Pony) at [Bree](/wiki/Bree). Believing that he would not be able to return to Frodo in time, he wrote [a letter](/wiki/Gandalf's_letter),<ref name="council" /> urging him to move as soon as possible for Rivendell, and seek someone named "Strider", whose real name was Aragorn, with a [riddle](/wiki/Riddle_of_Strider) to identify him; Gandalf would then try to catch up with them when he could. He instructed [Barliman Butterbur](/wiki/Barliman_Butterbur) to send the letter to [Hobbiton](/wiki/Hobbiton) and to expect a Mr. [Baggins](/wiki/Baggins) to arrive at the inn under the name of "[Mr. Underhill](/wiki/Mr._Underhill)". He left the inn, but Barliman would forget to send the letter.<ref name="FR|Strider" />
+
+##### Treachery of Saruman
+
+[thumb|left|*Gandalf Escapes Upon Gwaihir* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Gandalf_Escapes_Upon_Gwaihir.jpg)]]
+
+Soon thereafter, Gandalf arrived at Isengard. At their meeting, Saruman at last revealed his desire for the One Ring.<ref name="council" /> He offered to his "*old friend and helper*" that they take the Ring for themselves and seize power from Sauron.  Gandalf rejected this with horror, and was imprisoned by Saruman on the pinnacle of [Orthanc](/wiki/Orthanc). [Gwaihir](/wiki/Gwaihir), chief of the Eagles, soon arrived and helped Gandalf escape.<ref name="council" /> Gandalf knew he needed to return quickly to the Shire, as Frodo (and the Ring) were in grave danger from both Sauron's Nazgûl and Saruman's treacherous desire for the Ring.
+
+Gandalf hurriedly went to [Rohan](/wiki/Rohan), desiring to find a strong steed; there he obtained [Shadowfax](/wiki/Shadowfax) from King [Théoden](/wiki/Théoden), who later resented the gift.<ref name="council" /> This lord of horses and Gandalf forged a special bond, and Gandalf made quick use of Shadowfax's incredible strength and endurance.
+
+Gandalf sped to the Shire. Fortunately, Frodo had already left the Shire without waiting for Gandalf,<ref name="council" /> and was seeking [Rivendell](/wiki/Rivendell). Upon his arrival, Gandalf learned that the Nazgûl, arrayed as [Black Riders](/wiki/Nazgûl), had been searching the area. Dismayed, he set out for Bree; Barliman apologised to Gandalf for forgetting to send the letter,  and was worried that the hobbits had left with Strider, the suspicious [Ranger](/wiki/Rangers_of_the_North). But for Gandalf, this was a hope which far exceeded his expectations. After congratulating a puzzled Barliman, Gandalf slept the night at the inn and in the morning left for [Weathertop](/wiki/Weathertop), a high point in the region, to observe the surrounding area.<ref name="council" />
+
+[thumb|250px|*Encounter at [[Weathertop|Amon Sûl](/wiki/File:Eric_Velhagen_-_Encounter_at_Amon_Sûl.jpg)* by [Eric Velhagen](/wiki/Eric_Velhagen)]]
+
+There he was assaulted at night by the Nazgûl, but drove them off after a great battle of light and flame.<ref name="B3">{{App|B3}}
+
+These phenomena were seen by Aragorn and the hobbits from afar, although they were unaware that Gandalf was involved.
+
+> Reference: {{FR|I11}}
+
+Before leaving Weathertop, he marked some stones with the [certh](/wiki/cirth) G for them to find. The next day he escaped to the north, followed by four Riders.
+
+> Reference: He then went directly to Rivendell, arriving a few  days sooner than [Aragorn](/wiki/Aragorn).<ref name="B3" /> But when they arrived, Gandalf and Elrond joined their powers to cause a flood in [Bruinen](/wiki/Bruinen) to drown the Riders, allowing Frodo some time to reach Rivendell.<ref name="council" /> Then they welcomed Glorfindel, Aragorn and the hobbits upon their arrival. Frodo was sick with a [Morgul-wound](/wiki/Morgul-wound), but was still in possession of the Ring.
+
+##### Fellowship of the Ring
+
+Elrond called a [Council](/wiki/Council_of_Elrond) after Frodo was healed to consider the momentous decision of what would be done with the Ring. By chance, representatives of most of the free peoples were in Rivendell for various reasons. Elrond and Gandalf advised that the Ring should be destroyed in the fires of [Orodruin](/wiki/Orodruin), where it was made. Others dissented or objected, but they eventually submitted to Gandalf's plan. Ultimately, Elrond appointed the [Fellowship of the Ring](/wiki/Fellowship_of_the_Ring) as nine walkers, numerically set against Sauron's nine Nazgûl. The relatively small number reflected the realisation by Elrond and the other council members that the quest of Mount Doom would not rely upon strength of arms, but on stealth and good fortune. Gandalf was chosen to lead the company, which included [Aragorn](/wiki/Aragorn), [Boromir](/wiki/Boromir), [Legolas](/wiki/Legolas) the Elf, [Gimli](/wiki/Gimli) the Dwarf, and the hobbits Frodo Baggins, who was named the [Ring-bearer](/wiki/Ring-bearer), and [Samwise Gamgee](/wiki/Samwise_Gamgee), [Peregrin Took](/wiki/Peregrin_Took), and [Meriadoc Brandybuck](/wiki/Meriadoc_Brandybuck).<ref name="council" />
+
+Several obstacles stood in the company's way. The vast [Misty Mountains](/wiki/Misty_Mountains) had to be crossed, for Gandalf was determined not to lead the company near [Isengard](/wiki/Isengard). Gandalf decided to take a southern route to the [Redhorn Pass](/wiki/Redhorn_Pass) and there to cross the [Misty Mountains](/wiki/Misty_Mountains) near [Caradhras](/wiki/Caradhras), thereby traversing the mountain range and avoiding Isengard.<ref name="The Ring Goes South, p. 283">{{FR|South}}, p. 283
+
+When this attempt failed due to a terrible storm, he decided to take the Fellowship through the ruins of Moria, where the remains of the great Dwarven city of [Khazad-dûm](/wiki/Moria) were now a labyrinth of tunnels under the mountains. Others in the company were loath to enter the maze, as it was now the lair of orcs and something known only as "Durin's Bane".
+
+At the [Doors of Durin](/wiki/Doors_of_Durin) on the west side of the mountains, Gandalf, after some delay, spoke the password and led the company into the dark. Having been in Moria on an earlier perilous errand, he was somewhat familiar with the underground passages. Eventually the party came to the [Chamber of Mazarbul](/wiki/Chamber_of_Mazarbul), where Gandalf read the [Book of Records](/wiki/Book_of_Mazarbul), which revealed the fate of [Balin](/wiki/Balin), the leader of an ill-fated attempt to re-colonise Moria. Soon after, the party was attacked by orcs, and forced to flee the chamber. By then, Gandalf was well aware of their location and he led the party quickly towards the eastern exit.
+
+[thumb|*Gandalf Falls with the Balrog* by [[John Howe](/wiki/File:John_Howe_-_Gandalf_Falls_with_the_Balrog.jpg)]]
+
+However, [Durin's Bane](/wiki/Durin's_Bane) caught up to the group at the [Bridge of Khazad-dûm](/wiki/Bridge_of_Khazad-dûm). Gandalf and Legolas immediately realised what it was: a [Balrog](/wiki/Balrogs) of [Morgoth](/wiki/Morgoth). Gandalf faced the demon and broke the bridge upon which they both stood, leaving the beast to fall into a seemingly bottomless chasm.  But the Balrog's whip lashed out, and grasped Gandalf by the knees, causing him to fall into the pit. While falling, Gandalf shouted "Fly, you fools" and vanished into the abyss.
+
+> Reference: {{FR|Bridge}}
+
+Yet Gandalf did not die; he and the Balrog fought long in the bowels and deep places of [Arda](/wiki/Arda). After restless pursuit over the course of eight days, Gandalf and the beast finally came to the summit of the [Endless Stair](/wiki/Endless_Stair) upon the peak of [Celebdil](/wiki/Celebdil). There, he [fought the demon](/wiki/Battle_of_the_Peak) for two days and nights. The Balrog had burst into flame anew when it exited the stairs; ice, wind, and smoke swirled about them as they duelled. Gandalf used his last measure of strength to slay the Balrog, throwing him down the mountainside in ruin. Gandalf's spirit then left his body, having sacrificed himself to save the Fellowship.
+
+##### Gandalf the White
+
+But Gandalf's spirit did not depart Middle-earth forever. As the only one of the five Istari to stay true to his errand, Olórin was sent back to mortal lands by [Eru](/wiki/Ilúvatar), and he became Gandalf once again. Yet, as he was now the sole emissary of the Valar to Middle-earth, he was granted the power to "reveal" more of his inner [Maiar](/wiki/Maiar) strength.
+
+> Reference: {{L|156}}
+
+This naked power that lay within him was seldom used during the remainder of his time in Middle-earth, as his mission was essentially the same: to support and succour those who opposed Sauron. Nevertheless, when Gandalf's wrath was kindled his "unveiled" strength was such that few of Sauron's servants could withstand him.
+
+[thumb|left|*Gandalf Returns* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Gandalf_Returns.jpg)]]
+
+As he lay on the mountaintop, the great eagle [Gwaihir](/wiki/Gwaihir) came up and bore him to [Lothlórien](/wiki/Lothlórien), where he was clothed and replenished, and given a new staff by [Galadriel](/wiki/Galadriel). Gandalf soon learned that Frodo had left the Fellowship and was travelling to Mount Doom. As Frodo was beyond his assistance now, Gandalf promptly went south to [Fangorn Forest](/wiki/Fangorn_Forest), where he met the [Three Hunters](/wiki/Three_Hunters): [Aragorn](/wiki/Aragorn), [Legolas](/wiki/Legolas), and [Gimli](/wiki/Gimli), and gave them messages from Galadriel. From them, he learned that Sam went with Frodo, and he was pleased with this.
+
+> Reference: {{rp|496}} Then he called forth [Shadowfax](/wiki/Shadowfax), and rode with them to [Edoras](/wiki/Edoras). There he found that Saruman's spy [Gríma Wormtongue](/wiki/Gríma) had deceived King [Théoden](/wiki/Théoden) into hopeless impotence. Gandalf quickly deposed Wormtongue and encouraged Théoden to ride west to war against [Saruman](/wiki/Saruman). By now, Gandalf was keenly aware that the great war to end the age was beginning; if Saruman conquered Rohan, then Gondor would be alone with enemies on all sides.
+
+At Gandalf's encouragement, King Théoden went west to Helm's Deep where he was quickly besieged; Gandalf then searched for [Erkenbrand](/wiki/Erkenbrand) and the forces of the [Westfold](/wiki/Westfold), which he later found and led to the Deep, thus breaking the siege. Meanwhile, the [Ents](/wiki/Ents), along with the hobbits Merry and Pippin, moved against Saruman and sent [Huorns](/wiki/Huorns) against the orcs, resulting in the utter ruin of the outer walls of [Isengard](/wiki/Isengard) and the complete annihilation of Saruman's orcs. After the battle, Gandalf went to [Orthanc](/wiki/Orthanc) with Théoden, Aragorn, and a small group. There Saruman rejected Gandalf's offer of forgiveness with contempt. Gandalf then broke Saruman's staff and cast him from the Order and the Council.<ref name="TT Voice" />{{rp|583}} Gandalf imposed a strict watch on Isengard by the Ents and then advised King Théoden to ride to Gondor's defence as soon as possible. The wizard's mind had already turned to Gondor and the coming climactic battle in the east.
+
+##### Siege of Minas Tirith
+
+[thumb|right|200px|*The White Rider* by [[Donato Giancola](/wiki/File:Donato_Giancola_-_The_White_Rider.jpeg)]]
+
+As a 'reward' for Pippin, who had foolishly gazed into a [palantír](/wiki/Palantíri), Gandalf took the Hobbit with him to [Minas Tirith](/wiki/Minas_Tirith), the last bastion of the west. Soon after arriving, Gandalf confronted [Denethor II](/wiki/Denethor), the [Ruling Steward](/wiki/Ruling_Steward), and learned that he was near despair over the death of his eldest son, [Boromir](/wiki/Boromir). Pippin entered the Steward's service in payment of the debt that he and Merry owed: the death of Boromir. Ostensibly they were allies, but the Steward treated him with disrespect and suspicion. When [Faramir](/wiki/Faramir), the Steward's younger son, returned from [Osgiliath](/wiki/Osgiliath) and was attacked by Nazgûl, Gandalf upon Shadowfax drove them away by revealing the power within him. Later, Faramir told him that Frodo and Sam were still alive and headed towards Mordor.<ref name="RK Siege">{{RK|Siege}}
+
+{{rp|812}}
+
+The city was soon besieged by a vast force from Mordor, led by the [Witch-king](/wiki/Witch-king). An ill-advised counterattack resulted in Faramir receiving a wound from a poisoned dart; he lay near death inside the Tower. Still, Gandalf encouraged the men of Minas Tirith to have hope, and dispelled the fear of the Ringwraiths by his very presence.  But Sauron's catapults hurled flaming bolts upon the city; soon the first circle of the city burned unchecked. Denethor then lost all heart as the city burned and his only remaining son hovered near death. He abandoned his leadership of the city, and Gandalf then took it upon himself to direct the defence of the city. When the gigantic battering ram [Grond](/wiki/Grond_(battering_ram)) destroyed the ancient entrance to the city, Gandalf placed himself alone at the ruined gateway. The Witch-king then appeared in the midst of the blasted gate upon a black horse and threatened Gandalf with death; but Gandalf did not move — seated upon Shadowfax he defied the mightiest of Sauron's minions. However, the stand-off ended inconclusively, as the morning arrived along with the host of the Rohirrim. Hearing the horns of the [Riders of Rohan](/wiki/Riders_of_Rohan), the Witch-king departed.
 
 However, Gandalf did not pursue his foe, for Pippin brought him news that Denethor was about to burn himself and his son Faramir to death on a pyre like the heathen kings of old. Gandalf rushed to stop this, and was able to save Faramir, but not Denethor, whose despair and grief had overcome his mind. Gandalf then learned how it was that Denethor's will had been broken: the Steward clutched a palantír in his hands as he burned.
 
-Nevertheless, and against all hope, the siege was broken. [Éowyn](../_/Éowyn.md) of Rohan and Merry defeated the Witch-king, whose last wail was heard by many as he was reduced to impotence. Soon after, Aragorn arrived with a large host of men from the southern fiefs upon a captured pirate fleet from Umbar. The forces of the men of the west then utterly defeated Sauron's attack against Minas Tirith, relieving the city and killing virtually all of the invaders. Gandalf's carefully laid plans and words of wisdom, along with acts of heroism not seen since the [Elder Days](../E/Elder_Days.md), had defeated Sauron's first move.
+Nevertheless, and against all hope, the siege was broken. [Éowyn](/wiki/Éowyn) of Rohan and Merry defeated the Witch-king, whose last wail was heard by many as he was reduced to impotence. Soon after, Aragorn arrived with a large host of men from the southern fiefs upon a captured pirate fleet from Umbar. The forces of the men of the west then utterly defeated Sauron's attack against Minas Tirith, relieving the city and killing virtually all of the invaders. Gandalf's carefully laid plans and words of wisdom, along with acts of heroism not seen since the [Elder Days](/wiki/Elder_Days), had defeated Sauron's first move.
 
-##### Last battle {#Last_battle}
+##### Last battle
 
-But the attack against Minas Tirith was only a part of Sauron's plan to devastate the West and make himself the ruler of Middle-earth. Other armies moved in the north against [Erebor](../L/Lonely_Mountain.md) and the Kingdom of Thranduil, as well as against Lothlórien and other points along the [Anduin](../A/Anduin.md). Still commanding vast armies of orcs and men, the Dark Lord soon would move against Gondor again; the remnants of the Edain and their allies had little hope against his almost limitless resources.
+But the attack against Minas Tirith was only a part of Sauron's plan to devastate the West and make himself the ruler of Middle-earth. Other armies moved in the north against [Erebor](/wiki/Lonely_Mountain) and the Kingdom of Thranduil, as well as against Lothlórien and other points along the [Anduin](/wiki/Anduin). Still commanding vast armies of orcs and men, the Dark Lord soon would move against Gondor again; the remnants of the Edain and their allies had little hope against his almost limitless resources.
 
-In Minas Tirith, Gandalf was selected by Aragorn, [Imrahil](../I/Imrahil.md), and [Éomer](../_/Éomer.md) (the remaining lords of the west) to be their leader in the coming final battles. This would be the culmination of Gandalf's efforts in Middle-earth. Fully aware that the West would stand or fall on the outcome of Frodo's mission, he advised the lords to drive north to the [Morannon](../M/Morannon.md), thereby drawing Sauron's eye away from Frodo's likely location. This plan would likely result in a catastrophic loss for the outnumbered army, but it gave Frodo a chance to achieve the quest of Mount Doom.
+In Minas Tirith, Gandalf was selected by Aragorn, [Imrahil](/wiki/Imrahil), and [Éomer](/wiki/Éomer) (the remaining lords of the west) to be their leader in the coming final battles. This would be the culmination of Gandalf's efforts in Middle-earth. Fully aware that the West would stand or fall on the outcome of Frodo's mission, he advised the lords to drive north to the [Morannon](/wiki/Morannon), thereby drawing Sauron's eye away from Frodo's likely location. This plan would likely result in a catastrophic loss for the outnumbered army, but it gave Frodo a chance to achieve the quest of Mount Doom.
 
-Led by Gandalf and Aragorn, the army of the West crossed the Anduin and marched north, pausing occasionally to announce their coming, and to dispatch small numbers of men to lesser tasks. Upon arriving at the Black Gate, the forces halted and prepared for battle. As they ordered their companies, the foul [Mouth of Sauron](../M/Mouth_of_Sauron.md) rode forth to parley with them; he revealed Frodo's [Mithril-coat](../M/Mithril-coat.md) and [Barrow-blade](../B/Barrow-blade.md) and implied that their owner was captured and tortured. The emissary of Sauron then proposed that the forces of the west surrender; Gandalf however was undaunted, and, seizing his friend's belongings, rejected Sauron's offer. In shock, the Mouth of Sauron turned back towards the Black Gate, which slowly opened to reveal a vast army of orcs and trolls advancing on the lords of the west. Sauron's trap was sprung.
+Led by Gandalf and Aragorn, the army of the West crossed the Anduin and marched north, pausing occasionally to announce their coming, and to dispatch small numbers of men to lesser tasks. Upon arriving at the Black Gate, the forces halted and prepared for battle. As they ordered their companies, the foul [Mouth of Sauron](/wiki/Mouth_of_Sauron) rode forth to parley with them; he revealed Frodo's [Mithril-coat](/wiki/Mithril-coat) and [Barrow-blade](/wiki/Barrow-blade) and implied that their owner was captured and tortured. The emissary of Sauron then proposed that the forces of the west surrender; Gandalf however was undaunted, and, seizing his friend's belongings, rejected Sauron's offer. In shock, the Mouth of Sauron turned back towards the Black Gate, which slowly opened to reveal a vast army of orcs and trolls advancing on the lords of the west. Sauron's trap was sprung.
 
-Yet Sauron himself became the victim of Gandalf's trap. Unbeknownst to all, Frodo and Sam had succeeded in scaling Mount Doom. Even as the Battle of Morannon began, Frodo stood at the [Crack of Doom](../C/Crack_of_Doom.md). But the power and lure of the Ring finally overcame his will and he placed the ring upon his finger, claiming it as his own. Immediately the Nazgûl were summoned by their lord, as he in terror realised his blunder: his enemies intended to destroy his Ring.
+Yet Sauron himself became the victim of Gandalf's trap. Unbeknownst to all, Frodo and Sam had succeeded in scaling Mount Doom. Even as the Battle of Morannon began, Frodo stood at the [Crack of Doom](/wiki/Crack_of_Doom). But the power and lure of the Ring finally overcame his will and he placed the ring upon his finger, claiming it as his own. Immediately the Nazgûl were summoned by their lord, as he in terror realised his blunder: his enemies intended to destroy his Ring.
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_The_Shadow_of_Sauron.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/d/d1/Ted_Nasmith_-_The_Shadow_of_Sauron.jpg/200px-Ted_Nasmith_-_The_Shadow_of_Sauron.jpg" decoding="async" loading="lazy" width="200" height="152" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/d1/Ted_Nasmith_-_The_Shadow_of_Sauron.jpg/300px-Ted_Nasmith_-_The_Shadow_of_Sauron.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/d/d1/Ted_Nasmith_-_The_Shadow_of_Sauron.jpg/400px-Ted_Nasmith_-_The_Shadow_of_Sauron.jpg 2x" data-file-width="1221" data-file-height="929"/></a><figcaption><i>The Shadow of Sauron</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|right|200px|*The Shadow of Sauron* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_The_Shadow_of_Sauron.jpg)]]
 
-But Gandalf's foresight proved accurate again as the creature Gollum, who had been doggedly following the Ring-bearer, seized the Ring from Frodo, and, while celebrating his reunion with "his precious," unwittingly fell into the fires of Orodruin. The ring was unmade as the fiery mountain erupted. The tower of [Barad-dûr](../B/Barad-dûr.md) and the [Towers of the Teeth](../T/Towers_of_the_Teeth.md) began to collapse, their foundations crumbling. The Ring-wraiths burned out like shooting stars, and Sauron was reduced to a mere shadow of malice, never to torment the world again.
+But Gandalf's foresight proved accurate again as the creature Gollum, who had been doggedly following the Ring-bearer, seized the Ring from Frodo, and, while celebrating his reunion with "his precious," unwittingly fell into the fires of Orodruin. The ring was unmade as the fiery mountain erupted. The tower of [Barad-dûr](/wiki/Barad-dûr) and the [Towers of the Teeth](/wiki/Towers_of_the_Teeth) began to collapse, their foundations crumbling. The Ring-wraiths burned out like shooting stars, and Sauron was reduced to a mere shadow of malice, never to torment the world again.
 
-With Sauron gone, his forces scattered; the Men of the West now set upon them with fury. Gandalf announced the success of the [Ring-bearer](../R/Ring-bearer.md) and the end of Sauron; the quest had been fulfilled. Seeing that victory was achieved, Gandalf then mounted [Gwaihir](Gwaihir.md) the Eagle for the third time, and set out for Mount Doom in search of Frodo and Sam. To his great relief, the two were found on the slopes of Orodruin, clinging to life amid the volcanic eruptions.<sup id="cite_ref-40" class="reference"><a href="#cite_note-40">[40]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:948–51</sup> The great quest was over.
+With Sauron gone, his forces scattered; the Men of the West now set upon them with fury. Gandalf announced the success of the [Ring-bearer](/wiki/Ring-bearer) and the end of Sauron; the quest had been fulfilled.  Seeing that victory was achieved, Gandalf then mounted [Gwaihir](/wiki/Gwaihir) the Eagle for the third time, and set out for Mount Doom in search of Frodo and Sam. To his great relief, the two were found on the slopes of Orodruin, clinging to life amid the volcanic eruptions.
 
-#### End of the Order {#End_of_the_Order}
+> Reference: {{RK|Doom}}
 
-In Minas Tirith, Gandalf and the remaining members of the Fellowship reunited. At the coronation of King [Elessar](../A/Aragorn.md), Gandalf, at Aragorn's request, set the crown upon the King’s head, and declared "*Now come the days of the King, and may they be blessed while the thrones of the [Valar](../V/Valar.md) endure!*". Thus Gandalf ushered in the new age of men.
+{{rp|948–51}} The great quest was over.
 
-After the coronation and wedding of Aragorn to [Arwen](../A/Arwen.md), Gandalf left with the rest of the remaining Fellowship on the journey home. For Gandalf, it was his last long journey in Middle-earth. His errand to Arda had been fulfilled; Sauron had been defeated. He said farewell to his friends one by one until at last only the four Hobbits remained at his side. At the borders of the Shire he, too, turned away. He left the Hobbits to settle the affairs of the Shire themselves, for the shattered pieces of evil still remaining in the world were no longer his concern, and went to talk to [Tom Bombadil](../T/Tom_Bombadil.md).<sup id="cite_ref-41" class="reference"><a href="#cite_note-41">[41]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:996</sup>
+#### End of the Order
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/e/e3/The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg/300px-The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg" decoding="async" loading="lazy" width="300" height="149" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e3/The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg/450px-The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/e/e3/The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg/600px-The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg 2x" data-file-width="1615" data-file-height="800"/></a><figcaption><i>At the Gray Havens</i> by <a href="../T/The_Brothers_Hildebrandt.md" title="The Brothers Hildebrandt">The Brothers Hildebrandt</a></figcaption></figure>
+In Minas Tirith, Gandalf and the remaining members of the Fellowship reunited. At the coronation of King [Elessar](/wiki/Aragorn), Gandalf, at Aragorn's request, set the crown upon the King’s head, and declared "*Now come the days of the King, and may they be blessed while the thrones of the [Valar](/wiki/Valar) endure!*". Thus Gandalf ushered in the new age of men.
 
-What Gandalf did during the next two years is unknown; it is possible that his "*long talk*" with Bombadil was just that. At any rate, on [29 September](../_/29_September.md) [3021](../T/Third_Age_3021.md), he met [Frodo](../F/Frodo_Baggins.md) at [Mithlond](../M/Mithlond.md), ready to take the [White Ship](../W/White_Ship.md) over the [sea](../B/Belegaer.md) to [Aman](../A/Aman.md). He wore [Narya](../N/Narya.md) openly on his finger, and Shadowfax was beside him (perhaps even to take ship with him). His mission was over, and his homecoming after more than 2000 years was nigh. He bade farewell to [Samwise](../S/Samwise_Gamgee.md), [Merry](../M/Meriadoc_Brandybuck.md), and [Pippin](../P/Peregrin_Took.md) (the later two of whom he had forewarned of the passage), then boarded the ship beside Frodo, Bilbo, Elrond, and Galadriel. The ship passed west upon the sea,<sup id="cite_ref-42" class="reference"><a href="#cite_note-42">[42]</a></sup> and then took the hidden straight path to [Valinor](../V/Valinor.md). Gandalf became Olórin once more. There, presumably, he dwells still in the gardens of [Irmo](../I/Irmo.md). Olórin, the wisest of the Maiar and the sole Istar to remain true to his mission, had successfully kindled the hearts of the [free peoples](../F/Free_peoples~19934.md) of Middle-earth to overcome the evil of their time.
+After the coronation and wedding of Aragorn to [Arwen](/wiki/Arwen), Gandalf left with the rest of the remaining Fellowship on the journey home. For Gandalf, it was his last long journey in Middle-earth. His errand to Arda had been fulfilled; Sauron had been defeated. He said farewell to his friends one by one until at last only the four Hobbits remained at his side. At the borders of the Shire he, too, turned away. He left the Hobbits to settle the affairs of the Shire themselves, for the shattered pieces of evil still remaining in the world were no longer his concern, and went to talk to [Tom Bombadil](/wiki/Tom_Bombadil).
 
-## Characteristics {#Characteristics}
+> Reference: {{RK|Homeward}}
 
-### Personality {#Personality}
+{{rp|996}}
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/R/Roger_Garland_-_Gandalf.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/8/81/Roger_Garland_-_Gandalf.jpg/300px-Roger_Garland_-_Gandalf.jpg" decoding="async" loading="lazy" width="300" height="319" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/81/Roger_Garland_-_Gandalf.jpg/450px-Roger_Garland_-_Gandalf.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/8/81/Roger_Garland_-_Gandalf.jpg/600px-Roger_Garland_-_Gandalf.jpg 2x" data-file-width="1174" data-file-height="1250"/></a><figcaption>The Grey Pilgrim relaxing. Art by <a href="../R/Roger_Garland.md" title="Roger Garland">Roger Garland</a></figcaption></figure>
+[thumb|*At the Gray Havens* by [[The Brothers Hildebrandt](/wiki/File:The_Brothers_Hildebrandt_-_At_the_Grey_Havens.jpg)]]
 
-<blockquote class="tg-quote noexcerpt">
-<p>A deadly sword, a healing hand,
+What Gandalf did during the next two years is unknown; it is possible that his "*long talk*" with Bombadil was just that. At any rate, on [29 September](/wiki/29_September) {{TA|3021|n}}, he met [Frodo](/wiki/Frodo_Baggins) at [Mithlond](/wiki/Mithlond), ready to take the [White Ship](/wiki/White_Ship) over the [sea](/wiki/Belegaer) to [Aman](/wiki/Aman).  He wore [Narya](/wiki/Narya) openly on his finger, and Shadowfax was beside him (perhaps even to take ship with him). His mission was over, and his homecoming after more than 2000 years was nigh. He bade farewell to [Samwise](/wiki/Samwise_Gamgee), [Merry](/wiki/Meriadoc_Brandybuck), and [Pippin](/wiki/Peregrin_Took) (the later two of whom he had forewarned of the passage), then boarded the ship beside Frodo, Bilbo, Elrond, and Galadriel. The ship passed west upon the sea,
+
+> Reference: {{RK|Havens}}
+
+and then took the hidden straight path to [Valinor](/wiki/Valinor). Gandalf became Olórin once more. There, presumably, he dwells still in the gardens of [Irmo](/wiki/Irmo). Olórin, the wisest of the Maiar and the sole Istar to remain true to his mission, had successfully kindled the hearts of the [free peoples](/wiki/free_peoples) of Middle-earth to overcome the evil of their time.
+
+## Characteristics
+
+### Personality
+
+[left|thumb|The Grey Pilgrim relaxing. Art by [[Roger Garland](/wiki/File:Roger_Garland_-_Gandalf.jpg)]]
+
+{{Blockquote|A deadly sword, a healing hand,
+
 a back that bent beneath his load;
+
 a trumpet-voice, a burning brand,
+
 a weary pilgrim on the road.
-</p><p>A lord of wisdom throned he sat,
+
+A lord of wisdom throned he sat,
+
 swift in anger, quick to laugh;
+
 an old man in a battered hat
-who leaned upon a thorny staff.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Mirror_of_Galadriel.md" title="The Mirror of Galadriel">The Mirror of Galadriel</a>&#34;</cite></p>
-</blockquote>
 
-Gandalf is often described in *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)* as quick to anger, and equally quick to laugh.<sup id="cite_ref-Lorien_43-0" class="reference"><a href="#cite_note-Lorien-43">[43]</a></sup> He had great pity and patience, even extending to the servants of his enemies. He is said to have learned both from Nienna in Valinor.<sup id="cite_ref-vala_7-2" class="reference"><a href="#cite_note-vala-7">[7]</a></sup>
+who leaned upon a thorny staff.|*[The Fellowship of the Ring](/wiki/The_Fellowship_of_the_Ring)*, "[The Mirror of Galadriel](/wiki/The_Mirror_of_Galadriel)"}}
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/J.R.R._Tolkien_-_G_for_Gandalf.png.md"><img src="https://tolkiengateway.net/w/images/8/84/J.R.R._Tolkien_-_G_for_Gandalf.png" decoding="async" loading="lazy" width="90" height="129" class="mw-file-element" data-file-width="90" data-file-height="129"/></a><figcaption>Gandalf&#39;s signature, the <a href="../C/Cirth.md" title="Cirth">rune</a> &#34;G&#34;.</figcaption></figure>
+Gandalf is often described in *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)* as quick to anger, and equally quick to laugh.
 
-Keen observers of Gandalf often detected a veiled power, usually revealed in his eyes, which appeared deep and wise.<sup id="cite_ref-44" class="reference"><a href="#cite_note-44">[44]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:757</sup> He was alternately affectionate and brusque; he often surprised others with his bluntness when time was of the essence. Gandalf consistently upbraided foolish behaviour, but also richly rewarded those who acted with good intentions.
+> Reference: {{FR|Lorien}}
+
+He had great pity and patience, even extending to the servants of his enemies. He is said to have learned both from Nienna in Valinor.
+
+> Reference: [thumb|Gandalf's signature, the [[cirth|rune](/wiki/File:J.R.R._Tolkien_-_G_for_Gandalf.png) "G".]]
+
+Keen observers of Gandalf often detected a veiled power, usually revealed in his eyes, which appeared deep and wise.<ref>{{RK|MT}}
+
+{{rp|757}} He was alternately affectionate and brusque; he often surprised others with his bluntness when time was of the essence. Gandalf consistently upbraided foolish behaviour, but also richly rewarded those who acted with good intentions.
 
 Hobbits appealed to him more than to the other Wizards, and he often went to the Shire for respites from his errands. It may be that he was amused by their nature. It may also be because they were untouched by the great evils of the world, and were more in touch with nature than Men; perhaps their agrarian lifestyle appealed to Gandalf's innate spirit and reminded him of the gardens of Valinor.
 
-[Círdan](../C/Círdan.md) the Shipwright divined in him "the greatest spirit and the wisest" out of all of the Wizards that came from the West, and so he entrusted the care of [Narya](../N/Narya.md), one of the [Three Rings](../T/Three_Rings.md) of the Elves, to Gandalf rather than to Saruman.<sup id="cite_ref-Istari_9-3" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup>
+[Círdan](/wiki/Círdan) the Shipwright divined in him "the greatest spirit and the wisest" out of all of the Wizards that came from the West, and so he entrusted the care of [Narya](/wiki/Narya), one of the [Three Rings](/wiki/Three_Rings) of the Elves, to Gandalf rather than to Saruman.
 
-### Appearance {#Appearance}
+> Reference: ===Appearance===
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Gandalf_the_Grey_02.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/7/77/John_Howe_-_Gandalf_the_Grey_02.jpg/200px-John_Howe_-_Gandalf_the_Grey_02.jpg" decoding="async" loading="lazy" width="200" height="137" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/77/John_Howe_-_Gandalf_the_Grey_02.jpg/300px-John_Howe_-_Gandalf_the_Grey_02.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/7/77/John_Howe_-_Gandalf_the_Grey_02.jpg/400px-John_Howe_-_Gandalf_the_Grey_02.jpg 2x" data-file-width="1422" data-file-height="976"/></a><figcaption><i>Gandalf the Grey</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+[thumb|right|200px|*Gandalf the Grey* by [[John Howe](/wiki/File:John_Howe_-_Gandalf_the_Grey_02.jpg)]]
 
 The first description of Gandalf is preserved in the initial pages of *The Hobbit*, written in the early 1930s. Gandalf's fame is alluded to even before his physical description ("Tales and adventures sprouted up all over the place wherever he went, in the most extraordinary fashion"), while the protagonist's ("unsuspecting Bilbo") impression is that of:
 
-<blockquote class="tg-quote noexcerpt">
-<p>...an old man with a staff. He had a tall pointed blue hat, a long grey cloak, a silver scarf over which a white beard hung down below his waist, and immense black boots.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/An_Unexpected_Party.md" title="An Unexpected Party">An Unexpected Party</a>&#34;</cite></p>
-</blockquote>
+{{Blockquote|...an old man with a staff. He had a tall pointed blue hat, a long grey cloak, a silver scarf over which a white beard hung down below his waist, and immense black boots.|*[The Hobbit](/wiki/The_Hobbit)*, "[An Unexpected Party](/wiki/An_Unexpected_Party)"}}
 
-Later, [Tolkien](../J/J.R.R._Tolkien.md) wrote:
+Later, [Tolkien](/wiki/J.R.R._Tolkien) wrote:
 
-<blockquote class="tg-quote noexcerpt">
-<p>...a figure strongly built and with broad shoulder, though shorter than the average of men and now stooped with age, leaning on a thick rough-cut staff as he trudged along... Gandalf&#39;s hat was wide-brimmed [...] with a pointed conical crown, and it was <i>blue</i>; he wore a long <i>grey</i> cloak, but this would not reach much below his knees. It was of an elven silver-grey hue, though tarnished by wear - as is evident from the general use of grey in <a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">the book</a>... But his colours were always white, silver-grey, and blue - except for the boots he wore when walking in the wild...Gandalf even bent must have been at least 5 ft. 6... Which would make him a short man even in modern England, especially with the reduction of a bent back.<sup id="cite_ref-MB_45-0" class="reference"><a href="#cite_note-MB-45">[45]</a></sup>
-</p>
-</blockquote>
+{{Blockquote|...a figure strongly built and with broad shoulder, though shorter than the average of men and now stooped with age, leaning on a thick rough-cut staff as he trudged along... Gandalf's hat was wide-brimmed [...] with a pointed conical crown, and it was *blue*; he wore a long *grey* cloak, but this would not reach much below his knees. It was of an elven silver-grey hue, though tarnished by wear - as is evident from the general use of grey in [the book](/wiki/The_Lord_of_the_Rings)... But his colours were always white, silver-grey, and blue - except for the boots he wore when walking in the wild...Gandalf even bent must have been at least 5 ft. 6... Which would make him a short man even in modern England, especially with the reduction of a bent back.<ref name="MB">{{HM|MB}}, p. 49
 
-Although some of the Wise knew his true nature, his "wizard-like" appearance caused many to mistake him for a simple conjurer. After his return, his "signature colour" changed from grey to white, for he had been sent back to replace the corrupt Saruman as the chief of the Wizards. In the book, he claimed that, in some ways, he now "was Saruman", or rather Saruman as he should have been.<sup id="cite_ref-TT_White_37-1" class="reference"><a href="#cite_note-TT_White-37">[37]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:495</sup>
+Although some of the Wise knew his true nature, his "wizard-like" appearance caused many to mistake him for a simple conjurer. After his return, his "signature colour" changed from grey to white, for he had been sent back to replace the corrupt Saruman as the chief of the Wizards. In the book, he claimed that, in some ways, he now "was Saruman", or rather Saruman as he should have been.
 
-### Powers and abilities {#Powers_and_abilities}
+> Reference: {{rp|495}}
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/R/Roger_Thomasson_-_Gandalf_the_Grey.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/6/66/Roger_Thomasson_-_Gandalf_the_Grey.jpg/300px-Roger_Thomasson_-_Gandalf_the_Grey.jpg" decoding="async" loading="lazy" width="300" height="594" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/6/66/Roger_Thomasson_-_Gandalf_the_Grey.jpg 1.5x" data-file-width="303" data-file-height="600"/></a><figcaption><i>Gandalf the Grey</i> by <a href="../R/Roger_Thomasson.md" title="Roger Thomasson">Roger Thomasson</a></figcaption></figure>
+### Powers and abilities
+
+[thumb|*Gandalf the Grey* by [[Roger Thomasson](/wiki/File:Roger_Thomasson_-_Gandalf_the_Grey.jpg)]]
 
 Gandalf demonstrated extensive knowledge of the land and an assortment of magical abilities from trivial to essential.
 
-Gandalf was the bearer of [Narya](../N/Narya.md), the Ring of Fire, and described himself as the "servant of the [Secret Fire](../S/Secret_Fire.md)" and "wielder of the [flame of Anor](../F/Flame_of_Anor.md)".<sup id="cite_ref-bridge_35-1" class="reference"><a href="#cite_note-bridge-35">[35]</a></sup> Many of Gandalf's displays of power were related to fire in some way. It is not known, though, whether or to what extent his possession of Narya affected his abilities.
+Gandalf was the bearer of [Narya](/wiki/Narya), the Ring of Fire, and described himself as the "servant of the [Secret Fire](/wiki/Secret_Fire)" and "wielder of the [flame of Anor](/wiki/flame_of_Anor)".<ref name="bridge" /> Many of Gandalf's displays of power were related to fire in some way. It is not known, though, whether or to what extent his possession of Narya affected his abilities.
 
-He created blinding flashes and other pyrotechnics to distract the [goblins](../O/Orcs.md) of the [Misty Mountains](../M/Misty_Mountains.md) during Thorin and Company's escape from [Goblin-town](Goblin-town.md). On the eastern slopes, he turned pine cones into flaming projectiles that threw hot sparks and started fires that would not easily go out.
+He created blinding flashes and other pyrotechnics to distract the [goblins](/wiki/Orcs) of the [Misty Mountains](/wiki/Misty_Mountains) during Thorin and Company's escape from [Goblin-town](/wiki/Goblin-town). On the eastern slopes, he turned pine cones into flaming projectiles that threw hot sparks and started fires that would not easily go out.
 
-When the Fellowship was attacked by [Wargs](../W/Wargs.md) in [Hollin](../E/Eregion.md), Gandalf spoke words of power to inflame the trees on the hillock where the company had camped. While crossing the Misty Mountains with the Fellowship, he was able to start fires under blizzard conditions. On the journey through Moria he created lights of varying intensity, magically secured doors, and broke the [Bridge of Khazad-dûm](../B/Bridge_of_Khazad-dûm.md). He fought and killed the [Balrog of Moria](../D/Durin's_Bane.md), although he did not himself survive the battle.<sup id="cite_ref-bridge_35-2" class="reference"><a href="#cite_note-bridge-35">[35]</a></sup>
+When the Fellowship was attacked by [Wargs](/wiki/Wargs) in [Hollin](/wiki/Eregion), Gandalf spoke words of power to inflame the trees on the hillock where the company had camped. While crossing the Misty Mountains with the Fellowship, he was able to start fires under blizzard conditions. On the journey through Moria he created lights of varying intensity, magically secured doors, and broke the [Bridge of Khazad-dûm](/wiki/Bridge_of_Khazad-dûm). He fought and killed the [Balrog of Moria](/wiki/Durin's_Bane), although he did not himself survive the battle.<ref name="bridge" />
 
-Sent back to [Middle-earth](../M/Middle-earth.md) as Gandalf the White, he possessed greater charisma and a limited degree of clairvoyance, although he was unable to peer into the land of [Mordor](../M/Mordor.md) to see the progress of Frodo and [Sam](../S/Samwise_Gamgee.md). His power and authority had increased so that he could break [Saruman](../S/Saruman.md)'s staff with a spoken command, throw the treacherous wizard out of the order.<sup id="cite_ref-TT_Voice_38-1" class="reference"><a href="#cite_note-TT_Voice-38">[38]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:583</sup> He also prevented Sauron's Eye from locating Frodo.<sup id="cite_ref-TT_White_37-2" class="reference"><a href="#cite_note-TT_White-37">[37]</a></sup>
+Sent back to [Middle-earth](/wiki/Middle-earth) as Gandalf the White, he possessed greater charisma and a limited degree of clairvoyance, although he was unable to peer into the land of [Mordor](/wiki/Mordor) to see the progress of Frodo and [Sam](/wiki/Samwise_Gamgee). His power and authority had increased so that he could break [Saruman](/wiki/Saruman)'s staff with a spoken command, throw the treacherous wizard out of the order.<ref name="TT Voice">{{TT|Voice}}
 
-He frequently used his powers for entertainment. He blew glowing smoke rings that moved around the room at his direction, and was known among Hobbits for his fireworks displays,<sup id="cite_ref-Erebor_14-5" class="reference"><a href="#cite_note-Erebor-14">[14]</a></sup> for example at [Bilbo's Farewell Party](../B/Bilbo's_Farewell_Party.md).<sup id="cite_ref-party_28-3" class="reference"><a href="#cite_note-party-28">[28]</a></sup>
+{{rp|583}} He also prevented Sauron's Eye from locating Frodo.
 
-When angered or aroused for battle, he seemed to grow in height and assume a terrifying aspect.<sup id="cite_ref-party_28-4" class="reference"><a href="#cite_note-party-28">[28]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:34</sup>
+> Reference: {{TT|White}}
 
-Though not as keen as [Elves](../E/Elves.md), his eyesight was sharp enough to see in darkness, and into the [Unseen](../U/Unseen.md).
+He frequently used his powers for entertainment. He blew glowing smoke rings that moved around the room at his direction, and was known among Hobbits for his fireworks displays,
 
-### Special equipment {#Special_equipment}
+> Reference: for example at [Bilbo's Farewell Party](/wiki/Bilbo's_Farewell_Party).<ref name="party" />
 
-It is unknown whether Gandalf required his staff to exercise certain powers. At times it appeared to focus or extend his powers, such as its emanation of light. [Gríma Wormtongue](Gríma.md) tried to forbid Gandalf from bringing it into [Edoras](../E/Edoras.md) in a clear attempt to limit his powers.<sup id="cite_ref-46" class="reference"><a href="#cite_note-46">[46]</a></sup><sup class="references" style="margin: 0;line-height: 0.4em; padding-top: 0px !important; font-size: 70%;">:514</sup>
+When angered or aroused for battle, he seemed to grow in height and assume a terrifying aspect.<ref name="party" />{{rp|34}}
 
-When he arrived in Middle-earth, Gandalf received the Elven ring [Narya](../N/Narya.md) from [Círdan](../C/Círdan.md).<sup id="cite_ref-Istari_9-4" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> Gandalf wore it from that time to the end of the Third Age, but how he used its powers is not known.
+Though not as keen as [Elves](/wiki/Elves), his eyesight was sharp enough to see in darkness, and into the [Unseen](/wiki/Unseen).
 
-In [T.A.](../T/Third_Age.md) [2941](../T/Third_Age_2941.md), Gandalf acquired the Elven sword [Glamdring](Glamdring.md) from the treasure hoard of a band of trolls.<sup id="cite_ref-Mutton_17-1" class="reference"><a href="#cite_note-Mutton-17">[17]</a></sup> He continued to wield this weapon throughout *The Lord of the Rings*, in particular during his fight with the [Balrog](../D/Durin's_Bane.md) in Moria.
+### Special equipment
 
-Throughout his time in Middle-earth Gandalf was often seen with a pipe which he used to smoke [Old Toby](../O/Old_Toby.md).
+It is unknown whether Gandalf required his staff to exercise certain powers. At times it appeared to focus or extend his powers, such as its emanation of light. [Gríma Wormtongue](/wiki/Gríma) tried to forbid Gandalf from bringing it into [Edoras](/wiki/Edoras) in a clear attempt to limit his powers.<ref>{{TT|King}}
 
-## Etymology {#Etymology}
+{{rp|514}}
 
-<div style="right: 0px; clear: right; float:right; margin: 0px 0px 10px 10px;">
-<table style="border:var(--tg-border-base); background-color:var(--tg-color-surface-2); font-size: 0.8em; line-height: 1.5;border-radius:var(--tg-border-radius-large);" width="275px">
-<tbody><tr>
-<td style="text-align:center; padding-bottom:3px" colspan="2"></td>
-</tr>
-<tr>
-<td rowspan="2"><span class="plainlinks"><span typeof="mw:File"><a href="../../file/G/Gandalf.mp3.md" title="File:Gandalf.mp3"><img src="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/38px-Sound-icon.png" decoding="async" loading="lazy" width="38" height="29" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/57px-Sound-icon.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/76px-Sound-icon.png 2x" data-file-width="128" data-file-height="96"/></a></span></span></td>
-<td style="text-align:center"><b><a href="../../file/G/Gandalf.mp3.md" title="File:Gandalf.mp3">File:Gandalf.mp3</a></b></td>
-</tr>
-<tr>
-<td style="font-size: small; padding-bottom: 3px; text-align:center;">By <a href="https://tolkiengateway.net/wiki/User:Ardamir" title="User:Ardamir">Ardamir</a>. (<a class="extiw" href="http://en.wikipedia.org/wiki/Media_help" title="wikipedia:Media help">Media help</a>)</td>
-</tr>
-</tbody></table>
-</div>
+When he arrived in Middle-earth, Gandalf received the Elven ring [Narya](/wiki/Narya) from [Círdan](/wiki/Círdan).
 
-<div style="right: 0px; clear: right; float:right; margin: 0px 0px 10px 10px;">
-<table style="border:var(--tg-border-base); background-color:var(--tg-color-surface-2); font-size: 0.8em; line-height: 1.5;border-radius:var(--tg-border-radius-large);" width="275px">
-<tbody><tr>
-<td style="text-align:center; padding-bottom:3px" colspan="2"></td>
-</tr>
-<tr>
-<td rowspan="2"><span class="plainlinks"><span typeof="mw:File"><a href="../../file/Q/Quenya_-_Olórin.mp3.md" title="File:Quenya - Olórin.mp3"><img src="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/38px-Sound-icon.png" decoding="async" loading="lazy" width="38" height="29" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/57px-Sound-icon.png 1.5x, https://tolkiengateway.net/w/images/thumb/f/f2/Sound-icon.png/76px-Sound-icon.png 2x" data-file-width="128" data-file-height="96"/></a></span></span></td>
-<td style="text-align:center"><b><a href="../../file/Q/Quenya_-_Olórin.mp3.md" title="File:Quenya - Olórin.mp3">File:Quenya - Olórin.mp3</a></b></td>
-</tr>
-<tr>
-<td style="font-size: small; padding-bottom: 3px; text-align:center;">By <a href="https://tolkiengateway.net/wiki/User:Gilgamesh" title="User:Gilgamesh">Gilgamesh</a>. (<a class="extiw" href="http://en.wikipedia.org/wiki/Media_help" title="wikipedia:Media help">Media help</a>)</td>
-</tr>
-</tbody></table>
-</div>
-
-*Gandalf* is a [Norse](../N/North_Germanic_languages.md) name and supposedly means "Elvish wight with a (magic) staff", for it contains the element *gandr* ("a staff, especially one used in 'magic'"). It is a substitution in the English narrative for an unknown [Westron](../W/Westron.md) name (on the same lines as the treatment of Hobbit and Dwarf names).<sup id="cite_ref-47" class="reference"><a href="#cite_note-47">[47]</a></sup><sup id="cite_ref-48" class="reference"><a href="#cite_note-48">[note 1]</a></sup>
-
-The Men of the North called him so because they incorrectly thought that he was of Elven-kind<sup id="cite_ref-essay_49-0" class="reference"><a href="#cite_note-essay-49">[48]</a></sup> and because they knew his alliance and friendship with Elves well<sup id="cite_ref-long_note_50-0" class="reference"><a href="#cite_note-long_note-50">[49]</a></sup>.
-
-Gandalf is also the name of a dwarf in the [Völuspá](../V/Völuspá.md), one of the poems of the [Poetic Edda](../P/Poetic_Edda.md)<sup id="cite_ref-51" class="reference"><a href="#cite_note-51">[50]</a></sup>, from where Tolkien got many of the Dwarven names used in his books.
-
-## Other names {#Other_names}
-
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>Many are my names in many countries. Mithrandir among the Elves, Tharkûn to the Dwarves; Olórin I was in my youth in the West that is forgotten, in the South Incánus, in the North Gandalf; to the East I go not.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Window_on_the_West.md" title="The Window on the West">The Window on the West</a>&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
-
-- **Greyhame**: Used in [Rohan](../R/Rohan.md),<sup id="cite_ref-52" class="reference"><a href="#cite_note-52">[51]</a></sup> it was the equivalent in [Rohanese](../R/Rohanese.md) of ""Greycloak" which would have been *grēg-hama*.<sup id="cite_ref-nomen_53-0" class="reference"><a href="#cite_note-nomen-53">[52]</a></sup>
-
-- <i><b>Incánus</b></i>: Gained during his long travels "in the south" (likely meaning no further south than [Gondor](Gondor.md) or the [Near Harad](../N/Near_Harad.md)<sup id="cite_ref-Istari_9-5" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup>) of [Middle-earth](../M/Middle-earth.md) in the mid-[Third Age](../T/Third_Age.md).<sup id="cite_ref-TT_Window_p._670_11-1" class="reference"><a href="#cite_note-TT_Window_p._670-11">[11]</a></sup> Although *Incánus* seems to be of unclear language and meaning, a note in the [Thain's Book](../T/Thain's_Book.md) says it is a [Quenya](../Q/Quenya.md) form simply adapted from a word in the tongue of the [Haradrim](../H/Haradrim.md): *Inkā-nūsh* (or possibly *Inkā-nūs*), meaning "North-spy".<sup id="cite_ref-Istari_9-6" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> <br>*Incánus* in Latin means "grey-haired". However, [Christopher Tolkien](../C/Christopher_Tolkien.md) has noted that the "coincidence in form" might be an "accident",<sup id="cite_ref-Istari_9-7" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> his father wrote "Incánus Latin" in a later published manuscript,<sup id="cite_ref-PE1788_54-0" class="reference"><a href="#cite_note-PE1788-54">[53]</a></sup> suggesting that the similarity was perhaps more than a coincidence. <br>Tolkien also changed his mind several times about the meaning of *Incánus*, besides the etymology given above his other variations were:
-    - An archaic [Quenya](../Q/Quenya.md) word meaning "Mind-ruler", from *in(id)*- ("mind") and *cáno* ("ruler, governor, chieftain").<sup id="cite_ref-Istari_9-8" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup>
-    - An adaptation from Quenya *incānus(se)*, meaning "mind mastership".<sup id="cite_ref-55" class="reference"><a href="#cite_note-55">[54]</a></sup>
-    - A possible [Westron](../W/Westron.md) invention meaning "Greymantle".<sup id="cite_ref-Istari_9-9" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> In a draft manuscript of *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)*, different names used were *Forlong*&gt;&gt;*Fornold*&gt;&gt;*Incânus*.<sup id="cite_ref-WR2V_56-0" class="reference"><a href="#cite_note-WR2V-56">[55]</a></sup>
-
-- **Láthspell**: The name given to Gandalf by [Gríma Wormtongue](Gríma.md) when the former arrived at [Meduseld](../M/Meduseld.md). It means "Ill-news".<sup id="cite_ref-King_57-0" class="reference"><a href="#cite_note-King-57">[56]</a></sup> It is a modernized form of [Old English](../O/Old_English.md) *lad-spell* ("a painful grievous story") from *lad* ("causing hate, evil, injury") and *spell* ("story", "message").<sup id="cite_ref-58" class="reference"><a href="#cite_note-58">[57]</a></sup> In earlier drafts, it is actually Théoden who refers to Gandalf as Láthspell.<sup id="cite_ref-TIKing_59-0" class="reference"><a href="#cite_note-TIKing-59">[58]</a></sup>
-
-- <i><b>Mithrandir</b></i>: His [Sindarin](../S/Sindarin.md) name (<span title="Pronunciation in IPA" class="IPA">[miˈθrandir]</span>), used in [Gondor](Gondor.md) and meaning "Grey Pilgrim" or "Grey Wanderer", from *[mith](../M/Mith.md)* ("grey") + *[randir](../R/Randir.md)* ("pilgrim, wandering man").<sup id="cite_ref-60" class="reference"><a href="#cite_note-60">[59]</a></sup><sup id="cite_ref-61" class="reference"><a href="#cite_note-61">[60]</a></sup>
-
-- <i><b>Olórin</b></i>: His original name in [Valinor](../V/Valinor.md). It is [Quenya](../Q/Quenya.md), and its meaning is associated with the Quenya word [*olos* or *olor*](../O/Olos.md), meaning "dream" or "vision / of mind".<sup id="cite_ref-Istari_9-10" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup><sup id="cite_ref-PE1788_54-1" class="reference"><a href="#cite_note-PE1788-54">[53]</a></sup> In a draft manuscript of *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)*, occurs the spelling *Olórion*.<sup id="cite_ref-WR2V_56-1" class="reference"><a href="#cite_note-WR2V-56">[55]</a></sup>
-
-- **Stormcrow**: The name given to Gandalf by King [Théoden](../T/Théoden.md) in [Rohan](../R/Rohan.md), a reference to his arrival being associated with times of trouble.<sup id="cite_ref-King_57-1" class="reference"><a href="#cite_note-King-57">[56]</a></sup>
-
-- <i><b>Tharkûn</b></i>: The name given to Gandalf by the [Dwarves](../D/Dwarves.md).<sup id="cite_ref-TT_Window_p._670_11-2" class="reference"><a href="#cite_note-TT_Window_p._670-11">[11]</a></sup> *Tharkûn* is [Khuzdul](../K/Khuzdul.md), meaning either "Grey-man"<sup id="cite_ref-62" class="reference"><a href="#cite_note-62">[61]</a></sup> or "Staff-man".<sup id="cite_ref-Istari_9-11" class="reference"><a href="#cite_note-Istari-9">[9]</a></sup> The word possibly derives from the unattested word *thark* ("staff") + a nominal ending *-ûn*.<sup id="cite_ref-63" class="reference"><a href="#cite_note-63">[62]</a></sup> In a draft manuscript of *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)*, occurs the spelling *Sharkûn*.<sup id="cite_ref-WR2V_56-2" class="reference"><a href="#cite_note-WR2V-56">[55]</a></sup>
-
-- **The White Rider**: The name given to him by Aragorn when he rides the great horse [Shadowfax](../S/Shadowfax.md).<sup id="cite_ref-64" class="reference"><a href="#cite_note-64">[63]</a></sup>
-
-## Other versions of the legendarium {#Other_versions_of_the_legendarium}
-
-In early manuscripts of *[The Hobbit](../T/The_Hobbit.md)*, the name *[Bladorthin](../B/Bladorthin.md)* was used by Tolkien for the character who later would be named *Gandalf*. The name *Gandalf* was instead used for the character known as [Thorin](../T/Thorin.md) in the published works.<sup id="cite_ref-65" class="reference"><a href="#cite_note-65">[64]</a></sup>
-
-## Inspiration {#Inspiration}
-
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/G/Georg_von_Rosen_-_Oden_som_vandringsman,_1886_(Odin,_the_Wanderer).jpg.md"><img src="https://tolkiengateway.net/w/images/1/1d/Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg" decoding="async" loading="lazy" width="250" height="367" class="mw-file-element" data-file-width="250" data-file-height="367"/></a><figcaption><i>Oden som vandringsman</i> (<i>Odin the Wanderer</i>) by Georg von Rosen</figcaption></figure>
-
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/Josef_Madlener_-_Der_Berggeist.jpg.md"><img src="https://tolkiengateway.net/w/images/9/9d/Josef_Madlener_-_Der_Berggeist.jpg" decoding="async" loading="lazy" width="292" height="399" class="mw-file-element" data-file-width="292" data-file-height="399"/></a><figcaption><i><a href="../D/Der_Berggeist.md" title="Der Berggeist">Der Berggeist</a></i> by <a href="../J/Josef_Madlener.md" title="Josef Madlener">Josef Madlener</a></figcaption></figure>
-
-*Gandalfr* appears in the list of dwarves in the *[Völuspá](../V/Völuspá.md)* of the Elder Edda, the name means "Cane-elf". Tolkien took the name along with the other dwarves' names when he wrote *The Hobbit* in the 1930s. He came to regret the creation of this "rabble of eddaic-named dwarves \[...\] invented in an idle hour",<sup id="cite_ref-66" class="reference"><a href="#cite_note-66">[65]</a></sup> since it forced him to come up with an explanation of why Old Norse names should be used in [Third Age](../T/Third_Age.md) Middle-earth. He solved the dilemma in 1942 by the explanation that [Old Norse](../O/Old_Norse.md) was a *translation* of the [language of Dale](../L/Language_of_Dale.md). The figure of Gandalf has other influences from Germanic mythology, particularly Odin in his incarnation as "the Wanderer", an old man with one eye, a long white beard, a wide brimmed hat, and a staff: Tolkien states that he thinks of Gandalf as an *"Odinic wanderer"* in a letter of 1946.<sup id="cite_ref-67" class="reference"><a href="#cite_note-67">[66]</a></sup>
-
-Tolkien had a postcard labelled *[Der Berggeist](../D/Der_Berggeist.md)* ("the mountain spirit"), and on the paper cover in which he kept it, he wrote "the origin of Gandalf" at some point. The postcard reproduces a painting of a bearded figure, sitting on a rock under a pine tree in a mountainous setting. He wears a wide-brimmed round hat and a long cloak and a white fawn is nuzzling his upturned hands. [Humphrey Carpenter](../H/Humphrey_Carpenter.md) in his 1977 biography said that Tolkien had bought the postcard during his 1911 holiday in Switzerland. However, Manfred Zimmerman discovered that the painting was by German artist Josef Madlener and dates to the late 1920s.<sup id="cite_ref-68" class="reference"><a href="#cite_note-68">[67]</a></sup> Carpenter concluded that Tolkien was probably mistaken about the origin of the postcard himself. Tolkien must have acquired the card at some time in the early 1930s, at a time when *The Hobbit* had already begun to take shape.
-
-## Portrayals in adaptations {#Portrayals_in_adaptations}
-
-<ul class="gallery mw-gallery-nolines center">
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(1967_film)_-_Gandalf.png.md" title="Gandalf in The Hobbit (1967 film)"><img alt="Gandalf in The Hobbit (1967 film)" src="https://tolkiengateway.net/w/images/thumb/5/5c/The_Hobbit_%281967_film%29_-_Gandalf.png/202px-The_Hobbit_%281967_film%29_-_Gandalf.png" decoding="async" loading="lazy" width="202" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/5c/The_Hobbit_%281967_film%29_-_Gandalf.png/303px-The_Hobbit_%281967_film%29_-_Gandalf.png 1.5x, https://tolkiengateway.net/w/images/thumb/5/5c/The_Hobbit_%281967_film%29_-_Gandalf.png/404px-The_Hobbit_%281967_film%29_-_Gandalf.png 2x" data-file-width="638" data-file-height="474"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Hobbit_(1967_film).md" title="The Hobbit (1967 film)"><i>The Hobbit</i> (1967 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/S/Sagan_om_Ringen_-_Gandalf.png.md" title="Gandalf in Sagan om Ringen"><img alt="Gandalf in Sagan om Ringen" src="https://tolkiengateway.net/w/images/thumb/2/23/Sagan_om_Ringen_-_Gandalf.png/205px-Sagan_om_Ringen_-_Gandalf.png" decoding="async" loading="lazy" width="205" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/23/Sagan_om_Ringen_-_Gandalf.png/307px-Sagan_om_Ringen_-_Gandalf.png 1.5x, https://tolkiengateway.net/w/images/thumb/2/23/Sagan_om_Ringen_-_Gandalf.png/410px-Sagan_om_Ringen_-_Gandalf.png 2x" data-file-width="1393" data-file-height="1020"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <i><a href="../S/Sagan_om_Ringen_(1971_film).md" title="Sagan om Ringen (1971 film)">Sagan om Ringen</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(1977_film)_-_Gandalf.jpg.md" title="Gandalf in The Hobbit (1977 film)"><img alt="Gandalf in The Hobbit (1977 film)" src="https://tolkiengateway.net/w/images/thumb/9/92/The_Hobbit_%281977_film%29_-_Gandalf.jpg/200px-The_Hobbit_%281977_film%29_-_Gandalf.jpg" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/92/The_Hobbit_%281977_film%29_-_Gandalf.jpg/300px-The_Hobbit_%281977_film%29_-_Gandalf.jpg 1.5x, https://tolkiengateway.net/w/images/9/92/The_Hobbit_%281977_film%29_-_Gandalf.jpg 2x" data-file-width="400" data-file-height="300"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Hobbit_(1977_film).md" title="The Hobbit (1977 film)"><i>The Hobbit</i> (1977 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_(1978_film)_-_Gandalf.jpg.md" title="Gandalf the Grey in The Lord of the Rings (1978 film)"><img alt="Gandalf the Grey in The Lord of the Rings (1978 film)" src="https://tolkiengateway.net/w/images/thumb/e/e8/The_Lord_of_the_Rings_%281978_film%29_-_Gandalf.jpg/203px-The_Lord_of_the_Rings_%281978_film%29_-_Gandalf.jpg" decoding="async" loading="lazy" width="203" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e8/The_Lord_of_the_Rings_%281978_film%29_-_Gandalf.jpg/305px-The_Lord_of_the_Rings_%281978_film%29_-_Gandalf.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/e/e8/The_Lord_of_the_Rings_%281978_film%29_-_Gandalf.jpg/407px-The_Lord_of_the_Rings_%281978_film%29_-_Gandalf.jpg 2x" data-file-width="2048" data-file-height="1511"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)"><i>The Lord of the Rings</i> (1978 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_(1978_film)_-_Gandalf_the_White.jpg.md" title="Gandalf the White in The Lord of the Rings (1978 film)"><img alt="Gandalf the White in The Lord of the Rings (1978 film)" src="https://tolkiengateway.net/w/images/thumb/9/99/The_Lord_of_the_Rings_%281978_film%29_-_Gandalf_the_White.jpg/200px-The_Lord_of_the_Rings_%281978_film%29_-_Gandalf_the_White.jpg" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/99/The_Lord_of_the_Rings_%281978_film%29_-_Gandalf_the_White.jpg/300px-The_Lord_of_the_Rings_%281978_film%29_-_Gandalf_the_White.jpg 1.5x, https://tolkiengateway.net/w/images/9/99/The_Lord_of_the_Rings_%281978_film%29_-_Gandalf_the_White.jpg 2x" data-file-width="400" data-file-height="300"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the White in <a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)"><i>The Lord of the Rings</i> (1978 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Return_of_the_King_(1980_film)_-_Gandalf_the_Grey.png.md" title="Gandalf the Grey in The Return of the King (1980 film)"><img alt="Gandalf the Grey in The Return of the King (1980 film)" src="https://tolkiengateway.net/w/images/thumb/2/28/The_Return_of_the_King_%281980_film%29_-_Gandalf_the_Grey.png/200px-The_Return_of_the_King_%281980_film%29_-_Gandalf_the_Grey.png" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/28/The_Return_of_the_King_%281980_film%29_-_Gandalf_the_Grey.png/300px-The_Return_of_the_King_%281980_film%29_-_Gandalf_the_Grey.png 1.5x, https://tolkiengateway.net/w/images/thumb/2/28/The_Return_of_the_King_%281980_film%29_-_Gandalf_the_Grey.png/400px-The_Return_of_the_King_%281980_film%29_-_Gandalf_the_Grey.png 2x" data-file-width="640" data-file-height="480"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Return_of_the_King_(1980_film)_-_Gandalf_the_White.jpeg.md" title="Gandalf the White in The Return of the King (1980 film)"><img alt="Gandalf the White in The Return of the King (1980 film)" src="https://tolkiengateway.net/w/images/thumb/1/16/The_Return_of_the_King_%281980_film%29_-_Gandalf_the_White.jpeg/225px-The_Return_of_the_King_%281980_film%29_-_Gandalf_the_White.jpeg" decoding="async" loading="lazy" width="225" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/1/16/The_Return_of_the_King_%281980_film%29_-_Gandalf_the_White.jpeg/338px-The_Return_of_the_King_%281980_film%29_-_Gandalf_the_White.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/1/16/The_Return_of_the_King_%281980_film%29_-_Gandalf_the_White.jpeg/450px-The_Return_of_the_King_%281980_film%29_-_Gandalf_the_White.jpeg 2x" data-file-width="720" data-file-height="480"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the White in <a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/W/War_in_Middle_Earth_-_Gandalf_and_three_hobbits.png.md" title="Gandalf in J.R.R. Tolkien&#39;s War in Middle Earth"><img alt="Gandalf in J.R.R. Tolkien&#39;s War in Middle Earth" src="https://tolkiengateway.net/w/images/thumb/7/7b/War_in_Middle_Earth_-_Gandalf_and_three_hobbits.png/240px-War_in_Middle_Earth_-_Gandalf_and_three_hobbits.png" decoding="async" loading="lazy" width="240" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/7/7b/War_in_Middle_Earth_-_Gandalf_and_three_hobbits.png 1.5x" data-file-width="320" data-file-height="200"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <i><a href="../J/J.R.R._Tolkien&#39;s_War_in_Middle_Earth.md" title="J.R.R. Tolkien&#39;s War in Middle Earth">J.R.R. Tolkien&#39;s War in Middle Earth</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/D/David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg.md" title="Gandalf in The Hobbit (comic book)"><img alt="Gandalf in The Hobbit (comic book)" src="https://tolkiengateway.net/w/images/thumb/3/36/David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg/217px-David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg" decoding="async" loading="lazy" width="217" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/36/David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg/325px-David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/3/36/David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg/433px-David_T._Wenzel_-_One_Morning_in_the_Shire.jpeg 2x" data-file-width="3200" data-file-height="2219"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Hobbit_(comic_book).md" title="The Hobbit (comic book)"><i>The Hobbit</i> (comic book)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/L/LOTR-Gandalf_1990-1--1-.png.md" title="Gandalf in J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (1990 video game)"><img alt="Gandalf in J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (1990 video game)" src="https://tolkiengateway.net/w/images/thumb/c/c6/LOTR-Gandalf_1990-1--1-.png/188px-LOTR-Gandalf_1990-1--1-.png" decoding="async" loading="lazy" width="188" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c6/LOTR-Gandalf_1990-1--1-.png/281px-LOTR-Gandalf_1990-1--1-.png 1.5x, https://tolkiengateway.net/w/images/c/c6/LOTR-Gandalf_1990-1--1-.png 2x" data-file-width="320" data-file-height="256"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../J/J.R.R._Tolkien&#39;s_The_Lord_of_the_Rings,_Vol._I_(1990_video_game).md" title="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (1990 video game)"><i>J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I</i> (1990 video game)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/L/LOTR_vol._1_SNES_Gandalf_in_the_Shire.png.md" title="Gandalf in J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (SNES)"><img alt="Gandalf in J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (SNES)" src="https://tolkiengateway.net/w/images/thumb/0/0b/LOTR_vol._1_SNES_Gandalf_in_the_Shire.png/171px-LOTR_vol._1_SNES_Gandalf_in_the_Shire.png" decoding="async" loading="lazy" width="171" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/0/0b/LOTR_vol._1_SNES_Gandalf_in_the_Shire.png 1.5x" data-file-width="240" data-file-height="210"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../J/J.R.R._Tolkien&#39;s_The_Lord_of_the_Rings,_Vol._I_(SNES).md" title="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (SNES)"><i>J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I</i> (SNES)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/_/1121208-ror_010-1-.png.md" title="Gandalf in J.R.R. Tolkien&#39;s Riders of Rohan"><img alt="Gandalf in J.R.R. Tolkien&#39;s Riders of Rohan" src="https://tolkiengateway.net/w/images/thumb/0/0d/1121208-ror_010-1-.png/240px-1121208-ror_010-1-.png" decoding="async" loading="lazy" width="240" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/0d/1121208-ror_010-1-.png/360px-1121208-ror_010-1-.png 1.5x, https://tolkiengateway.net/w/images/thumb/0/0d/1121208-ror_010-1-.png/480px-1121208-ror_010-1-.png 2x" data-file-width="640" data-file-height="400"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <i><a href="../J/J.R.R._Tolkien&#39;s_Riders_of_Rohan.md" title="J.R.R. Tolkien&#39;s Riders of Rohan">J.R.R. Tolkien&#39;s Riders of Rohan</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/L/Lord_of_the_Rings_Adventure_Game_-_Gandalf.jpeg.md" title="Gandalf in Lord of the Rings Adventure Game"><img alt="Gandalf in Lord of the Rings Adventure Game" src="https://tolkiengateway.net/w/images/thumb/8/84/Lord_of_the_Rings_Adventure_Game_-_Gandalf.jpeg/58px-Lord_of_the_Rings_Adventure_Game_-_Gandalf.jpeg" decoding="async" loading="lazy" width="58" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/8/84/Lord_of_the_Rings_Adventure_Game_-_Gandalf.jpeg 1.5x" data-file-width="74" data-file-height="190"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <i><a href="../L/Lord_of_the_Rings_Adventure_Game.md" title="Lord of the Rings Adventure Game">Lord of the Rings Adventure Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg.md" title="Gandalf the Grey in The Lord of the Rings: The Fellowship of the Ring"><img alt="Gandalf the Grey in The Lord of the Rings: The Fellowship of the Ring" src="https://tolkiengateway.net/w/images/thumb/8/89/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg/250px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg" decoding="async" loading="lazy" width="250" height="105" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/89/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg/375px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/8/89/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg/500px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_-_Gandalf_reading_the_Book_of_Mazarbul.jpg 2x" data-file-width="960" data-file-height="404"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg.md" title="Gandalf the White in The Lord of the Rings: The Two Towers"><img alt="Gandalf the White in The Lord of the Rings: The Two Towers" src="https://tolkiengateway.net/w/images/thumb/4/4d/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg/250px-The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg" decoding="async" loading="lazy" width="250" height="143" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/4d/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg/375px-The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg 1.5x, https://tolkiengateway.net/w/images/4/4d/The_Lord_of_the_Rings_-_The_Motion_Picture_Trilogy_-_Gandalf_the_White.jpg 2x" data-file-width="500" data-file-height="285"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the White in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers.md" title="The Lord of the Rings: The Two Towers">The Lord of the Rings: The Two Towers</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_(video_game)_-_Gandalf.JPG.md" title="Gandalf in The Lord of the Rings: The Fellowship of the Ring (video game)"><img alt="Gandalf in The Lord of the Rings: The Fellowship of the Ring (video game)" src="https://tolkiengateway.net/w/images/thumb/1/13/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Gandalf.JPG/200px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Gandalf.JPG" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/1/13/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Gandalf.JPG/300px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Gandalf.JPG 1.5x, https://tolkiengateway.net/w/images/thumb/1/13/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Gandalf.JPG/400px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Gandalf.JPG 2x" data-file-width="800" data-file-height="600"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(video_game).md" title="The Lord of the Rings: The Fellowship of the Ring (video game)"><i>The Lord of the Rings: The Fellowship of the Ring</i> (video game)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Two_Towers_(video_game)_-_Gandalf.png.md" title="Gandalf in The Lord of the Rings: The Two Towers (video game)"><img alt="Gandalf in The Lord of the Rings: The Two Towers (video game)" src="https://tolkiengateway.net/w/images/thumb/8/8f/The_Lord_of_the_Rings_-_The_Two_Towers_%28video_game%29_-_Gandalf.png/119px-The_Lord_of_the_Rings_-_The_Two_Towers_%28video_game%29_-_Gandalf.png" decoding="async" loading="lazy" width="119" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/8f/The_Lord_of_the_Rings_-_The_Two_Towers_%28video_game%29_-_Gandalf.png/179px-The_Lord_of_the_Rings_-_The_Two_Towers_%28video_game%29_-_Gandalf.png 1.5x, https://tolkiengateway.net/w/images/8/8f/The_Lord_of_the_Rings_-_The_Two_Towers_%28video_game%29_-_Gandalf.png 2x" data-file-width="186" data-file-height="234"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md" title="The Lord of the Rings: The Two Towers (video game)"><i>The Lord of the Rings: The Two Towers</i> (video game)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings-_The_Two_Towers_GBA_-_Gandalf,_Frodo_and_Legolas.png.md" title="Gandalf in The Lord of the Rings: The Two Towers (Game Boy Advance)"><img alt="Gandalf in The Lord of the Rings: The Two Towers (Game Boy Advance)" src="https://tolkiengateway.net/w/images/thumb/6/69/The_Lord_of_the_Rings-_The_Two_Towers_GBA_-_Gandalf%2C_Frodo_and_Legolas.png/225px-The_Lord_of_the_Rings-_The_Two_Towers_GBA_-_Gandalf%2C_Frodo_and_Legolas.png" decoding="async" loading="lazy" width="225" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/6/69/The_Lord_of_the_Rings-_The_Two_Towers_GBA_-_Gandalf%2C_Frodo_and_Legolas.png 1.5x" data-file-width="240" data-file-height="160"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md#Game_Boy_Advance_version" title="The Lord of the Rings: The Two Towers (video game)"><i>The Lord of the Rings: The Two Towers</i> (Game Boy Advance)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(2003)_Gandalf.JPG.md" title="Gandalf in The Hobbit (2003 video game)"><img alt="Gandalf in The Hobbit (2003 video game)" src="https://tolkiengateway.net/w/images/thumb/0/03/The_Hobbit_%282003%29_Gandalf.JPG/200px-The_Hobbit_%282003%29_Gandalf.JPG" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/03/The_Hobbit_%282003%29_Gandalf.JPG/300px-The_Hobbit_%282003%29_Gandalf.JPG 1.5x, https://tolkiengateway.net/w/images/thumb/0/03/The_Hobbit_%282003%29_Gandalf.JPG/400px-The_Hobbit_%282003%29_Gandalf.JPG 2x" data-file-width="640" data-file-height="480"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <i><a href="../T/The_Hobbit_(2003_video_game).md" title="The Hobbit (2003 video game)"><i>The Hobbit</i> (2003 video game)</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Return_of_the_King_(video_game)_-_Gandalf.png.md" title="Gandalf in The Lord of the Rings: The Return of the King (video game)"><img alt="Gandalf in The Lord of the Rings: The Return of the King (video game)" src="https://tolkiengateway.net/w/images/thumb/7/70/The_Lord_of_the_Rings_-_The_Return_of_the_King_%28video_game%29_-_Gandalf.png/86px-The_Lord_of_the_Rings_-_The_Return_of_the_King_%28video_game%29_-_Gandalf.png" decoding="async" loading="lazy" width="86" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/70/The_Lord_of_the_Rings_-_The_Return_of_the_King_%28video_game%29_-_Gandalf.png/128px-The_Lord_of_the_Rings_-_The_Return_of_the_King_%28video_game%29_-_Gandalf.png 1.5x, https://tolkiengateway.net/w/images/7/70/The_Lord_of_the_Rings_-_The_Return_of_the_King_%28video_game%29_-_Gandalf.png 2x" data-file-width="135" data-file-height="236"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)"><i>The Lord of the Rings: The Return of the King</i> (video game)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings-_The_Return_of_the_King_GBA_-_Gandalf.png.md" title="Gandalf in The Lord of the Rings: The Return of the King (Game Boy Advance)"><img alt="Gandalf in The Lord of the Rings: The Return of the King (Game Boy Advance)" src="https://tolkiengateway.net/w/images/thumb/7/73/The_Lord_of_the_Rings-_The_Return_of_the_King_GBA_-_Gandalf.png/225px-The_Lord_of_the_Rings-_The_Return_of_the_King_GBA_-_Gandalf.png" decoding="async" loading="lazy" width="225" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/7/73/The_Lord_of_the_Rings-_The_Return_of_the_King_GBA_-_Gandalf.png 1.5x" data-file-width="240" data-file-height="160"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf in <a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)"><i>The Lord of the Rings: The Return of the King</i> (Game Boy Advance)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png.md" title="Gandalf the Grey in The Lord of the Rings Online"><img alt="Gandalf the Grey in The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/e/e2/The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png/121px-The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png" decoding="async" loading="lazy" width="121" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e2/The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png/182px-The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png 1.5x, https://tolkiengateway.net/w/images/thumb/e/e2/The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png/243px-The_Lord_of_the_Rings_Online_-_Gandalf_the_Grey.png 2x" data-file-width="290" data-file-height="358"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg.md" title="Gandalf the White in The Lord of the Rings Online"><img alt="Gandalf the White in The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/4/4f/The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg/90px-The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg" decoding="async" loading="lazy" width="90" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/4f/The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg/135px-The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/4/4f/The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg/180px-The_Lord_of_the_Rings_Online_-_Gandalf_the_White.jpg 2x" data-file-width="650" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the White in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png.md" title="Gandalf the Grey in The Lord of the Rings Online: Shadows of Angmar"><img alt="Gandalf the Grey in The Lord of the Rings Online: Shadows of Angmar" src="https://tolkiengateway.net/w/images/thumb/8/84/The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png/250px-The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/8/84/The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png/375px-The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png 1.5x, https://tolkiengateway.net/w/images/thumb/8/84/The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png/500px-The_Lord_of_the_Rings_Online_Shadows_of_Angmar_-_Gandalf.png 2x" data-file-width="1366" data-file-height="768"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <i><a href="../T/The_Lord_of_the_Rings_Online%253A_Shadows_of_Angmar.md" title="The Lord of the Rings Online: Shadows of Angmar">The Lord of the Rings Online: Shadows of Angmar</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png.md" title="&#39;The Lord of the Rings: Conquest"><img alt="&#39;The Lord of the Rings: Conquest" src="https://tolkiengateway.net/w/images/thumb/6/69/The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png/250px-The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/6/69/The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png/375px-The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png 1.5x, https://tolkiengateway.net/w/images/6/69/The_Lord_of_the_Rings-_Conquest_-Gandalf_fighting_Orcs.png 2x" data-file-width="500" data-file-height="281"/></a></span></div>
-			<div class="gallerytext">
-<p>&#39;<i><a href="../T/The_Lord_of_the_Rings%253A_Conquest.md" title="The Lord of the Rings: Conquest">The Lord of the Rings: Conquest</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/A/Aragorn&#39;s_Quest_-_Gandalf_the_White.jpg.md" title="Gandalf the White in The Lord of the Rings: Aragorn&#39;s Quest"><img alt="Gandalf the White in The Lord of the Rings: Aragorn&#39;s Quest" src="https://tolkiengateway.net/w/images/thumb/c/c4/Aragorn%27s_Quest_-_Gandalf_the_White.jpg/105px-Aragorn%27s_Quest_-_Gandalf_the_White.jpg" decoding="async" loading="lazy" width="105" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c4/Aragorn%27s_Quest_-_Gandalf_the_White.jpg/158px-Aragorn%27s_Quest_-_Gandalf_the_White.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/c4/Aragorn%27s_Quest_-_Gandalf_the_White.jpg/211px-Aragorn%27s_Quest_-_Gandalf_the_White.jpg 2x" data-file-width="720" data-file-height="1024"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the White in <i><a href="../T/The_Lord_of_the_Rings%253A_Aragorn&#39;s_Quest.md" title="The Lord of the Rings: Aragorn&#39;s Quest">The Lord of the Rings: Aragorn&#39;s Quest</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/G/Gandalf_in_LOTR-_War_in_the_North-1.png.md" title="The Lord of the Rings: War in the North"><img alt="The Lord of the Rings: War in the North" src="https://tolkiengateway.net/w/images/thumb/c/cf/Gandalf_in_LOTR-_War_in_the_North-1.png/250px-Gandalf_in_LOTR-_War_in_the_North-1.png" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/cf/Gandalf_in_LOTR-_War_in_the_North-1.png/375px-Gandalf_in_LOTR-_War_in_the_North-1.png 1.5x, https://tolkiengateway.net/w/images/thumb/c/cf/Gandalf_in_LOTR-_War_in_the_North-1.png/500px-Gandalf_in_LOTR-_War_in_the_North-1.png 2x" data-file-width="1298" data-file-height="730"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings%253A_War_in_the_North.md" title="The Lord of the Rings: War in the North">The Lord of the Rings: War in the North</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/L/Lego_-_Gandalf_the_Grey_mini_figure.png.md" title="Gandalf the Grey as a Lego mini figure"><img alt="Gandalf the Grey as a Lego mini figure" src="https://tolkiengateway.net/w/images/thumb/4/42/Lego_-_Gandalf_the_Grey_mini_figure.png/78px-Lego_-_Gandalf_the_Grey_mini_figure.png" decoding="async" loading="lazy" width="78" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/4/42/Lego_-_Gandalf_the_Grey_mini_figure.png/117px-Lego_-_Gandalf_the_Grey_mini_figure.png 1.5x, https://tolkiengateway.net/w/images/4/42/Lego_-_Gandalf_the_Grey_mini_figure.png 2x" data-file-width="132" data-file-height="254"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey as a <i><a href="../L/Lego.md" title="Lego">Lego</a> mini figure</i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/G/Guardians_of_Middle-earth_-_Gandalf_Icon.jpg.md" title="Gandalf the Grey in Guardians of Middle-earth"><img alt="Gandalf the Grey in Guardians of Middle-earth" src="https://tolkiengateway.net/w/images/thumb/b/b9/Guardians_of_Middle-earth_-_Gandalf_Icon.jpg/164px-Guardians_of_Middle-earth_-_Gandalf_Icon.jpg" decoding="async" loading="lazy" width="164" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/b9/Guardians_of_Middle-earth_-_Gandalf_Icon.jpg/245px-Guardians_of_Middle-earth_-_Gandalf_Icon.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/b9/Guardians_of_Middle-earth_-_Gandalf_Icon.jpg/327px-Guardians_of_Middle-earth_-_Gandalf_Icon.jpg 2x" data-file-width="6000" data-file-height="5502"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <i><a href="Guardians_of_Middle-earth.md" title="Guardians of Middle-earth">Guardians of Middle-earth</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(film_series)_-_Gandalf.jpg.md" title="Gandalf the Grey in The Hobbit (film series)"><img alt="Gandalf the Grey in The Hobbit (film series)" src="https://tolkiengateway.net/w/images/thumb/3/36/The_Hobbit_%28film_series%29_-_Gandalf.jpg/200px-The_Hobbit_%28film_series%29_-_Gandalf.jpg" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/36/The_Hobbit_%28film_series%29_-_Gandalf.jpg/300px-The_Hobbit_%28film_series%29_-_Gandalf.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/3/36/The_Hobbit_%28film_series%29_-_Gandalf.jpg/400px-The_Hobbit_%28film_series%29_-_Gandalf.jpg 2x" data-file-width="625" data-file-height="469"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> (film series)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Gollum_-_Gandalf&#39;s_description.jpeg.md" title="Gandalf&#39;s description in The Lord of the Rings: Gollum"><img alt="Gandalf&#39;s description in The Lord of the Rings: Gollum" src="https://tolkiengateway.net/w/images/thumb/1/19/The_Lord_of_the_Rings_Gollum_-_Gandalf%27s_description.jpeg/250px-The_Lord_of_the_Rings_Gollum_-_Gandalf%27s_description.jpeg" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/1/19/The_Lord_of_the_Rings_Gollum_-_Gandalf%27s_description.jpeg/375px-The_Lord_of_the_Rings_Gollum_-_Gandalf%27s_description.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/1/19/The_Lord_of_the_Rings_Gollum_-_Gandalf%27s_description.jpeg/500px-The_Lord_of_the_Rings_Gollum_-_Gandalf%27s_description.jpeg 2x" data-file-width="900" data-file-height="506"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf&#39;s description in <i><a href="../T/The_Lord_of_the_Rings%253A_Gollum.md" title="The Lord of the Rings: Gollum">The Lord of the Rings: Gollum</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 255px">
-			<div class="thumb" style="width: 250px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/Tales_of_the_Shire_-_Gandalf.png.md" title="Gandalf the Grey in Tales of the Shire: A &#34;The Lord of the Rings&#34; Game"><img alt="Gandalf the Grey in Tales of the Shire: A &#34;The Lord of the Rings&#34; Game" src="https://tolkiengateway.net/w/images/thumb/7/78/Tales_of_the_Shire_-_Gandalf.png/195px-Tales_of_the_Shire_-_Gandalf.png" decoding="async" loading="lazy" width="195" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/78/Tales_of_the_Shire_-_Gandalf.png/292px-Tales_of_the_Shire_-_Gandalf.png 1.5x, https://tolkiengateway.net/w/images/thumb/7/78/Tales_of_the_Shire_-_Gandalf.png/389px-Tales_of_the_Shire_-_Gandalf.png 2x" data-file-width="1560" data-file-height="1203"/></a></span></div>
-			<div class="gallerytext">
-<p>Gandalf the Grey in <i><a href="../T/Tales_of_the_Shire%253A_A_%2522The_Lord_of_the_Rings%2522_Game.md" title="Tales of the Shire: A &#34;The Lord of the Rings&#34; Game">Tales of the Shire: A &#34;The Lord of the Rings&#34; Game</a></i>
-</p>
-			</div>
-		</li>
-</ul>
-
-### Films {#Films}
-
-<b>1967: <a href="../T/The_Hobbit_(1967_film).md" title="The Hobbit (1967 film)"><i>The Hobbit</i> (1967 film)</a>:</b>
-
-<dl><dd>Gandalf&#39;s role is drastically reduced. He lives in a tower, where Thorin, the <a href="../M/Mika_Milovana.md" title="Mika Milovana">princess</a> and the guard meet him to discuss the killing of <a href="../S/Smaug.md" title="Smaug">Slag</a>. He introduces them to Bilbo, but does not go on the quest.<sup id="cite_ref-Deitch_69-0" class="reference"><a href="#cite_note-Deitch-69">[68]</a></sup></dd></dl>
-
-<b>1971: <a href="../S/Sagan_om_Ringen_(1971_film).md" title="Sagan om Ringen (1971 film)"><i>Sagan om Ringen</i> (1971 film)</a>:</b>
-
-<dl><dd>Gandalf is present at the <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a>&#39; <a href="../B/Bilbo&#39;s_Farewell_Party.md" title="Bilbo&#39;s Farewell Party">111th birthday party</a> and dines with <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a>, <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a> <a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry,</a> and <a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>. Later, Frodo recieves <a href="../T/The_One_Ring.md" title="The One Ring">Bilbo&#39;s ring</a> as a birthday present and asks Gandalf about its purpose, having previously seen Biblo disappear with it. Gandalf tells Frodo of the forging of 20 magical rings and asks whether there are any marks on Bilbo&#39;s. Gandalf throws it into the fireplace, which reveals <a href="../R/Ring-inscription.md" title="Ring-inscription">text</a> on the ring, confirming Gandalf&#39;s suspicion that Bilbo&#39;s ring is indeed <a href="../T/The_One_Ring.md" title="The One Ring">The One Ring</a>. He encourages Frodo to bring the ring to <a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> and participate in the <a href="../C/Council_of_Elrond.md" title="Council of Elrond">Council of Elrond</a>. He was imprisoned by <a href="../S/Saruman.md" title="Saruman">Saruman the Whute</a> on <a href="../O/Orthanc.md" title="Orthanc">his highest tower</a> and was able to escape by sending a message to the birds and being rescued by the <a class="mw-redirect" href="../E/Eagles.md" title="Eagles">Eagle</a> <a class="mw-redirect" href="Gwahir.md" title="Gwahir">Gwahir</a>. He flies to <a href="../R/Rohan.md" title="Rohan">Rohan</a> and is dropped off. Gandalf is given permission by <a href="../T/Théoden.md" title="Théoden">the king</a> to take a horse for himself. When looking for one, he discovers a a majestic white horse, named <a href="../S/Shadowfax.md" title="Shadowfax">Shadowfax</a> by the <a href="../M/Men.md" title="Men">Men</a> of Rohan. Gandalf notes his beauty, speed and the fact that that no man had ever rode him. Gandalf tames him and rides him to the Shire. He narrowly misses the Hobbits who are in the <a href="../O/Old_Forest.md" title="Old Forest">Old Forest</a>. Gandalf, unable to meet with the Frodo, and his Hobbit friends who agree to accompany him, at the <i><a class="mw-redirect" href="../P/Prancing_Pony.md" title="Prancing Pony">Prancing Pony Inn</a></i>, writes Frodo a letter, confirming that the man known as Strider is called <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> and is a man to be trusted. Finally arriving at the Prancing Pony, he hears word that Frodo had set off and he spends the night. The next day, <a href="../B/Bree.md" title="Bree">Bree</a> is stormed by <a href="../N/Nazgûl.md" title="Nazgûl">Black Riders</a> and Gandalf pursues them on Shadowfax to <a href="../W/Weathertop.md" title="Weathertop">Weathertop</a>. He arrives at Rivendell 3 days before Frodo. When Frodo arrives, he is comatosed by his encounter with the Black Riders. He greets Frodo when he recovers, 4 days after the Hobbit&#39;s arrival in Rivendell. He reunites with the Hobbits at the Council in Rivendell and tells the Council members of his journey. He agrees to join the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>, which aims to bring the Ring to <a href="../M/Mordor.md" title="Mordor">Mordor</a> and destroy it. The Fellowship sets off with Gandalf leading the group. They take one final look at the House of Elrond and depart.</dd></dl>
-
-<b>1977: <a href="../T/The_Hobbit_(1977_film).md" title="The Hobbit (1977 film)"><i>The Hobbit</i> (1977 film)</a>:</b>
-
-<dl><dd>The voice of Gandalf was provided by <a href="../J/John_Huston.md" title="John Huston">John Huston</a>.</dd></dl>
-
-<b>1978: <a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)"><i>The Lord of the Rings</i> (1978 film)</a>:</b>
-
-<dl><dd>Gandalf was voiced by <a href="../W/William_Squire.md" title="William Squire">William Squire</a>. <a href="../J/John_A._Neris.md" title="John A. Neris">John A. Neris</a> played him in the live-action filming used for rotoscoping.<sup id="cite_ref-70" class="reference"><a href="#cite_note-70">[69]</a></sup></dd></dl>
-
-<b>1980: <a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>:</b>
-
-<dl><dd><a href="../J/John_Huston.md" title="John Huston">John Huston</a> reprised his role as Gandalf. In this adaptation, the tale is told by a minstrel of <a href="Gondor.md" title="Gondor">Gondor</a>, yet in the story, Gandalf serves as the narrator. Gandalf the White is portrayed without difference from Gandalf the Grey, in <i>The Hobbit</i>.</dd></dl>
-
-<b>1985: <a href="../T/The_Hobbit_(1985_television_film).md" title="The Hobbit (1985 television film)"><i>The Fairytale Adventures of Mr. Baggins, the Hobbit</i> (1985 film)</a>:</b>
-
-<dl><dd>Ivan Krasko played Gandalf.</dd></dl>
-
-<b>2001: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>:</b>
-
-<dl><dd><a href="../I/Ian_McKellen.md" title="Ian McKellen">Ian McKellen</a> was cast as Gandalf. He was nominated for an Academy Award for his portrayal.</dd></dl>
-
-<b>2002: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers.md" title="The Lord of the Rings: The Two Towers">The Lord of the Rings: The Two Towers</a></i>:</b>
-
-<dl><dd>Perhaps the most striking difference from all other adaptations is the difference between Gandalf the Grey and Gandalf the White. Where earlier no visible or audible difference was made, Gandalf the White is portrayed as much more virile, and with a shorter (and whiter) beard.</dd></dl>
-
-<b>2003: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King.md" title="The Lord of the Rings: The Return of the King">The Lord of the Rings: The Return of the King</a></i>:</b>
-
-<dl><dd>Because <a href="../I/Imrahil.md" title="Imrahil">Imrahil</a> had been cut from the film, it was up to Gandalf to lead the troops after the madness and death of <a href="../D/Denethor.md" title="Denethor">Denethor</a>.</dd></dl>
-
-<b>2012-14: <a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> (film series)</a>:</b>
-
-<dl><dd><a href="../I/Ian_McKellen.md" title="Ian McKellen">Sir Ian McKellen</a> reprised his role as Gandalf the Grey.<sup id="cite_ref-PJCasting_71-0" class="reference"><a href="#cite_note-PJCasting-71">[70]</a></sup> A short description of Gandalf in <i>The Hobbit</i> films was released by the studio:</dd></dl>
-
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>One of the most powerful Wizards in all Middle-earth, Gandalf the Grey joins the quest to reclaim the Dwarf Kingdom of Erebor and the great treasure that lies within its stone halls from a fire-breating dragon, Smaug the Terrible. Along the way, Gandalf finds evidence that an ancient evil may have found its way back into the world. In order to uncover the truth, Gandalf must leave his companions to fend for themselves – a journey that will take him into the darkest corners of Middle-earth where his worst suspicions are confirmed.
-</p>
-<p class="tg-quote-footer"><cite><a href="../W/Warner_Bros..md" title="Warner Bros.">Warner Bros.</a><sup id="cite_ref-HobbitApp_72-0" class="reference"><a href="#cite_note-HobbitApp-72">[71]</a></sup></cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
-
-### Television {#Television}
-
-<b>1993: <i><a href="../H/Hobitit.md" title="Hobitit">Hobitit</a></i>:</b>
-
-<dl><dd><a class="new" href="https://tolkiengateway.net/w/index.php?title=Vesa_Vierikko&amp;action=edit&amp;redlink=1" title="Vesa Vierikko (page does not exist)">Vesa Vierikko</a> played both Gandalf the Grey and Gandalf the White. He appeared in 6 of 8 episodes.</dd></dl>
-
-<b>2024: <a href="../T/The_Lord_of_the_Rings%253A_The_Rings_of_Power.md" title="The Lord of the Rings: The Rings of Power">The <i>Lord of the Rings: The Rings of Power</i></a></b>
-
-<dl><dd><a href="../D/Daniel_Weyman.md" title="Daniel Weyman">Daniel Weyman</a> plays &#34;<a href="../T/The_Stranger.md" title="The Stranger">The Stranger</a>,&#34; who is eventually revealed to be Gandalf in a moment of foresight after being called &#34;Grand Elf&#34; by a group of departing <a href="../S/Stoors.md" title="Stoors">Stoors</a>.</dd></dl>
-
-### Radio series {#Radio_series}
-
-<b>1955: <a href="../T/The_Lord_of_the_Rings_(1955_radio_series).md" title="The Lord of the Rings (1955 radio series)"><i>The Lord of the Rings</i> (1955 radio series)</a>:</b>
-
-<dl><dd>The voice of Gandalf was provided by <a href="../N/Norman_Shelley.md" title="Norman Shelley">Norman Shelley</a>.<sup id="cite_ref-73" class="reference"><a href="#cite_note-73">[72]</a></sup></dd></dl>
-
-<b>1968: <a href="../T/The_Hobbit_(1968_radio_series).md" title="The Hobbit (1968 radio series)"><i>The Hobbit</i> (1968 radio series)</a>:</b>
-
-<dl><dd>The voice of Gandalf was provided by <a href="../H/Heron_Carvic.md" title="Heron Carvic">Heron Carvic</a>.</dd></dl>
-
-<b>1979: <a href="../T/The_Hobbit_(1979_radio_series).md" title="The Hobbit (1979 radio series)"><i>The Hobbit</i> (1979 radio series)</a>:</b>
-
-<dl><dd>The voice of Gandalf was provided <a href="../B/Bernard_Mayes.md" title="Bernard Mayes">Bernard Mayes</a>.</dd></dl>
-
-<b>1979: <a href="../T/The_Lord_of_the_Rings_(1979_radio_series).md" title="The Lord of the Rings (1979 radio series)"><i>The Lord of the Rings</i> (1979 radio series)</a>:</b>
-
-<dl><dd><a href="../B/Bernard_Mayes.md" title="Bernard Mayes">Bernard Mayes</a> reprised his role as Gandalf.</dd></dl>
-
-<b>1980: <a href="../D/Der_Hobbit_(1980_German_radio_series).md" title="Der Hobbit (1980 German radio series)"><i>Der Hobbit</i> (1980 German radio series)</a>:</b>
-
-<dl><dd>Gandalf is played by Bernhard Minetti.</dd></dl>
-
-<b>1981: <a href="../T/The_Lord_of_the_Rings_(1981_radio_series).md" title="The Lord of the Rings (1981 radio series)"><i>The Lord of the Rings</i> (1981 radio series)</a>:</b>
-
-<dl><dd><a href="../M/Michael_Hordern.md" title="Michael Hordern">Michael Hordern</a> read the part of Gandalf. He had not read the book, and thought his agent made a mistake in telling him how many episodes he had to do. He did not know Gandalf&#39;s early death was temporary.<sup id="cite_ref-74" class="reference"><a href="#cite_note-74">[73]</a></sup></dd></dl>
-
-<b>1989: <a href="../H/Hobit_(1989_Slovak_radio_series).md" title="Hobit (1989 Slovak radio series)"><i>Hobit</i> (1989 Slovak radio series)</a>:</b>
-
-<dl><dd>The voice of Gandalf is provided by Karol Machata.</dd></dl>
-
-<b>1992: <a href="../D/Der_Herr_der_Ringe_(1992_German_radio_series).md" title="Der Herr der Ringe (1992 German radio series)"><i>Der Herr der Ringe</i> (1992 German radio series)</a>:</b>
-
-<dl><dd>Gandalf is played by Manfed Steffen.</dd></dl>
-
-<b>2001-2003: <a class="mw-redirect" href="../P/Pán_prsteňov_(2001-2003_Slovak_radio_series).md" title="Pán prsteňov (2001-2003 Slovak radio series)"><i>Pán prsteňov</i> (2001-2003 Slovak radio series)</a>:</b>
-
-<dl><dd>The voice of Gandalf is provided by Martin Huba.</dd></dl>
-
-### Games {#Games}
-
-<b>1982: <a href="../T/The_Hobbit_(1982_video_game).md" title="The Hobbit (1982 video game)"><i>The Hobbit</i> (1982 video game)</a>:</b>
-
-<dl><dd>Gandalf can be met in several moments of the game&#39;s story line.<sup id="cite_ref-75" class="reference"><a href="#cite_note-75">[74]</a></sup></dd></dl>
-
-<b>1990: <a href="../J/J.R.R._Tolkien&#39;s_The_Lord_of_the_Rings,_Vol._I_(1990_video_game).md" title="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (1990 video game)"><i>J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I</i> (1990 video game)</a>:</b>
-
-<dl><dd>Gandalf can be &#34;recruited&#34; by <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo Baggins</a> as a playable character.</dd></dl>
-
-<b>1990: <i><a href="../J/J.R.R._Tolkien&#39;s_Riders_of_Rohan.md" title="J.R.R. Tolkien&#39;s Riders of Rohan">J.R.R. Tolkien&#39;s Riders of Rohan</a></i>:</b>
-
-<dl><dd>Gandalf is one of the main characters of the game and one of the several heroes of the <a href="../R/Rohan.md" title="Rohan">Rohan</a> faction.</dd></dl>
-
-<b>1994: <a href="../J/J.R.R._Tolkien&#39;s_The_Lord_of_the_Rings,_Vol._I_(SNES).md" title="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (SNES)"><i>J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I</i> (SNES)</a>:</b>
-
-<dl><dd>Gandalf can be acquired as a playable character.</dd></dl>
-
-<b>2002: <a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(video_game).md" title="The Lord of the Rings: The Fellowship of the Ring (video game)"><i>The Lord of the Rings: The Fellowship of the Ring</i> (video game)</a>:</b>
-
-<dl><dd><a href="../T/Tom_Kane.md" title="Tom Kane">Tom Kane</a> provided the voice of Gandalf. He is a playable character in several levels, including the fight with <a href="../D/Durin&#39;s_Bane.md" title="Durin&#39;s Bane">Durin&#39;s Bane</a>.</dd></dl>
-
-<b>2002: <a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md" title="The Lord of the Rings: The Two Towers (video game)"><i>The Lord of the Rings: The Two Towers</i> (video game)</a>:</b>
-
-<dl><dd>The voice of Gandalf is provided by <a href="../I/Ian_McKellen.md" title="Ian McKellen">Ian McKellen</a>. Gandalf the Grey appears at the campsite of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">fellowship</a> in <i>The Gates of Moria</i> and during the fight of <a href="../B/Balin&#39;s_Tomb.md" title="Balin&#39;s Tomb">Balin&#39;s Tomb</a> in <i>Balin&#39;s Tomb</i>. He latter reappears in the game as Gandalf the White at the start of the mission <i>The Plains of Rohan</i>, where he leaves Aragorn, Legolas and Gimli to search Éomer and his army. He also appears in some cutscenes.</dd></dl>
-
-<b>2002: <a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md#Game_Boy_Advance_version" title="The Lord of the Rings: The Two Towers (video game)"><i>The Lord of the Rings: The Two Towers</i> (Game Boy Advance)</a>:</b>
-
-<dl><dd>In the <a class="extiw" href="http://en.wikipedia.org/wiki/Game_Boy_Advance" title="wikipedia:Game Boy Advance">Game Boy Advance version</a> of <a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md" title="The Lord of the Rings: The Two Towers (video game)">The Lord of the Rings: The Two Towers</a> Gandalf is a playable character. Gandalf&#39;s story starts with a conversation between Gandalf and <a href="../T/Théoden.md" title="Théoden">Théoden</a>, after which the story goes back to the <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a>, where the Fellowship tries to travel over the  <a href="../M/Misty_Mountains.md" title="Misty Mountains">Misty Mountains</a>. When that road fails, the Fellowship goes back and travels through <a href="../M/Moria.md" title="Moria">Moria</a>. In Moria Gandalf and the other member of the Fellowship are separated. After finding <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a>, <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> and <a href="Gimli.md" title="Gimli">Gimli</a> the fellowship is attacked by a <a href="../C/Cave-trolls.md" title="Cave-trolls">Cave-troll</a> and <a href="../O/Orcs.md#Orcs_and_Goblins" title="Orcs">Goblins</a>. After Gandalf defeats the Cave-troll the Fellowship has to flee for the <a href="../B/Balrogs.md" title="Balrogs">Balrog</a>. When they reach the <a href="../B/Bridge_of_Khazad-dûm.md" title="Bridge of Khazad-dûm">Bridge of Khazad-dûm</a> a cutscene is shown, in which Gandalf destroys the bridge and falls with the Balrog in the depths. After the fall Gandalf has to follow the footsteps of the Balrog through the depths of Moria and the <a href="../E/Endless_Stair.md" title="Endless Stair">Endless Stair</a> until he reaches <a href="../D/Durin&#39;s_Tower.md" title="Durin&#39;s Tower">Durin&#39;s Tower</a>, where he has to defeat the Balrog.</dd></dl>
-
-<dl><dd>After being revived he returns as Gandalf the White in Fangorn, where he defeats several <a href="../T/Trolls.md" title="Trolls">Trolls</a> and <a href="../C/Crebain.md" title="Crebain">Crebain</a>. After defeating a stronger Forrest troll, named Fangorn troll, Gandalf meets Aragorn, Legolas and Gimli. After a cutscene, the game moves to <a href="../E/Edoras.md" title="Edoras">Edoras</a>. Gandalf heals the corrupted Théoden in Edoras, and then travels through <a href="../R/Rohan.md" title="Rohan">Rohan</a> in search of <a href="../_/Éomer.md" title="Éomer">Éomer</a>. Gandalf convinces Éomer to lead his army to <a href="../H/Helm&#39;s_Deep.md" title="Helm&#39;s Deep">Helm&#39;s Deep</a>.</dd></dl>
-
-<dl><dd>The game ends with the <a href="../B/Battle_of_the_Hornburg.md" title="Battle of the Hornburg">Battle of Helm&#39;s Deep</a>, in which Gandalf and Éomer fight alongside Aragorn, Legolas, Gimli and <a href="../_/Éowyn.md" title="Éowyn">Éowyn</a> while protecting the wall, the <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> and the <a href="Glittering_Caves.md" title="Glittering Caves">Glittering Caves</a>. In the final level Gandalf has to destroy the siege weapons that bombard the Hornburg. The game ends with a conversation between Gandalf, Aragorn, Gimli and Théoden.</dd></dl>
-
-<b>2003: <a href="../T/The_Hobbit_(2003_video_game).md" title="The Hobbit (2003 video game)"><i>The Hobbit</i> (2003 video game)</a>:</b>
-
-<dl><dd><a href="../J/Jim_Ward.md" title="Jim Ward">Jim Ward</a> provided the voice of Gandalf. He is shown with actual <a href="../M/Magic.md" title="Magic">magic</a>: he can shoot blue bolts of lightning from his staff.</dd></dl>
-
-<b>2003: <a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)"><i>The Lord of the Rings: The Return of the King</i> (video game)</a>:</b>
-
-<dl><dd>Gandalf is the narrator, and a playable character. The game is built around him; the cut scene narration shows how he planned for the <a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a>. He has several missions, collectively called the &#34;Path of the Wizard&#34;. The first is the <a href="../B/Battle_of_the_Hornburg.md" title="Battle of the Hornburg">Battle of Helm&#39;s Deep</a>, which serves as a training mission. He has to fight <a class="mw-redirect" href="../U/Uruk-Hai~9489.md" title="Uruk-Hai">Uruk-Hai</a> in the forest of <a href="../H/Huorns.md" title="Huorns">Huorns</a> and <a href="../E/Ents.md" title="Ents">Ents</a> in &#34;The Road to Isengard&#34;. After that, the missions move to <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a>: the first mission, &#34;Top of the Wall&#34;, has Gandalf warding off ladders and siege towers. In the second, &#34;Courtyard&#34;, he has to protect civilians from the invading Orcs. His last playing mission is the <a href="../B/Battle_of_the_Morannon.md" title="Battle of the Morannon">Battle of the Black Gate</a>.</dd></dl>
-
-<b>2003: <a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)"><i>The Lord of the Rings: The Return of the King</i> (Game Boy Advance)</a>:</b>
-
-<dl><dd>Just like on the console version of the game, Gandalf is a playable character. He has many missions, collectively called the &#34;The Journey of the Wizard&#34;. He starts in a flooded <a href="../I/Isengard.md" title="Isengard">Isengard</a>, where he has to kill several <a href="../U/Uruk-hai.md" title="Uruk-hai">Uruk-hai</a> and <a href="../C/Crebain.md" title="Crebain">Crebain</a> before he confronts <a href="../S/Saruman.md" title="Saruman">Saruman</a>. After the defeat of Saruman he travels to <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> through Rohan and the Misty Mountains. At the <a href="../P/Pelennor_Fields.md" title="Pelennor Fields">Pelennor Fields</a> Gandalf has to protect the <a class="mw-redirect" href="../B/Beacons_of_Gondor.md" title="Beacons of Gondor">beacons</a>, so Rohan can be warned. During the <a href="../B/Battle_of_the_Pelennor_Fields.md" title="Battle of the Pelennor Fields">Battle of Minas Tirith</a> he has to protect the gate, before making his way to the <a href="../H/House_of_the_Stewards.md" title="House of the Stewards">Steward&#39;s Tomb</a>. Here Gandalf has to kill Denethor, before he burns <a href="../F/Faramir.md" title="Faramir">Faramir</a>. After the battle Gandalf travels through <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> to the <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a>, where he confronts a Nazgûl.</dd></dl>
-
-<b>2004: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Third_Age.md" title="The Lord of the Rings: The Third Age">The Lord of the Rings: The Third Age</a></i>:</b>
-
-<dl><dd>Gandalf, voiced by <a href="../I/Ian_McKellen.md" title="Ian McKellen">Ian McKellen</a>, is a character in <a href="../E/Electronic_Arts.md" title="Electronic Arts">EA&#39;s</a> &#34;alternative <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">fellowship</a>&#34; game. In his battle against Durin&#39;s Bane, he is aided by the main characters.</dd></dl>
-
-<b>2004: <i><a href="../T/The_Lord_of_the_Rings%253A_War_of_the_Ring.md" title="The Lord of the Rings: War of the Ring">The Lord of the Rings: War of the Ring</a></i>:</b>
-
-<dl><dd>Gandalf is voiced by <a href="../S/Steven_M._Kramer.md" title="Steven M. Kramer">Steven M. Kramer</a>, renowned for playing older mentor types.</dd></dl>
-
-<b>2004: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Battle_for_Middle-earth.md" title="The Lord of the Rings: The Battle for Middle-earth">The Lord of the Rings: The Battle for Middle-earth</a></i>:</b>
-
-<dl><dd>In non-storyline skirmishes Gandalf is the hero of the Gondor faction, who possesses several magical abilities. At first, he appears as Gandalf &#34;the Grey&#34;, and becomes &#34;Gandalf the White&#34; after reaching level 5 (out of 10). Gandalf also narrates the prologue scene, repeating almost word for word the lines said by Galadriel in the <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Lord of the Rings: The Fellowship of the Ring</a></i>.</dd></dl>
-
-<dl><dd>His involvement in the storyline is notable for major differences from the original tale. First of all, Gandalf survives his encounter with Balrog, defeating him at the Bridge of Khazad-dum and continues the journey with the Fellowship - by the time of arrival in Lothlorien he already appears as Gandalf the White. He is present during the ambush at <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>, where thanks to his involvement Boromir is saved from certain death. Merry and Pippin are captured regardless and Aragorn, Legolas, Gimli and Boromir give chase, while Gandalf departs them to see to dealings in Rohan, including freeing of King Théoden from the spell. Following the Battle of Helm&#39;s Deep he travels to Minas Tirith along with both Pippin and Boromir, where they participate in the Siege of the city.</dd></dl>
-
-<b>2006: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Battle_for_Middle-earth_II.md" title="The Lord of the Rings: The Battle for Middle-earth II">The Lord of the Rings: The Battle for Middle-earth II</a></i>:</b>
-
-<dl><dd>Gandalf is a hero for the &#34;Men of the West&#34; faction. Similar to the first game, he appears as Gandalf the Grey initially and Gandalf the White after level 5. He plays no part in the main storyline, but appears in the alternate &#34;evil&#34; campaign: after Sauron reclaims the Ring and lays waste to southern lands, Gandalf and few other survivors meet their end during a last stand in Rivendell.</dd></dl>
-
-<b>2007: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
-
-<dl><dd>Gandalf is a non-playable character voiced by <a href="../H/Harry_Chase.md" title="Harry Chase">Harry Chase</a>, who narrates cutscenes and instances throughout the original game, before the first expansion. He first meets the Dwarven characters in Ered Luin in <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a>, shortly before the Quest for Erebor. Later, characters of all races meet him in Bree in October of <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3018.md" title="Third Age 3018">3018</a>, but he is too busy with concerns for Frodo and the Ring and merely sends them away to find Radagast. Finally, the players have a chance to have a proper conversation with him in Rivendell, following the Council of Elrond. During that time, Gandalf is involved in several quests, including helping the player wreck havoc among the Goblins stirring at the <a href="../H/High_Pass.md" title="High Pass">High Pass</a>. After the Fellowship leaves Rivendell, players are able to retrace many of their steps, including the marks left by Gandalf such as the Burnt Top in <a href="../E/Eregion.md" title="Eregion">Eregion</a> and the remains of his fire at the pass of <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a>. Later, Lady <a href="Galadriel.md" title="Galadriel">Galadriel</a> bids the player to find the signs of Gandalf following his fall from the Bridge of Khazad-dum - said signs include his burnt hat at the Foundations of Stone in Moria and the signs of his struggle with the Balrog at the <a href="../E/Endless_Stair.md" title="Endless Stair">Endless Stair</a> - those allow Galadriel to discern that Mithrandir is not truly dead. Players later meet him as Gandalf the White in <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> shortly after the Fellowship has departed Lothlorien. During that time, he engages into a spiritual battle with a Gaunt-Lord Gortheron the Doom-Caller; his display of his new abilities encourages the band of Free People players and allows them to defeat the servant of Sauron.</dd></dl>
-
-<dl><dd>Gandalf is also present in several historic &#34;session plays&#34;, during which players witness the important events their characters were not present for. Such events include Gandalf infiltrating <a href="../D/Dol_Guldur.md" title="Dol Guldur">Dol Guldur</a> with the help of an Elf named Raddir, first meeting between Gandalf and Aragorn on the outskirts of Lothlorien and Gandalf&#39;s imprisonment atop Orthanc by Saruman.</dd></dl>
-
-<b>2009: <i><a href="../T/The_Lord_of_the_Rings%253A_Conquest.md" title="The Lord of the Rings: Conquest">The Lord of the Rings: Conquest</a></i>:</b>
-
-<dl><dd><a href="../M/Martin_Jarvis.md" title="Martin Jarvis">Martin Jarvis</a> provides the voice of Gandalf. He is a playable mage hero and has three special powers: &#34;Healing Wisdom&#34;, &#34;You Shall not Pass!&#34; and &#34;Cleansing Fire&#34;. In the good campaign he appears at the end of the Isengard mission, where he has to kill Saruman in <a href="../O/Orthanc.md" title="Orthanc">Orthanc</a>. In Moria he can be played to destroy the <a class="mw-redirect" href="../B/Balrog.md" title="Balrog">Balrog</a> and in Minas Tirith he has to defend the gates of the second ring. He is also one of the four playable heroes in the last mission, <a class="mw-redirect" href="../T/The_Battle_of_the_Morannon.md" title="The Battle of the Morannon">the battle of the Black Gate</a>. He appears as well at the end of the last mission, the Shire, of the evil campaign, in which he is defeated by <a href="../S/Sauron.md" title="Sauron">Sauron</a>.</dd>
-<dd>He is also playable in the Shire, Isengard, Minas Tirith and Moria with the <i>Conquest</i> Mode, in Isengard and Minas Tirith in the <i>Team Deathmatch</i> mode, the citadel of Minas Tirith in <i>Capture the Ring</i> mode, and at the Black Gate, Minas Morgul, Mount Doom and the Shire during <i>Hero Team Deathmatch</i> mode.</dd></dl>
-
-<b>2011: <i><a href="../T/The_Lord_of_the_Rings%253A_War_in_the_North.md" title="The Lord of the Rings: War in the North">The Lord of the Rings: War in the North</a></i>:</b>
-
-<dl><dd>Gandalf is voiced by <a href="../T/Tom_Kane.md" title="Tom Kane">Tom Kane</a>, who also narrates the introduction of the game. He tells that heroes like &#34;<a href="../A/Aragorn.md" title="Aragorn">Aragorn the King</a>&#34;, &#34;<a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo the Ringbearer</a>&#34; and &#34;<b>Gandalf the Wizard</b>&#34; are rightly honoured, but that without a few heroes - <a href="../E/Eradan_(video_game_character).md" title="Eradan (video game character)">Eradan</a>, <a href="../A/Andriel.md" title="Andriel">Andriel</a> and <a href="../F/Farin_(video_game_character).md" title="Farin (video game character)">Farin</a> - the north of <a href="../M/Middle-earth.md" title="Middle-earth">Middle-earth</a> would have been lost.<sup id="cite_ref-76" class="reference"><a href="#cite_note-76">[75]</a></sup></dd>
-<dd>He also appears in <a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> later in the game. Players can interact with him and learn of various important events, yet the conversations do not unlock any side-quests and do not affect the main story in any way.</dd></dl>
-
-<b>2012: <i><a href="Guardians_of_Middle-earth.md" title="Guardians of Middle-earth">Guardians of Middle-earth</a></i>:</b>
-
-<dl><dd>Gandalf is a mage-type &#34;guardian&#34; with four abilities: <i>Narya&#39;s Power</i>, <i>Flame of Anor</i>, <i>Fireworks</i> and <i>Gandalf&#39;s Might</i>.<sup id="cite_ref-77" class="reference"><a href="#cite_note-77">[76]</a></sup></dd></dl>
-
-<b>2025: <i><a href="../T/Tales_of_the_Shire%253A_A_%2522The_Lord_of_the_Rings%2522_Game.md" title="Tales of the Shire: A &#34;The Lord of the Rings&#34; Game">Tales of the Shire: A &#34;The Lord of the Rings&#34; Game</a></i>:</b>
-
-<dl><dd>At the beginning of the game, Gandalf rides in his cart and discovers the player <a href="../H/Hobbits.md" title="Hobbits">Hobbit</a>, sleeping on a log. He wakes them and helps them up, giving them a ride in his cart to <a href="../B/Bywater.md" title="Bywater">Bywater</a>. He gives the Hobbit <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a>&#39; map of Bywater and begins to depart. The Hobbit asks him his name and he tells them &#34;<a href="../A/An_Unexpected_Party.md" title="An Unexpected Party">I am Gandalf, and Gandalf means me.</a>&#34; before farewelling them and continuing on the road.</dd></dl>
-
-## Notes {#Notes}
-
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-48"><span class="mw-cite-backlink"><a href="#cite_ref-48">↑</a></span> <span class="reference-text">Since the name <i>Gandalf</i> is attributed to &#34;the North&#34; in general, it probably represents a Westron name, but one made up of elements not derived from Elvish tongues.</span>
-</li>
-</ol></div>
-
-<span></span>
-
-## References {#References}
-
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a> (ed.), “Part Two. Body, Mind and Spirit: VI. Descriptions of Characters,” in <i><a href="../T/The_Nature_of_Middle-earth.md" title="The Nature of Middle-earth">The Nature of Middle-earth</a></i> (<a href="../H/HarperCollins.md" title="HarperCollins">HarperCollins</a>, 2021)
-<dl><dd>Gandalf even bent must have been at least 5 ft. 6</dd></dl>
-</span></li>
-<li id="cite_note-Meetings-2"><span class="mw-cite-backlink"><a href="#cite_ref-Meetings_2-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../M/Many_Meetings.md" title="Many Meetings">Many Meetings</a>&#34;</span>
-</li>
-<li id="cite_note-Party-3"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Party_3-0">3.0</a></sup> <sup><a href="#cite_ref-Party_3-1">3.1</a></sup> <sup><a href="#cite_ref-Party_3-2">3.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/An_Unexpected_Party.md" title="An Unexpected Party">An Unexpected Party</a>&#34;</span>
-</li>
-<li id="cite_note-Ainu-4"><span class="mw-cite-backlink"><a href="#cite_ref-Ainu_4-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<a href="../A/Ainulindalë.md" title="Ainulindalë"><i>Ainulindalë:</i> The Music of the Ainur</a>&#34;</span>
-</li>
-<li id="cite_note-SVala-5"><span class="mw-cite-backlink"><a href="#cite_ref-SVala_5-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<a href="../V/Valaquenta.md" title="Valaquenta"><i>Valaquenta</i>: Account of the Valar and Maiar According to the Lore of the Eldar</a>&#34;</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../M/Morgoth&#39;s_Ring.md" title="Morgoth&#39;s Ring">Morgoth&#39;s Ring</a></i>, &#34;Part Three. <a href="../T/The_Later_Quenta_Silmarillion.md" title="The Later Quenta Silmarillion">The Later <i>Quenta Silmarillion</i></a>: (I) The First Phase: 1. Of the Valar&#34;</span>
-</li>
-<li id="cite_note-vala-7"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-vala_7-0">7.0</a></sup> <sup><a href="#cite_ref-vala_7-1">7.1</a></sup> <sup><a href="#cite_ref-vala_7-2">7.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<i><a href="../V/Valaquenta.md" title="Valaquenta">Valaquenta</a></i>: Of the Maiar&#34;, p. 316</span>
-</li>
-<li id="cite_note-8"><span class="mw-cite-backlink"><a href="#cite_ref-8">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Carl_F._Hostetter.md" title="Carl F. Hostetter">Carl F. Hostetter</a> (ed.), “Part One. Time and Ageing: XIII. Key Dates,” in <i><a href="../T/The_Nature_of_Middle-earth.md" title="The Nature of Middle-earth">The Nature of Middle-earth</a></i> (<a href="../H/HarperCollins.md" title="HarperCollins">HarperCollins</a>, 2021)
-, p. 95</span>
-</li>
-<li id="cite_note-Istari-9"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Istari_9-0">9.00</a></sup> <sup><a href="#cite_ref-Istari_9-1">9.01</a></sup> <sup><a href="#cite_ref-Istari_9-2">9.02</a></sup> <sup><a href="#cite_ref-Istari_9-3">9.03</a></sup> <sup><a href="#cite_ref-Istari_9-4">9.04</a></sup> <sup><a href="#cite_ref-Istari_9-5">9.05</a></sup> <sup><a href="#cite_ref-Istari_9-6">9.06</a></sup> <sup><a href="#cite_ref-Istari_9-7">9.07</a></sup> <sup><a href="#cite_ref-Istari_9-8">9.08</a></sup> <sup><a href="#cite_ref-Istari_9-9">9.09</a></sup> <sup><a href="#cite_ref-Istari_9-10">9.10</a></sup> <sup><a href="#cite_ref-Istari_9-11">9.11</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Istari.md" title="The Istari">The Istari</a>&#34;</span>
-</li>
-<li id="cite_note-ThirdAge-10"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-ThirdAge_10-0">10.00</a></sup> <sup><a href="#cite_ref-ThirdAge_10-1">10.01</a></sup> <sup><a href="#cite_ref-ThirdAge_10-2">10.02</a></sup> <sup><a href="#cite_ref-ThirdAge_10-3">10.03</a></sup> <sup><a href="#cite_ref-ThirdAge_10-4">10.04</a></sup> <sup><a href="#cite_ref-ThirdAge_10-5">10.05</a></sup> <sup><a href="#cite_ref-ThirdAge_10-6">10.06</a></sup> <sup><a href="#cite_ref-ThirdAge_10-7">10.07</a></sup> <sup><a href="#cite_ref-ThirdAge_10-8">10.08</a></sup> <sup><a href="#cite_ref-ThirdAge_10-9">10.09</a></sup> <sup><a href="#cite_ref-ThirdAge_10-10">10.10</a></sup> <sup><a href="#cite_ref-ThirdAge_10-11">10.11</a></sup> <sup><a href="#cite_ref-ThirdAge_10-12">10.12</a></sup> <sup><a href="#cite_ref-ThirdAge_10-13">10.13</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;</span>
-</li>
-<li id="cite_note-TT_Window_p._670-11"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-TT_Window_p._670_11-0">11.0</a></sup> <sup><a href="#cite_ref-TT_Window_p._670_11-1">11.1</a></sup> <sup><a href="#cite_ref-TT_Window_p._670_11-2">11.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Window_on_the_West.md" title="The Window on the West">The Window on the West</a>&#34;, p. 670</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_History_of_Galadriel_and_Celeborn.md" title="The History of Galadriel and Celeborn">The History of Galadriel and Celeborn</a>&#34;</span>
-</li>
-<li id="cite_note-Rings-13"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Rings_13-0">13.0</a></sup> <sup><a href="#cite_ref-Rings_13-1">13.1</a></sup> <sup><a href="#cite_ref-Rings_13-2">13.2</a></sup> <sup><a href="#cite_ref-Rings_13-3">13.3</a></sup> <sup><a href="#cite_ref-Rings_13-4">13.4</a></sup> <sup><a href="#cite_ref-Rings_13-5">13.5</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;<a href="../O/Of_the_Rings_of_Power_and_the_Third_Age.md" title="Of the Rings of Power and the Third Age">Of the Rings of Power and the Third Age</a>&#34;</span>
-</li>
-<li id="cite_note-Erebor-14"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Erebor_14-0">14.0</a></sup> <sup><a href="#cite_ref-Erebor_14-1">14.1</a></sup> <sup><a href="#cite_ref-Erebor_14-2">14.2</a></sup> <sup><a href="#cite_ref-Erebor_14-3">14.3</a></sup> <sup><a href="#cite_ref-Erebor_14-4">14.4</a></sup> <sup><a href="#cite_ref-Erebor_14-5">14.5</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Quest_of_Erebor.md" title="The Quest of Erebor">The Quest of Erebor</a>&#34;</span>
-</li>
-<li id="cite_note-journey-15"><span class="mw-cite-backlink"><a href="#cite_ref-journey_15-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Journey_in_the_Dark.md" title="A Journey in the Dark">A Journey in the Dark</a>&#34;</span>
-</li>
-<li id="cite_note-Durin-16"><span class="mw-cite-backlink"><a href="#cite_ref-Durin_16-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;Durin&#39;s Folk&#34;</span>
-</li>
-<li id="cite_note-Mutton-17"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Mutton_17-0">17.0</a></sup> <sup><a href="#cite_ref-Mutton_17-1">17.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../R/Roast_Mutton.md" title="Roast Mutton">Roast Mutton</a>&#34;</span>
-</li>
-<li id="cite_note-Hill-18"><span class="mw-cite-backlink"><a href="#cite_ref-Hill_18-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../O/Over_Hill_and_Under_Hill.md" title="Over Hill and Under Hill">Over Hill and Under Hill</a>&#34;</span>
-</li>
-<li id="cite_note-Riddles-19"><span class="mw-cite-backlink"><a href="#cite_ref-Riddles_19-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../R/Riddles_in_the_Dark.md" title="Riddles in the Dark">Riddles in the Dark</a>&#34;</span>
-</li>
-<li id="cite_note-Pan-20"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Pan_20-0">20.0</a></sup> <sup><a href="#cite_ref-Pan_20-1">20.1</a></sup> <sup><a href="#cite_ref-Pan_20-2">20.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../O/Out_of_the_Frying-Pan_into_the_Fire.md" title="Out of the Frying-Pan into the Fire">Out of the Frying-Pan into the Fire</a>&#34;</span>
-</li>
-<li id="cite_note-21"><span class="mw-cite-backlink"><a href="#cite_ref-21">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../Q/Queer_Lodgings.md" title="Queer Lodgings">Queer Lodgings</a>&#34;</span>
-</li>
-<li id="cite_note-22"><span class="mw-cite-backlink"><a href="#cite_ref-22">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/A_Warm_Welcome.md" title="A Warm Welcome">A Warm Welcome</a>&#34;</span>
-</li>
-<li id="cite_note-Fire-23"><span class="mw-cite-backlink"><a href="#cite_ref-Fire_23-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../F/Fire_and_Water.md" title="Fire and Water">Fire and Water</a>&#34;</span>
-</li>
-<li id="cite_note-Burst-24"><span class="mw-cite-backlink"><a href="#cite_ref-Burst_24-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Clouds_Burst.md" title="The Clouds Burst">The Clouds Burst</a>&#34;</span>
-</li>
-<li id="cite_note-H19-25"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-H19_25-0">25.0</a></sup> <sup><a href="#cite_ref-H19_25-1">25.1</a></sup> <sup><a href="#cite_ref-H19_25-2">25.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Last_Stage.md" title="The Last Stage">The Last Stage</a>&#34;</span>
-</li>
-<li id="cite_note-shadow-26"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-shadow_26-0">26.0</a></sup> <sup><a href="#cite_ref-shadow_26-1">26.1</a></sup> <sup><a href="#cite_ref-shadow_26-2">26.2</a></sup> <sup><a href="#cite_ref-shadow_26-3">26.3</a></sup> <sup><a href="#cite_ref-shadow_26-4">26.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Shadow_of_the_Past.md" title="The Shadow of the Past">The Shadow of the Past</a>&#34;</span>
-</li>
-<li id="cite_note-27"><span class="mw-cite-backlink"><a href="#cite_ref-27">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;The Númenorean Kings&#34;, &#34;Gondor and the Heirs of Anárion&#34;, &#34;The Stewards&#34;</span>
-</li>
-<li id="cite_note-party-28"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-party_28-0">28.0</a></sup> <sup><a href="#cite_ref-party_28-1">28.1</a></sup> <sup><a href="#cite_ref-party_28-2">28.2</a></sup> <sup><a href="#cite_ref-party_28-3">28.3</a></sup> <sup><a href="#cite_ref-party_28-4">28.4</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Long-expected_Party.md" title="A Long-expected Party">A Long-expected Party</a>&#34;</span>
-</li>
-<li id="cite_note-council-29"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-council_29-0">29.00</a></sup> <sup><a href="#cite_ref-council_29-1">29.01</a></sup> <sup><a href="#cite_ref-council_29-2">29.02</a></sup> <sup><a href="#cite_ref-council_29-3">29.03</a></sup> <sup><a href="#cite_ref-council_29-4">29.04</a></sup> <sup><a href="#cite_ref-council_29-5">29.05</a></sup> <sup><a href="#cite_ref-council_29-6">29.06</a></sup> <sup><a href="#cite_ref-council_29-7">29.07</a></sup> <sup><a href="#cite_ref-council_29-8">29.08</a></sup> <sup><a href="#cite_ref-council_29-9">29.09</a></sup> <sup><a href="#cite_ref-council_29-10">29.10</a></sup> <sup><a href="#cite_ref-council_29-11">29.11</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Council_of_Elrond.md" title="The Council of Elrond">The Council of Elrond</a>&#34;</span>
-</li>
-<li id="cite_note-three-30"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-three_30-0">30.0</a></sup> <sup><a href="#cite_ref-three_30-1">30.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/Three_is_Company.md" title="Three is Company">Three is Company</a>&#34;</span>
-</li>
-<li id="cite_note-FR|Strider-31"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-FR|Strider_31-0">31.0</a></sup> <sup><a href="#cite_ref-FR|Strider_31-1">31.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../S/Strider_(chapter).md" title="Strider (chapter)">Strider</a>&#34;</span>
-</li>
-<li id="cite_note-B3-32"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-B3_32-0">32.0</a></sup> <sup><a href="#cite_ref-B3_32-1">32.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Great Years&#34;</span>
-</li>
-<li id="cite_note-33"><span class="mw-cite-backlink"><a href="#cite_ref-33">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Knife_in_the_Dark.md" title="A Knife in the Dark">A Knife in the Dark</a>&#34;</span>
-</li>
-<li id="cite_note-The_Ring_Goes_South,_p._283-34"><span class="mw-cite-backlink"><a href="#cite_ref-The_Ring_Goes_South,_p._283_34-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Ring_Goes_South.md" title="The Ring Goes South">The Ring Goes South</a>&#34;, p. 283</span>
-</li>
-<li id="cite_note-bridge-35"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-bridge_35-0">35.0</a></sup> <sup><a href="#cite_ref-bridge_35-1">35.1</a></sup> <sup><a href="#cite_ref-bridge_35-2">35.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;</span>
-</li>
-<li id="cite_note-36"><span class="mw-cite-backlink"><a href="#cite_ref-36">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_156.md" title="Letter 156">Letter 156</a>, (dated <a href="../_/4_November.md" title="4 November">4 November</a> <a href="../_/1954.md" title="1954">1954</a>)</span>
-</li>
-<li id="cite_note-TT_White-37"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-TT_White_37-0">37.0</a></sup> <sup><a href="#cite_ref-TT_White_37-1">37.1</a></sup> <sup><a href="#cite_ref-TT_White_37-2">37.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_White_Rider.md" title="The White Rider">The White Rider</a>&#34;</span>
-</li>
-<li id="cite_note-TT_Voice-38"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-TT_Voice_38-0">38.0</a></sup> <sup><a href="#cite_ref-TT_Voice_38-1">38.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Voice_of_Saruman.md" title="The Voice of Saruman">The Voice of Saruman</a>&#34;</span>
-</li>
-<li id="cite_note-RK_Siege-39"><span class="mw-cite-backlink"><a href="#cite_ref-RK_Siege_39-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Siege_of_Gondor.md" title="The Siege of Gondor">The Siege of Gondor</a>&#34;</span>
-</li>
-<li id="cite_note-40"><span class="mw-cite-backlink"><a href="#cite_ref-40">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Mount_Doom_(chapter).md" title="Mount Doom (chapter)">Mount Doom</a>&#34;</span>
-</li>
-<li id="cite_note-41"><span class="mw-cite-backlink"><a href="#cite_ref-41">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../H/Homeward_Bound.md" title="Homeward Bound">Homeward Bound</a>&#34;</span>
-</li>
-<li id="cite_note-42"><span class="mw-cite-backlink"><a href="#cite_ref-42">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a class="mw-redirect" href="../T/The_Grey_Havens.md" title="The Grey Havens">The Grey Havens</a>&#34;</span>
-</li>
-<li id="cite_note-Lorien-43"><span class="mw-cite-backlink"><a href="#cite_ref-Lorien_43-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../L/Lothlórien_(chapter).md" title="Lothlórien (chapter)">Lothlórien</a>&#34;</span>
-</li>
-<li id="cite_note-44"><span class="mw-cite-backlink"><a href="#cite_ref-44">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Minas_Tirith_(chapter).md" title="Minas Tirith (chapter)">Minas Tirith</a>&#34;</span>
-</li>
-<li id="cite_note-MB-45"><span class="mw-cite-backlink"><a href="#cite_ref-MB_45-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../J/John_D._Rateliff.md" title="John D. Rateliff">John D. Rateliff</a> (ed.), <i><a href="../T/The_History_of_The_Hobbit.md" title="The History of The Hobbit">The History of The Hobbit</a></i>, <i><a class="mw-redirect" href="../M/Mr._Baggins.md" title="Mr. Baggins">Mr. Baggins</a></i>, p. 49</span>
-</li>
-<li id="cite_note-46"><span class="mw-cite-backlink"><a href="#cite_ref-46">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_King_of_the_Golden_Hall.md" title="The King of the Golden Hall">The King of the Golden Hall</a>&#34;</span>
-</li>
-<li id="cite_note-47"><span class="mw-cite-backlink"><a href="#cite_ref-47">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Istari.md" title="The Istari">The Istari</a>&#34;</span>
-</li>
-<li id="cite_note-essay-49"><span class="mw-cite-backlink"><a href="#cite_ref-essay_49-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Istari.md" title="The Istari">The Istari</a>&#34;, citing from the essay on the Istari</span>
-</li>
-<li id="cite_note-long_note-50"><span class="mw-cite-backlink"><a href="#cite_ref-long_note_50-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Istari.md" title="The Istari">The Istari</a>&#34;, citing from a long note from before the publication of the second edition of <i>The Lord of the Rings</i> in 1966</span>
-</li>
-<li id="cite_note-51"><span class="mw-cite-backlink"><a href="#cite_ref-51">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../U/Unfinished_Tales.md" title="Unfinished Tales">Unfinished Tales</a></i>, &#34;<a href="../T/The_Istari.md" title="The Istari">The Istari</a>&#34;, &#34;Notes&#34;, &#34;12&#34;</span>
-</li>
-<li id="cite_note-52"><span class="mw-cite-backlink"><a href="#cite_ref-52">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Riders_of_Rohan.md" title="The Riders of Rohan">The Riders of Rohan</a>&#34;, p. 435</span>
-</li>
-<li id="cite_note-nomen-53"><span class="mw-cite-backlink"><a href="#cite_ref-nomen_53-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;<a href="Guide_to_the_Names_in_The_Lord_of_the_Rings.md" title="Guide to the Names in The Lord of the Rings">Nomenclature of <i>The Lord of the Rings</i></a>&#34; in <a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, entry <b>Greyhame</b>, p. 758</span>
-</li>
-<li id="cite_note-PE1788-54"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-PE1788_54-0">53.0</a></sup> <sup><a href="#cite_ref-PE1788_54-1">53.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), Q <b>Olórin</b> , p. 88</span>
-</li>
-<li id="cite_note-55"><span class="mw-cite-backlink"><a href="#cite_ref-55">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry Q <i>incānus(se)</i>, p. 88 and entry √<b>IN-</b>, p. 155</span>
-</li>
-<li id="cite_note-WR2V-56"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-WR2V_56-0">55.0</a></sup> <sup><a href="#cite_ref-WR2V_56-1">55.1</a></sup> <sup><a href="#cite_ref-WR2V_56-2">55.2</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_War_of_the_Ring.md" title="The War of the Ring">The War of the Ring</a></i>, &#34;Part Two: The Ring Goes East&#34;, &#34;V. <a class="new" href="https://tolkiengateway.net/w/index.php?title=Faramir_(The_War_of_the_Ring)&amp;action=edit&amp;redlink=1" title="Faramir (The War of the Ring) (page does not exist)">Faramir</a>&#34;, p. 153</span>
-</li>
-<li id="cite_note-King-57"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-King_57-0">56.0</a></sup> <sup><a href="#cite_ref-King_57-1">56.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_King_of_the_Golden_Hall.md" title="The King of the Golden Hall">The King of the Golden Hall</a>&#34;, p. 513</span>
-</li>
-<li id="cite_note-58"><span class="mw-cite-backlink"><a href="#cite_ref-58">↑</a></span> <span class="reference-text"><a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, p. 404</span>
-</li>
-<li id="cite_note-TIKing-59"><span class="mw-cite-backlink"><a href="#cite_ref-TIKing_59-0">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Treason_of_Isengard.md" title="The Treason of Isengard">The Treason of Isengard</a></i>, &#34;XXVI. The King of the Golden Hall&#34;, p. 444</span>
-</li>
-<li id="cite_note-60"><span class="mw-cite-backlink"><a href="#cite_ref-60">↑</a></span> <span class="reference-text"><a href="../W/Wayne_G._Hammond.md" title="Wayne G. Hammond">Wayne G. Hammond</a> and <a href="../C/Christina_Scull.md" title="Christina Scull">Christina Scull</a> (eds), <i><a href="../T/The_Lord_of_the_Rings%253A_A_Reader&#39;s_Companion.md" title="The Lord of the Rings: A Reader&#39;s Companion">The Lord of the Rings: A Reader&#39;s Companion</a></i>, p. 320</span>
-</li>
-<li id="cite_note-61"><span class="mw-cite-backlink"><a href="#cite_ref-61">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry S <b>Mithrandir</b>, p. 60</span>
-</li>
-<li id="cite_note-62"><span class="mw-cite-backlink"><a href="#cite_ref-62">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, &#34;Words, Phrases and Passages in Various Tongues in <i>The Lord of the Rings</i>&#34;, in <a href="../P/Parma_Eldalamberon_17.md" title="Parma Eldalamberon 17"><i>Parma Eldalamberon</i> XVII</a> (edited by <a href="../C/Christopher_Gilson.md" title="Christopher Gilson">Christopher Gilson</a>), entry D <b>Tharkûn</b>, p. 88</span>
-</li>
-<li id="cite_note-63"><span class="mw-cite-backlink"><a href="#cite_ref-63">↑</a></span> <span class="reference-text">Mellonath Daeron, &#34;<a class="external text" href="https://www.forodrim.org/daeron/md_khuzdul.html" rel="noreferrer noopener" target="_blank">An analysis of Dwarvish</a>&#34; (accessed <a href="../_/11_October.md" title="11 October">11 October</a> <a href="../_/2010.md" title="2010">2010</a>)</span>
-</li>
-<li id="cite_note-64"><span class="mw-cite-backlink"><a href="#cite_ref-64">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_White_Rider.md" title="The White Rider">The White Rider</a>&#34;, p. 500</span>
-</li>
-<li id="cite_note-65"><span class="mw-cite-backlink"><a href="#cite_ref-65">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../J/John_D._Rateliff.md" title="John D. Rateliff">John D. Rateliff</a> (ed.), “Introduction<i>,” in </i><a href="../T/The_History_of_The_Hobbit.md" title="The History of The Hobbit">The History of The Hobbit: Mr. Baggins</a><i> (2007)</i></span>
-</li>
-<li id="cite_note-66"><span class="mw-cite-backlink"><a href="#cite_ref-66">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Treason_of_Isengard.md" title="The Treason of Isengard">The Treason of Isengard</a></i>, &#34;Appendix on Runes&#34;, p. 452</span>
-</li>
-<li id="cite_note-67"><span class="mw-cite-backlink"><a href="#cite_ref-67">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_107.md" title="Letter 107">Letter 107</a>, (dated <a href="../_/7_December.md" title="7 December">7 December</a> <a href="../_/1946.md" title="1946">1946</a>)</span>
-</li>
-<li id="cite_note-68"><span class="mw-cite-backlink"><a href="#cite_ref-68">↑</a></span> <span class="reference-text"><a href="../M/Manfred_Zimmermann.md" title="Manfred Zimmermann">Manfred Zimmermann</a>, &#34;The Origin of Gandalf and Josef Madlener&#34;, in <i><a href="../M/Mythlore.md" title="Mythlore">Mythlore</a></i> <a href="../M/Mythlore_34.md" title="Mythlore 34">34</a> (Winter <a href="../_/1983.md" title="1983">1983</a>)</span>
-</li>
-<li id="cite_note-Deitch-69"><span class="mw-cite-backlink"><a href="#cite_ref-Deitch_69-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-article"><a class="external text" href="http://www.youtube.com/watch?feature=player_detailpage&amp;v=UBnVL1Y2src" rel="noreferrer noopener" target="_blank">&#34;The Hobbit.mp4&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://www.youtube.com" rel="noreferrer noopener" target="_blank">YouTube</a></span>. <span class="cite-web-accessed">Retrieved 10 January 2012</span></cite></span>
-</li>
-<li id="cite_note-70"><span class="mw-cite-backlink"><a href="#cite_ref-70">↑</a></span> <span class="reference-text">Jerry Beck, <i>The Animated Movie Guide</i>, p. 154 (at <a class="external text" href="http://books.google.com/books?id=fTI1yeZd-tkC&amp;pg=PA154&amp;dq=%22John+A.+Neris%22&amp;hl=nl#PPA154,M1" rel="noreferrer noopener" target="_blank">GoogleBooks</a>)</span>
-</li>
-<li id="cite_note-PJCasting-71"><span class="mw-cite-backlink"><a href="#cite_ref-PJCasting_71-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Peter_Jackson.md" title="Peter Jackson">Peter Jackson</a> (20 March 2011)</span>. <span class="cite-web-article"><a class="external text" href="http://www.facebook.com/note.php?note_id=10150168211921558" rel="noreferrer noopener" target="_blank">&#34;Production begins in New Zealand on The Hobbit&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://www.facebook.com" rel="noreferrer noopener" target="_blank">Facebook</a></span>. <span class="cite-web-accessed">Retrieved 23 December 2011</span></cite></span>
-</li>
-<li id="cite_note-HobbitApp-72"><span class="mw-cite-backlink"><a href="#cite_ref-HobbitApp_72-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../W/Warner_Bros..md" title="Warner Bros.">Warner Bros.</a> (7 September 2012)</span>. <span class="cite-web-article"><a class="external text" href="http://itunes.apple.com/us/app/hobbit-movies/id545808528" rel="noreferrer noopener" target="_blank">&#34;Hobbit Movies&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://itunes.apple.com/" rel="noreferrer noopener" target="_blank">Apple iPhone/iPad App</a></span>. <span class="cite-web-accessed">Retrieved 19 September 2012</span></cite></span>
-</li>
-<li id="cite_note-73"><span class="mw-cite-backlink"><a href="#cite_ref-73">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>, <a href="../L/Letter_175.md" title="Letter 175">Letter 175</a>, (dated <a href="../_/30_November.md" title="30 November">30 November</a> <a href="../_/1955.md" title="1955">1955</a>)</span>
-</li>
-<li id="cite_note-74"><span class="mw-cite-backlink"><a href="#cite_ref-74">↑</a></span> <span class="reference-text"><a href="../B/Brian_Sibley.md" title="Brian Sibley">Brian Sibley</a>, &#34;<a class="external text" href="http://briansibleytheworks.blogspot.com/2008/01/this-page-is-still-under-construction_23.html" rel="noreferrer noopener" target="_blank">The Ring Goes Ever On: The Making of BBC Radio&#39;s <i>The Lord of the Rings</i></a>&#34;, at <i><a class="external text" href="http://briansibleytheworks.blogspot.com/" rel="noreferrer noopener" target="_blank">Brian Sibley:The Works</a></i></span>
-</li>
-<li id="cite_note-75"><span class="mw-cite-backlink"><a href="#cite_ref-75">↑</a></span> <span class="reference-text"><a class="external text" href="http://www.worldofspectrum.org/showmag.cgi?mag=ZXComputing/Issue8304/Pages/ZXComputing830400076.jpg" rel="noreferrer noopener" target="_blank"><i>ZX Computing</i>, iss. 8304, p. 76</a> reproduced at <a class="external text" href="http://www.worldofspectrum.org/archive.html" rel="noreferrer noopener" target="_blank">World of Spectrum - Archive</a> (retrieved at 14 August 2010)</span>
-</li>
-<li id="cite_note-76"><span class="mw-cite-backlink"><a href="#cite_ref-76">↑</a></span> <span class="reference-text"><a href="../T/The_Lord_of_the_Rings%253A_War_in_the_North.md" title="The Lord of the Rings: War in the North">The Lord of the Rings: War in the North</a>, <i>Prologue</i></span>
-</li>
-<li id="cite_note-77"><span class="mw-cite-backlink"><a href="#cite_ref-77">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-article"><a class="external text" href="http://www.guardiansofmiddleearth.co.uk/guardians/gandalf" rel="noreferrer noopener" target="_blank">&#34;<i>Guardians of Middle-earth</i>: Gandalf&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://www.guardiansofmiddleearth.com/" rel="noreferrer noopener" target="_blank"><i>Guardians of Middle-earth</i> official website</a></span>. <span class="cite-web-accessed">Retrieved 16 July 2012</span></cite></span>
-</li>
-</ol></div>
-
-<div class="tg-seq"><table class="tg-seq-table wikitable wikitable--border">
-<tbody><tr class="tg-seq-head"><td><div class="tg-seq-label">Born</div><div class="tg-seq-value"><a href="../C/Creation_of_the_Ainur.md" title="Creation of the Ainur">Creation of the Ainur</a></div></td><td><div class="tg-seq-title">Gandalf</div><div class="tg-seq-label"><a href="../M/Maiar.md" title="Maiar">Maia</a> of <a href="../M/Manwë.md" title="Manwë">Manwë</a> &amp; <a href="../V/Varda.md" title="Varda">Varda</a></div></td><td><div class="tg-seq-label">Died</div><div class="tg-seq-value">Sailed west on <a href="../_/29_September.md" title="29 September">29 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../S/Saruman.md" title="Saruman">Saruman</a></div></td><td width="45%"><div class="tg-seq-value">Chief of the <a href="../W/Wizards.md" title="Wizards">Istari</a></div><div class="tg-seq-label"><a href="../_/5_March.md" title="5 March">5 March</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../_/29_September.md" title="29 September">29 September</a>, <a href="../T/Third_Age_3021.md" title="Third Age 3021">3021</a></div></td><td width="27.5%"><div class="tg-seq-value">None</div><div class="tg-seq-label">Position abolished</div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../C/Círdan.md" title="Círdan">Círdan</a></div></td><td width="45%"><div class="tg-seq-value"><a href="../T/Three_Keepers.md" title="Three Keepers">Keeper</a> of <a href="../N/Narya.md" title="Narya">Narya</a></div><div class="tg-seq-label">c. <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_1000.md" title="Third Age 1000">1000</a> - after <a href="../_/29_September.md" title="29 September">29 September</a>, <a href="../T/Third_Age_3021.md" title="Third Age 3021">3021</a></div></td><td width="27.5%"><div class="tg-seq-value">None</div><div class="tg-seq-label">Presumably, still Gandalf</div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-value">None</div><div class="tg-seq-label">Position established</div></td><td width="45%"><div class="tg-seq-value">Leader of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a></div><div class="tg-seq-label"><a href="../_/25_December.md" title="25 December">25 December</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3018.md" title="Third Age 3018">3018</a> - <a href="../_/15_January.md" title="15 January">15 January</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></div></td><td width="27.5%"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a></div></td></tr>
-</tbody></table></div>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="3"><b><a href="../A/Ainur.md" title="Ainur">Ainur</a></b>
-</th></tr>
-<tr>
-<td align="right" style="background: var(--tg-color-surface-4); width: 110px; padding-right: 4px;" rowspan="2"><b><a href="../V/Valar.md" title="Valar">Valar</a></b>
-</td>
-<td align="right" style="background: var(--tg-color-surface-3); width: 60px; font-size: 95%; padding-right: 4px;"><b><a class="mw-redirect" href="../L/Lords_of_the_Valar.md" title="Lords of the Valar">Lords</a></b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../M/Manwë.md" title="Manwë">Manwë</a></i> · <i><a href="../U/Ulmo.md" title="Ulmo">Ulmo</a></i> · <i><a href="../A/Aulë.md" title="Aulë">Aulë</a></i> · <i><a href="../O/Oromë.md" title="Oromë">Oromë</a></i> · <i><a href="../M/Mandos.md" title="Mandos">Mandos</a></i> · <a href="../I/Irmo.md" title="Irmo">Irmo</a> · <a href="../T/Tulkas.md" title="Tulkas">Tulkas</a> · <s><i><a href="../M/Morgoth.md" title="Morgoth">Melkor</a></i></s>
-</td></tr>
-<tr>
-<td align="right" style="background: var(--tg-color-surface-3); width: 60px; font-size: 95%; padding-right: 4px;"><b><a class="mw-redirect" href="../V/Valier.md" title="Valier">Valier</a></b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../V/Varda.md" title="Varda">Varda</a></i> · <i><a href="../Y/Yavanna.md" title="Yavanna">Yavanna</a></i> · <i><a href="../N/Nienna.md" title="Nienna">Nienna</a></i> · <a href="../E/Estë.md" title="Estë">Estë</a> · <a href="../V/Vairë.md" title="Vairë">Vairë</a> · <a href="../V/Vána.md" title="Vána">Vána</a> · <a href="../N/Nessa.md" title="Nessa">Nessa</a>
-</td></tr>
-<tr>
-<td align="right" style="background: var(--tg-color-surface-4); width: 110px; padding-right: 4px;" rowspan="2"><b><a href="../M/Maiar.md" title="Maiar">Maiar</a></b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a href="../A/Arien.md" title="Arien">Arien</a> · <b><a href="../B/Blue_Wizards.md" title="Blue Wizards">Blue Wizards</a></b> · <a href="../E/Eönwë.md" title="Eönwë">Eönwë</a> · <b><a class="mw-selflink selflink">Gandalf</a></b> · <a href="../I/Ilmarë.md" title="Ilmarë">Ilmarë</a> · <a href="../M/Melian.md" title="Melian">Melian</a> · <a href="../O/Ossë.md" title="Ossë">Ossë</a> · <b><a href="../R/Radagast.md" title="Radagast">Radagast</a></b> · <a href="../S/Salmar.md" title="Salmar">Salmar</a> · <b><a href="../S/Saruman.md" title="Saruman">Saruman</a></b> · <a href="../T/Tilion.md" title="Tilion">Tilion</a> · <a href="../U/Uinen.md" title="Uinen">Uinen</a>
-</td></tr>
-<tr>
-<td align="right" style="background: var(--tg-color-surface-3); font-size: 95%; width: 60px; padding-right: 4px;"><b><a href="../_/Úmaiar.md" title="Úmaiar">Úmaiar</a></b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;"><a href="../S/Sauron.md" title="Sauron">Sauron</a> · <a href="../B/Balrogs.md" title="Balrogs">Balrogs</a> (<a href="Gothmog_(balrog).md" title="Gothmog (balrog)">Gothmog</a> · <a href="../D/Durin&#39;s_Bane.md" title="Durin&#39;s Bane">Durin&#39;s Bane</a>) · <a href="../B/Boldog.md" title="Boldog">Boldogs</a> · <a href="../T/Thuringwethil.md" title="Thuringwethil">Thuringwethil</a> · <a href="Gothrog.md" title="Gothrog">Gothrog</a>
-</td></tr>
-<tr>
-<td align="right" style="background: var(--tg-color-surface-4); width: 110px; padding-right: 4px;" rowspan="2"><b>Concepts and locations</b>
-</td>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a href="../A/Almaren.md" title="Almaren">Almaren</a> · <a href="../A/Aratar.md" title="Aratar">Aratar</a> (indicated in <i>italics</i>) · <a href="../C/Creation_of_the_Ainur.md" title="Creation of the Ainur">Creation of the Ainur</a> · <a href="../F/Fana.md" title="Fana">Fana</a> · <a href="../M/Máhanaxar.md" title="Máhanaxar">Máhanaxar</a> · <a href="../M/Music_of_the_Ainur.md" title="Music of the Ainur">Ainulindalë</a> · <a class="mw-redirect" href="../O/Order_of_Wizards.md" title="Order of Wizards">Order of Wizards</a> (indicated in <b>bold</b>) · <a href="../S/Second_Music_of_the_Ainur.md" title="Second Music of the Ainur">Second Music of the Ainur</a> · <a href="../T/Timeless_Halls.md" title="Timeless Halls">Timeless Halls</a> · <a href="../V/Valarin.md" title="Valarin">Valarin</a> · <a href="../V/Valinor.md" title="Valinor">Valinor</a> · <a href="../V/Valimar.md" title="Valimar">Valimar</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)"><b>Members of <a href="../T/Thorin_and_Company.md" title="Thorin and Company">Thorin and Company</a></b>
-</th></tr>
-<tr>
-<td style="font-size: 90%" align="center"><a href="../T/Thorin.md" title="Thorin">Thorin</a> · <a href="../B/Balin.md" title="Balin">Balin</a> · <a href="../D/Dwalin.md" title="Dwalin">Dwalin</a> · <a href="../F/Fíli.md" title="Fíli">Fíli</a> · <a href="../K/Kíli.md" title="Kíli">Kíli</a> · <a href="../D/Dori.md" title="Dori">Dori</a> · <a href="../N/Nori.md" title="Nori">Nori</a> · <a href="../O/Ori.md" title="Ori">Ori</a> · <a href="../_/Óin.md" title="Óin">Óin</a> · <a href="Glóin.md" title="Glóin">Glóin</a> · <a href="../B/Bifur.md" title="Bifur">Bifur</a> · <a href="../B/Bofur.md" title="Bofur">Bofur</a> · <a href="../B/Bombur.md" title="Bombur">Bombur</a> · <a class="mw-selflink selflink">Gandalf</a> · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of <a href="../T/Thorin_and_Company.md" title="Thorin and Company">Thorin and Company</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../B/Bag_End.md" title="Bag End">Bag End</a> · <a class="mw-redirect" href="Green_Dragon~72852.md" title="Green Dragon">Green Dragon</a> · <a href="../T/The_Shire.md" title="The Shire">The Shire</a> · <a href="../L/Lone-lands.md" title="Lone-lands">Lone-lands</a> · <a href="../L/Last_Bridge.md" title="Last Bridge">Last Bridge</a> · <a href="../T/Trollshaws.md" title="Trollshaws">Trollshaws</a> · <a href="../T/Trolls&#39;_lair.md" title="Trolls&#39; lair">Trolls&#39; lair</a> · <a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../H/High_Pass.md" title="High Pass">High Pass</a> · <a href="../F/Front_Porch.md" title="Front Porch">Front Porch</a> · <a href="Goblin-town.md" title="Goblin-town">Goblin-town</a> · <a href="Goblin-gate.md" title="Goblin-gate">Goblin-gate</a> · <a href="../E/Eagle&#39;s_Eyrie.md" title="Eagle&#39;s Eyrie">Eagle&#39;s Eyrie</a> · <a href="../C/Carrock.md" title="Carrock">Carrock</a> · <a href="../B/Beorn&#39;s_Hall.md" title="Beorn&#39;s Hall">Beorn&#39;s Hall</a> · <a href="../R/Rhovanion.md" title="Rhovanion">Wilderland</a> · <a href="../F/Forest_Gate.md" title="Forest Gate">Forest Gate</a> · <a href="../E/Elf-path.md" title="Elf-path">Elf-path</a> · <a href="../M/Mirkwood.md" title="Mirkwood">Mirkwood</a> · <a href="../E/Elvenking&#39;s_Halls.md" title="Elvenking&#39;s Halls">Elvenking&#39;s Halls</a> · <a href="../F/Forest_River.md" title="Forest River">Forest River</a> · <a href="../L/Lake-town.md" title="Lake-town">Lake-town</a> · <a href="../L/Long_Lake.md" title="Long Lake">Long Lake</a> · <a href="../R/River_Running.md" title="River Running">River Running</a> · <a href="../D/Desolation_of_the_Dragon.md" title="Desolation of the Dragon">Desolation of the Dragon</a> · <a href="../R/Ravenhill.md" title="Ravenhill">Ravenhill</a> · <a href="../B/Back_Door.md" title="Back Door">Back Door</a> · <a href="../L/Lonely_Mountain.md" title="Lonely Mountain">Lonely Mountain</a> · <a href="Great_Hall_of_Thráin.md" title="Great Hall of Thráin">Great Hall of Thráin</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)">Attendees of the <a href="../C/Council_of_Elrond.md" title="Council of Elrond">Council of Elrond</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a> · <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo Baggins</a> · <a href="../B/Boromir.md" title="Boromir">Boromir</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="../E/Erestor.md" title="Erestor">Erestor</a> · <a class="mw-redirect" href="Galdor_of_the_Havens.md" title="Galdor of the Havens">Galdor</a> · (<a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a>) · <a class="mw-selflink selflink">Gandalf</a> · <a href="Gimli.md" title="Gimli">Gimli</a> · <a href="Glóin.md" title="Glóin">Glóin</a> · <a href="Glorfindel.md" title="Glorfindel">Glorfindel</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)"><b>Members of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a></b>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> · <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a> · <a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a> · <a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a> · <a class="mw-selflink selflink">Gandalf</a> · <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="Gimli.md" title="Gimli">Gimli</a> · <a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>
-</th></tr>
-<tr>
-<td style="margin: 0; padding: 0px;">
-<table style="margin: 0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a>, <a href="Gimli.md" title="Gimli">Gimli</a> and <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../P/Paths_of_the_Dead.md" title="Paths of the Dead">Paths of the Dead</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../H/Hill_of_Erech.md" title="Hill of Erech">Hill of Erech</a> · <a href="../L/Lamedon.md" title="Lamedon">Lamedon</a> · <a href="../L/Linhir.md" title="Linhir">Linhir</a> · <a href="../L/Lebennin.md" title="Lebennin">Lebennin</a> · <a href="../P/Pelargir.md" title="Pelargir">Pelargir</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>†
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../D/Dead_Marshes.md" title="Dead Marshes">Dead Marshes</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../H/Henneth_Annûn.md" title="Henneth Annûn">Henneth Annûn</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../M/Morgul_Vale.md" title="Morgul Vale">Morgul Vale</a> · <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a> · <a href="../C/Cirith_Ungol.md" title="Cirith Ungol">Cirith Ungol</a> · <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> · <a href="../T/Tower_of_Cirith_Ungol.md" title="Tower of Cirith Ungol">Tower of Cirith Ungol</a> · <a href="../M/Mordor.md" title="Mordor">Mordor</a> · <a href="../M/Morgai.md" title="Morgai">Morgai</a> · <a href="../P/Plateau_of_Gorgoroth.md" title="Plateau of Gorgoroth">Plateau of Gorgoroth</a> · <a href="../M/Mount_Doom.md" title="Mount Doom">Mount Doom</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3)"><a class="mw-selflink selflink">Gandalf</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>† · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../D/Drúadan_Forest.md" title="Drúadan Forest">Drúadan Forest</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="Gondor.md" title="Gondor">Gondor</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)"><b><a href="../R/Ring-bearers.md" title="Ring-bearers">Ring-bearers</a> of <a href="../T/The_One_Ring.md" title="The One Ring">the One Ring</a></b>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a href="../S/Sauron.md" title="Sauron">Sauron</a> (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_1600.md" title="Second Age 1600">1600</a> - <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></i>) · <a href="../I/Isildur.md" title="Isildur">Isildur</a> (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a> - <a href="../_/25_September.md" title="25 September">25 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2.md" title="Third Age 2">2</a></i>) · <a href="../D/Déagol.md" title="Déagol">Déagol</a> (<i>c. <a href="../T/Third_Age_2463.md" title="Third Age 2463">2463</a></i>) · <a href="Gollum.md" title="Gollum">Sméagol</a> (<i>c. <a href="../T/Third_Age_2463.md" title="Third Age 2463">2463</a> - <a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a></i>) · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a> (<i><a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a> - <a href="../_/22_September.md" title="22 September">22 September</a>, <a href="../T/Third_Age_3001.md" title="Third Age 3001">3001</a></i>) · <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo Baggins</a> (<i><a href="../_/22_September.md" title="22 September">22 September</a>,  <a href="../T/Third_Age_3001.md" title="Third Age 3001">3001</a> - <a href="../_/13_March.md" title="13 March">13 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a> (<i><a href="../_/13_March.md" title="13 March">13 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../_/14_March.md" title="14 March">14 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo Baggins</a> (<i><a href="../_/14_March.md" title="14 March">14 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../_/25_March.md" title="25 March">25 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <a href="Gollum.md" title="Gollum">Gollum</a> (<i><a href="../_/25_March.md" title="25 March">25 March</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>)
-</td></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-3);font-size: 90%;" colspan="2">Also briefly held the Ring: <a class="mw-selflink selflink">Gandalf</a> (<i><a href="../_/13_April.md" title="13 April">13 April</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3018.md" title="Third Age 3018">3018</a></i>) · <a href="../T/Tom_Bombadil.md" title="Tom Bombadil">Tom Bombadil</a> (<i><a href="../_/27_September.md" title="27 September">27 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3018.md" title="Third Age 3018">3018</a></i>)
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="3"><b><a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> film series</a></b>
-</th></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-4); font-size: 90%;" colspan="3">Source material: <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i> · <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Films
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey.md" title="The Hobbit: An Unexpected Journey">An Unexpected Journey</a></i> (<a href="../T/The_Hobbit%253A_An_Unexpected_Journey_(extended_edition).md" title="The Hobbit: An Unexpected Journey (extended edition)">extended edition</a>)· <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug.md" title="The Hobbit: The Desolation of Smaug">The Desolation of Smaug</a></i> (<a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_(extended_edition).md" title="The Hobbit: The Desolation of Smaug (extended edition)">extended edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies.md" title="The Hobbit: The Battle of the Five Armies">The Battle of the Five Armies</a></i> (<a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_(extended_edition).md" title="The Hobbit: The Battle of the Five Armies (extended edition)">extended edition</a>)
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Music
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack">An Unexpected Journey</a></i> (<a href="../T/The_Hobbit%253A_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: The Desolation of Smaug - Original Motion Picture Soundtrack">The Desolation of Smaug</a></i> (<a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: The Desolation of Smaug - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: The Battle of the Five Armies - Original Motion Picture Soundtrack">The Battle of the Five Armies</a></i> (<a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: The Battle of the Five Armies - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · &#34;<a href="../S/Song_of_the_Lonely_Mountain.md" title="Song of the Lonely Mountain">Song of the Lonely Mountain</a>&#34; · &#34;<a href="../I/I_See_Fire.md" title="I See Fire">I See Fire</a>&#34; · &#34;<a href="../T/The_Last_Goodbye.md" title="The Last Goodbye">The Last Goodbye</a>&#34;
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;" rowspan="4">Tie-in books
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit_Trilogy_Location_Guidebook.md" title="The Hobbit Trilogy Location Guidebook">Location Guidebook</a></i> · <i><a href="../T/The_Hobbit_Motion_Picture_Trilogy_Location_Guide%253A_Hobbiton,_the_Lonely_Mountain_and_Beyond.md" title="The Hobbit Motion Picture Trilogy Location Guide: Hobbiton, the Lonely Mountain and Beyond">Location Guide: Hobbiton, the Lonely Mountain and Beyond</a></i> · <i><a href="../T/The_Hobbit_Sketchbook.md" title="The Hobbit Sketchbook">Sketchbook</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>An Unexpected Journey</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Official_Movie_Guide.md" title="The Hobbit: An Unexpected Journey: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Visual_Companion.md" title="The Hobbit: An Unexpected Journey: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_The_Movie_Storybook.md" title="The Hobbit: An Unexpected Journey: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Annual_2013.md" title="The Hobbit: An Unexpected Journey: Annual 2013">Annual 2013</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: An Unexpected Journey: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Chronicles%253A_Creatures_&amp;_Characters.md" title="The Hobbit: An Unexpected Journey: Chronicles: Creatures &amp; Characters">Chronicles: Creatures &amp; Characters</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_The_World_of_Hobbits.md" title="The Hobbit: An Unexpected Journey: The World of Hobbits">The World of Hobbits</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Desolation of Smaug</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Official_Movie_Guide.md" title="The Hobbit: The Desolation of Smaug: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Visual_Companion.md" title="The Hobbit: The Desolation of Smaug: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_The_Movie_Storybook.md" title="The Hobbit: The Desolation of Smaug: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Annual_2014.md" title="The Hobbit: The Desolation of Smaug: Annual 2014">Annual 2014</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: The Desolation of Smaug: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Chronicles%253A_Cloaks_&amp;_Daggers.md" title="The Hobbit: The Desolation of Smaug: Chronicles: Cloaks &amp; Daggers">Chronicles: Cloaks &amp; Daggers</a></i> · <i><a href="../S/Smaug%253A_Unleashing_the_Dragon.md" title="Smaug: Unleashing the Dragon">Smaug: Unleashing the Dragon</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Activity_Book.md" title="The Hobbit: The Desolation of Smaug: Activity Book">Activity Book</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Sticker_Book.md" title="The Hobbit: The Desolation of Smaug: Sticker Book">Sticker Book</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Ultimate_Sticker_Collection.md" title="The Hobbit: The Desolation of Smaug: Ultimate Sticker Collection">Ultimate Sticker Collection</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Battle of the Five Armies</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Official_Movie_Guide.md" title="The Hobbit: The Battle of the Five Armies: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Visual_Companion.md" title="The Hobbit: The Battle of the Five Armies: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_The_Movie_Storybook.md" title="The Hobbit: The Battle of the Five Armies: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Annual_2015.md" title="The Hobbit: The Battle of the Five Armies: Annual 2015">Annual 2015</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: The Battle of the Five Armies: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Chronicles%253A_The_Art_of_War.md" title="The Hobbit: The Battle of the Five Armies: Chronicles: The Art of War">Chronicles: The Art of War</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Activity_Book.md" title="The Hobbit: The Battle of the Five Armies: Activity Book">Activity Book</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px; padding-left: 4px;">Video games
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_Kingdoms_of_Middle-earth.md" title="The Hobbit: Kingdoms of Middle-earth">Kingdoms of Middle-earth</a></i> · <i><a href="../T/The_Hobbit%253A_Armies_of_The_Third_Age.md" title="The Hobbit: Armies of The Third Age">Armies of The Third Age</a></i> · <i><a href="../L/Lego_The_Hobbit%253A_The_Video_Game.md" title="Lego The Hobbit: The Video Game">Lego The Hobbit</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Characters
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo</a> · <a href="../T/Thorin.md" title="Thorin">Thorin</a> · <a class="mw-selflink selflink">Gandalf</a> · <a href="../B/Balin.md" title="Balin">Balin</a> · <a href="../F/Fíli.md" title="Fíli">Fíli</a> · <a href="../K/Kíli.md" title="Kíli">Kíli</a> · <a href="../D/Dwalin.md" title="Dwalin">Dwalin</a> · <a href="../D/Dori.md" title="Dori">Dori</a> · <a href="../N/Nori.md" title="Nori">Nori</a> · <a href="../O/Ori.md" title="Ori">Ori</a> · <a href="../_/Óin.md" title="Óin">Óin</a> · <a href="Glóin.md" title="Glóin">Glóin</a> · <a href="../B/Bifur.md" title="Bifur">Bifur</a> · <a href="../B/Bofur.md" title="Bofur">Bofur</a> · <a href="../B/Bombur.md" title="Bombur">Bombur</a> · <a href="../S/Smaug.md" title="Smaug">Smaug</a> · <a href="../R/Radagast.md" title="Radagast">Radagast</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="Galadriel.md" title="Galadriel">Galadriel</a> · <a href="../S/Saruman.md" title="Saruman">Saruman</a> · <a href="../A/Azog.md" title="Azog">Azog</a> · <a href="../B/Bolg.md" title="Bolg">Bolg</a> · <a href="../T/Thranduil.md" title="Thranduil">Thranduil</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="../T/Tauriel.md" title="Tauriel">Tauriel</a> · <a href="../B/Bard.md" title="Bard">Bard</a> · <a href="../B/Bain.md" title="Bain">Bain</a> · <a href="../T/Tilda.md" title="Tilda">Tilda</a> · <a href="../S/Sigrid.md" title="Sigrid">Sigrid</a> · <a href="../M/Master_of_Lake-town.md" title="Master of Lake-town">Master of Lake-town</a> · <a href="../C/Councillors.md" title="Councillors">Alfrid</a> · <a href="../D/Dáin_Ironfoot.md" title="Dáin Ironfoot">Dáin Ironfoot</a> · <a href="../S/Sauron.md" title="Sauron">Necromancer</a> · <a class="mw-redirect" href="../B/Bert.md" title="Bert">Bert</a> · <a class="mw-redirect" href="../W/William.md" title="William">William</a> · <a class="mw-redirect mw-disambig" href="../T/Tom.md" title="Tom">Tom</a> · <a href="../B/Beorn.md" title="Beorn">Beorn</a> · <a href="../T/Thráin.md" title="Thráin">Thráin</a> · <a href="../T/Thrór.md" title="Thrór">Thrór</a> · <a href="Great_Goblin.md" title="Great Goblin">Goblin King</a> · <a href="Gollum.md" title="Gollum">Gollum</a> · <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="3"><b><a href="../T/The_Lord_of_the_Rings_(film_series).md" title="The Lord of the Rings (film series)"><i>The Lord of the Rings </i> film series</a></b>
-</th></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-4); font-size: 90%;" colspan="3">Source material: <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i> · <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Films
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Fellowship of the Ring</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(extended_edition).md" title="The Lord of the Rings: The Fellowship of the Ring (extended edition)">extended edition</a>)· <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers.md" title="The Lord of the Rings: The Two Towers">The Two Towers</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(extended_edition).md" title="The Lord of the Rings: The Two Towers (extended edition)">extended edition</a>) · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King.md" title="The Lord of the Rings: The Return of the King">The Return of the King</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(extended_edition).md" title="The Lord of the Rings: The Return of the King (extended edition)">extended edition</a>)
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Music
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_-_Original_Motion_Picture_Soundtrack.md" title="The Lord of the Rings: The Fellowship of the Ring - Original Motion Picture Soundtrack">The Fellowship of the Ring</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_-_The_Complete_Recordings.md" title="The Lord of the Rings: The Fellowship of the Ring - The Complete Recordings">The Complete Recordings</a>) · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_-_Original_Motion_Picture_Soundtrack.md" title="The Lord of the Rings: The Two Towers - Original Motion Picture Soundtrack">The Two Towers</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_-_The_Complete_Recordings.md" title="The Lord of the Rings: The Two Towers - The Complete Recordings">The Complete Recordings</a>) · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_-_Original_Motion_Picture_Soundtrack.md" title="The Lord of the Rings: The Return of the King - Original Motion Picture Soundtrack">The Return of the King</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_-_The_Complete_Recordings.md" title="The Lord of the Rings: The Return of the King - The Complete Recordings">The Complete Recordings</a>) · &#34;<a href="../M/May_It_Be.md" title="May It Be">May It Be</a>&#34; · &#34;<a href="Gollum&#39;s_Song.md" title="Gollum&#39;s Song">Gollum&#39;s Song</a>&#34; · &#34;<a href="../I/Into_the_West.md" title="Into the West">Into the West</a>&#34;
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;" rowspan="4">Tie-in books
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_Official_Movie_Guide.md" title="The Lord of the Rings: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Making_of_the_Movie_Trilogy.md" title="The Lord of the Rings: The Making of the Movie Trilogy">The Making of the Movie Trilogy</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Complete_Visual_Companion.md" title="The Lord of the Rings Complete Visual Companion">Complete Visual Companion</a></i>  · <i><a href="../T/The_Lord_of_the_Rings_Trilogy_Photo_Guide.md" title="The Lord of the Rings Trilogy Photo Guide">Photo Guide</a></i> · <i><a href="Gollum%253A_How_We_Made_Movie_Magic.md" title="Gollum: How We Made Movie Magic">Gollum: How We Made Movie Magic</a></i> · <i><a href="../T/There_and_Back_Again%253A_An_Actor&#39;s_Tale.md" title="There and Back Again: An Actor&#39;s Tale">There and Back Again: An Actor&#39;s Tale</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_Weapons_and_Warfare.md" title="The Lord of the Rings: Weapons and Warfare">Weapons and Warfare</a></i> · <i><a href="../T/The_Art_of_The_Lord_of_the_Rings_(film_book).md" title="The Art of The Lord of the Rings (film book)">The Art of The Lord of the Rings</a></i> · <i><a href="../T/The_Music_of_the_Lord_of_the_Rings_Films.md" title="The Music of the Lord of the Rings Films">The Music of the Lord of the Rings Films</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Location_Guidebook.md" title="The Lord of the Rings Location Guidebook">The Lord of the Rings Location Guidebook</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Location_Guidebook%253A_Travel_Diary.md" title="The Lord of the Rings Location Guidebook: Travel Diary">Travel Diary</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Sketchbook.md" title="The Lord of the Rings Sketchbook">Sketchbook</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Fellowship of the Ring</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_Visual_Companion.md" title="The Lord of the Rings: The Fellowship of the Ring Visual Companion">Visual Companion</a></i>   · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_Photo_Guide.md" title="The Lord of the Rings: The Fellowship of the Ring Photo Guide">Photo Guide</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Rings_-_Insiders&#39;_Guide.md" title="The Lord of the Rings: The Fellowship of the Rings - Insiders&#39; Guide">Insiders&#39; Guide</a></i> · <i><a href="../T/The_Art_of_The_Fellowship_of_the_Ring.md" title="The Art of The Fellowship of the Ring">The Art of The Fellowship of the Ring</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Two Towers</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_Visual_Companion.md" title="The Lord of the Rings: The Two Towers Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_Photo_Guide.md" title="The Lord of the Rings: The Two Towers Photo Guide">Photo Guide</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_Creatures.md" title="The Lord of the Rings: The Two Towers Creatures">Creatures</a></i> · <i><a href="../T/The_Art_of_The_Two_Towers.md" title="The Art of The Two Towers">The Art of The Two Towers</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Return of the King</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_Visual_Companion.md" title="The Lord of the Rings: The Return of the King Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_Photo_Guide.md" title="The Lord of the Rings: The Return of the King Photo Guide">Photo Guide</a></i> · <i><a href="../T/The_Art_of_The_Return_of_the_King.md" title="The Art of The Return of the King">The Art of The Return of the King</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px; padding-left: 4px;">Video games
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md" title="The Lord of the Rings: The Two Towers (video game)">The Two Towers</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)">The Return of the King</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Third_Age.md" title="The Lord of the Rings: The Third Age">The Third Age</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_Tactics.md" title="The Lord of the Rings: Tactics">Tactics</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_Conquest.md" title="The Lord of the Rings: Conquest">Conquest</a></i> ·  <i><a href="../T/The_Lord_of_the_Rings%253A_Aragorn&#39;s_Quest.md" title="The Lord of the Rings: Aragorn&#39;s Quest">Aragorn&#39;s Quest</a></i> · <i><a href="../L/Lego_The_Lord_of_the_Rings%253A_The_Video_Game.md" title="Lego The Lord of the Rings: The Video Game">Lego The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Characters
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo</a> · <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a> · <a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a> · <a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a> · <a class="mw-selflink selflink">Gandalf</a> · <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> · <a href="../B/Boromir.md" title="Boromir">Boromir</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="Gimli.md" title="Gimli">Gimli</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="Galadriel.md" title="Galadriel">Galadriel</a> · <a href="../T/Théoden.md" title="Théoden">Théoden</a> · <a href="../_/Éomer.md" title="Éomer">Éomer</a> · <a href="../_/Éowyn.md" title="Éowyn">Éowyn</a> · <a href="../S/Saruman.md" title="Saruman">Saruman</a> · <a href="../S/Sauron.md" title="Sauron">Sauron</a> · <a href="../W/Witch-king.md" title="Witch-king">Witch-king</a> · <a href="../D/Denethor.md" title="Denethor">Denethor</a> · <a href="../F/Faramir.md" title="Faramir">Faramir</a> · <a href="Gollum.md" title="Gollum">Gollum</a> · <a href="Gríma.md" title="Gríma">Gríma</a> · <a href="../T/Treebeard.md" title="Treebeard">Treebeard</a> · <a href="../C/Celeborn.md" title="Celeborn">Celeborn</a> · <a href="../H/Haldir.md" title="Haldir">Haldir</a> · <a href="../L/Lurtz.md" title="Lurtz">Lurtz</a> · <a href="../S/Sharku.md" title="Sharku">Sharku</a> · <a href="Grishnákh.md" title="Grishnákh">Grishnákh</a>
-</td></tr></tbody></table>
+> Reference: Gandalf wore it from that time to the end of the Third Age, but how he used its powers is not known.
+
+In {{TA|2941}}, Gandalf acquired the Elven sword [Glamdring](/wiki/Glamdring) from the treasure hoard of a band of trolls.<ref name="Mutton" /> He continued to wield this weapon throughout *The Lord of the Rings*, in particular during his fight with the [Balrog](/wiki/Durin's_Bane) in Moria.
+
+Throughout his time in Middle-earth Gandalf was often seen with a pipe which he used to smoke [Old Toby](/wiki/Old_Toby).
+
+## Etymology
+
+{{Pronounce|Gandalf.mp3|Ardamir}}
+
+{{Pronounce|Quenya - Olórin.mp3|Gilgamesh}}
+
+*Gandalf* is a [Norse](/wiki/North_Germanic_languages) name and supposedly means "Elvish wight with a (magic) staff", for it contains the element *gandr* ("a staff, especially one used in 'magic'"). It is a substitution in the English narrative for an unknown [Westron](/wiki/Westron) name (on the same lines as the treatment of Hobbit and Dwarf names).<ref>{{UT|13}}
+
+> Reference: Since the name *Gandalf* is attributed to "the North" in general, it probably represents a Westron name, but one made up of elements not derived from Elvish tongues.
+
+The Men of the North called him so because they incorrectly thought that he was of Elven-kind
+
+> Reference: {{UT|Istari}}, citing from the essay on the Istari
+
+and because they knew his alliance and friendship with Elves well
+
+> Reference: {{UT|Istari}}, citing from a long note from before the publication of the second edition of *The Lord of the Rings* in 1966
+
+.
+
+Gandalf is also the name of a dwarf in the [Völuspá](/wiki/Völuspá), one of the poems of the [Poetic Edda](/wiki/Poetic_Edda)
+
+> Reference: {{UT|13a}}, "12"
+
+, from where Tolkien got many of the Dwarven names used in his books.
+
+## Other names
+
+{{quote|Many are my names in many countries. Mithrandir among the Elves, Tharkûn to the Dwarves; Olórin I was in my youth in the West that is forgotten, in the South Incánus, in the North Gandalf; to the East I go not.|*[The Two Towers](/wiki/The_Two_Towers)*, "[The Window on the West](/wiki/The_Window_on_the_West)"}}
+
+***Greyhame**: Used in [Rohan](/wiki/Rohan),
+
+> Reference: {{TT|Riders}}, p. 435
+
+it was the equivalent in [Rohanese](/wiki/Rohanese) of ""Greycloak" which would have been *grēg-hama*.
+
+> Reference: {{HM|N}}, entry **Greyhame**, p. 758
+
+****Incánus***: Gained during his long travels "in the south" (likely meaning no further south than [Gondor](/wiki/Gondor) or the [Near Harad](/wiki/Near_Harad)
+
+> Reference: ) of [Middle-earth](/wiki/Middle-earth) in the mid-[Third Age](/wiki/Third_Age).<ref name="TT Window p. 670" /> Although *Incánus* seems to be of unclear language and meaning, a note in the [Thain's Book](/wiki/Thain's_Book) says it is a [Quenya](/wiki/Quenya) form simply adapted from a word in the tongue of the [Haradrim](/wiki/Haradrim): *Inkā-nūsh* (or possibly *Inkā-nūs*), meaning "North-spy".<ref name="Istari" /> <br />*Incánus* in Latin means "grey-haired". However, [Christopher Tolkien](/wiki/Christopher_Tolkien) has noted that the "coincidence in form" might be an "accident",<ref name="Istari" /> his father wrote "Incánus Latin" in a later published manuscript,<ref name="PE1788" /> suggesting that the similarity was perhaps more than a coincidence. <br />Tolkien also changed his mind several times about the meaning of *Incánus*, besides the etymology given above his other variations were:
+
+**An archaic [Quenya](/wiki/Quenya) word meaning "Mind-ruler", from *in(id)*- ("mind") and *cáno* ("ruler, governor, chieftain").<ref name="Istari" />
+
+**An adaptation from Quenya *incānus(se)*, meaning "mind mastership".<ref>{{PE|17}}, entry Q *incānus(se)*, p. 88 and entry √**IN-**, p. 155
+
+**A possible [Westron](/wiki/Westron) invention meaning "Greymantle".
+
+> Reference: In a draft manuscript of *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)*, different names used were *Forlong*>>*Fornold*>>*Incânus*.<ref name="WR2V" />
+
+***Láthspell**: The name given to Gandalf by [Gríma Wormtongue](/wiki/Gríma) when the former arrived at [Meduseld](/wiki/Meduseld). It means "Ill-news".<ref name="King">{{TT|King}}, p. 513
+
+It is a modernized form of [Old English](/wiki/Old_English) *lad-spell* ("a painful grievous story") from *lad* ("causing hate, evil, injury") and *spell* ("story", "message").
+
+> Reference: {{HM|RC}}, p. 404
+
+In earlier drafts, it is actually Théoden who refers to Gandalf as Láthspell.
+
+> Reference: {{TI|King}}, p. 444
+
+****Mithrandir***: His [Sindarin](/wiki/Sindarin) name ({{IPA|[miˈθrandir]}}), used in [Gondor](/wiki/Gondor) and meaning "Grey Pilgrim" or "Grey Wanderer", from *[mith](/wiki/mith)* ("grey") + *[randir](/wiki/randir)* ("pilgrim, wandering man").
+
+> Reference: {{HM|RC}}, p. 320
+
+> Reference: {{PE|17}}, entry S **Mithrandir**, p. 60
+
+****Olórin***: His original name in [Valinor](/wiki/Valinor). It is [Quenya](/wiki/Quenya), and its meaning is associated with the Quenya word  [*olos* or *olor*](/wiki/olos), meaning "dream" or "vision / of mind".
+
+> Reference: <ref name="PE1788">{{PE|17}}, Q **Olórin** , p. 88
+
+In a draft manuscript of *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)*, occurs the spelling *Olórion*.
+
+> Reference: {{WR|2|V}}, p. 153
+
+***Stormcrow**: The name given to Gandalf by King [Théoden](/wiki/Théoden) in [Rohan](/wiki/Rohan), a reference to his arrival being associated with times of trouble.
+
+> Reference: ****Tharkûn***: The name given to Gandalf by the [Dwarves](/wiki/Dwarves).<ref name="TT Window p. 670" /> *Tharkûn* is [Khuzdul](/wiki/Khuzdul), meaning either "Grey-man"<ref>{{PE|17}}, entry D **Tharkûn**, p. 88
+
+or "Staff-man".
+
+> Reference: The word possibly derives from the unattested word *thark* ("staff") + a nominal ending *-ûn*.<ref>Mellonath Daeron, "[https://www.forodrim.org/daeron/md_khuzdul.html An analysis of Dwarvish]" (accessed [11 October](/wiki/11_October) [2010](/wiki/2010))
+
+In a draft manuscript of *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)*, occurs the spelling *Sharkûn*.
+
+> Reference: ***The White Rider**: The name given to him by Aragorn when he rides the great horse [Shadowfax](/wiki/Shadowfax).<ref>{{TT|White}}, p. 500
+
+## Other versions of the legendarium
+
+In early manuscripts of *[The Hobbit](/wiki/The_Hobbit)*, the name *[Bladorthin](/wiki/Bladorthin)* was used by Tolkien for the character who later would be named *Gandalf*. The name *Gandalf* was instead used for the character known as [Thorin](/wiki/Thorin) in the published works.
+
+> Reference: {{HH|Intro}}
+
+## Inspiration
+
+[thumb|*Oden som vandringsman* (*Odin the Wanderer*) by Georg von Rosen](/wiki/File:Georg_von_Rosen_-_Oden_som_vandringsman,_1886_(Odin,_the_Wanderer).jpg)
+
+[left|thumb|*[[Der Berggeist](/wiki/File:Josef_Madlener_-_Der_Berggeist.jpg)* by [Josef Madlener](/wiki/Josef_Madlener)]]
+
+*Gandalfr*
+
+appears in the list of dwarves in the *[Völuspá](/wiki/Völuspá)* of the Elder Edda, the name means "Cane-elf". Tolkien took the name along with the other dwarves' names when he wrote *The Hobbit* in the 1930s. He came to regret the creation of this "rabble of eddaic-named dwarves [...] invented in an idle hour",
+
+> Reference: {{TI|Runes}}, p. 452
+
+since it forced him to come up with an explanation of why Old Norse names should be used in [Third Age](/wiki/Third_Age) Middle-earth. He solved the dilemma in 1942 by the explanation that [Old Norse](/wiki/Old_Norse) was a *translation* of the [language of Dale](/wiki/language_of_Dale). The figure of Gandalf has other influences from Germanic mythology, particularly Odin in his incarnation as "the Wanderer", an old man with one eye, a long white beard, a wide brimmed hat, and a staff: Tolkien states that he thinks of Gandalf as an *"Odinic wanderer"* in a letter of 1946.
+
+> Reference: {{L|107}}
+
+Tolkien had a postcard labelled *[Der Berggeist](/wiki/Der_Berggeist)* ("the mountain spirit"), and on the paper cover in which he kept it, he wrote "the origin of Gandalf" at some point. The postcard reproduces a painting of a bearded figure, sitting on a rock under a pine tree in a mountainous setting. He wears a wide-brimmed round hat and a long cloak and a white fawn is nuzzling his upturned hands.
+
+[Humphrey Carpenter](/wiki/Humphrey_Carpenter) in his 1977 biography said that Tolkien had bought the postcard during his 1911 holiday in Switzerland. However, Manfred Zimmerman discovered that the painting was by German artist Josef Madlener and dates to the late 1920s.
+
+> Reference: [Manfred Zimmermann](/wiki/Manfred_Zimmermann), "The Origin of Gandalf and Josef Madlener", in *[Mythlore](/wiki/Mythlore)* [34](/wiki/Mythlore_34) (Winter [1983](/wiki/1983))
+
+Carpenter concluded that Tolkien was probably mistaken about the origin of the postcard himself. Tolkien must have acquired the card at some time in the early 1930s, at a time when *The Hobbit* had already begun to take shape.
+
+## Portrayals in adaptations
+
+<gallery class="center" mode="nolines" widths="25%">
+
+File:The Hobbit (1967 film) - Gandalf.png|Gandalf in [*The Hobbit* (1967 film)](/wiki/The_Hobbit_(1967_film))
+
+File:Sagan om Ringen - Gandalf.png|Gandalf in *[Sagan om Ringen](/wiki/Sagan_om_Ringen_(1971_film))*
+
+File:The Hobbit (1977 film) - Gandalf.jpg|Gandalf in [*The Hobbit* (1977 film)](/wiki/The_Hobbit_(1977_film))
+
+File:The Lord of the Rings (1978 film) - Gandalf.jpg|Gandalf the Grey in [*The Lord of the Rings* (1978 film)](/wiki/The_Lord_of_the_Rings_(1978_film))
+
+File:The Lord of the Rings (1978 film) - Gandalf the White.jpg|Gandalf the White in [*The Lord of the Rings* (1978 film)](/wiki/The_Lord_of_the_Rings_(1978_film))
+
+File:The Return of the King (1980 film) - Gandalf the Grey.png|Gandalf the Grey in [*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film))
+
+File:The Return of the King (1980 film) - Gandalf the White.jpeg|Gandalf the White in [*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film))
+
+File:War in Middle Earth - Gandalf and three hobbits.png|Gandalf in *[J.R.R. Tolkien's War in Middle Earth](/wiki/J.R.R._Tolkien's_War_in_Middle_Earth)*
+
+File:David T. Wenzel - One Morning in the Shire.jpeg|Gandalf in [*The Hobbit* (comic book)](/wiki/The_Hobbit_(comic_book))
+
+File:LOTR-Gandalf 1990-1--1-.png|Gandalf in [*J.R.R. Tolkien's The Lord of the Rings, Vol. I* (1990 video game)](/wiki/J.R.R._Tolkien's_The_Lord_of_the_Rings,_Vol._I_(1990_video_game))
+
+File:LOTR vol. 1 SNES Gandalf in the Shire.png|Gandalf in [*J.R.R. Tolkien's The Lord of the Rings, Vol. I* (SNES)](/wiki/J.R.R._Tolkien's_The_Lord_of_the_Rings,_Vol._I_(SNES))
+
+File:1121208-ror 010-1-.png|Gandalf in *[J.R.R. Tolkien's Riders of Rohan](/wiki/J.R.R._Tolkien's_Riders_of_Rohan)*
+
+File:Lord of the Rings Adventure Game - Gandalf.jpeg|Gandalf in *[Lord of the Rings Adventure Game](/wiki/Lord_of_the_Rings_Adventure_Game)*
+
+File:The Lord of the Rings - The Fellowship of the Ring - Gandalf reading the Book of Mazarbul.jpg|Gandalf the Grey in *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*
+
+File:The Lord of the Rings - The Motion Picture Trilogy - Gandalf the White.jpg|Gandalf the White in *[The Lord of the Rings: The Two Towers](/wiki/The_Lord_of_the_Rings:_The_Two_Towers)*
+
+File:The Lord of the Rings - The Fellowship of the Ring (video game) - Gandalf.JPG|Gandalf in [*The Lord of the Rings: The Fellowship of the Ring* (video game)](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring_(video_game))
+
+File:The Lord of the Rings - The Two Towers (video game) - Gandalf.png|Gandalf in [*The Lord of the Rings: The Two Towers* (video game)](/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game))
+
+File:The Lord of the Rings- The Two Towers GBA - Gandalf, Frodo and Legolas.png|Gandalf in [*The Lord of the Rings: The Two Towers* (Game Boy Advance)](/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game)#Game_Boy_Advance_version)
+
+File:The Hobbit (2003) Gandalf.JPG|Gandalf in *[*The Hobbit* (2003 video game)](/wiki/The_Hobbit_(2003_video_game))*
+
+File:The Lord of the Rings - The Return of the King (video game) - Gandalf.png|Gandalf in [*The Lord of the Rings: The Return of the King* (video game)](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(video_game))
+
+File:The Lord of the Rings- The Return of the King GBA - Gandalf.png|Gandalf in [*The Lord of the Rings: The Return of the King* (Game Boy Advance)](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(video_game))
+
+File:The Lord of the Rings Online - Gandalf the Grey.png|Gandalf the Grey in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+File:The Lord of the Rings Online - Gandalf the White.jpg|Gandalf the White in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+File:The Lord of the Rings Online Shadows of Angmar - Gandalf.png|Gandalf the Grey in *[The Lord of the Rings Online: Shadows of Angmar](/wiki/The_Lord_of_the_Rings_Online:_Shadows_of_Angmar)*
+
+File:The Lord of the Rings- Conquest -Gandalf fighting Orcs.png|*'[The Lord of the Rings: Conquest](/wiki/The_Lord_of_the_Rings:_Conquest)*
+
+File:Aragorn's Quest - Gandalf the White.jpg|Gandalf the White in *[The Lord of the Rings: Aragorn's Quest](/wiki/The_Lord_of_the_Rings:_Aragorn's_Quest)*
+
+File:Gandalf in LOTR- War in the North-1.png|*[The Lord of the Rings: War in the North](/wiki/The_Lord_of_the_Rings:_War_in_the_North)*
+
+File:Lego - Gandalf the Grey mini figure.png|Gandalf the Grey as a *[Lego](/wiki/Lego) mini figure*
+
+File:Guardians of Middle-earth - Gandalf Icon.jpg|Gandalf the Grey in *[Guardians of Middle-earth](/wiki/Guardians_of_Middle-earth)*
+
+File:The Hobbit (film series) - Gandalf.jpg|Gandalf the Grey in [*The Hobbit* (film series)](/wiki/The_Hobbit_(film_series))
+
+File:The Lord of the Rings Gollum - Gandalf's description.jpeg|Gandalf's description in *[The Lord of the Rings: Gollum](/wiki/The_Lord_of_the_Rings:_Gollum)*
+
+File:Tales of the Shire - Gandalf.png|Gandalf the Grey in *[Tales of the Shire: A "The Lord of the Rings" Game](/wiki/Tales_of_the_Shire:_A_"The_Lord_of_the_Rings"_Game)*
+
+</gallery>
+
+### Films
+
+**1967: [*The Hobbit* (1967 film)](/wiki/The_Hobbit_(1967_film)):**
+
+:Gandalf's role is drastically reduced. He lives in a tower, where Thorin, the [princess](/wiki/Mika_Milovana) and the guard meet him to discuss the killing of [Slag](/wiki/Smaug). He introduces them to Bilbo, but does not go on the quest.
+
+> Reference: {{webcite|articleurl=http://www.youtube.com/watch?feature=player_detailpage&v=UBnVL1Y2src|articlename=The Hobbit.mp4|dated=5 January 2012|website=YouTube|accessed=10 January 2012}}
+
+**1971: [*Sagan om Ringen* (1971 film)](/wiki/Sagan_om_Ringen_(1971_film)):**
+
+:Gandalf is present at the [Bilbo Baggins](/wiki/Bilbo_Baggins)' [111th birthday party](/wiki/Bilbo's_Farewell_Party) and dines with [Frodo](/wiki/Frodo_Baggins), [Sam](/wiki/Samwise_Gamgee), [Merry](/wiki/Meriadoc_Brandybuck), and [Pippin](/wiki/Peregrin_Took). Later, Frodo receives [Bilbo's ring](/wiki/The_One_Ring) as a birthday present and asks Gandalf about its purpose, having previously seen Bilbo disappear with it. Gandalf tells Frodo of the forging of 20 magical rings and asks whether there are any marks on Bilbo's. Gandalf throws it into the fireplace, which reveals [text](/wiki/Ring-inscription) on the ring, confirming Gandalf's suspicion that Bilbo's ring is indeed [The One Ring](/wiki/The_One_Ring). He encourages Frodo to bring the ring to [Rivendell](/wiki/Rivendell) and participate in the [Council of Elrond](/wiki/Council_of_Elrond). He was imprisoned by [Saruman the White](/wiki/Saruman) on [his highest tower](/wiki/Orthanc) and was able to escape by sending a message to the birds and being rescued by the [Eagle](/wiki/Eagles) [Gwahir](/wiki/Gwahir). He flies to [Rohan](/wiki/Rohan) and is dropped off. Gandalf is given permission by [the king](/wiki/Théoden) to take a horse for himself. When looking for one, he discovers a majestic white horse, named [Shadowfax](/wiki/Shadowfax) by the [Men](/wiki/Men) of Rohan. Gandalf notes his beauty, speed and the fact that no man had ever ridden him. Gandalf tames him and rides him to the Shire. He narrowly misses the Hobbits who are in the [Old Forest](/wiki/Old_Forest). Gandalf, unable to meet with the Frodo, and his Hobbit friends who agree to accompany him, at the *[Prancing Pony Inn](/wiki/Prancing_Pony)*, writes Frodo a letter, confirming that the man known as Strider is called [Aragorn](/wiki/Aragorn) and is a man to be trusted. Finally arriving at the Prancing Pony, he hears word that Frodo had set off and he spends the night. The next day, [Bree](/wiki/Bree) is stormed by [Black Riders](/wiki/Nazgûl) and Gandalf pursues them on Shadowfax to [Weathertop](/wiki/Weathertop). He arrives at Rivendell 3 days before Frodo. When Frodo arrives, he is comatosed by his encounter with the Black Riders. He greets Frodo when he recovers, 4 days after the Hobbit's arrival in Rivendell. He reunites with the Hobbits at the Council in Rivendell and tells the Council members of his journey. He agrees to join the [Fellowship of the Ring](/wiki/Fellowship_of_the_Ring), which aims to bring the Ring to [Mordor](/wiki/Mordor) and destroy it. The Fellowship sets off with Gandalf leading the group. They take one final look at the House of Elrond and depart.
+
+**1977: [*The Hobbit* (1977 film)](/wiki/The_Hobbit_(1977_film)):**
+
+:The voice of Gandalf was provided by [John Huston](/wiki/John_Huston).
+
+**1978: [*The Lord of the Rings* (1978 film)](/wiki/The_Lord_of_the_Rings_(1978_film)):**
+
+:Gandalf was voiced by [William Squire](/wiki/William_Squire). [John A. Neris](/wiki/John_A._Neris) played him in the live-action filming used for rotoscoping.
+
+> Reference: Jerry Beck, *The Animated Movie Guide*, p. 154 (at [http://books.google.com/books?id=fTI1yeZd-tkC&pg=PA154&dq=%22John+A.+Neris%22&hl=nl#PPA154,M1 GoogleBooks])
+
+**1980: [*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film)):**
+
+:[John Huston](/wiki/John_Huston) reprised his role as Gandalf. In this adaptation, the tale is told by a minstrel of [Gondor](/wiki/Gondor), yet in the story, Gandalf serves as the narrator. Gandalf the White is portrayed without difference from Gandalf the Grey, in *The Hobbit*.
+
+**1985: [*The Fairytale Adventures of Mr. Baggins, the Hobbit* (1985 film)](/wiki/The_Hobbit_(1985_television_film)):**
+
+:Ivan Krasko played Gandalf.
+
+**2001: *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*:**
+
+:[Ian McKellen](/wiki/Ian_McKellen) was cast as Gandalf. He was nominated for an Academy Award for his portrayal.
+
+**2002: *[The Lord of the Rings: The Two Towers](/wiki/The_Lord_of_the_Rings:_The_Two_Towers)*:**
+
+:Perhaps the most striking difference from all other adaptations is the difference between Gandalf the Grey and Gandalf the White. Where earlier no visible or audible difference was made, Gandalf the White is portrayed as much more virile, and with a shorter (and whiter) beard.
+
+**2003: *[The Lord of the Rings: The Return of the King](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King)*:**
+
+:Because [Imrahil](/wiki/Imrahil) had been cut from the film, it was up to Gandalf to lead the troops after the madness and death of [Denethor](/wiki/Denethor).
+
+**2012-14: [*The Hobbit* (film series)](/wiki/The_Hobbit_(film_series)):**
+
+:[Sir Ian McKellen](/wiki/Ian_McKellen) reprised his role as Gandalf the Grey.
+
+> Reference: {{webcite|author=[Peter Jackson](/wiki/Peter_Jackson)|articleurl=http://www.facebook.com/note.php?note_id=10150168211921558|articlename=Production begins in New Zealand on The Hobbit|dated=20-March-2011|website=[http://www.facebook.com/ Facebook]|accessed=23-Dec-2011}}
+
+A short description of Gandalf in *The Hobbit* films was released by the studio:
+
+{{quote|One of the most powerful Wizards in all Middle-earth, Gandalf the Grey joins the quest to reclaim the Dwarf Kingdom of Erebor and the great treasure that lies within its stone halls from a fire-breating dragon, Smaug the Terrible. Along the way, Gandalf finds evidence that an ancient evil may have found its way back into the world. In order to uncover the truth, Gandalf must leave his companions to fend for themselves – a journey that will take him into the darkest corners of Middle-earth where his worst suspicions are confirmed.|[Warner Bros.](/wiki/Warner_Bros.)
+
+> Reference: {{webcite|author=[Warner Bros.](/wiki/Warner_Bros.)|articleurl=http://itunes.apple.com/us/app/hobbit-movies/id545808528|articlename=Hobbit Movies|dated=7-September-2012|website=[http://itunes.apple.com/ Apple iPhone/iPad App]|accessed=19-September-2012}}
+
+### Television
+
+**1993: *[Hobitit](/wiki/Hobitit)*:**
+
+:[Vesa Vierikko](/wiki/Vesa_Vierikko) played both Gandalf the Grey and Gandalf the White. He appeared in 6 of 8 episodes.
+
+**2024: [The *Lord of the Rings: The Rings of Power*](/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power)**
+
+:[Daniel Weyman](/wiki/Daniel_Weyman) plays "[The Stranger](/wiki/The_Stranger)," who is eventually revealed to be Gandalf in a moment of foresight after being called "Grand Elf" by a group of departing [Stoors](/wiki/Stoors).
+
+### Radio series
+
+**1955: [*The Lord of the Rings* (1955 radio series)](/wiki/The_Lord_of_the_Rings_(1955_radio_series)):**
+
+:The voice of Gandalf was provided by [Norman Shelley](/wiki/Norman_Shelley).
+
+> Reference: {{L|175}}
+
+**1968: [*The Hobbit* (1968 radio series)](/wiki/The_Hobbit_(1968_radio_series)):**
+
+:The voice of Gandalf was provided by [Heron Carvic](/wiki/Heron_Carvic).
+
+**1979: [*The Hobbit* (1979 radio series)](/wiki/The_Hobbit_(1979_radio_series)):**
+
+:The voice of Gandalf was provided [Bernard Mayes](/wiki/Bernard_Mayes).
+
+**1979: [*The Lord of the Rings* (1979 radio series)](/wiki/The_Lord_of_the_Rings_(1979_radio_series)):**
+
+:[Bernard Mayes](/wiki/Bernard_Mayes) reprised his role as Gandalf.
+
+**1980: [*Der Hobbit* (1980 German radio series)](/wiki/Der_Hobbit_(1980_German_radio_series)):**
+
+:Gandalf is played by Bernhard Minetti.
+
+**1981: [*The Lord of the Rings* (1981 radio series)](/wiki/The_Lord_of_the_Rings_(1981_radio_series)):**
+
+:[Michael Hordern](/wiki/Michael_Hordern) read the part of Gandalf. He had not read the book, and thought his agent made a mistake in telling him how many episodes he had to do. He did not know Gandalf's early death was temporary.
+
+> Reference: [Brian Sibley](/wiki/Brian_Sibley), "[http://briansibleytheworks.blogspot.com/2008/01/this-page-is-still-under-construction_23.html The Ring Goes Ever On: The Making of BBC Radio's *The Lord of the Rings*]", at *[http://briansibleytheworks.blogspot.com/ Brian Sibley:The Works]*
+
+**1989: [*Hobit* (1989 Slovak radio series)](/wiki/Hobit_(1989_Slovak_radio_series)):**
+
+:The voice of Gandalf is provided by Karol Machata.
+
+**1992: [*Der Herr der Ringe* (1992 German radio series)](/wiki/Der_Herr_der_Ringe_(1992_German_radio_series)):**
+
+:Gandalf is played by Manfed Steffen.
+
+**2001-2003: [*Pán prsteňov* (2001-2003 Slovak radio series)](/wiki/Pán_prsteňov_(2001-2003_Slovak_radio_series)):**
+
+:The voice of Gandalf is provided by Martin Huba.
+
+### Games
+
+**1982: [*The Hobbit* (1982 video game)](/wiki/The_Hobbit_(1982_video_game)):**
+
+:Gandalf can be met in several moments of the game's story line.
+
+> Reference: [http://www.worldofspectrum.org/showmag.cgi?mag=ZXComputing/Issue8304/Pages/ZXComputing830400076.jpg *ZX Computing*, iss. 8304, p. 76] reproduced at [http://www.worldofspectrum.org/archive.html World of Spectrum - Archive] (retrieved at 14 August 2010)
+
+**1990: [*J.R.R. Tolkien's The Lord of the Rings, Vol. I* (1990 video game)](/wiki/J.R.R._Tolkien's_The_Lord_of_the_Rings,_Vol._I_(1990_video_game)):**
+
+:Gandalf can be "recruited" by [Frodo Baggins](/wiki/Frodo_Baggins) as a playable character.
+
+**1990: *[J.R.R. Tolkien's Riders of Rohan](/wiki/J.R.R._Tolkien's_Riders_of_Rohan)*:**
+
+:Gandalf is one of the main characters of the game and one of the several heroes of the [Rohan](/wiki/Rohan) faction.
+
+**1994: [*J.R.R. Tolkien's The Lord of the Rings, Vol. I* (SNES)](/wiki/J.R.R._Tolkien's_The_Lord_of_the_Rings,_Vol._I_(SNES)):**
+
+:Gandalf can be acquired as a playable character.
+
+**2002: [*The Lord of the Rings: The Fellowship of the Ring* (video game)](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring_(video_game)):**
+
+:[Tom Kane](/wiki/Tom_Kane) provided the voice of Gandalf. He is a playable character in several levels, including the fight with [Durin's Bane](/wiki/Durin's_Bane).
+
+**2002: [*The Lord of the Rings: The Two Towers* (video game)](/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game)):**
+
+:The voice of Gandalf is provided by [Ian McKellen](/wiki/Ian_McKellen). Gandalf the Grey appears at the campsite of the [fellowship](/wiki/Fellowship_of_the_Ring) in *The Gates of Moria* and during the fight of [Balin's Tomb](/wiki/Balin's_Tomb) in *Balin's Tomb*. He latter reappears in the game as Gandalf the White at the start of the mission *The Plains of Rohan*, where he leaves Aragorn, Legolas and Gimli to search Éomer and his army. He also appears in some cutscenes.
+
+**2002: [*The Lord of the Rings: The Two Towers* (Game Boy Advance)](/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game)#Game_Boy_Advance_version):**
+
+:In the [Game Boy Advance version](/wiki/wikipedia:Game_Boy_Advance) of [The Lord of the Rings: The Two Towers](/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game)) Gandalf is a playable character. Gandalf's story starts with a conversation between Gandalf and [Théoden](/wiki/Théoden), after which the story goes back to the [Caradhras](/wiki/Caradhras), where the Fellowship tries to travel over the  [Misty Mountains](/wiki/Misty_Mountains). When that road fails, the Fellowship goes back and travels through [Moria](/wiki/Moria). In Moria Gandalf and the other member of the Fellowship are separated. After finding [Frodo](/wiki/Frodo_Baggins), [Aragorn](/wiki/Aragorn) and [Gimli](/wiki/Gimli) the fellowship is attacked by a [Cave-troll](/wiki/Cave-trolls) and [Goblins](/wiki/Orcs#Orcs_and_goblins). After Gandalf defeats the Cave-troll the Fellowship has to flee for the [Balrog](/wiki/Balrogs). When they reach the [Bridge of Khazad-dûm](/wiki/Bridge_of_Khazad-dûm) a cutscene is shown, in which Gandalf destroys the bridge and falls with the Balrog in the depths. After the fall Gandalf has to follow the footsteps of the Balrog through the depths of Moria and the [Endless Stair](/wiki/Endless_Stair) until he reaches [Durin's Tower](/wiki/Durin's_Tower), where he has to defeat the Balrog.
+
+:After being revived he returns as Gandalf the White in Fangorn, where he defeats several [Trolls](/wiki/Trolls) and [Crebain](/wiki/Crebain). After defeating a stronger Forrest troll, named Fangorn troll, Gandalf meets Aragorn, Legolas and Gimli. After a cutscene, the game moves to [Edoras](/wiki/Edoras). Gandalf heals the corrupted Théoden in Edoras, and then travels through [Rohan](/wiki/Rohan) in search of [Éomer](/wiki/Éomer). Gandalf convinces Éomer to lead his army to [Helm's Deep](/wiki/Helm's_Deep).
+
+:The game ends with the [Battle of Helm's Deep](/wiki/Battle_of_the_Hornburg), in which Gandalf and Éomer fight alongside Aragorn, Legolas, Gimli and [Éowyn](/wiki/Éowyn) while protecting the wall, the [Hornburg](/wiki/Hornburg) and the [Glittering Caves](/wiki/Glittering_Caves). In the final level Gandalf has to destroy the siege weapons that bombard the Hornburg. The game ends with a conversation between Gandalf, Aragorn, Gimli and Théoden.
+
+**2003: [*The Hobbit* (2003 video game)](/wiki/The_Hobbit_(2003_video_game)):**
+
+:[Jim Ward](/wiki/Jim_Ward) provided the voice of Gandalf. He is shown with actual [magic](/wiki/magic): he can shoot blue bolts of lightning from his staff.
+
+**2003: [*The Lord of the Rings: The Return of the King* (video game)](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(video_game)):**
+
+:Gandalf is the narrator, and a playable character. The game is built around him; the cut scene narration shows how he planned for the [War of the Ring](/wiki/War_of_the_Ring). He has several missions, collectively called the "Path of the Wizard". The first is the [Battle of Helm's Deep](/wiki/Battle_of_the_Hornburg), which serves as a training mission. He has to fight [Uruk-Hai](/wiki/Uruk-Hai) in the forest of [Huorns](/wiki/Huorns) and [Ents](/wiki/Ents) in "The Road to Isengard". After that, the missions move to [Minas Tirith](/wiki/Minas_Tirith): the first mission, "Top of the Wall", has Gandalf warding off ladders and siege towers. In the second, "Courtyard", he has to protect civilians from the invading Orcs. His last playing mission is the [Battle of the Black Gate](/wiki/Battle_of_the_Morannon).
+
+**2003: [*The Lord of the Rings: The Return of the King* (Game Boy Advance)](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(video_game)):**
+
+:Just like on the console version of the game, Gandalf is a playable character. He has many missions, collectively called the "The Journey of the Wizard". He starts in a flooded [Isengard](/wiki/Isengard), where he has to kill several [Uruk-hai](/wiki/Uruk-hai) and [Crebain](/wiki/Crebain) before he confronts [Saruman](/wiki/Saruman). After the defeat of Saruman he travels to [Minas Tirith](/wiki/Minas_Tirith) through Rohan and the Misty Mountains. At the [Pelennor Fields](/wiki/Pelennor_Fields) Gandalf has to protect the [beacons](/wiki/Beacons_of_Gondor), so Rohan can be warned. During the [Battle of Minas Tirith](/wiki/Battle_of_the_Pelennor_Fields) he has to protect the gate, before making his way to the [Steward's Tomb](/wiki/House_of_the_Stewards). Here Gandalf has to kill Denethor, before he burns [Faramir](/wiki/Faramir). After the battle Gandalf travels through [Ithilien](/wiki/Ithilien) to the [Black Gate](/wiki/Black_Gate), where he confronts a Nazgûl.
+
+**2004: *[The Lord of the Rings: The Third Age](/wiki/The_Lord_of_the_Rings:_The_Third_Age)*:**
+
+:Gandalf, voiced by [Ian McKellen](/wiki/Ian_McKellen), is a character in [EA's](/wiki/Electronic_Arts) "alternative [fellowship](/wiki/Fellowship_of_the_Ring)" game. In his battle against Durin's Bane, he is aided by the main characters.
+
+**2004: *[The Lord of the Rings: War of the Ring](/wiki/The_Lord_of_the_Rings:_War_of_the_Ring)*:**
+
+:Gandalf is voiced by [Steven M. Kramer](/wiki/Steven_M._Kramer), renowned for playing older mentor types.
+
+**2004: *[The Lord of the Rings: The Battle for Middle-earth](/wiki/The_Lord_of_the_Rings:_The_Battle_for_Middle-earth)*:**
+
+:In non-storyline skirmishes Gandalf is the hero of the Gondor faction, who possesses several magical abilities. At first, he appears as Gandalf "the Grey", and becomes "Gandalf the White" after reaching level 5 (out of 10). Gandalf also narrates the prologue scene, repeating almost word for word the lines said by Galadriel in the *[The Lord of the Rings: The Fellowship of the Ring](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring)*.
+
+:His involvement in the storyline is notable for major differences from the original tale. First of all, Gandalf survives his encounter with Balrog, defeating him at the Bridge of Khazad-dum and continues the journey with the Fellowship - by the time of arrival in Lothlorien he already appears as Gandalf the White. He is present during the ambush at [Amon Hen](/wiki/Amon_Hen), where thanks to his involvement Boromir is saved from certain death. Merry and Pippin are captured regardless and Aragorn, Legolas, Gimli and Boromir give chase, while Gandalf departs them to see to dealings in Rohan, including freeing of King Théoden from the spell. Following the Battle of Helm's Deep he travels to Minas Tirith along with both Pippin and Boromir, where they participate in the Siege of the city.
+
+**2006: *[The Lord of the Rings: The Battle for Middle-earth II](/wiki/The_Lord_of_the_Rings:_The_Battle_for_Middle-earth_II)*:**
+
+:Gandalf is a hero for the "Men of the West" faction. Similar to the first game, he appears as Gandalf the Grey initially and Gandalf the White after level 5. He plays no part in the main storyline, but appears in the alternate "evil" campaign: after Sauron reclaims the Ring and lays waste to southern lands, Gandalf and few other survivors meet their end during a last stand in Rivendell.
+
+**2007: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:Gandalf is a non-playable character voiced by [Harry Chase](/wiki/Harry_Chase), who narrates cutscenes and instances throughout the original game, before the first expansion. He first meets the Dwarven characters in Ered Luin in {{TA|2941}}, shortly before the Quest for Erebor. Later, characters of all races meet him in Bree in October of {{TA|3018}}, but he is too busy with concerns for Frodo and the Ring and merely sends them away to find Radagast. Finally, the players have a chance to have a proper conversation with him in Rivendell, following the Council of Elrond. During that time, Gandalf is involved in several quests, including helping the player wreck havoc among the Goblins stirring at the [High Pass](/wiki/High_Pass). After the Fellowship leaves Rivendell, players are able to retrace many of their steps, including the marks left by Gandalf such as the Burnt Top in [Eregion](/wiki/Eregion) and the remains of his fire at the pass of [Caradhras](/wiki/Caradhras). Later, Lady [Galadriel](/wiki/Galadriel) bids the player to find the signs of Gandalf following his fall from the Bridge of Khazad-dum - said signs include his burnt hat at the Foundations of Stone in Moria and the signs of his struggle with the Balrog at the [Endless Stair](/wiki/Endless_Stair) - those allow Galadriel to discern that Mithrandir is not truly dead. Players later meet him as Gandalf the White in [Caras Galadhon](/wiki/Caras_Galadhon) shortly after the Fellowship has departed Lothlorien. During that time, he engages into a spiritual battle with a Gaunt-Lord Gortheron the Doom-Caller; his display of his new abilities encourages the band of Free People players and allows them to defeat the servant of Sauron.
+
+:Gandalf is also present in several historic "session plays", during which players witness the important events their characters were not present for. Such events include Gandalf infiltrating [Dol Guldur](/wiki/Dol_Guldur) with the help of an Elf named Raddir, first meeting between Gandalf and Aragorn on the outskirts of Lothlorien and Gandalf's imprisonment atop Orthanc by Saruman.
+
+**2009: *[The Lord of the Rings: Conquest](/wiki/The_Lord_of_the_Rings:_Conquest)*:**
+
+:[Martin Jarvis](/wiki/Martin_Jarvis) provides the voice of Gandalf. He is a playable mage hero and has three special powers: "Healing Wisdom", "You Shall not Pass!" and "Cleansing Fire". In the good campaign he appears at the end of the Isengard mission, where he has to kill Saruman in [Orthanc](/wiki/Orthanc). In Moria he can be played to destroy the [Balrog](/wiki/Balrog) and in Minas Tirith he has to defend the gates of the second ring. He is also one of the four playable heroes in the last mission, [the battle of the Black Gate](/wiki/The_Battle_of_the_Morannon). He appears as well at the end of the last mission, the Shire, of the evil campaign, in which he is defeated by [Sauron](/wiki/Sauron).
+
+:He is also playable in the Shire, Isengard, Minas Tirith and Moria with the *Conquest* Mode, in Isengard and Minas Tirith in the *Team Deathmatch* mode, the citadel of Minas Tirith in *Capture the Ring* mode, and at the Black Gate, Minas Morgul, Mount Doom and the Shire during *Hero Team Deathmatch* mode.
+
+**2011: *[The Lord of the Rings: War in the North](/wiki/The_Lord_of_the_Rings:_War_in_the_North)*:**
+
+:Gandalf is voiced by [Tom Kane](/wiki/Tom_Kane), who also narrates the introduction of the game. He tells that heroes like "[Aragorn the King](/wiki/Aragorn)", "[Frodo the Ringbearer](/wiki/Frodo_Baggins)" and "**Gandalf the Wizard**" are rightly honoured, but that without a few heroes - [Eradan](/wiki/Eradan_(video_game_character)), [Andriel](/wiki/Andriel) and [Farin](/wiki/Farin_(video_game_character)) - the north of [Middle-earth](/wiki/Middle-earth) would have been lost.
+
+> Reference: [The Lord of the Rings: War in the North](/wiki/The_Lord_of_the_Rings:_War_in_the_North), *Prologue*
+
+:He also appears in [Rivendell](/wiki/Rivendell) later in the game. Players can interact with him and learn of various important events, yet the conversations do not unlock any side-quests and do not affect the main story in any way.
+
+**2012: *[Guardians of Middle-earth](/wiki/Guardians_of_Middle-earth)*:**
+
+:Gandalf is a mage-type "guardian" with four abilities: *Narya's Power*, *Flame of Anor*, *Fireworks* and *Gandalf's Might*.
+
+> Reference: {{webcite|author=|articleurl=http://www.guardiansofmiddleearth.co.uk/guardians/gandalf|articlename=*Guardians of Middle-earth*: Gandalf|dated=|website=[http://www.guardiansofmiddleearth.com/ *Guardians of Middle-earth* official website]|accessed=16 July 2012}}
+
+**2025: *[Tales of the Shire: A "The Lord of the Rings" Game](/wiki/Tales_of_the_Shire:_A_"The_Lord_of_the_Rings"_Game)*:**
+
+:At the beginning of the game, Gandalf rides in his cart and discovers the player [Hobbit](/wiki/Hobbits), sleeping on a log. He wakes them and helps them up, giving them a ride in his cart to [Bywater](/wiki/Bywater). He gives the Hobbit [Bilbo Baggins](/wiki/Bilbo_Baggins)' map of Bywater and begins to depart. The Hobbit asks him his name and he tells them "[I am Gandalf, and Gandalf means me.](/wiki/An_Unexpected_Party)" before farewelling them and continuing on the road.
+
+{{Notes}}
+
+{{References}}
+
+{{seq-start}}
+
+{{seq-head
+
+{{seq
+
+{{seq
+
+{{seq
+
+{{seq-end}}{{ainur}}
+
+{{Thorin and Company}}{{companyroute}}
+
+{{councilofelrond}}
+
+{{fellowship}}{{FellowshipRoute}}
+
+{{ringbearers}}{{hobbitfilms}}
+
+{{lordoftheringsfilms}}
+
+[de:Gandalf](/wiki/de:Gandalf)
+
+[fr:encyclo:personnages:ainur:maiar:istari:gandalf](/wiki/fr:encyclo:personnages:ainur:maiar:istari:gandalf)
+
+[fi:Gandalf](/wiki/fi:Gandalf)

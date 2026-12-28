@@ -2,13 +2,13 @@
 title: "Frodo Baggins"
 page_id: 1378
 namespace: 0
-revision_id: 438983
-timestamp: "2026-05-30T06:41:42Z"
+revision_id: 449551
 source_url: "https://tolkiengateway.net/wiki/Frodo_Baggins"
-content_sha256: d2cd023b3ed822e56b919e5f6fedcede6355915e9799a8da2bf6032a28e07001
+content_sha256: 425bf38814364d35cc9d6119e06faabfaae38c9b2dd20fa840e9bde33ffb2d4c
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-short_description: "Ring-bearer of the Third Age"
+---
+
 categories:
   - "Baggins"
   - "Characters in The Lord of the Rings"
@@ -17,743 +17,473 @@ categories:
   - "Hobbits"
   - "Ring-bearers"
   - "Third Age characters"
-hidden_categories:
-  - "Pages with short description"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Frodo Beutlin"
-    url: "https://www.ardapedia.org/wiki/Frodo_Beutlin"
-  - lang: "fi"
-    name: "suomi"
-    title: "Frodo Reppuli"
-    url: "https://kontu.wiki/Frodo_Reppuli"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo:personnages:hobbits:bessac:frodo bessac"
-    url: "https://www.tolkiendil.com/encyclo:personnages:hobbits:bessac:frodo_bessac"
-images:
-  - "Matt_Stewart_-_Frodo_Baggins.webp"
-  - "The_Lord_of_the_Rings_(1978_film)_-_Frodo_in_Lothlórien.jpg"
-  - "Frodo_Rankin_Bass.png"
-  - "LOTR-Gandalf_1990-1--1-.png"
-  - "Cortney_Skinner_-_Free_to_Choose.png"
-  - "The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Frodo_at_the_Grey_Havens.png"
-  - "SBG_-_Frodo_mounted.gif"
-  - "The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_(video_game)_-_Frodo_Baggins_and_the_One_Ring.JPG"
-  - "The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg"
-  - "Jake_Murray_-_Frodo_Baggins.jpg"
-  - "LEGO_-_Frodo_Baggins.png"
-  - "Guardians_of_Middle-earth_-_Frodo_Icon.jpg"
-  - "John_Howe_-_Frodo_Baggins.png"
-  - "Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg"
-  - "CdxIconArticleDisambiguation.svg"
-  - "Eric_Faure-Brac_-_Bag_End.jpg"
-  - "Alan_Lee_-_The_Shadow_of_the_Past.jpg"
-  - "Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg"
-  - "The_Brothers_Hildebrandt_-_Farmer_Maggot's_Hospitality.jpg"
-  - "Miriam_Ellis_-_Wake_now,_my_merry_friends!.jpg"
-  - "Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg"
-  - "Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg"
-  - "Donato_Giancola_-_New_Friendship.png"
-  - "John_Howe_-_Against_the_Shadow.jpg"
-  - "Yulia_Alekseeva_-_Asfaloth.jpg"
-  - "Stephen_Hickman_-_Hall_of_Fire.jpg"
-  - "The_Lord_of_the_Rings_(1978_film)_-_Frodo_stabbing_the_cave-troll.png"
-  - "Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg"
-  - "John_Howe_-_Good_Sense_Revolts.jpg"
-  - "Ted_Nasmith_-_Through_the_Marshes.jpg"
-  - "The_Brothers_Hildebrandt_-_Faramir.png"
-  - "John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg"
-  - "Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg"
-  - "John_Howe_-_The_End_of_All_Things.jpg"
-  - "Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg"
-  - "Francesco_Amadio_-_Grey_Havens.jpg"
 infobox:
-  - label: "Other names"
-    value: "See below"
-  - label: "Position"
-    value: "Ring-bearer"
-  - label: "Location"
-    value: "Brandy Hall, Buckland; Bag End, Hobbiton; Crickhollow; Tol Eressëa"
-  - label: "Affiliation"
-    value: "Fellowship of the Ring"
-  - label: "Language"
-    value: "Westron and Sindarin"
-  - label: "Birth"
-    value: "22 September, T.A. 2968"
-  - label: "Sailed west"
-    value: "29 September, T.A. 3021 (aged 53); Grey Havens"
-  - label: "Notable for"
-    value: "Bearing the One Ring to the land of Mordor, and bringing it to the Cracks of Doom"
-  - label: "Family"
-    value: "Baggins"
-  - label: "Parentage"
-    value: "Drogo Baggins and Primula Brandybuck"
-  - label: "Spouse"
-    value: "Never married"
-  - label: "Children"
-    value: "None"
-  - label: "Gender"
-    value: "Male"
-  - label: "Height"
-    value: "Taller than some Hobbits"
-  - label: "Hair colour"
-    value: "Brown"
-  - label: "Clothing"
-    value: "Mithril coat, Elven cloak"
-  - label: "Weaponry"
-    value: "Sting"
-  - label: "Steed"
-    value: "Strider"
-  - label: "Gallery"
-    value: "Images of Frodo Baggins"
----
+  affiliation: "[[Fellowship of the Ring]]"
+  age: "53"
+  birth: "[[22 September]], {{TA|2968}}"
+  caption: "\"Frodo Baggins\" by [[Matt Stewart]]"
+  children: "None"
+  clothing: "[[Mithril coat]], [[Elven cloaks|Elven cloak]]"
+  family: "[[Baggins Family|Baggins]]"
+  gender: "Male"
+  hair: "Brown<ref group=\"note\">In the chapter \"[[Strider (chapter)|Strider]]\", [[Nob]] says to Frodo: \"And I made a nice imitation of your head with a brown woollen mat\"</ref>"
+  height: "Taller than some Hobbits<ref name=\"Strider\">{{FR|Strider}}</ref>"
+  image: "Matt Stewart - Frodo Baggins.webp"
+  language: "[[Westron]] and [[Sindarin]]"
+  location: "[[Brandy Hall]], [[Buckland]]<br/>[[Bag End]], [[Hobbiton]]<br/>[[Crickhollow]]<br/>[[Tol Eressëa]]"
+  name: "Frodo Baggins"
+  notablefor: "Bearing the [[One Ring]] to the land of [[Mordor]], and bringing it to the [[Cracks of Doom]]"
+  othernames: "''[[#Other names|See below]]''"
+  parentage: "[[Drogo Baggins]] and [[Primula Brandybuck]]"
+  people: "[[Hobbits|Hobbit]]"
+  position: "[[Ring-bearers|Ring-bearer]]"
+  sailedfrom: "[[Grey Havens]]"
+  sailedwest: "[[29 September]], {{TA|3021}}"
+  skin: "Fairer than most Hobbits<ref name=\"Strider\">{{FR|Strider}}</ref>"
+  spouse: "Never married"
+  steed: "[[Strider (pony)|Strider]]"
+  weapons: "[[Sting]]"
 
-<span id="background" class="shire"> </span>
+{{short description|Ring-bearer of the Third Age}}
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">This article is about <b>the Ring-bearer</b>. For the son of <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a>, see <b><a href="Frodo_Gardner.md" title="Frodo Gardner">Frodo Gardner</a></b>.</div></div>
+{{Disambig-two|the Ring-bearer|son of [Samwise Gamgee](/wiki/Samwise_Gamgee)|[Frodo Gardner](/wiki/Frodo_Gardner)}}
 
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Matt_Stewart_-_Frodo_Baggins.webp.md"><img src="https://tolkiengateway.net/w/images/thumb/d/dd/Matt_Stewart_-_Frodo_Baggins.webp/320px-Matt_Stewart_-_Frodo_Baggins.webp.png" decoding="async" loading="lazy" width="320" height="393" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/dd/Matt_Stewart_-_Frodo_Baggins.webp/480px-Matt_Stewart_-_Frodo_Baggins.webp.png 1.5x, https://tolkiengateway.net/w/images/thumb/d/dd/Matt_Stewart_-_Frodo_Baggins.webp/640px-Matt_Stewart_-_Frodo_Baggins.webp.png 2x" data-file-width="750" data-file-height="922"/></a><figcaption>&#34;Frodo Baggins&#34; by <a href="../M/Matt_Stewart.md" title="Matt Stewart">Matt Stewart</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="../H/Hobbits.md" title="Hobbits">Hobbit</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Frodo Baggins</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Other names</th><td class="tg-infobox-data"><i><a href="#Other_names">See below</a></i></td></tr><tr><th scope="row" class="tg-infobox-label">Position</th><td class="tg-infobox-data"><a href="../R/Ring-bearers.md" title="Ring-bearers">Ring-bearer</a></td></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a href="../B/Brandy_Hall.md" title="Brandy Hall">Brandy Hall</a>, <a href="../B/Buckland.md" title="Buckland">Buckland</a><br/><a href="../B/Bag_End.md" title="Bag End">Bag End</a>, <a href="../H/Hobbiton.md" title="Hobbiton">Hobbiton</a><br/><a href="../C/Crickhollow.md" title="Crickhollow">Crickhollow</a><br/><a href="../T/Tol_Eressëa.md" title="Tol Eressëa">Tol Eressëa</a></td></tr><tr><th scope="row" class="tg-infobox-label">Affiliation</th><td class="tg-infobox-data"><a href="Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../W/Westron.md" title="Westron">Westron</a> and <a href="../S/Sindarin.md" title="Sindarin">Sindarin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data"><a href="../_/22_September.md" title="22 September">22 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2968.md" title="Third Age 2968">2968</a></td></tr><tr><th scope="row" class="tg-infobox-label">Sailed west</th><td class="tg-infobox-data"><a href="../_/29_September.md" title="29 September">29 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3021.md" title="Third Age 3021">3021</a> (aged 53)<br/><a href="../G/Grey_Havens.md" title="Grey Havens">Grey Havens</a></td></tr><tr><th scope="row" class="tg-infobox-label">Notable for</th><td class="tg-infobox-data">Bearing the <a class="mw-redirect" href="../O/One_Ring.md" title="One Ring">One Ring</a> to the land of <a href="../M/Mordor.md" title="Mordor">Mordor</a>, and bringing it to the <a href="../C/Cracks_of_Doom.md" title="Cracks of Doom">Cracks of Doom</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Family</span></th></tr><tr><th scope="row" class="tg-infobox-label">Family</th><td class="tg-infobox-data"><a class="mw-redirect" href="../B/Baggins_Family~66343.md" title="Baggins Family">Baggins</a></td></tr><tr><th scope="row" class="tg-infobox-label">Parentage</th><td class="tg-infobox-data"><a href="../D/Drogo_Baggins.md" title="Drogo Baggins">Drogo Baggins</a> and <a href="../P/Primula_Brandybuck.md" title="Primula Brandybuck">Primula Brandybuck</a></td></tr><tr><th scope="row" class="tg-infobox-label">Spouse</th><td class="tg-infobox-data">Never married</td></tr><tr><th scope="row" class="tg-infobox-label">Children</th><td class="tg-infobox-data">None</td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male</td></tr><tr><th scope="row" class="tg-infobox-label">Height</th><td class="tg-infobox-data">Taller than some Hobbits<sup id="cite_ref-Strider_1-0" class="reference"><a href="#cite_note-Strider-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Hair colour</th><td class="tg-infobox-data">Brown<sup id="cite_ref-2" class="reference"><a href="#cite_note-2">[note 1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Clothing</th><td class="tg-infobox-data"><a class="mw-redirect" href="../M/Mithril_coat.md" title="Mithril coat">Mithril coat</a>, <a href="../E/Elven_cloaks.md" title="Elven cloaks">Elven cloak</a></td></tr><tr><th scope="row" class="tg-infobox-label">Weaponry</th><td class="tg-infobox-data"><a href="../S/Sting.md" title="Sting">Sting</a></td></tr><tr><th scope="row" class="tg-infobox-label">Steed</th><td class="tg-infobox-data"><a href="../S/Strider_(pony).md" title="Strider (pony)">Strider</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Frodo_Baggins.md" title="Category:Images of Frodo Baggins">Images of Frodo Baggins</a></td></tr><tr><td colspan="2" class="tg-infobox-ribbon"><div class="tg-infobox-ribbon-content" style="background-color:#90a26f"></div></td></tr></tbody></table>
+> Reference: {{FR|Strider}}
 
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>And though all the mighty elf-friends of old, <a href="../H/Hador.md" title="Hador">Hador</a>, and <a href="../H/Húrin.md" title="Húrin">Húrin</a>, and <a href="../T/Túrin.md" title="Túrin">Túrin</a>, and <a href="../B/Beren.md" title="Beren">Beren</a> himself were assembled together, your seat should be among them.
-</p>
-<p class="tg-quote-footer"><cite>Elrond to Frodo Baggins in <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Council_of_Elrond.md" title="The Council of Elrond">The Council of Elrond</a>&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
+> Reference: In the chapter "[Strider](/wiki/Strider_(chapter))", [Nob](/wiki/Nob) says to Frodo: "And I made a nice imitation of your head with a brown woollen mat"
 
-**Frodo Baggins** was a [hobbit](../H/Hobbits.md) of the [Third Age](../T/Third_Age.md), the most famous of all Hobbits in the histories for his leading role in the [Quest of the Ring](../Q/Quest_of_the_Ring.md). During this epic quest, he bore [the One Ring](../T/The_One_Ring.md) to [Mount Doom](../M/Mount_Doom.md) and there destroyed it, giving him renown like no other [Halfling](../H/Hobbits.md) throughout [Middle-earth](../M/Middle-earth.md). He is also peculiar for being, as a [Ring-bearer](../R/Ring-bearers.md), one of the only three Hobbits to be granted passage from Middle-earth to [Aman](../A/Aman.md), the [Undying Lands](../U/Undying_Lands.md).
+> Reference: {{FR|Strider}}
 
-## History {#History}
+{{quote|And though all the mighty elf-friends of old, [Hador](/wiki/Hador), and [Húrin](/wiki/Húrin), and [Túrin](/wiki/Túrin), and [Beren](/wiki/Beren) himself were assembled together, your seat should be among them.|Elrond to Frodo Baggins in *[The Fellowship of the Ring](/wiki/The_Fellowship_of_the_Ring)*, "[The Council of Elrond](/wiki/The_Council_of_Elrond)"}}
 
-### Childhood and youth {#Childhood_and_youth}
+**Frodo Baggins** was a [hobbit](/wiki/Hobbits) of the [Third Age](/wiki/Third_Age), the most famous of all Hobbits in the histories for his leading role in the [Quest of the Ring](/wiki/Quest_of_the_Ring). During this epic quest, he bore [the One Ring](/wiki/the_One_Ring) to [Mount Doom](/wiki/Mount_Doom) and there destroyed it, giving him renown like no other [Halfling](/wiki/Hobbits) throughout [Middle-earth](/wiki/Middle-earth). He is also peculiar for being, as a [Ring-bearer](/wiki/Ring-bearers), one of the only three Hobbits to be granted passage from Middle-earth to [Aman](/wiki/Aman), the [Undying Lands](/wiki/Undying_Lands).
 
-Frodo, child of the respectable [Drogo Baggins](../D/Drogo_Baggins.md) and [Primula Brandybuck](../P/Primula_Brandybuck.md), was born on [22 September](../_/22_September.md) of [T.A.](../T/Third_Age.md) [2968](../T/Third_Age_2968.md). After his parents died in a boating accident in [2980](../T/Third_Age_2980.md), Frodo went to live in [Brandy Hall](../B/Brandy_Hall.md) with his mother’s relatives, the [Brandybucks](../B/Brandybucks.md). He grew up under the guardianship of the [Master of Buckland](../M/Master_of_Buckland.md) [Rorimac "Goldfather" Brandybuck](../R/Rorimac_Brandybuck.md), who was his maternal uncle. Frodo was caught several times stealing [mushrooms](../M/Mushrooms.md) from [Farmer Maggot](Farmer_Maggot.md), who, on the last incident, thrashed Frodo and set his three dogs to chase Frodo from [Bamfurlong](../B/Bamfurlong.md) to [Bucklebury Ferry](../B/Bucklebury_Ferry.md). Frodo was terrified of them afterwards.<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[2]</a></sup>
+## History
 
-Frodo stayed in Buckland until his "uncle" [Bilbo](../B/Bilbo_Baggins.md) adopted him and took him in to live in [Bag End](../B/Bag_End.md), Bilbo's house in [Hobbiton](../H/Hobbiton.md). He enjoyed life with Bilbo, with whom he shared the same birthday - though others often called the old hobbit "queer." Bilbo taught him to read, and told him stories of the past, even giving him some instruction in the [elvish](../E/Elvish.md) tongue. Frodo was the only one Bilbo allowed to read [his memoirs](../T/There_and_Back_Again.md). Bilbo made Frodo his heir, frustrating the attempts of the disagreeable [Sackville-Bagginses](../S/Sackville-Baggins_Family.md), who coveted the estate of Bag End.<sup id="cite_ref-party_4-0" class="reference"><a href="#cite_note-party-4">[3]</a></sup>
+### Childhood and youth
 
-The two went often out for long walks along the lanes of the [Water-valley](../W/Water-valley.md) and talked about adventure; they were sometimes seen by [Wandering Companies](../W/Wandering_Companies.md) of [Elves](../E/Elves.md), though the hobbits did not see them. When they returned home, Bilbo would tell Frodo that the Road is like a massive river, and all porches are its "springs" and all paths are its "tributaries".<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[4]</a></sup>
+Frodo, child of the respectable [Drogo Baggins](/wiki/Drogo_Baggins) and [Primula Brandybuck](/wiki/Primula_Brandybuck), was born on [22 September](/wiki/22_September) of {{TA|2968}}. After his parents died in a boating accident in {{TA|2980|n}}, Frodo went to live in [Brandy Hall](/wiki/Brandy_Hall) with his mother’s relatives, the [Brandybucks](/wiki/Brandybucks). He grew up under the guardianship of the [Master of Buckland](/wiki/Master_of_Buckland) [Rorimac "Goldfather" Brandybuck](/wiki/Rorimac_Brandybuck), who was his maternal uncle. Frodo was caught several times stealing [mushrooms](/wiki/mushrooms) from [Farmer Maggot](/wiki/Farmer_Maggot), who, on the last incident, thrashed Frodo and set his three dogs to chase Frodo from [Bamfurlong](/wiki/Bamfurlong) to [Bucklebury Ferry](/wiki/Bucklebury_Ferry). Frodo was terrified of them afterwards.
 
-Frodo and Bilbo were comfortable and well off until [T.A.](../T/Third_Age.md) [3001](../T/Third_Age_3001.md). At this time, Bilbo threw an enormous [party](../B/Bilbo's_Farewell_Party.md) to celebrate his 111th birthday, and Frodo's 33rd, the date of Frodo's coming of age. At this party Bilbo gave his farewell speech, and made his long-planned "disappearance" and withdrawal from [the Shire](../T/The_Shire.md). Frodo, who had been informed beforehand of the "joke", as Bilbo called it, was spared the shock that afflicted the other assembled Hobbits. Frodo returned home as the new Master of Bag End, as per [Bilbo's will](../B/Bilbo's_will.md). He was greeted there by [Gandalf](../G/Gandalf.md), who informed him that, among other things, Frodo had inherited Bilbo's [magic ring](../O/One_Ring.md).
+> Reference: {{FR|I4}}: "*though I daresay the beasts knew their business...*"
 
-### Master of Bag End {#Master_of_Bag_End}
+Frodo stayed in Buckland until his "uncle" [Bilbo](/wiki/Bilbo_Baggins) adopted him and took him in to live in [Bag End](/wiki/Bag_End), Bilbo's house in [Hobbiton](/wiki/Hobbiton). He enjoyed life with Bilbo, with whom he shared the same birthday - though others often called the old hobbit "queer." Bilbo taught him to read, and told him stories of the past, even giving him some instruction in the [elvish](/wiki/elvish) tongue. Frodo was the only one Bilbo allowed to read [his memoirs](/wiki/There_and_Back_Again). Bilbo made Frodo his heir, frustrating the attempts of the disagreeable [Sackville-Baggins](/wiki/Sackville-Baggins_Family)es, who coveted the estate of Bag End.
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/E/Eric_Faure-Brac_-_Bag_End.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/bf/Eric_Faure-Brac_-_Bag_End.jpg/220px-Eric_Faure-Brac_-_Bag_End.jpg" decoding="async" loading="lazy" width="220" height="156" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/bf/Eric_Faure-Brac_-_Bag_End.jpg/330px-Eric_Faure-Brac_-_Bag_End.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/bf/Eric_Faure-Brac_-_Bag_End.jpg/440px-Eric_Faure-Brac_-_Bag_End.jpg 2x" data-file-width="1250" data-file-height="884"/></a><figcaption><i>Bag End</i> by Eric Faure-Brac</figcaption></figure>
+> Reference: {{FR|Party}}
 
-Frodo took charge of distributing the presents Bilbo had left for the other hobbits, a long and tiring task. Then [Gandalf](../G/Gandalf.md) the [wizard](../W/Wizards.md), who had come for the festivities, warned Frodo not to use the magic ring, and to keep it secret and safe. Then he left, Frodo knew not where, with his mind full of curiosity about the ring. A suspicion was growing in the back of the Wizard's mind, but Gandalf did not yet know what it was.
+The two went often out for long walks along the lanes of the [Water-valley](/wiki/Water-valley) and talked about adventure; they were sometimes seen by [Wandering Companies](/wiki/Wandering_Companies) of [Elves](/wiki/Elves), though the hobbits did not see them. When they returned home, Bilbo would tell Frodo that the Road is like a massive river, and all porches are its "springs" and all paths are its "tributaries".
 
-Frodo, meanwhile, was quite well off. He continued honouring Bilbo every year along with his own birthday. He had also inherited some strange customs from Bilbo, like wandering by himself at nights far from home in the hills and woods under the starlight. His closest friends at this time were [Merry](../M/Meriadoc_Brandybuck.md) and [Pippin](../P/Peregrin_Took.md), also [Folco Boffin](Folco_Boffin.md) and [Fredegar Bolger](Fredegar_Bolger.md), and other cousins from the family of the [Old Took](../O/Old_Took.md). Like Bilbo, Frodo continued to look robust and energetic even in his forties, and dreamed of one day seeing mountains and wilderness; he often wondered what lay beyond the borders of the Shire, and as he grew older, he would travel further and further from home. His friends were worried, and suspected that he met [Elves](../E/Elves.md) and other strangers that had begun to be more common sights in the Shire. These strangers bore strange tales of unrest from lands far-off.<sup id="cite_ref-shadow_6-0" class="reference"><a href="#cite_note-shadow-6">[5]</a></sup>
+> Reference: {{FR|Three}}
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Alan_Lee_-_The_Shadow_of_the_Past.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/d/d5/Alan_Lee_-_The_Shadow_of_the_Past.jpg/200px-Alan_Lee_-_The_Shadow_of_the_Past.jpg" decoding="async" loading="lazy" width="200" height="327" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/d5/Alan_Lee_-_The_Shadow_of_the_Past.jpg/300px-Alan_Lee_-_The_Shadow_of_the_Past.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/d/d5/Alan_Lee_-_The_Shadow_of_the_Past.jpg/400px-Alan_Lee_-_The_Shadow_of_the_Past.jpg 2x" data-file-width="921" data-file-height="1507"/></a><figcaption><i>The Shadow of the Past</i> by <a href="../A/Alan_Lee.md" title="Alan Lee">Alan Lee</a></figcaption></figure>
+Frodo and Bilbo were comfortable and well off until {{TA|3001}}. At this time, Bilbo threw an enormous [party](/wiki/Bilbo's_Farewell_Party) to celebrate his 111th birthday, and Frodo's 33rd, the date of Frodo's coming of age. At this party Bilbo gave his farewell speech, and made his long-planned "disappearance" and withdrawal from [the Shire](/wiki/the_Shire). Frodo, who had been informed beforehand of the "joke", as Bilbo called it, was spared the shock that afflicted the other assembled Hobbits. Frodo returned home as the new Master of Bag End, as per [Bilbo's will](/wiki/Bilbo's_will). He was greeted there by [Gandalf](/wiki/Gandalf), who informed him that, among other things, Frodo had inherited Bilbo's [magic ring](/wiki/One_Ring).
 
-Still, he lived in peace and respectability for seventeen years, until Gandalf returned with the dreadful revelation that the "magic ring" was really the [One Ring](../O/One_Ring.md), weapon of [Sauron](../S/Sauron.md), a thing of evil power thousands of years old. Furthermore, the Dark Lord was now aware of its survival, and would be searching for it, as [Gollum](../G/Gollum.md) had revealed - under torture - that it was to be found in the Shire. After a long discussion and a test by fire, which revealed the [Black Speech](../B/Black_Speech.md) written upon the ring, the two agreed that Frodo would have to leave the Shire for his own safety. [Samwise Gamgee](../S/Samwise_Gamgee.md), the gardener, was selected to travel with him. Gandalf recommended Rivendell as a destination, as the road was likely safe and the valley well-protected. He told Frodo to take the alias [Underhill](../M/Mr._Underhill.md) while abroad. Frodo was reluctant, but wisely followed the wizard's advice. He bought a house in [Crickhollow](../C/Crickhollow.md) as an excuse to head east.
+### Master of Bag End
 
-Gandalf stayed for two months while Frodo worked out the details. At the end of that time the wizard left to "get some news", as rather disturbing tidings had come to his ears. He promised to be back for the farewell party. Meanwhile, Frodo was not aware that some of his closest friends were watching him - [Fredegar "Fatty" Bolger](Fredegar_Bolger.md), his cousin [Peregrin "Pippin" Took](../P/Peregrin_Took.md), [Meriadoc "Merry" Brandybuck](../M/Meriadoc_Brandybuck.md), and Sam himself knew that Frodo and Gandalf were in some trouble concerning the Ring, and that Frodo was preparing for some adventure.
+[thumb|left|220px|*Bag End* by Eric Faure-Brac](/wiki/File:Eric_Faure-Brac_-_Bag_End.jpg)
+
+Frodo took charge of distributing the presents Bilbo had left for the other hobbits, a long and tiring task. Then [Gandalf](/wiki/Gandalf) the [wizard](/wiki/Wizards), who had come for the festivities, warned Frodo not to use the magic ring, and to keep it secret and safe. Then he left, Frodo knew not where, with his mind full of curiosity about the ring. A suspicion was growing in the back of the Wizard's mind, but Gandalf did not yet know what it was.
+
+Frodo, meanwhile, was quite well off. He continued honouring Bilbo every year along with his own birthday. He had also inherited some strange customs from Bilbo, like wandering by himself at nights far from home in the hills and woods under the starlight. His closest friends at this time were [Merry](/wiki/Meriadoc_Brandybuck) and [Pippin](/wiki/Peregrin_Took), also [Folco Boffin](/wiki/Folco_Boffin) and [Fredegar Bolger](/wiki/Fredegar_Bolger), and other cousins from the family of the [Old Took](/wiki/Old_Took). Like Bilbo, Frodo continued to look robust and energetic even in his forties, and dreamed of one day seeing mountains and wilderness; he often wondered what lay beyond the borders of the Shire, and as he grew older, he would travel further and further from home. His friends were worried, and suspected that he met [Elves](/wiki/Elves) and other strangers that had begun to be more common sights in the Shire. These strangers bore strange tales of unrest from lands far-off.
+
+> Reference: {{FR|Shadow}}
+
+[thumb|200px|left|*The Shadow of the Past* by [[Alan Lee](/wiki/File:Alan_Lee_-_The_Shadow_of_the_Past.jpg)]]
+
+Still, he lived in peace and respectability for seventeen years, until Gandalf returned with the dreadful revelation that the "magic ring" was really the [One Ring](/wiki/One_Ring), weapon of [Sauron](/wiki/Sauron), a thing of evil power thousands of years old. Furthermore, the Dark Lord was now aware of its survival, and would be searching for it, as [Gollum](/wiki/Gollum) had revealed - under torture - that it was to be found in the Shire. After a long discussion and a test by fire, which revealed the [Black Speech](/wiki/Black_Speech) written upon the ring, the two agreed that Frodo would have to leave the Shire for his own safety. [Samwise Gamgee](/wiki/Samwise_Gamgee), the gardener, was selected to travel with him. Gandalf recommended Rivendell as a destination, as the road was likely safe and the valley well-protected. He told Frodo to take the alias [Underhill](/wiki/Mr._Underhill) while abroad. Frodo was reluctant, but wisely followed the wizard's advice. He bought a house in [Crickhollow](/wiki/Crickhollow) as an excuse to head east.
+
+Gandalf stayed for two months while Frodo worked out the details. At the end of that time the wizard left to "get some news", as rather disturbing tidings had come to his ears. He promised to be back for the farewell party. Meanwhile, Frodo was not aware that some of his closest friends were watching him - [Fredegar "Fatty" Bolger](/wiki/Fredegar_Bolger), his cousin [Peregrin "Pippin" Took](/wiki/Peregrin_Took), [Meriadoc "Merry" Brandybuck](/wiki/Meriadoc_Brandybuck), and Sam himself knew that Frodo and Gandalf were in some trouble concerning the Ring, and that Frodo was preparing for some adventure.
 
 As autumn passed, Frodo was waiting for Gandalf, but did not return and Frodo grew quite anxious. Merry and Fatty drove the cart of Frodo's belongings ahead, while Frodo still waited for Gandalf. At the last possible day, he gave up waiting and departed with Pippin and Sam.
 
-### Hobbiton to Crickhollow {#Hobbiton_to_Crickhollow}
+### Hobbiton to Crickhollow
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/bf/Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg/300px-Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg" decoding="async" loading="lazy" width="300" height="202" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/bf/Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg/450px-Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/bf/Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg/600px-Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg 2x" data-file-width="1600" data-file-height="1076"/></a><figcaption><i>Last Sight of Hobbiton</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|300px|*Last Sight of Hobbiton* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Last_Sight_of_Hobbiton.jpg)]]
 
-Less than a day into their journey, Frodo, strangely nervous, requested that the threesome hide upon the approach of a [horseman](../N/Nazgûl.md). The rider was dressed in black, riding upon a black horse, and making queer sniffling noises. Frodo felt the urge to put on the Ring and vanish, but just as he was about to give in, the rider departed at a trot. Samwise then remarked upon the "[Black Rider](../N/Nazgûl.md)" that had spoken to his father, [Gaffer Gamgee](../G/Gaffer_Gamgee.md), some time earlier. This made Frodo wish that he had waited for Gandalf.
+Less than a day into their journey, Frodo, strangely nervous, requested that the threesome hide upon the approach of a [horseman](/wiki/Nazgûl). The rider was dressed in black, riding upon a black horse, and making queer sniffling noises. Frodo felt the urge to put on the Ring and vanish, but just as he was about to give in, the rider departed at a trot. Samwise then remarked upon the "[Black Rider](/wiki/Nazgûl)" that had spoken to his father, [Gaffer Gamgee](/wiki/Gaffer_Gamgee), some time earlier. This made Frodo wish that he had waited for Gandalf.
 
-That night, they were again overtaken by a Black Horseman. This time it seemed to be able to sniff out their hiding place. But as it approached, it was driven away by the song of a group of [Elves](../E/Elves.md). Their leader, [Gildor](../G/Gildor.md), greeted the hobbits warmly, and lauded Frodo for his knowledge of their tongue. Frodo tried to get information from Gildor on the Black Riders, but the elf would tell him very little. Gildor foresaw that Frodo would have many dealings with the Riders in the future, and urged him to flee them whenever he met them. He and his party left the Hobbits before daybreak, while the three slept.
+That night, they were again overtaken by a Black Horseman. This time it seemed to be able to sniff out their hiding place. But as it approached, it was driven away by the song of a group of [Elves](/wiki/Elves). Their leader, [Gildor](/wiki/Gildor), greeted the hobbits warmly, and lauded Frodo for his knowledge of their tongue. Frodo tried to get information from Gildor on the Black Riders, but the elf would tell him very little. Gildor foresaw that Frodo would have many dealings with the Riders in the future, and urged him to flee them whenever he met them. He and his party left the Hobbits before daybreak, while the three slept.
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Brothers_Hildebrandt_-_Farmer_Maggot&#39;s_Hospitality.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/c/c9/The_Brothers_Hildebrandt_-_Farmer_Maggot%27s_Hospitality.jpg/275px-The_Brothers_Hildebrandt_-_Farmer_Maggot%27s_Hospitality.jpg" decoding="async" loading="lazy" width="275" height="223" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c9/The_Brothers_Hildebrandt_-_Farmer_Maggot%27s_Hospitality.jpg/413px-The_Brothers_Hildebrandt_-_Farmer_Maggot%27s_Hospitality.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/c9/The_Brothers_Hildebrandt_-_Farmer_Maggot%27s_Hospitality.jpg/550px-The_Brothers_Hildebrandt_-_Farmer_Maggot%27s_Hospitality.jpg 2x" data-file-width="600" data-file-height="487"/></a><figcaption><i>Farmer Maggot&#39;s Hospitality</i> by <a href="../T/The_Brothers_Hildebrandt.md" title="The Brothers Hildebrandt">the Brothers Hildebrandt</a></figcaption></figure>
+[thumb|275px|*Farmer Maggot's Hospitality* by [[the Brothers Hildebrandt](/wiki/File:The_Brothers_Hildebrandt_-_Farmer_Maggot's_Hospitality.jpg)]]
 
-The next day the threesome agreed to stay off the road. After a brief scare when Sam sighted a Rider, they worried about losing their way. That evening they heard a terrible wail, and Frodo distinguished words in it. Before long they came to [Bamfurlong](../B/Bamfurlong.md), the property of [Farmer Maggot](Farmer_Maggot.md). Although Pippin knew Maggot, Frodo recalled a scare he had received at a young age after caught stealing the farmer’s mushrooms, being threatened with the dogs. He froze when the dogs came forth from the house, but Maggot's hospitality soon won him over. When Maggot told of a Black Rider who had stopped at his house asking for "Baggins," and made several shrewd guesses, Frodo grew uncomfortable. Maggot took them to [Bucklebury Ferry](../B/Bucklebury_Ferry.md) in his wagon. There they joined up with Merry. As they were ferried across into [Buckland](../B/Buckland.md), they caught sight of a dark shape on the landing from which they had come.
+The next day the threesome agreed to stay off the road. After a brief scare when Sam sighted a Rider, they worried about losing their way. That evening they heard a terrible wail, and Frodo distinguished words in it. Before long they came to [Bamfurlong](/wiki/Bamfurlong), the property of [Farmer Maggot](/wiki/Farmer_Maggot). Although Pippin knew Maggot, Frodo recalled a scare he had received at a young age after caught stealing the farmer’s mushrooms, being threatened with the dogs. He froze when the dogs came forth from the house, but Maggot's hospitality soon won him over. When Maggot told of a Black Rider who had stopped at his house asking for "Baggins," and made several shrewd guesses, Frodo grew uncomfortable. Maggot took them to [Bucklebury Ferry](/wiki/Bucklebury_Ferry) in his wagon. There they joined up with Merry. As they were ferried across into [Buckland](/wiki/Buckland), they caught sight of a dark shape on the landing from which they had come.
 
-### Crickhollow to Bree {#Crickhollow_to_Bree}
+### Crickhollow to Bree
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Miriam_Ellis_-_Wake_now,_my_merry_friends!.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/e/e9/Miriam_Ellis_-_Wake_now%2C_my_merry_friends%21.jpg/250px-Miriam_Ellis_-_Wake_now%2C_my_merry_friends%21.jpg" decoding="async" loading="lazy" width="250" height="208" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/e/e9/Miriam_Ellis_-_Wake_now%2C_my_merry_friends%21.jpg/375px-Miriam_Ellis_-_Wake_now%2C_my_merry_friends%21.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/e/e9/Miriam_Ellis_-_Wake_now%2C_my_merry_friends%21.jpg/500px-Miriam_Ellis_-_Wake_now%2C_my_merry_friends%21.jpg 2x" data-file-width="4000" data-file-height="3321"/></a><figcaption><i>Wake now, my merry friends!</i> by <a href="../M/Miriam_Ellis.md" title="Miriam Ellis">Miriam Ellis</a></figcaption></figure>
+[thumb|250px|right|*Wake now, my merry friends!* by [[Miriam Ellis](/wiki/File:Miriam_Ellis_-_Wake_now,_my_merry_friends!.jpg)]]
 
-When they reached the house in Crickhollow, the other hobbits revealed their knowledge of the One Ring and promised to stick with Frodo on the road to [Rivendell](../R/Rivendell.md). The next morning, leaving Fatty to housesit, they passed into the [Old Forest](../O/Old_Forest.md). In time they were driven by the trees down to the [Withywindle](../W/Withywindle.md), where they were ensnared by [Old Man Willow](../O/Old_Man_Willow.md). Rescued by [Tom Bombadil](../T/Tom_Bombadil.md), the hobbits came to his house. There they met Tom's wife, [Goldberry](../G/Goldberry.md), and Frodo was moved to poetry over her loveliness. He was interested in Bombadil himself, and several times tried to learn who he was. That night he dreamed of a white-haired figure on a pinnacle of stone, borne away by an eagle.
+When they reached the house in Crickhollow, the other hobbits revealed their knowledge of the One Ring and promised to stick with Frodo on the road to [Rivendell](/wiki/Rivendell). The next morning, leaving Fatty to housesit, they passed into the [Old Forest](/wiki/Old_Forest). In time they were driven by the trees down to the [Withywindle](/wiki/Withywindle), where they were ensnared by [Old Man Willow](/wiki/Old_Man_Willow). Rescued by [Tom Bombadil](/wiki/Tom_Bombadil), the hobbits came to his house. There they met Tom's wife, [Goldberry](/wiki/Goldberry), and Frodo was moved to poetry over her loveliness. He was interested in Bombadil himself, and several times tried to learn who he was. That night he dreamed of a white-haired figure on a pinnacle of stone, borne away by an eagle.
 
 The next day Frodo tried on the Ring, after finding it had no effect on Bombadil. Not subject to the Ring’s power, Tom nevertheless could see Frodo. That night Frodo dreamed once more, a dream he never forgot.
 
-<blockquote class="tg-quote noexcerpt">
-<p>Frodo heard a sweet singing running in his mind: a song that seemed to come like a pale light behind a grey rain-curtain, and growing stronger to turn the veil all to glass and silver, until at last it was rolled back, and a far green country opened before him under a swift sunrise.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="Fog_on_the_Barrow-downs.md" title="Fog on the Barrow-downs">Fog on the Barrow-downs</a>&#34;</cite></p>
-</blockquote>
+{{Blockquote|Frodo heard a sweet singing running in his mind: a song that seemed to come like a pale light behind a grey rain-curtain, and growing stronger to turn the veil all to glass and silver, until at last it was rolled back, and a far green country opened before him under a swift sunrise.|*[The Fellowship of the Ring](/wiki/The_Fellowship_of_the_Ring)*, "[Fog on the Barrow-downs](/wiki/Fog_on_the_Barrow-downs)"}}
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/bb/Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg/200px-Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg" decoding="async" loading="lazy" width="200" height="155" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/bb/Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg/300px-Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/bb/Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg/400px-Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg 2x" data-file-width="754" data-file-height="585"/></a><figcaption><i>Under the Spell of the Barrow-wight</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|left|200px|*Under the Spell of the Barrow-wight* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Under_the_Spell_of_the_Barrow-wight.jpg)]]
 
-After bidding Tom and Goldberry farewell, the Hobbits went on and traveled through the [barrow-downs](../B/Barrow-downs.md). Becoming lost in the mist, they were taken by the [barrow-wights](../B/Barrow-wights.md), Frodo last of all. Frodo woke in the barrow to find the barrow-wight bending over his three friends. He rose and in a tremendous act of bravery and resilience took a sword and smote off the wight's hand. Then he summoned Bombadil with a [song](../H/Ho!_Tom_Bombadil,_Tom_Bombadillo!.md) Tom had taught him. Bombadil drove the wight away and helped Frodo wake the others. Tom gave the hobbits ponies and escorted them all to the road before turning his face back toward the Withywindle. The hobbits continued along the road to Bree, where they took lodging at [The Prancing Pony](../T/The_Prancing_Pony.md) inn as Bombadil had recommended, with Frodo registering under the name of [Underhill](../M/Mr._Underhill.md) as Gandalf had suggested.
+After bidding Tom and Goldberry farewell, the Hobbits went on and traveled through the [barrow-downs](/wiki/barrow-downs). Becoming lost in the mist, they were taken by the [barrow-wights](/wiki/barrow-wights), Frodo last of all. Frodo woke in the barrow to find the barrow-wight bending over his three friends. He rose and in a tremendous act of bravery and resilience took a sword and smote off the wight's hand. Then he summoned Bombadil with a [song](/wiki/Ho!_Tom_Bombadil,_Tom_Bombadillo!) Tom had taught him. Bombadil drove the wight away and helped Frodo wake the others. Tom gave the hobbits ponies and escorted them all to the road before turning his face back toward the Withywindle. The hobbits continued along the road to [Bree](/wiki/Bree), where they took lodging at [The Prancing Pony](/wiki/The_Prancing_Pony) inn as Bombadil had recommended, with Frodo registering under the name of [Underhill](/wiki/Mr._Underhill) as Gandalf had suggested.
 
-### Strider and Weathertop {#Strider_and_Weathertop}
+### Strider and Weathertop
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/P/Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/5/54/Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg/200px-Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg" decoding="async" loading="lazy" width="200" height="144" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/54/Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg/300px-Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/5/54/Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg/400px-Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg 2x" data-file-width="700" data-file-height="503"/></a><figcaption><i>Strider in The Prancing Pony</i> by <a href="../P/Peter_Xavier_Price.md" title="Peter Xavier Price">Peter Xavier Price</a></figcaption></figure>
+[thumb|200px|*Strider in The Prancing Pony* by [[Peter Xavier Price](/wiki/File:Peter_Xavier_Price_-_Strider_in_The_Prancing_Pony.jpg)]]
 
-While Merry went out to take a walk in the night air, the other hobbits came down to the common-room and were introduced by the landlord [Barliman Butterbur](../B/Barliman_Butterbur.md) to the gathering, Frodo under his alias. Frodo asked if Gandalf was present in Bree, only to learn that he had not yet arrived. While Pippin and Sam enjoyed the drink and conversation, Frodo remained withdrawn, soon falling into conversation with a curious [ranger](../R/Rangers_of_the_North.md) called [Strider](../A/Aragorn.md), who gave him a warning about letting his friends talk to much. Pippin began to tell about [Bilbo's Birthday Party](../B/Bilbo's_Farewell_Party.md), and Frodo, at Strider’s encouragement and in an attempt to prevent the name of Baggins from being raised, began to sing *[The Man in the Moon Stayed Up Too Late](../T/The_Man_in_the_Moon_Stayed_Up_Too_Late.md)*. This proved popular with the gathering, but unfortunately, as Frodo relaxed, he fell from the table and the Ring slipped on his finger, causing him to vanish.
+While Merry went out to take a walk in the night air, the other hobbits came down to the common-room and were introduced by the landlord [Barliman Butterbur](/wiki/Barliman_Butterbur) to the gathering, Frodo under his alias. Frodo asked if Gandalf was present in Bree, only to learn that he had not yet arrived. While Pippin and Sam enjoyed the drink and conversation, Frodo remained withdrawn, soon falling into conversation with a curious [ranger](/wiki/Rangers_of_the_North) called [Strider](/wiki/Aragorn), who gave him a warning about letting his friends talk to much. Pippin began to tell about [Bilbo's Birthday Party](/wiki/Bilbo's_Farewell_Party), and Frodo, at Strider’s encouragement and in an attempt to prevent the name of Baggins from being raised, began to sing *[The Man in the Moon Stayed Up Too Late](/wiki/The_Man_in_the_Moon_Stayed_Up_Too_Late)*. This proved popular with the gathering, but unfortunately, as Frodo relaxed, he fell from the table and the Ring slipped on his finger, causing him to vanish.
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/D/Donato_Giancola_-_New_Friendship.png.md"><img src="https://tolkiengateway.net/w/images/thumb/0/0d/Donato_Giancola_-_New_Friendship.png/300px-Donato_Giancola_-_New_Friendship.png" decoding="async" loading="lazy" width="300" height="253" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/0/0d/Donato_Giancola_-_New_Friendship.png 1.5x" data-file-width="399" data-file-height="336"/></a><figcaption><i>New Friendship</i> by <a href="../D/Donato_Giancola.md" title="Donato Giancola">Donato Giancola</a></figcaption></figure>
+[thumb|left|*New Friendship* by [[Donato Giancola](/wiki/File:Donato_Giancola_-_New_Friendship.png)]]
 
 Frodo crawled over to Strider's corner and slipped off the Ring, and said that he had rolled quickly to the side. The suspicious Breelanders, however, grew angry or frightened, and eventually all left the common-room. Frodo and his comrades retired to their room, where they found Strider waiting to talk to them. Strider was honest and blunt, telling what he had overheard and what he knew of them, as well as warning them of the Black Riders and traitors in Bree. He urged them to accept his aide by inviting him into the company. Frodo was leaning to believe the ranger when Butterbur broke in, giving Frodo the long-awaited letter from Gandalf, undelivered by Butterbur’s forgetfulness. After some little bit of light was shed on the situation to the innkeeper, he swore to help the hobbits in any way he could, as a friend of Gandalf and one very much afraid of Mordor. Frodo, reading the letter, learned that Gandalf recommended Strider as one to whom Frodo could go for help. After some further debate, Frodo agreed to let Strider lead them to Rivendell.
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Against_the_Shadow.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/5/53/John_Howe_-_Against_the_Shadow.jpg/200px-John_Howe_-_Against_the_Shadow.jpg" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/53/John_Howe_-_Against_the_Shadow.jpg/300px-John_Howe_-_Against_the_Shadow.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/5/53/John_Howe_-_Against_the_Shadow.jpg/400px-John_Howe_-_Against_the_Shadow.jpg 2x" data-file-width="534" data-file-height="400"/></a><figcaption><i>Against the Shadow</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+[thumb|right|200px|*Against the Shadow* by [[John Howe](/wiki/File:John_Howe_-_Against_the_Shadow.jpg)]]
 
-Strider arranged for a deception, by moving them to a different room. The next morning, their ponies were gone and the room was ravaged. Butterbur paid for a [replacement pony](../B/Bill_the_Pony.md), and the four hobbits and ranger set out into the Wilds. They passed through [Chetwood](../C/Chetwood.md) and [Midgewater Marshes](../M/Midgewater_Marshes.md), and finally to the [Weather Hills](../W/Weather_Hills.md) before coming up to [Weathertop](../W/Weathertop.md). Black Riders were sighted from the top of the cairn, and Strider counselled to remain where they were. Shortly after the Black Riders came, and Frodo was stricken down. In desperation he put on the Ring and saw the [Nazgûl](../N/Nazgûl.md) in their true forms. Frodo then tried to attack in [Elbereth](../V/Varda.md)’s name, but their leader, the [Witch-king](../W/Witch-king.md) of [Angmar](../A/Angmar.md), stabbed Frodo in the shoulder with a [Morgul-knife](../M/Morgul-knife.md), before being driven away by Strider.
+Strider arranged for a deception, by moving them to a different room. The next morning, their ponies were gone and the room was ravaged. Butterbur paid for a [replacement pony](/wiki/Bill_the_Pony), and the four hobbits and ranger set out into the Wilds. They passed through [Chetwood](/wiki/Chetwood) and [Midgewater Marshes](/wiki/Midgewater_Marshes), and finally to the [Weather Hills](/wiki/Weather_Hills) before coming up to [Weathertop](/wiki/Weathertop). Black Riders were sighted from the top of the cairn, and Strider counselled to remain where they were. Shortly after the Black Riders came, and Frodo was stricken down. In desperation he put on the Ring and saw the [Nazgûl](/wiki/Nazgûl) in their true forms. Frodo then tried to attack in [Elbereth](/wiki/Varda)’s name, but their leader, the [Witch-king](/wiki/Witch-king) of [Angmar](/wiki/Angmar), stabbed Frodo in the shoulder with a [Morgul-knife](/wiki/Morgul-knife), before being driven away by Strider.
 
-### Weathertop to Rivendell {#Weathertop_to_Rivendell}
+### Weathertop to Rivendell
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/Y/Yulia_Alekseeva_-_Asfaloth.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/1/14/Yulia_Alekseeva_-_Asfaloth.jpg/300px-Yulia_Alekseeva_-_Asfaloth.jpg" decoding="async" loading="lazy" width="300" height="186" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/1/14/Yulia_Alekseeva_-_Asfaloth.jpg/450px-Yulia_Alekseeva_-_Asfaloth.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/1/14/Yulia_Alekseeva_-_Asfaloth.jpg/600px-Yulia_Alekseeva_-_Asfaloth.jpg 2x" data-file-width="900" data-file-height="557"/></a><figcaption><i>Asfaloth</i> by <a href="../../category/I/Images_by_Yulia_Alekseeva.md" title="Category:Images by Yulia Alekseeva">Yulia Alekseeva</a></figcaption></figure>
+[thumb|300px|*Asfaloth* by [[:Category:Images by Yulia Alekseeva|Yulia Alekseeva](/wiki/File:Yulia_Alekseeva_-_Asfaloth.jpg)]]
 
-Because of a piece of the knife embedded in his shoulder, Frodo started to become ill, so his companions hurried to take him to the [House of Elrond](../R/Rivendell.md). After journeying for 12 days, they were found by [Glorfindel](../G/Glorfindel.md), one of the [High Elves](../C/Calaquendi.md), who was sent by Elrond to help Frodo after he heard of him from Gildor. Glorfindel, seeing that Frodo was starting to fade, put him upon his horse, [Asfaloth](../A/Asfaloth.md), and ordered him to go on when the Ringwraiths approached. Asfaloth outran the steeds of the Nazgûl and bore Frodo across the [Ford of Bruinen](Ford_of_Bruinen.md), but Frodo, who was on the brink of becoming a [wraith](../W/Wraiths.md), turned around at the other side and defied the Nine. The Riders, were driven into the [River](../B/Bruinen.md) by Glorfindel, Strider and the three hobbits, where they were swept away by the ensuing waters.<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[6]</a></sup> As a sign that Frodo was shifting to the [Wraith-world](../W/Wraith-world.md), he could see the [Unseen](../U/Unseen.md) [luminous form](../L/Light_of_Valinor.md) of Glorfindel.
+Because of a piece of the knife embedded in his shoulder, Frodo started to become ill, so his companions hurried to take him to the [House of Elrond](/wiki/Rivendell). After journeying for 12 days, they were found by [Glorfindel](/wiki/Glorfindel), one of the [High Elves](/wiki/Calaquendi), who was sent by Elrond to help Frodo after he heard of him from Gildor. Glorfindel, seeing that Frodo was starting to fade, put him upon his horse, [Asfaloth](/wiki/Asfaloth), and ordered him to go on when the Ringwraiths approached. Asfaloth outran the steeds of the Nazgûl and bore Frodo across the [Ford of Bruinen](/wiki/Ford_of_Bruinen), but Frodo, who was on the brink of becoming a [wraith](/wiki/Wraiths), turned around at the other side and defied the Nine. The Riders, were driven into the [River](/wiki/Bruinen) by Glorfindel, Strider and the three hobbits, where they were swept away by the ensuing waters.
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/S/Stephen_Hickman_-_Hall_of_Fire.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/9/9c/Stephen_Hickman_-_Hall_of_Fire.jpg/175px-Stephen_Hickman_-_Hall_of_Fire.jpg" decoding="async" loading="lazy" width="175" height="236" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/9c/Stephen_Hickman_-_Hall_of_Fire.jpg/263px-Stephen_Hickman_-_Hall_of_Fire.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/9/9c/Stephen_Hickman_-_Hall_of_Fire.jpg/350px-Stephen_Hickman_-_Hall_of_Fire.jpg 2x" data-file-width="535" data-file-height="720"/></a><figcaption><i>Hall of Fire</i> by <a href="../S/Stephen_Hickman.md" title="Stephen Hickman">Stephen Hickman</a></figcaption></figure>
+> Reference: {{FR|Flight}}
 
-Unconscious, Frodo was carried inside Rivendell, where Elrond removed the fragment of the knife from his shoulder. He awoke two days later, mostly recovered, and was delighted to find that Gandalf had arrived. Frodo's recovery was celebrated with a feast during which he met [Glóin](../G/Glóin.md) and asked concerning the [Dwarves of Erebor](../D/Dwarves_of_Erebor.md). Afterwards, Elrond led his guests to the [Hall of Fire](../H/Hall_of_Fire.md), where Frodo found Bilbo, whom he hadn't seen in seventeen years. Bilbo asked to see the Ring and was saddened to see Frodo's negative reaction. The two hobbits then enjoyed talking about Bilbo's [works on lore](../T/Translations_from_the_Elvish.md) and [the Shire](../T/The_Shire.md).<sup id="cite_ref-Meetings_8-0" class="reference"><a href="#cite_note-Meetings-8">[7]</a></sup>
+As a sign that Frodo was shifting to the [Wraith-world](/wiki/Wraith-world), he could see the [Unseen](/wiki/Unseen) [luminous form](/wiki/Light_of_Valinor) of Glorfindel.
 
-### Fellowship of the Ring {#Fellowship_of_the_Ring}
+[thumb|175px|*Hall of Fire* by [[Stephen Hickman](/wiki/File:Stephen_Hickman_-_Hall_of_Fire.jpg)]]
 
-<div class="tg-hatnote metadata noprint"><div class="tg-hatnote-icon"><span typeof="mw:File"><span><img src="https://tolkiengateway.net/w/images/c/c6/CdxIconArticleDisambiguation.svg" decoding="async" loading="lazy" width="16" height="16" class="mw-file-element" data-file-width="20" data-file-height="20"/></span></span></div><div class="tg-hatnote-content">See also: <a href="../Q/Quest_of_the_Ring.md" title="Quest of the Ring">Quest of the Ring</a></div></div>
+Unconscious, Frodo was carried inside Rivendell, where Elrond removed the fragment of the knife from his shoulder. He awoke two days later, mostly recovered, and was delighted to find that Gandalf had arrived.  Frodo's recovery was celebrated with a feast during which he met [Glóin](/wiki/Glóin) and asked concerning the [Dwarves of Erebor](/wiki/Dwarves_of_Erebor). Afterwards, Elrond led his guests to the [Hall of Fire](/wiki/Hall_of_Fire), where Frodo found Bilbo, whom he hadn't seen in seventeen years. Bilbo asked to see the Ring and was saddened to see Frodo's negative reaction.  The two hobbits then enjoyed talking about Bilbo's [works on lore](/wiki/Translations_from_the_Elvish) and [the Shire](/wiki/the_Shire).
 
-During the [Council of Elrond](../C/Council_of_Elrond.md), it was decided that the Ring must be destroyed by casting it into the [Cracks of Doom](../C/Cracks_of_Doom.md). Frodo volunteered to be the [Ring-bearer](../R/Ring-bearers.md), and a [Fellowship](Fellowship_of_the_Ring.md) was formed to protect him; the fellowship included Gandalf, Aragorn (Strider's real name), [Boromir](../B/Boromir.md) of [Gondor](../G/Gondor.md), [Legolas](../L/Legolas.md) of the [Woodland Realm](../W/Woodland_Realm.md), [Gimli](../G/Gimli.md) of [Erebor](../L/Lonely_Mountain.md), and Frodo's friends Sam, Merry and Pippin.<sup id="cite_ref-council_9-0" class="reference"><a href="#cite_note-council-9">[8]</a></sup> Before their departure, Bilbo gave Frodo his sword, [Sting](../S/Sting.md), and his [Mithril-coat](../M/Mithril-coat.md) to protect him on the perilous journey to [Mount Doom](../M/Mount_Doom.md) that lay ahead.
+> Reference: {{FR|Meetings}}
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_(1978_film)_-_Frodo_stabbing_the_cave-troll.png.md"><img src="https://tolkiengateway.net/w/images/thumb/9/91/The_Lord_of_the_Rings_%281978_film%29_-_Frodo_stabbing_the_cave-troll.png/250px-The_Lord_of_the_Rings_%281978_film%29_-_Frodo_stabbing_the_cave-troll.png" decoding="async" loading="lazy" width="250" height="141" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/91/The_Lord_of_the_Rings_%281978_film%29_-_Frodo_stabbing_the_cave-troll.png/375px-The_Lord_of_the_Rings_%281978_film%29_-_Frodo_stabbing_the_cave-troll.png 1.5x, https://tolkiengateway.net/w/images/thumb/9/91/The_Lord_of_the_Rings_%281978_film%29_-_Frodo_stabbing_the_cave-troll.png/500px-The_Lord_of_the_Rings_%281978_film%29_-_Frodo_stabbing_the_cave-troll.png 2x" data-file-width="854" data-file-height="480"/></a><figcaption>Frodo stabbing a cave-troll in Moria - <a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)"><i>The Lord of the Rings</i> (1978 film)</a></figcaption></figure>
+### Fellowship of the Ring
 
-On [December 25](../D/December_25.md), the fellowship left Rivendell, and headed south along the west side of the [Misty Mountains](../M/Misty_Mountains.md). They attempted to cross them by the Redhorn gate, but were thwarted by a fierce blizzard <sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[9]</a></sup> and had to go back. After surviving a [Warg](../W/Wargs.md) attack, Gandalf persuaded the company to go through the abandoned [Dwarf](../D/Dwarves.md) kingdom of [Moria](../M/Moria.md). Just before entering Moria, Frodo was attacked by the [Watcher in the Water](../W/Watcher_in_the_Water.md) and barely escaped. During the journey through Moria, Frodo began to suspect that something was tracking them. Later, inside the [chamber of Mazarbul](../C/Chamber_of_Mazarbul.md), the Fellowship was attacked by [Orcs](../O/Orcs.md), and Frodo was struck by an Orc spear but was saved by the mithril coat he wore. The company escaped the chamber, and were close to exiting Moria, when [Durin's Bane](../D/Durin's_Bane.md) appeared and pursued them to the [bridge of Khazad-dûm](../B/Bridge_of_Khazad-dûm.md) where Gandalf held him off so the rest of the Fellowship could escape. After breaking the bridge, both he and the [Balrog](../B/Balrogs.md) fell and disappeared into the chasm below, after which Aragorn took over as leader.<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[10]</a></sup>
+{{seealso|Quest of the Ring}}
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/S/Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/3/3a/Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg/200px-Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg" decoding="async" loading="lazy" width="200" height="130" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/3a/Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg/300px-Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/3/3a/Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg/400px-Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg 2x" data-file-width="1000" data-file-height="648"/></a><figcaption><i>The Mirror of Galadriel</i> by <a href="../S/Stephen_Walsh.md" title="Stephen Walsh">Stephen Walsh</a></figcaption></figure>
+During the [Council of Elrond](/wiki/Council_of_Elrond), it was decided that the Ring must be destroyed by casting it into the [Cracks of Doom](/wiki/Cracks_of_Doom). Frodo volunteered to be the [Ring-bearer](/wiki/Ring-bearers), and a [Fellowship](/wiki/Fellowship_of_the_Ring) was formed to protect him; the fellowship included Gandalf, Aragorn (Strider's real name), [Boromir](/wiki/Boromir) of [Gondor](/wiki/Gondor), [Legolas](/wiki/Legolas) of the [Woodland Realm](/wiki/Woodland_Realm), [Gimli](/wiki/Gimli) of [Erebor](/wiki/Lonely_Mountain), and Frodo's friends Sam, Merry and Pippin.
 
-Eventually they reached [Lothlórien](../L/Lothlórien.md), and were housed by the elves at [Caras Galadhon](../C/Caras_Galadhon.md). During their rest there, [Galadriel](../G/Galadriel.md) allowed Frodo and Sam to look into the [Mirror of Galadriel](../M/Mirror_of_Galadriel.md), in which they saw many things.<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[11]</a></sup> When leaving the Woods, Galadriel gave Frodo a [vial](../P/Phial_of_Galadriel.md) with light from the [Silmaril](../S/Silmaril.md) of [Eärendil](../E/Eärendil.md).<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[12]</a></sup>
+> Reference: {{FR|Council}}
 
-<figure class="mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Good_Sense_Revolts.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/b0/John_Howe_-_Good_Sense_Revolts.jpg/250px-John_Howe_-_Good_Sense_Revolts.jpg" decoding="async" loading="lazy" width="250" height="206" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/b0/John_Howe_-_Good_Sense_Revolts.jpg/375px-John_Howe_-_Good_Sense_Revolts.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/b0/John_Howe_-_Good_Sense_Revolts.jpg/500px-John_Howe_-_Good_Sense_Revolts.jpg 2x" data-file-width="534" data-file-height="441"/></a><figcaption><i>Good Sense Revolts</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+Before their departure, Bilbo gave Frodo his sword, [Sting](/wiki/Sting), and his [Mithril-coat](/wiki/Mithril-coat) to protect him on the perilous journey to [Mount Doom](/wiki/Mount_Doom) that lay ahead.
 
-They travelled down the [Anduin](../A/Anduin.md) river in boats given to them by the elves. On their trip down the river, Frodo confirmed his suspicion that they were being trailed by Gollum. At [Amon Hen](../A/Amon_Hen.md), the Ring's corrupting power caused Boromir to try to take the Ring from Frodo, who escaped by putting it on. Seeing the corrupting influence of the ring on Boromir, he then decided to leave the Fellowship and go on alone, but he was thwarted in this when Sam discovered him attempting to cross the [Nen Hithoel](../N/Nen_Hithoel.md), and insisted on accompanying him.
+[thumb|250px|Frodo stabbing a cave-troll in Moria - [[The Lord of the Rings (1978 film)|*The Lord of the Rings* (1978 film)](/wiki/File:The_Lord_of_the_Rings_(1978_film)_-_Frodo_stabbing_the_cave-troll.png)]]
 
-### Emyn Muil to Ithilien {#Emyn_Muil_to_Ithilien}
+On [December 25](/wiki/December_25), the fellowship left Rivendell, and headed south along the west side of the [Misty Mountains](/wiki/Misty_Mountains). They attempted to cross them by the Redhorn gate, but were thwarted by a fierce blizzard
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_Through_the_Marshes.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/5/5f/Ted_Nasmith_-_Through_the_Marshes.jpg/350px-Ted_Nasmith_-_Through_the_Marshes.jpg" decoding="async" loading="lazy" width="350" height="245" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/5f/Ted_Nasmith_-_Through_the_Marshes.jpg/525px-Ted_Nasmith_-_Through_the_Marshes.jpg 1.5x, https://tolkiengateway.net/w/images/5/5f/Ted_Nasmith_-_Through_the_Marshes.jpg 2x" data-file-width="530" data-file-height="371"/></a><figcaption><i>Through the Marshes</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+> Reference: {{FR|II3}}
 
-The two companions reached [Amon Lhaw](../A/Amon_Lhaw.md) and toiled through the [Emyn Muil](../E/Emyn_Muil.md). Soon after, they found Gollum following them, and they captured him with the [Elven rope](../E/Elven_rope~74291.md).
+and had to go back. After surviving a [Warg](/wiki/Wargs) attack, Gandalf persuaded the company to go through the abandoned [Dwarf](/wiki/Dwarves) kingdom of [Moria](/wiki/Moria). Just before entering Moria, Frodo was attacked by the [Watcher in the Water](/wiki/Watcher_in_the_Water) and barely escaped. During the journey through Moria, Frodo began to suspect that something was tracking them. Later, inside the [chamber of Mazarbul](/wiki/chamber_of_Mazarbul), the Fellowship was attacked by [Orcs](/wiki/Orcs), and Frodo was struck by an Orc spear but was saved by the mithril coat he wore. The company escaped the chamber, and were close to exiting Moria, when [Durin's Bane](/wiki/Durin's_Bane) appeared and pursued them to the [bridge of Khazad-dûm](/wiki/bridge_of_Khazad-dûm) where Gandalf held him off so the rest of the Fellowship could escape. After breaking the bridge, both he and the [Balrog](/wiki/Balrogs) fell and disappeared into the chasm below, after which Aragorn took over as leader.
 
-Frodo decided to trust Gollum to be their guide. He led the Hobbits out of the Emyn Muil and through the [Dead Marshes](../D/Dead_Marshes.md). During their route, they were delayed several times by a [Nazgûl](../N/Nazgûl.md) flying on a [fell beast](Fell_beasts.md). The Hobbits reached [Carchost](../C/Carchost.md), the western [Tower of the Teeth](../T/Towers_of_the_Teeth.md), where Frodo had intended to enter Mordor, but Gollum persuaded Frodo to follow him to a safer entrance, the pass of [Cirith Ungol](../C/Cirith_Ungol.md). During the next night's march they passed into [North Ithilien](../N/North_Ithilien.md), and by daylight of [March 7](../M/March_7.md) they reached the stream of [Henneth Annûn](../H/Henneth_Annûn.md).
+> Reference: {{FR|Bridge}}
 
-<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Brothers_Hildebrandt_-_Faramir.png.md"><img src="https://tolkiengateway.net/w/images/thumb/d/d9/The_Brothers_Hildebrandt_-_Faramir.png/300px-The_Brothers_Hildebrandt_-_Faramir.png" decoding="async" loading="lazy" width="300" height="230" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/d/d9/The_Brothers_Hildebrandt_-_Faramir.png/450px-The_Brothers_Hildebrandt_-_Faramir.png 1.5x, https://tolkiengateway.net/w/images/thumb/d/d9/The_Brothers_Hildebrandt_-_Faramir.png/600px-The_Brothers_Hildebrandt_-_Faramir.png 2x" data-file-width="1300" data-file-height="997"/></a><figcaption><i>Faramir</i> by <a href="../T/The_Brothers_Hildebrandt.md" title="The Brothers Hildebrandt">the Brothers Hildebrandt</a></figcaption></figure>
+[thumb|200px|left|*The Mirror of Galadriel* by [[Stephen Walsh](/wiki/File:Stephen_Walsh_-_The_Mirror_of_Galadriel.jpg)]]
 
-Their camp fire attracted the [Rangers of Ithilien](../R/Rangers_of_Ithilien.md), and their leader, [Faramir](Faramir.md) (Boromir's brother), considered them spies and questioned Frodo concerning their errand, who recounted the journeys of the Fellowship, but said nothing about the Ring. Faramir informed Frodo of Boromir's death, implying Frodo's involvement. Faramir blindfolded the Hobbits and led them to Henneth Annûn, a secret Gondorian outpost, and questioned them further in private. After a meal, Sam accidentally revealed that Frodo had the Ring, but Faramir denied its lure, and thus gained the trust of the hobbits.
+Eventually they reached [Lothlórien](/wiki/Lothlórien), and were housed by the elves at [Caras Galadhon](/wiki/Caras_Galadhon). During their rest there, [Galadriel](/wiki/Galadriel) allowed Frodo and Sam to look into the [Mirror of Galadriel](/wiki/Mirror_of_Galadriel), in which they saw many things.
 
-During the night, Faramir called Frodo and Sam to him, and showed them Gollum, who had found his way to Henneth Annûn, and (ignorant of their presence) was hunting for [fish](Fish.md). Faramir, suspecting that Frodo had lied about Gollum's involvement in their quest, threatened to kill him for fear that he might reveal the location of their outpost to the enemy. Frodo confessed to the part of Gollum in their errand, and begged Faramir not to slay him. Gollum was caught and questioned and then surrendered to Frodo. The following morning Faramir released the three travellers, warning them strongly against taking the pass of Cirith Ungol.
+> Reference: {{FR|Mirror}}
 
-### Entering Mordor {#Entering_Mordor}
+When leaving the Woods, Galadriel gave Frodo a [vial](/wiki/Phial_of_Galadriel) with light from the [Silmaril](/wiki/Silmaril) of [Eärendil](/wiki/Eärendil).
 
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/b/b9/John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg/200px-John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg" decoding="async" loading="lazy" width="200" height="285" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/b/b9/John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg/300px-John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/b/b9/John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg/400px-John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg 2x" data-file-width="534" data-file-height="761"/></a><figcaption><i>Shelob About to Leap on Frodo</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+> Reference: {{FR|Farewell}}
 
-After two marches they came to the valley of the [Morgulduin](../M/Morgulduin.md) and continued east. On the "[Dawnless Day](../D/Dawnless_Day.md)" Gollum lead them east to the [Southward Road](../S/Southward_Road.md) and reached the [Cross-roads](../C/Cross-roads.md) just as the sun was setting.<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[13]</a></sup> They reached just opposite the north-facing gate of [Minas Morgul](../M/Minas_Morgul.md) and they saw the Morgul-host march forth.
+[thumb|250px|right|*Good Sense Revolts* by [[John Howe](/wiki/File:John_Howe_-_Good_Sense_Revolts.jpg)]]
 
-In that night they ascended the [Straight Stair](../S/Straight_Stair.md) and reached the top of the [Winding Stair](../W/Winding_Stair.md) at dawn of [March 11](../M/March_11.md) where they were woken by Gollum. He led the up the to the entrance to [Shelob's Lair](../S/Shelob's_Lair.md). Inside the tunnel Gollum betrayed Frodo and Sam to [Shelob](../S/Shelob.md) the [spider](../S/Spiders.md), who stung Frodo after he left the tunnel. Sam saved Frodo from being eaten by Shelob, but thought him dead and took the Ring from him, resolving to continue the Quest alone. However Frodo (who was still alive) was captured by Orcs and taken to the [Tower of Cirith Ungol](../T/Tower_of_Cirith_Ungol.md).
+They travelled down the [Anduin](/wiki/Anduin) river in boats given to them by the elves. On their trip down the river, Frodo confirmed his suspicion that they were being trailed by Gollum. At [Amon Hen](/wiki/Amon_Hen), the Ring's corrupting power caused Boromir to try to take the Ring from Frodo, who escaped by putting it on. Seeing the corrupting influence of the ring on Boromir, he then decided to leave the Fellowship and go on alone, but he was thwarted in this when Sam discovered him attempting to cross the [Nen Hithoel](/wiki/Nen_Hithoel), and insisted on accompanying him.
 
-### Cirith Ungol to Mount Doom {#Cirith_Ungol_to_Mount_Doom}
+### Emyn Muil to Ithilien
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/0/06/Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg/250px-Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg" decoding="async" loading="lazy" width="250" height="387" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/06/Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg/375px-Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/06/Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg/500px-Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg 2x" data-file-width="826" data-file-height="1280"/></a><figcaption><i>At the Cracks of Doom</i> by <a href="../T/Ted_Nasmith.md" title="Ted Nasmith">Ted Nasmith</a></figcaption></figure>
+[thumb|350px|left|*Through the Marshes* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_Through_the_Marshes.jpg)]]
 
-Learning of this, Sam rescued Frodo and on early [March 15](../M/March_15.md) the Hobbits escaped and jumped into the ravine west of the [Morgai](../M/Morgai.md) and crossed the valley. The next day they attempted to climb the Morgai, but had to retrace their steps and reached the north end of the valley, and on [March 18](../M/March_18.md) they set out on the road that ran to the [Isenmouthe](../C/Carach_Angren.md). There they were overtaken by an Orc troop and had to follow their trot.
+The two companions reached [Amon Lhaw](/wiki/Amon_Lhaw) and toiled through the [Emyn Muil](/wiki/Emyn_Muil). Soon after, they found Gollum following them, and they captured him with the [Elven rope](/wiki/Elven_rope).
 
-As Sauron's troops moved at night, the hobbits continued their journey in daytime towards Mount Doom. During the morning of [March 25](../M/March_25.md) they reached the [Crack of Doom](../C/Cracks_of_Doom.md) where, at the last moment, Frodo, under the influence of the Ring, claimed it as his own. However, at that moment he was attacked by [Gollum](../G/Gollum.md), who seized the Ring and then fell into the fire with it, thus destroying the Ring.
+Frodo decided to trust Gollum to be their guide. He led the Hobbits out of the Emyn Muil and through the [Dead Marshes](/wiki/Dead_Marshes). During their route, they were delayed several times by a [Nazgûl](/wiki/Nazgûl) flying on a [fell beast](/wiki/Fell_beasts). The Hobbits reached [Carchost](/wiki/Carchost), the western [Tower of the Teeth](/wiki/Towers_of_the_Teeth), where Frodo had intended to enter Mordor, but Gollum persuaded Frodo to follow him to a safer entrance, the pass of [Cirith Ungol](/wiki/Cirith_Ungol). During the next night's march they passed into [North Ithilien](/wiki/North_Ithilien), and by daylight of [March 7](/wiki/March_7) they reached the stream of [Henneth Annûn](/wiki/Henneth_Annûn).
 
-By then, this pressure of the ring reached its maximum, which was impossible, "especially after long possession, months of increasing torment, and when starved and exhausted." Frodo had done what he could, and by then he was simply incapable of making a conscious decision to destroy the Ring.<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[14]</a></sup>
+[thumb|right|*Faramir* by [[the Brothers Hildebrandt](/wiki/File:The_Brothers_Hildebrandt_-_Faramir.png)]]
 
-### Return home {#Return_home}
+Their camp fire attracted the [Rangers of Ithilien](/wiki/Rangers_of_Ithilien), and their leader, [Faramir](/wiki/Faramir) (Boromir's brother), considered them spies and questioned Frodo concerning their errand, who recounted the journeys of the Fellowship, but said nothing about the Ring. Faramir informed Frodo of Boromir's death, implying Frodo's involvement. Faramir blindfolded the Hobbits and led them to Henneth Annûn, a secret Gondorian outpost, and questioned them further in private. After a meal, Sam accidentally revealed that Frodo had the Ring, but Faramir denied its lure, and thus gained the trust of the hobbits.
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/J/John_Howe_-_The_End_of_All_Things.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/3/39/John_Howe_-_The_End_of_All_Things.jpg/250px-John_Howe_-_The_End_of_All_Things.jpg" decoding="async" loading="lazy" width="250" height="172" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/39/John_Howe_-_The_End_of_All_Things.jpg/375px-John_Howe_-_The_End_of_All_Things.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/3/39/John_Howe_-_The_End_of_All_Things.jpg/500px-John_Howe_-_The_End_of_All_Things.jpg 2x" data-file-width="1423" data-file-height="978"/></a><figcaption><i>The End of All Things</i> by <a href="../J/John_Howe.md" title="John Howe">John Howe</a></figcaption></figure>
+During the night, Faramir called Frodo and Sam to him, and showed them Gollum, who had found his way to Henneth Annûn, and (ignorant of their presence) was hunting for [fish](/wiki/fish). Faramir, suspecting that Frodo had lied about Gollum's involvement in their quest, threatened to kill him for fear that he might reveal the location of their outpost to the enemy. Frodo confessed to the part of Gollum in their errand, and begged Faramir not to slay him. Gollum was caught and questioned and then surrendered to Frodo. The following morning Faramir released the three travellers, warning them strongly against taking the pass of Cirith Ungol.
 
-Frodo and Sam were rescued by [Gwaihir](../G/Gwaihir.md), [Landroval](../L/Landroval.md) and [Meneldor](../M/Meneldor.md) and taken to [Ithilien](../I/Ithilien.md). After being healed and having rested for a month, the Ring-bearers were honoured on the [Field of Cormallen](Field_of_Cormallen.md). The following months the Hobbits witnessed the coronation of their companion Aragorn as King Elessar, and were present at his marriage to [Arwen](../A/Arwen.md) that summer. Arwen renounced her [immortality](../I/Immortality.md) and gave to Frodo her place to sail into the [West](../U/Uttermost_West.md). She also gave to Frodo a white gem on a silver necklace that she claims would aid him when he remembers the fear and darkness of the toll the ring took on him.<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[15]</a></sup>
+### Entering Mordor
 
-Frodo and his company left Minas Tirith on [July 19](../J/July_19.md) for [Edoras](../E/Edoras.md) and the funeral of King [Théoden](../T/Théoden.md), then set out for the [Hornburg](../H/Hornburg.md) and eventually [Isengard](../I/Isengard.md). They parted there from Legolas, Gimli, and Aragorn.
+[thumb|200px|left|*Shelob About to Leap on Frodo* by [[John Howe](/wiki/File:John_Howe_-_Shelob_About_to_Leap_on_Frodo.jpg)]]
 
-After overtaking Saruman and [Wormtongue](../G/Gríma.md), they reached the [Mountains of Moria](../M/Mountains_of_Moria.md); and when they approached [Lothlórien](../L/Lothlórien.md), [Celeborn](../C/Celeborn.md) and Galadriel parted from their company. The hobbits, with Gandalf and other Elves, reached Rivendell on [September 21](../S/September_21.md), where Frodo met Bilbo once again.
+After two marches they came to the valley of the [Morgulduin](/wiki/Morgulduin) and continued east. On the "[Dawnless Day](/wiki/Dawnless_Day)" Gollum lead them east to the [Southward Road](/wiki/Southward_Road) and reached the [Cross-roads](/wiki/Cross-roads) just as the sun was setting.
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/M/Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/7/7a/Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg/250px-Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg" decoding="async" loading="lazy" width="250" height="208" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/7/7a/Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg/375px-Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/7/7a/Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg/500px-Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg 2x" data-file-width="1000" data-file-height="830"/></a><figcaption><i>Homeward Bound from The Prancing Pony Inn</i> by <a href="../M/Miriam_Ellis.md" title="Miriam Ellis">Miriam Ellis</a></figcaption></figure>
+> Reference: {{TT|Journey}}
 
-They stayed there until [October 5](../O/October_5.md) and eventually visited the *Prancing Pony* in Bree before reaching the Shire. At the Buckland Gate Gandalf left them to go and have a talk with Tom Bombadil. Once in the Shire, they reached [Frogmorton](Frogmorton.md) where they were arrested. The next day they reached [Bywater](../B/Bywater.md) where they defeated the [ruffians](../R/Ruffians.md) who had overtaken their land. The leader of the ruffians was revealed to be Saruman, and Frodo decided to let him live, even after he had tried to stab him with a knife. But Saruman did not live much longer, for his servant, Wormtongue, killed him himself (before being killed by the hobbits), thus ending the [War of the Ring](../W/War_of_the_Ring.md).
+They reached just opposite the north-facing gate of [Minas Morgul](/wiki/Minas_Morgul) and they saw the Morgul-host march forth.
 
-### Later years {#Later_years}
+In that night they ascended the [Straight Stair](/wiki/Straight_Stair) and reached the top of the [Winding Stair](/wiki/Winding_Stair) at dawn of [March 11](/wiki/March_11) where they were woken by Gollum. He led the up the to the entrance to [Shelob's Lair](/wiki/Shelob's_Lair). Inside the tunnel Gollum betrayed Frodo and Sam to [Shelob](/wiki/Shelob) the [spider](/wiki/Spiders), who stung Frodo after he left the tunnel. Sam saved Frodo from being eaten by Shelob, but thought him dead and took the Ring from him, resolving to continue the Quest alone. However Frodo (who was still alive) was captured by Orcs and taken to the [Tower of Cirith Ungol](/wiki/Tower_of_Cirith_Ungol).
 
-<figure typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/F/Francesco_Amadio_-_Grey_Havens.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/f/f0/Francesco_Amadio_-_Grey_Havens.jpg/220px-Francesco_Amadio_-_Grey_Havens.jpg" decoding="async" loading="lazy" width="220" height="157" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/f/f0/Francesco_Amadio_-_Grey_Havens.jpg/330px-Francesco_Amadio_-_Grey_Havens.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/f/f0/Francesco_Amadio_-_Grey_Havens.jpg/440px-Francesco_Amadio_-_Grey_Havens.jpg 2x" data-file-width="900" data-file-height="641"/></a><figcaption><i>Grey Havens</i> by <a href="../../category/I/Images_by_Francesco_Amadio.md" title="Category:Images by Francesco Amadio">Francesco Amadio</a></figcaption></figure>
+### Cirith Ungol to Mount Doom
 
-Over the next two years, the travellers reordered the Shire and their lives; but Frodo was still troubled by his wounds, falling ill every [13 March](../_/13_March.md) and [6 October](../_/6_October.md), clutching the white gem in a manner reminiscent of the One Ring. Frodo served as [Mayor of Michel Delving](../M/Mayor_of_Michel_Delving.md) until [Will Whitfoot](../W/Will_Whitfoot.md) was restored in [S.R.](../S/Shire_Reckoning.md) [1420](../T/Third_Age_3020.md).<sup id="cite_ref-chief_17-0" class="reference"><a href="#cite_note-chief-17">[16]</a></sup> Having no family of his own, Frodo left his estate ([Bag End](../B/Bag_End.md)) and passed on the [Red Book](../R/Red_Book_of_Westmarch.md) to Samwise Gamgee, who named [his son](Frodo_Gardner.md) after Frodo.
+[thumb|250px|*At the Cracks of Doom* by [[Ted Nasmith](/wiki/File:Ted_Nasmith_-_At_the_Cracks_of_Doom.jpg)]]
 
-On [September 21](../S/September_21.md) of [T.A.](../T/Third_Age.md) [3021](../T/Third_Age_3021.md) Frodo set out for the [Grey Havens](../G/Grey_Havens.md). Going south to Woody End he met the [Last Riding of the Keepers of the Rings](../L/Last_Riding_of_the_Keepers_of_the_Rings.md), Elrond, Galadriel, and Bilbo. On [September 29](../S/September_29.md) they came to the firth of [Lhûn](../L/Lhûn.md) where Gandalf awaited them, and on the [White Ship](../W/White_Ship.md)<sup id="cite_ref-chief_17-1" class="reference"><a href="#cite_note-chief-17">[16]</a></sup> they crossed the [Straight Road](../S/Straight_Road.md) into the West. Frodo would spend the rest of his days in "a period of reflection and peace" on [Tol Eressëa](../T/Tol_Eressëa.md), giving him the opportunity to truly understand his position in [Arda](../A/Arda.md) before passing beyond the [Circles of the World](../C/Circles_of_the_World.md).<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[17]</a></sup><sup id="cite_ref-19" class="reference"><a href="#cite_note-19">[18]</a></sup><sup id="cite_ref-20" class="reference"><a href="#cite_note-20">[19]</a></sup>
+Learning of this, Sam rescued Frodo and on early [March 15](/wiki/March_15) the Hobbits escaped and jumped into the ravine west of the [Morgai](/wiki/Morgai) and crossed the valley. The next day they attempted to climb the Morgai, but had to retrace their steps and reached the north end of the valley, and on [March 18](/wiki/March_18) they  set out on the road that ran to the [Isenmouthe](/wiki/Carach_Angren). There they were overtaken by an Orc troop and had to follow their trot.
 
-## Legacy {#Legacy}
+As Sauron's troops moved at night, the hobbits continued their journey in daytime towards Mount Doom. During the morning of [March 25](/wiki/March_25) they reached the [Crack of Doom](/wiki/Cracks_of_Doom) where, at the last moment, Frodo, under the influence of the Ring, claimed it as his own. However, at that moment he was attacked by [Gollum](/wiki/Gollum), who seized the Ring and then fell into the fire with it, thus destroying the Ring.
 
-According to [Elanor Gardner](../E/Elanor_Gardner.md), Sam followed Frodo across the sea on September 22, 1482 following the death of his wife [Rose (née Cotton)](../R/Rose_Cotton.md).<sup id="cite_ref-21" class="reference"><a href="#cite_note-21">[20]</a></sup>
+By then, this pressure of the ring reached its maximum, which was impossible, "especially after long possession, months of increasing torment, and when starved and exhausted." Frodo had done what he could, and by then he was simply incapable of making a conscious decision to destroy the Ring.
 
-At some point well into the [Fourth Age](Fourth_Age.md), the words "*Frodos Dreme*" appeared scrawled at the head of a poem, [The Sea-Bell](../T/The_Sea-Bell.md), within the Red Book, possibly derived from the nightmares that Frodo had before passing into the West.<sup id="cite_ref-22" class="reference"><a href="#cite_note-22">[21]</a></sup>
+> Reference: {{L|246}}
 
-## Characteristics {#Characteristics}
+### Return home
 
-The only real description of Frodo's appearance was given only once by Gandalf in his letter to Barliman Butterbur, in which he was declared a "stout fellow with red cheeks, taller than some (hobbits), and fairer than most", with a cleft chin, a bright eye, and a perky personality.<sup id="cite_ref-Strider_1-1" class="reference"><a href="#cite_note-Strider-1">[1]</a></sup> Although Frodo was apparently fairly stout before his journey, he seemed to have lost a significant amount of weight on his trip from Hobbiton to Rivendell.<sup id="cite_ref-Meetings_8-1" class="reference"><a href="#cite_note-Meetings-8">[7]</a></sup> Also, at a later point, Sam remarked that Frodo was "too thin and drawn" for a hobbit.<sup id="cite_ref-23" class="reference"><a href="#cite_note-23">[22]</a></sup>
+[thumb|250px|*The End of All Things* by [[John Howe](/wiki/File:John_Howe_-_The_End_of_All_Things.jpg)]]
 
-Frodo carried a small Elven sword called [Sting](../S/Sting.md) and wore a coat of Dwarven mail made of *[mithril](../M/Mithril.md)* under his clothes, both given to him by Bilbo. In [Lothlórien](../L/Lothlórien.md), [Galadriel](../G/Galadriel.md) gave Frodo, along with all of the Fellowship, an [Elven cloak](../E/Elven_cloaks.md), which allowed the wearer to blend in with his natural surroundings, and, to Frodo alone, the [Phial of Galadriel](../P/Phial_of_Galadriel.md), a small crystal phial in which light from the [Star of Eärendil](../S/Star_of_Eärendil.md) had been captured, to aid him on his quest.
+Frodo and Sam were rescued by [Gwaihir](/wiki/Gwaihir), [Landroval](/wiki/Landroval) and [Meneldor](/wiki/Meneldor) and taken to [Ithilien](/wiki/Ithilien). After being healed and having rested for a month, the Ring-bearers were honoured on the [Field of Cormallen](/wiki/Field_of_Cormallen). The following months the Hobbits witnessed the coronation of their companion Aragorn as King Elessar, and were present at his marriage to [Arwen](/wiki/Arwen) that summer. Arwen renounced her [immortality](/wiki/immortality) and gave to Frodo her place to sail into the [West](/wiki/Uttermost_West). She also gave to Frodo a white gem on a silver necklace that she claims would aid him when he remembers the fear and darkness of the toll the ring took on him.
+
+> Reference: {{RK|Partings}}
+
+Frodo and his company left [Minas Tirith](/wiki/Minas_Tirith) on [July 19](/wiki/July_19) for [Edoras](/wiki/Edoras) and the funeral of King [Théoden](/wiki/Théoden), then set out for the [Hornburg](/wiki/Hornburg) and eventually [Isengard](/wiki/Isengard). They parted there from Legolas, Gimli, and Aragorn.
+
+After overtaking [Saruman](/wiki/Saruman) and [Wormtongue](/wiki/Gríma), they reached the [Mountains of Moria](/wiki/Mountains_of_Moria); and when they approached [Lothlórien](/wiki/Lothlórien), [Celeborn](/wiki/Celeborn) and Galadriel parted from their company. The hobbits, with Gandalf and other Elves, reached Rivendell on [September 21](/wiki/September_21), where Frodo met Bilbo once again.
+
+[thumb|250px|*Homeward Bound from The Prancing Pony Inn* by [[Miriam Ellis](/wiki/File:Miriam_Ellis_-_Homeward_Bound_from_The_Prancing_Pony_Inn.jpg)]]
+
+They stayed there until [October 5](/wiki/October_5) and eventually visited the *Prancing Pony* in Bree before reaching the Shire. At the Buckland Gate Gandalf left them to go and have a talk with Tom Bombadil. Once in the Shire, they reached [Frogmorton](/wiki/Frogmorton) where they were arrested. The next day they reached [Bywater](/wiki/Bywater) where they defeated the [ruffians](/wiki/ruffians) who had overtaken their land. The leader of the ruffians was revealed to be Saruman, and Frodo decided to let him live, even after he had tried to stab him with a knife. But Saruman did not live much longer, for his servant, Wormtongue, killed him himself (before being killed by the hobbits), thus ending the [War of the Ring](/wiki/War_of_the_Ring).
+
+### Later years
+
+[thumb|220px|*Grey Havens* by [[:Category:Images by Francesco Amadio|Francesco Amadio](/wiki/File:Francesco_Amadio_-_Grey_Havens.jpg)]]
+
+Over the next two years, the travellers reordered the Shire and their lives; but Frodo was still troubled by his wounds, falling ill every [13 March](/wiki/13_March) and [6 October](/wiki/6_October), clutching the white gem in a manner reminiscent of the One Ring. Frodo served as [Mayor of Michel Delving](/wiki/Mayor_of_Michel_Delving) until [Will Whitfoot](/wiki/Will_Whitfoot) was restored in {{SR|1420}}.
+
+> Reference: {{App|Chief}}
+
+Having no family of his own, Frodo left his estate ([Bag End](/wiki/Bag_End)) and passed on the [Red Book](/wiki/Red_Book_of_Westmarch) to Samwise Gamgee, who named [his son](/wiki/Frodo_Gardner) after Frodo.
+
+On [September 21](/wiki/September_21) of {{TA|3021}} Frodo set out for the [Grey Havens](/wiki/Grey_Havens). Going south to [Woody End](/wiki/Woody_End) he met the [Last Riding of the Keepers of the Rings](/wiki/Last_Riding_of_the_Keepers_of_the_Rings), Elrond, Galadriel, and Bilbo. On [September 29](/wiki/September_29) they came to the firth of [Lhûn](/wiki/Lhûn) where Gandalf awaited them, and on the [White Ship](/wiki/White_Ship)
+
+> Reference: they crossed the [Straight Road](/wiki/Straight_Road) into the West. Frodo would spend the rest of his days in "a period of reflection and peace" on [Tol Eressëa](/wiki/Tol_Eressëa), giving him the opportunity to truly understand his position in [Arda](/wiki/Arda) before passing beyond the [Circles of the World](/wiki/Circles_of_the_World).<ref>{{L|246}}: "a gaining of a truer understanding of his position..."
+
+> Reference: {{L|297}}
+
+> Reference: {{L|325}}
+
+## Legacy
+
+According to [Elanor Gardner](/wiki/Elanor_Gardner), Sam followed Frodo across the sea on September 22, 1482 following the death of his wife [Rose (née Cotton)](/wiki/Rose_Cotton).
+
+> Reference: {{App|B5}}: "*Among them the tradition is handed down from Elanor...*"
+
+At some point well into the [Fourth Age](/wiki/Fourth_Age), the words "*Frodos Dreme*" appeared scrawled at the head of a poem, [The Sea-Bell](/wiki/The_Sea-Bell), within the Red Book, possibly derived from the nightmares that Frodo had before passing into the West.
+
+> Reference: {{AB|Preface}}: "*It is the latest piece and belongs to the Fourth Age...*"
+
+## Characteristics
+
+The only real description of Frodo's appearance was given only once by Gandalf in his letter to Barliman Butterbur, in which he was declared a "stout fellow with red cheeks, taller than some (hobbits), and fairer than most", with a cleft chin, a bright eye, and a perky personality.
+
+> Reference: Although Frodo was apparently fairly stout before his journey, he seemed to have lost a significant amount of weight on his trip from Hobbiton to Rivendell.<ref name="Meetings" />  Also, at a later point, Sam remarked that Frodo was "too thin and drawn" for a hobbit.<ref>{{TT|Herbs}}
+
+Frodo carried a small Elven sword called [Sting](/wiki/Sting) and wore a coat of Dwarven mail made of *[mithril](/wiki/mithril)* under his clothes, both given to him by Bilbo. In [Lothlórien](/wiki/Lothlórien), [Galadriel](/wiki/Galadriel) gave Frodo, along with all of the Fellowship, an [Elven cloak](/wiki/Elven_cloaks), which allowed the wearer to blend in with his natural surroundings, and, to Frodo alone, the [Phial of Galadriel](/wiki/Phial_of_Galadriel), a small crystal phial in which light from the [Star of Eärendil](/wiki/Star_of_Eärendil) had been captured, to aid him on his quest.
 
 Before Frodo returned to the Shire after the Quest of the Ring was completed, Arwen Evenstar, wife of Aragorn and daughter of Elrond, gave Frodo a white gem on a silver necklace to wear around his neck.
 
-Frodo is said to have shown great "skill with foreign sounds" and probably could pronounce [Elvish](../E/Elvish.md) correctly, more than other Hobbits (who pronounced long Elvish vowels as diphthongs).<sup id="cite_ref-24" class="reference"><a href="#cite_note-24">[23]</a></sup>
+Frodo is said to have shown great "skill with foreign sounds" and probably could pronounce [Elvish](/wiki/Elvish) correctly, more than other Hobbits (who pronounced long Elvish vowels as diphthongs).
 
-## Etymology {#Etymology}
+> Reference: {{App|Vowels}}
 
-The name *Frodo Baggins* is an English translation of his [Westron](../W/Westron.md) name **[Maura](../M/Maura.md) [Labingi](../B/Baggins_Family~66343.md)**. The name *Maura* has the element *maur-* (wise, experienced), which Tolkien equated to the Germanic element *frod-* of the same meaning. Frodo's name in [Sindarin](../S/Sindarin.md) was <i><b><a href="../I/Iorhael.md" title="Iorhael">Iorhael</a></b></i> ("old-wise") although in some instance he is mentioned as **Daur** (probably [lenited](../L/Lenition.md) form of *[taur](../T/Taur.md)*).
+## Etymology
 
-*Frodo* is a real name, which comes from the Gemranic tradition with *Fróda* being its [Old English](../O/Old_English.md) form. It is obviously connected with the Old English word *fród*, which means "wise by experience", but it was connected mythologically with legends of the Golden Age in the North.<sup id="cite_ref-25" class="reference"><a href="#cite_note-25">[24]</a></sup>
+The name *Frodo Baggins* is an English translation of his [Westron](/wiki/Westron) name **[Maura](/wiki/Maura) [Labingi](/wiki/Baggins_Family)**. The name *Maura* has the element *maur-* (wise, experienced), which Tolkien equated to the Germanic element *frod-* of the same meaning. Frodo's name in [Sindarin](/wiki/Sindarin) was ***[Iorhael](/wiki/Iorhael)*** ("old-wise") although in some instance he is mentioned as **Daur** (probably [lenited](/wiki/lenition) form of *[taur](/wiki/taur)*).
+
+*Frodo* is a real name, which comes from the Germanic tradition with *Fróda* being its [Old English](/wiki/Old_English) form. It is obviously connected with the Old English word *fród*, which means "wise by experience", but it was connected mythologically with legends of the Golden Age in the North.
+
+> Reference: {{L|168}}
 
 In the German translation he is called *Frodo Beutlin*, in Spanish, *Frodo Bolsón*, in French, *Frodon Sacquet*, or *Frodo Bessac* (in the latest translation of the books), in Norwegian, *Frodo Lommelun*, in Danish, *Frodo Sækker*, in Faroese, *Fróði Pjøkin*, in Finnish, *Frodo Reppuli*, in Swedish, *Frodo Secker*, in Portuguese, *Frodo Bolseiro*, in Czech, *Frodo Pytlík,* and in Dutch, *Frodo Balings*. In one of three Polish translations he is called *Frodo Bagosz*, but he keeps his original name in the other two.
 
-### Other names {#Other_names}
+### Other names
 
-- Frodo Baggins - *fród* means "wise by experience" in [Old English](../O/Old_English.md). Baggins may have been a reference to [Bag End](../B/Bag_End.md) or may come from "bagging" which means "eating between meals" in northern England.
-- [Maura](../M/Maura.md) [Labingi](../B/Baggins_Family~66343.md) - the [Hobbitish](../H/Hobbitish.md) name for Frodo.
-- [Ring-bearer](../R/Ring-bearers.md) - he bore the [One Ring](../O/One_Ring.md) to [Mount Doom](../M/Mount_Doom.md).
-- [Elf-friend](../E/Elf-friends.md) - given to him by [Gildor Inglorion](../G/Gildor.md).
-- [Mr. Underhill](../M/Mr._Underhill.md) - used during his stay in [The Prancing Pony](../T/The_Prancing_Pony.md) to conceal his identity.
-- The Halfling - a name used for him from [Boromir](../B/Boromir.md)'s dream. Also a title given to him in [Gondor](../G/Gondor.md) after he accomplished the [Quest of the Ring](../Q/Quest_of_the_Ring.md).
-- [Master](../M/Master.md) - given to Frodo by both [Samwise Gamgee](../S/Samwise_Gamgee.md) as Sam was his gardener, and [Gollum](../G/Gollum.md), as Frodo was the Master of the Precious.
-- Nine-fingered Frodo/Frodo of the Nine Fingers - given to Frodo after Gollum bit off his finger.
-- Deputy Mayor of [Michel Delving](../M/Michel_Delving.md) - he was the Deputy from November [3019](../T/Third_Age_3019.md) through Mid-Year's Day in [3020](../T/Third_Age_3020.md).
-- [Daur](../T/Taur.md) - which translates to "noble" and was given to Frodo at the [Field of Cormallen](Field_of_Cormallen.md).
-- [Iorhael](../I/Iorhael.md) - the [Sindarin](../S/Sindarin.md) name for Frodo which comes from *[iaur](../I/Iaur.md)* meaning "old" and <i><a class="new" href="https://tolkiengateway.net/w/index.php?title=Sael&amp;action=edit&amp;redlink=1" title="Sael (page does not exist)">sael</a></i> meaning "wise".
+*Frodo Baggins - *fród* means "wise by experience" in [Old English](/wiki/Old_English). Baggins may have been a reference to [Bag End](/wiki/Bag_End) or may come from "bagging" which means "eating between meals" in northern England.
 
-- [Bingo Baggins](../B/Bingo_Baggins.md) - Frodo's name in the early drafts of *[The Lord of the Rings](../T/The_Lord_of_the_Rings.md)*.
-- *Bronwe athan Harthad* - name given to Frodo by Gandalf in an early version of the *[Many Partings](../M/Many_Partings.md)* chapter, meaning "Endurance beyond Hope".<sup id="cite_ref-26" class="reference"><a href="#cite_note-26">[25]</a></sup>
+*[Maura](/wiki/Maura) [Labingi](/wiki/Baggins_Family) - the [Hobbitish](/wiki/Hobbitish) name for Frodo.
 
-## Genealogy {#Genealogy}
+*[Ring-bearer](/wiki/Ring-bearers) - he bore the [One Ring](/wiki/One_Ring) to [Mount Doom](/wiki/Mount_Doom).
 
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Balbo_Baggins.md" title="Balbo Baggins">Balbo Baggins</a></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a class="mw-redirect" href="../B/Berylla_Baggins.md" title="Berylla Baggins">Berylla Boffin</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../M/Mungo_Baggins.md" title="Mungo Baggins">Mungo Baggins</a><br/>(grandfather of Bilbo)</td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../L/Largo_Baggins.md" title="Largo Baggins">Largo Baggins</a></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../T/Tanta_Hornblower.md" title="Tanta Hornblower">Tanta Hornblower</a></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../D/Dora_Baggins.md" title="Dora Baggins">Dora Baggins</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../D/Drogo_Baggins.md" title="Drogo Baggins">Drogo Baggins</a></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../P/Primula_Brandybuck.md" title="Primula Brandybuck">Primula Brandybuck</a></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../D/Dudo_Baggins.md" title="Dudo Baggins">Dudo Baggins</a></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>Frodo Baggins</b></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../D/Daisy_Baggins.md" title="Daisy Baggins">Daisy Baggins</a></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--dotted"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Griffo_Boffin.md" title="Griffo Boffin">Griffo Boffin</a></td></tr><tr align="center"><td colspan="2"><div style="width: 2em; height: 1em;"></div></td></tr>
-</tbody></table></div>
+*[Elf-friend](/wiki/Elf-friends) - given to him by [Gildor Inglorion](/wiki/Gildor).
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+*[Mr. Underhill](/wiki/Mr._Underhill) - used during his stay in [The Prancing Pony](/wiki/The_Prancing_Pony) to conceal his identity.
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_(1978_film)_-_Frodo_in_Lothlórien.jpg.md" title="The Lord of the Rings (1978 film)"><img alt="The Lord of the Rings (1978 film)" src="https://tolkiengateway.net/w/images/thumb/c/cd/The_Lord_of_the_Rings_%281978_film%29_-_Frodo_in_Lothl%C3%B3rien.jpg/170px-The_Lord_of_the_Rings_%281978_film%29_-_Frodo_in_Lothl%C3%B3rien.jpg" decoding="async" loading="lazy" width="170" height="158" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/cd/The_Lord_of_the_Rings_%281978_film%29_-_Frodo_in_Lothl%C3%B3rien.jpg/255px-The_Lord_of_the_Rings_%281978_film%29_-_Frodo_in_Lothl%C3%B3rien.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/c/cd/The_Lord_of_the_Rings_%281978_film%29_-_Frodo_in_Lothl%C3%B3rien.jpg/340px-The_Lord_of_the_Rings_%281978_film%29_-_Frodo_in_Lothl%C3%B3rien.jpg 2x" data-file-width="2563" data-file-height="2378"/></a></span></div>
-			<div class="gallerytext">
-<p><a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)"><i>The Lord of the Rings</i> (1978 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/F/Frodo_Rankin_Bass.png.md" title="The Return of the King (1980 film)"><img alt="The Return of the King (1980 film)" src="https://tolkiengateway.net/w/images/thumb/0/0b/Frodo_Rankin_Bass.png/136px-Frodo_Rankin_Bass.png" decoding="async" loading="lazy" width="136" height="170" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/0/0b/Frodo_Rankin_Bass.png 1.5x" data-file-width="143" data-file-height="178"/></a></span></div>
-			<div class="gallerytext">
-<p><a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/L/LOTR-Gandalf_1990-1--1-.png.md" title="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I"><img alt="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I" src="https://tolkiengateway.net/w/images/thumb/c/c6/LOTR-Gandalf_1990-1--1-.png/170px-LOTR-Gandalf_1990-1--1-.png" decoding="async" loading="lazy" width="170" height="136" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/c/c6/LOTR-Gandalf_1990-1--1-.png/255px-LOTR-Gandalf_1990-1--1-.png 1.5x, https://tolkiengateway.net/w/images/c/c6/LOTR-Gandalf_1990-1--1-.png 2x" data-file-width="320" data-file-height="256"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../J/J.R.R._Tolkien&#39;s_The_Lord_of_the_Rings,_Vol._I_(1990_video_game).md" title="J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I (1990 video game)">J.R.R. Tolkien&#39;s The Lord of the Rings, Vol. I</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/C/Cortney_Skinner_-_Free_to_Choose.png.md" title="Middle-earth Collectible Card Game"><img alt="Middle-earth Collectible Card Game" src="https://tolkiengateway.net/w/images/thumb/3/3d/Cortney_Skinner_-_Free_to_Choose.png/170px-Cortney_Skinner_-_Free_to_Choose.png" decoding="async" loading="lazy" width="170" height="143" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/3d/Cortney_Skinner_-_Free_to_Choose.png/255px-Cortney_Skinner_-_Free_to_Choose.png 1.5x, https://tolkiengateway.net/w/images/thumb/3/3d/Cortney_Skinner_-_Free_to_Choose.png/340px-Cortney_Skinner_-_Free_to_Choose.png 2x" data-file-width="400" data-file-height="336"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../M/Middle-earth_Collectible_Card_Game.md" title="Middle-earth Collectible Card Game">Middle-earth Collectible Card Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Frodo_at_the_Grey_Havens.png.md" title="The Lord of the Rings (film series)"><img alt="The Lord of the Rings (film series)" src="https://tolkiengateway.net/w/images/thumb/2/26/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Frodo_at_the_Grey_Havens.png/130px-The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Frodo_at_the_Grey_Havens.png" decoding="async" loading="lazy" width="130" height="170" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/2/26/The_Lord_of_the_Rings_-_The_Return_of_the_King_-_Frodo_at_the_Grey_Havens.png 1.5x" data-file-width="138" data-file-height="180"/></a></span></div>
-			<div class="gallerytext">
-<p><a href="../T/The_Lord_of_the_Rings_(film_series).md" title="The Lord of the Rings (film series)"><i>The Lord of the Rings</i> (film series)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/S/SBG_-_Frodo_mounted.gif.md" title="Middle-earth Strategy Battle Game"><img alt="Middle-earth Strategy Battle Game" src="https://tolkiengateway.net/w/images/8/86/SBG_-_Frodo_mounted.gif" decoding="async" loading="lazy" width="164" height="170" class="mw-file-element" data-file-width="134" data-file-height="139"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../M/Middle-earth_Strategy_Battle_Game.md" title="Middle-earth Strategy Battle Game">Middle-earth Strategy Battle Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_(video_game)_-_Frodo_Baggins_and_the_One_Ring.JPG.md" title="The Lord of the Rings: The Fellowship of the Ring (video game)"><img alt="The Lord of the Rings: The Fellowship of the Ring (video game)" src="https://tolkiengateway.net/w/images/thumb/2/2a/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Frodo_Baggins_and_the_One_Ring.JPG/170px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Frodo_Baggins_and_the_One_Ring.JPG" decoding="async" loading="lazy" width="170" height="128" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/2a/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Frodo_Baggins_and_the_One_Ring.JPG/255px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Frodo_Baggins_and_the_One_Ring.JPG 1.5x, https://tolkiengateway.net/w/images/thumb/2/2a/The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Frodo_Baggins_and_the_One_Ring.JPG/340px-The_Lord_of_the_Rings_-_The_Fellowship_of_the_Ring_%28video_game%29_-_Frodo_Baggins_and_the_One_Ring.JPG 2x" data-file-width="800" data-file-height="600"/></a></span></div>
-			<div class="gallerytext">
-<p><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(video_game).md" title="The Lord of the Rings: The Fellowship of the Ring (video game)"><i>The Lord of the Rings: The Fellowship of the Ring</i> (video game)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg.md" title="The Lord of the Rings Online"><img alt="The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/2/2c/The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg/93px-The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg" decoding="async" loading="lazy" width="93" height="170" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/2c/The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg/139px-The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/2/2c/The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg/186px-The_Lord_of_the_Rings_Online_-_Frodo_Baggins.jpg 2x" data-file-width="590" data-file-height="1080"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/J/Jake_Murray_-_Frodo_Baggins.jpg.md" title="The Lord of the Rings: The Card Game"><img alt="The Lord of the Rings: The Card Game" src="https://tolkiengateway.net/w/images/thumb/9/9d/Jake_Murray_-_Frodo_Baggins.jpg/170px-Jake_Murray_-_Frodo_Baggins.jpg" decoding="async" loading="lazy" width="170" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/9d/Jake_Murray_-_Frodo_Baggins.jpg/255px-Jake_Murray_-_Frodo_Baggins.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/9/9d/Jake_Murray_-_Frodo_Baggins.jpg/340px-Jake_Murray_-_Frodo_Baggins.jpg 2x" data-file-width="900" data-file-height="794"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings%253A_The_Card_Game.md" title="The Lord of the Rings: The Card Game">The Lord of the Rings: The Card Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/L/LEGO_-_Frodo_Baggins.png.md" title="LEGO"><img alt="LEGO" src="https://tolkiengateway.net/w/images/thumb/9/99/LEGO_-_Frodo_Baggins.png/170px-LEGO_-_Frodo_Baggins.png" decoding="async" loading="lazy" width="170" height="170" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/99/LEGO_-_Frodo_Baggins.png/255px-LEGO_-_Frodo_Baggins.png 1.5x, https://tolkiengateway.net/w/images/thumb/9/99/LEGO_-_Frodo_Baggins.png/340px-LEGO_-_Frodo_Baggins.png 2x" data-file-width="800" data-file-height="800"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../L/Lego.md" title="Lego">LEGO</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/G/Guardians_of_Middle-earth_-_Frodo_Icon.jpg.md" title="Guardians of Middle-earth&#39;"><img alt="Guardians of Middle-earth&#39;" src="https://tolkiengateway.net/w/images/thumb/0/0e/Guardians_of_Middle-earth_-_Frodo_Icon.jpg/170px-Guardians_of_Middle-earth_-_Frodo_Icon.jpg" decoding="async" loading="lazy" width="170" height="156" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/0e/Guardians_of_Middle-earth_-_Frodo_Icon.jpg/255px-Guardians_of_Middle-earth_-_Frodo_Icon.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/0e/Guardians_of_Middle-earth_-_Frodo_Icon.jpg/340px-Guardians_of_Middle-earth_-_Frodo_Icon.jpg 2x" data-file-width="6000" data-file-height="5502"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../G/Guardians_of_Middle-earth.md" title="Guardians of Middle-earth">Guardians of Middle-earth</a>&#39;</i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/J/John_Howe_-_Frodo_Baggins.png.md" title="War of the Ring: The Card Game"><img alt="War of the Ring: The Card Game" src="https://tolkiengateway.net/w/images/thumb/2/2d/John_Howe_-_Frodo_Baggins.png/91px-John_Howe_-_Frodo_Baggins.png" decoding="async" loading="lazy" width="91" height="170" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/2/2d/John_Howe_-_Frodo_Baggins.png/137px-John_Howe_-_Frodo_Baggins.png 1.5x, https://tolkiengateway.net/w/images/thumb/2/2d/John_Howe_-_Frodo_Baggins.png/183px-John_Howe_-_Frodo_Baggins.png 2x" data-file-width="213" data-file-height="395"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../W/War_of_the_Ring%253A_The_Card_Game.md" title="War of the Ring: The Card Game">War of the Ring: The Card Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 205px">
-			<div class="thumb" style="width: 200px; height: 200px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/R/Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg.md" title="The Lord of the Rings: Tales of Middle-earth"><img alt="The Lord of the Rings: Tales of Middle-earth" src="https://tolkiengateway.net/w/images/thumb/3/37/Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg/170px-Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg" decoding="async" loading="lazy" width="170" height="124" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/3/37/Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg/255px-Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/3/37/Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg/340px-Randy_Gallegos_-_Breaking_of_the_Fellowship.jpg 2x" data-file-width="878" data-file-height="640"/></a></span></div>
-			<div class="gallerytext">
-<p><i><a href="../T/The_Lord_of_the_Rings%253A_Tales_of_Middle-earth.md" title="The Lord of the Rings: Tales of Middle-earth">The Lord of the Rings: Tales of Middle-earth</a></i>
-</p>
-			</div>
-		</li>
-</ul>
+*The Halfling - a name used for him from [Boromir](/wiki/Boromir)'s dream. Also a title given to him in [Gondor](/wiki/Gondor) after he accomplished the [Quest of the Ring](/wiki/Quest_of_the_Ring).
 
-### Films {#Films}
+*[Master](/wiki/Master) - given to Frodo by both [Samwise Gamgee](/wiki/Samwise_Gamgee) as Sam was his gardener, and [Gollum](/wiki/Gollum), as Frodo was the Master of the Precious.
 
-<b>1978: <a href="../T/The_Lord_of_the_Rings_(1978_film).md" title="The Lord of the Rings (1978 film)"><i>The Lord of the Rings</i> (1978 film)</a>:</b>
+*Nine-fingered Frodo/Frodo of the Nine Fingers - given to Frodo after Gollum bit off his finger.
 
-<dl><dd>Frodo was voiced by <a href="../C/Christopher_Guard.md" title="Christopher Guard">Christopher Guard</a>. <a href="../S/Sharon_Baird.md" title="Sharon Baird">Sharon Baird</a> was the model for Frodo in the live-action recordings Bakshi used for rotoscoping.</dd></dl>
+*Deputy Mayor of [Michel Delving](/wiki/Michel_Delving) - he was the Deputy from November {{TA|3019|n}} through Mid-Year's Day in {{TA|3020|n}}.
 
-<b>1980: <a href="../T/The_Return_of_the_King_(1980_film).md" title="The Return of the King (1980 film)"><i>The Return of the King</i> (1980 film)</a>:</b>
+*[Daur](/wiki/Taur) - which translates to "noble" and was given to Frodo at the [Field of Cormallen](/wiki/Field_of_Cormallen).
 
-<dl><dd>Frodo was voiced by <a href="../O/Orson_Bean.md" title="Orson Bean">Orson Bean</a>, who had previously played Bilbo in <a href="../T/The_Hobbit_(1977_film).md" title="The Hobbit (1977 film)"><i>The Hobbit</i> (1977 film)</a>.</dd></dl>
+*[Iorhael](/wiki/Iorhael) - the [Sindarin](/wiki/Sindarin) name for Frodo which comes from *[iaur](/wiki/iaur)* meaning "old" and *[sael](/wiki/sael)* meaning "wise".
 
-<b>2001-03: <a href="../T/The_Lord_of_the_Rings_(film_series).md" title="The Lord of the Rings (film series)"><i>The Lord of the Rings</i> (film series)</a>:</b>
+*[Bingo Baggins](/wiki/Bingo_Baggins) - Frodo's name in the early drafts of *[The Lord of the Rings](/wiki/The_Lord_of_the_Rings)*.
 
-<dl><dd>Frodo is played by <a href="../E/Elijah_Wood.md" title="Elijah Wood">Elijah Wood</a>.</dd></dl>
+**Bronwe athan Harthad* - name given to Frodo by Gandalf in an early version of the *[Many Partings](/wiki/Many_Partings)* chapter, meaning "Endurance beyond Hope".
 
-<b>2012-14: <a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> (film series)</a>:</b>
+> Reference: {{SD|VII}}: "*the bards and the minstrels should give them new names...*"
 
-<dl><dd><a href="../E/Elijah_Wood.md" title="Elijah Wood">Elijah Wood</a> reprises his role as Frodo Baggins.<sup id="cite_ref-PJCasting_27-0" class="reference"><a href="#cite_note-PJCasting-27">[26]</a></sup> He has a conversation with Bilbo on the day of his 111th Birthday, before setting off to the woods to wait for Gandalf.</dd></dl>
+## Genealogy
 
-### Television {#Television}
+{{familytree/start}}
 
-<b>1993: <i><a href="../H/Hobitit.md" title="Hobitit">Hobitit</a></i>:</b>
+{{familytree| | |BAL|y|BER| |BAL=[Balbo Baggins](/wiki/Balbo_Baggins)|BER=[Berylla Boffin](/wiki/Berylla_Baggins)}}
 
-<dl><dd>Frodo was played by Taneli Mäkelä.</dd></dl>
+{{familytree| |,|-|-|-|^|-|.| |}}
 
-### Radio series {#Radio_series}
+{{familytree|MUN| | | |LAR|y|TAN|MUN=[Mungo Baggins](/wiki/Mungo_Baggins)<br />(grandfather of Bilbo)|LAR=[Largo Baggins](/wiki/Largo_Baggins)|TAN=[Tanta Hornblower](/wiki/Tanta_Hornblower)}}
 
-<b>1955: <a href="../T/The_Lord_of_the_Rings_(1955_radio_series).md" title="The Lord of the Rings (1955 radio series)"><i>The Lord of the Rings</i> (1955 radio series)</a>:</b>
+{{familytree| | | | |,|-|-|-|v|^|-|-|-|-|-|-|.| |}}
 
-<dl><dd><a class="new" href="https://tolkiengateway.net/w/index.php?title=Oliver_Burt&amp;action=edit&amp;redlink=1" title="Oliver Burt (page does not exist)">Oliver Burt</a> provided the voice of Frodo.</dd></dl>
+{{familytree| | | |DOR| |DRO|y|PRI| |DUD|DOR=[Dora Baggins](/wiki/Dora_Baggins)|DRO=[Drogo Baggins](/wiki/Drogo_Baggins)|PRI=[Primula Brandybuck](/wiki/Primula_Brandybuck)|DUD=[Dudo Baggins](/wiki/Dudo_Baggins)}}
 
-<b>1979: <a href="../T/The_Lord_of_the_Rings_(1979_radio_series).md" title="The Lord of the Rings (1979 radio series)"><i>The Lord of the Rings</i> (1979 radio series)</a>:</b>
+{{familytree| | | | | | | | | | |!| | | | | |!|}}
 
-<dl><dd>The voice of Frodo is provided by <a href="../J/James_Arrington.md" title="James Arrington">James Arrington</a>.</dd></dl>
+{{familytree| | | | | | | | | |FRO| | | |DAI|~|GRI|FRO=**Frodo Baggins**|DAI=[Daisy Baggins](/wiki/Daisy_Baggins)|GRI=[Griffo Boffin](/wiki/Griffo_Boffin)}}
 
-<b>1981: <a href="../T/The_Lord_of_the_Rings_(1981_radio_series).md" title="The Lord of the Rings (1981 radio series)"><i>The Lord of the Rings</i> (1981 radio series)</a>:</b>
+{{familytree/end}}
 
-<dl><dd>Frodo is voiced by <a href="../I/Ian_Holm.md" title="Ian Holm">Ian Holm</a>.</dd></dl>
+## Portrayal in adaptations
 
-<b>1992: <a href="../D/Der_Herr_der_Ringe_(1992_German_radio_series).md" title="Der Herr der Ringe (1992 German radio series)"><i>Der Herr der Ringe</i> (1992 German radio series)</a>:</b>
+<gallery class="center" mode="nolines" widths="25%">
 
-<dl><dd>Frodo is played by Matthias Haase.</dd></dl>
+File:The Lord of the Rings (1978 film) - Frodo in Lothlórien.jpg|[*The Lord of the Rings* (1978 film)](/wiki/The_Lord_of_the_Rings_(1978_film))
 
-<b>1992: <a href="../T/Tales_from_the_Perilous_Realm_(1992_radio_series).md" title="Tales from the Perilous Realm (1992 radio series)"><i>Tales from the Perilous Realm</i> (1992 radio series)</a>:</b>
+File:Frodo Rankin Bass.png|[*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film))
 
-<dl><dd>In two episodes telling of the meeting of Frodo and <a href="../T/Tom_Bombadil.md" title="Tom Bombadil">Tom Bombadil</a>, <a class="new" href="https://tolkiengateway.net/w/index.php?title=Nigel_Planer&amp;action=edit&amp;redlink=1" title="Nigel Planer (page does not exist)">Nigel Planer</a> provided the voice of Frodo.</dd></dl>
+File:LOTR-Gandalf 1990-1--1-.png|*[J.R.R. Tolkien's The Lord of the Rings, Vol. I](/wiki/J.R.R._Tolkien's_The_Lord_of_the_Rings,_Vol._I_(1990_video_game))*
 
-<b>2001-2003: <a class="mw-redirect" href="../P/Pán_prsteňov_(2001-2003_Slovak_radio_series).md" title="Pán prsteňov (2001-2003 Slovak radio series)"><i>Pán prsteňov</i> (2001-2003 Slovak radio series)</a>:</b>
+File:Cortney Skinner - Free to Choose.png|*[Middle-earth Collectible Card Game](/wiki/Middle-earth_Collectible_Card_Game)*
 
-<dl><dd>In the first of the three series (seasons), based on <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, the voice of Frodo is provided by Dušan Cinkota. Cinkota was unable to reprise his role after the first series, and the role of Frodo was recast with Ľuboš Kostelný for the second and third series (based on <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i> and <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>).</dd></dl>
+File:The Lord of the Rings - The Return of the King - Frodo at the Grey Havens.png|[*The Lord of the Rings* (film series)](/wiki/The_Lord_of_the_Rings_(film_series))
 
-### Games {#Games}
+File:SBG - Frodo mounted.gif|*[Middle-earth Strategy Battle Game](/wiki/Middle-earth_Strategy_Battle_Game)*
 
-<b>2002: <a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(video_game).md" title="The Lord of the Rings: The Fellowship of the Ring (video game)"><i>The Lord of the Rings: The Fellowship of the Ring</i> (video game)</a>:</b>
+File:The Lord of the Rings - The Fellowship of the Ring (video game) - Frodo Baggins and the One Ring.JPG|[*The Lord of the Rings: The Fellowship of the Ring* (video game)](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring_(video_game))
 
-<dl><dd>Frodo is one of the playable characters; his story doesn&#39;t significantly differ from the book. He is voiced by <a href="../S/Steve_Staley.md" title="Steve Staley">Steve Staley</a>.</dd></dl>
+File:The Lord of the Rings Online - Frodo Baggins.jpg|*[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
 
-<b>2003: <a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)"><i>The Lord of the Rings: The Return of the King</i> (video game)</a>:</b>
+File:Jake Murray - Frodo Baggins.jpg|*[The Lord of the Rings: The Card Game](/wiki/The_Lord_of_the_Rings:_The_Card_Game)*
 
-<dl><dd>Frodo is present in all missions from Sam&#39;s perspective: escape from <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a>, Shelob&#39;s Lair, Cirith Ungol and the Crack of Doom. Completing the game allows to replay those missions from Frodo&#39;s perspective.</dd></dl>
+File:LEGO - Frodo Baggins.png|*[LEGO](/wiki/Lego)*
 
-<b>2004: <i><a href="../T/The_Lord_of_the_Rings%253A_War_of_the_Ring.md" title="The Lord of the Rings: War of the Ring">The Lord of the Rings: War of the Ring</a></i>:</b>
+File:Guardians of Middle-earth - Frodo Icon.jpg|''[Guardians of Middle-earth](/wiki/Guardians_of_Middle-earth)'
 
-<dl><dd>Frodo is a &#34;Hero&#34; unit of the Free People; his ability to use the Ring and turn invisible makes him ideal for scout missions.</dd></dl>
+File:John Howe - Frodo Baggins.png|*[War of the Ring: The Card Game](/wiki/War_of_the_Ring:_The_Card_Game)*
 
-<b>2004: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Battle_for_Middle-earth.md" title="The Lord of the Rings: The Battle for Middle-earth">The Lord of the Rings: The Battle for Middle-earth</a></i>:</b>
+File:Randy Gallegos - Breaking of the Fellowship.jpg|*[The Lord of the Rings: Tales of Middle-earth](/wiki/The_Lord_of_the_Rings:_Tales_of_Middle-earth)*
 
-<dl><dd>Unlike most other characters, Frodo and Sam make no appearance in Skirmish battles - they only appear in the storyline campaign.</dd></dl>
+</gallery>
 
-<b>2006: <i><a href="../T/The_Lord_of_the_Rings%253A_The_Battle_for_Middle-earth_II.md" title="The Lord of the Rings: The Battle for Middle-earth II">The Lord of the Rings: The Battle for Middle-earth II</a></i>:</b>
+### Films
 
-<dl><dd>Frodo and other Hobbits are no longer permanent units, they are now a temporary power boost available to Free People forces.</dd></dl>
+**1978: [*The Lord of the Rings* (1978 film)](/wiki/The_Lord_of_the_Rings_(1978_film)):**
 
-<b>2007: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+:Frodo was voiced by [Christopher Guard](/wiki/Christopher_Guard). [Sharon Baird](/wiki/Sharon_Baird) was the model for Frodo in the live-action recordings Bakshi used for rotoscoping.
 
-<dl><dd>Frodo is first met in Rivendell, preparing for departure. Later, he is found on Cerin Amroth in Lothlorien, weary from the loss of <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>. From <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> onwards, player experiences Frodo&#39;s journey in a series of Session Plays, alternatively playing as either Frodo, Sam or <a href="../G/Gollum.md" title="Gollum">Gollum</a>. The player meets Frodo again at the <a href="Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a>, he later gives a speech at <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> and <a href="../A/Arwen.md" title="Arwen">Arwen</a>. A Hobbit actor portrays Frodo Baggins in a Hobbit-made theater play &#34;The Disappearance of Mad Baggins&#34;. Notably, the player is not told about Frodo&#39;s mission for a very long time, with <a href="../E/Elrond.md" title="Elrond">Elrond</a>, <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>, <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> and others only saying that it is &#34;of great importance&#34;.</dd></dl>
+**1980: [*The Return of the King* (1980 film)](/wiki/The_Return_of_the_King_(1980_film)):**
 
-<b>2011: <i><a href="../T/The_Lord_of_the_Rings%253A_War_in_the_North.md" title="The Lord of the Rings: War in the North">The Lord of the Rings: War in the North</a></i>:</b>
+:Frodo was voiced by [Orson Bean](/wiki/Orson_Bean), who had previously played Bilbo in [*The Hobbit* (1977 film)](/wiki/The_Hobbit_(1977_film)).
 
-<dl><dd>Frodo is mentioned as <b>&#34;Frodo the Ringbearer&#34;</b>, one of the much honored heroes of the <a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a>, in the introduction of the game.<br/>In <a href="../T/The_Prancing_Pony.md" title="The Prancing Pony">The Prancing Pony</a> <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> tells that he is waiting on a <a href="../H/Hobbits.md" title="Hobbits">Hobbit</a> with <a href="../T/The_One_Ring.md" title="The One Ring">an important burden</a>, this refers to Frodo and the One Ring.<sup id="cite_ref-28" class="reference"><a href="#cite_note-28">[27]</a></sup></dd>
-<dd>Later in the game, Frodo appears in <a href="../R/Rivendell.md" title="Rivendell">Rivendell</a>, but interactions with him do not affect the main plot.</dd></dl>
+**2001-03: [*The Lord of the Rings* (film series)](/wiki/The_Lord_of_the_Rings_(film_series)):**
 
-## See also {#See_also}
+:Frodo is played by [Elijah Wood](/wiki/Elijah_Wood).
 
-- [Timeline of Frodo Baggins](../T/Timeline_of_Frodo_Baggins.md)
+**2012-14: [*The Hobbit* (film series)](/wiki/The_Hobbit_(film_series)):**
 
-## Notes {#Notes}
+:[Elijah Wood](/wiki/Elijah_Wood) reprises his role as Frodo Baggins.
 
-<span><div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text">In the chapter &#34;<a href="../S/Strider_(chapter).md" title="Strider (chapter)">Strider</a>&#34;, <a href="../N/Nob.md" title="Nob">Nob</a> says to Frodo: &#34;And I made a nice imitation of your head with a brown woollen mat&#34;</span>
-</li>
-</ol></div></span>
+> Reference: {{webcite|author=[Peter Jackson](/wiki/Peter_Jackson)|articleurl=http://www.facebook.com/note.php?note_id=10150168211921558|articlename=Production begins in New Zealand on The Hobbit|dated=20-March-2011|website=[http://www.facebook.com/ Facebook]|accessed=23-Dec-2011}}
 
-## References {#References}
+He has a conversation with Bilbo on the day of his 111th Birthday, before setting off to the woods to wait for Gandalf.
 
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-Strider-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Strider_1-0">1.0</a></sup> <sup><a href="#cite_ref-Strider_1-1">1.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../S/Strider_(chapter).md" title="Strider (chapter)">Strider</a>&#34;</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text">: &#34;<i>though I daresay the beasts knew their business...</i>&#34;</span>
-</li>
-<li id="cite_note-party-4"><span class="mw-cite-backlink"><a href="#cite_ref-party_4-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../A/A_Long-expected_Party.md" title="A Long-expected Party">A Long-expected Party</a>&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/Three_is_Company.md" title="Three is Company">Three is Company</a>&#34;</span>
-</li>
-<li id="cite_note-shadow-6"><span class="mw-cite-backlink"><a href="#cite_ref-shadow_6-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Shadow_of_the_Past.md" title="The Shadow of the Past">The Shadow of the Past</a>&#34;</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="Flight_to_the_Ford.md" title="Flight to the Ford">Flight to the Ford</a>&#34;</span>
-</li>
-<li id="cite_note-Meetings-8"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Meetings_8-0">7.0</a></sup> <sup><a href="#cite_ref-Meetings_8-1">7.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../M/Many_Meetings.md" title="Many Meetings">Many Meetings</a>&#34;</span>
-</li>
-<li id="cite_note-council-9"><span class="mw-cite-backlink"><a href="#cite_ref-council_9-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Council_of_Elrond.md" title="The Council of Elrond">The Council of Elrond</a>&#34;</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Ring_Goes_South.md" title="The Ring Goes South">The Ring Goes South</a>&#34;</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Bridge_of_Khazad-dûm.md" title="The Bridge of Khazad-dûm">The Bridge of Khazad-dûm</a>&#34;</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../T/The_Mirror_of_Galadriel.md" title="The Mirror of Galadriel">The Mirror of Galadriel</a>&#34;</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="Farewell_to_Lórien.md" title="Farewell to Lórien">Farewell to Lórien</a>&#34;</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../J/Journey_to_the_Cross-Roads.md" title="Journey to the Cross-Roads">Journey to the Cross-Roads</a>&#34;</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_246.md" title="Letter 246">Letter 246</a>, (dated <a href="../S/September.md" title="September">September</a> <a href="../_/1963.md" title="1963">1963</a>)</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../M/Many_Partings.md" title="Many Partings">Many Partings</a>&#34;</span>
-</li>
-<li id="cite_note-chief-17"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-chief_17-0">16.0</a></sup> <sup><a href="#cite_ref-chief_17-1">16.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Chief Days from the Fall of Barad-dûr to the End of the Third Age&#34;</span>
-</li>
-<li id="cite_note-18"><span class="mw-cite-backlink"><a href="#cite_ref-18">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_246.md" title="Letter 246">Letter 246</a>, (dated <a href="../S/September.md" title="September">September</a> <a href="../_/1963.md" title="1963">1963</a>): &#34;a gaining of a truer understanding of his position...&#34;</span>
-</li>
-<li id="cite_note-19"><span class="mw-cite-backlink"><a href="#cite_ref-19">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_297.md" title="Letter 297">Letter 297</a>, (dated <a href="../A/August.md" title="August">August</a> <a href="../_/1967.md" title="1967">1967</a>)</span>
-</li>
-<li id="cite_note-20"><span class="mw-cite-backlink"><a href="#cite_ref-20">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>, <a href="../L/Letter_325.md" title="Letter 325">Letter 325</a>, (dated <a href="../_/17_July.md" title="17 July">17 July</a> <a href="../_/1971.md" title="1971">1971</a>)</span>
-</li>
-<li id="cite_note-21"><span class="mw-cite-backlink"><a href="#cite_ref-21">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;Later Events Concerning the Members of the Fellowship of the Ring&#34;: &#34;<i>Among them the tradition is handed down from Elanor...</i>&#34;</span>
-</li>
-<li id="cite_note-22"><span class="mw-cite-backlink"><a href="#cite_ref-22">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Adventures_of_Tom_Bombadil.md" title="The Adventures of Tom Bombadil">The Adventures of Tom Bombadil</a></i>, &#34;<a href="../P/Preface.md" title="Preface">Preface</a>&#34;: &#34;<i>It is the latest piece and belongs to the Fourth Age...</i>&#34;</span>
-</li>
-<li id="cite_note-23"><span class="mw-cite-backlink"><a href="#cite_ref-23">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../O/Of_Herbs_and_Stewed_Rabbit.md" title="Of Herbs and Stewed Rabbit">Of Herbs and Stewed Rabbit</a>&#34;</span>
-</li>
-<li id="cite_note-24"><span class="mw-cite-backlink"><a href="#cite_ref-24">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_E.md" title="Appendix E">Appendix E</a>, &#34;Pronunciation of Words and Names&#34;, &#34;Vowels&#34;</span>
-</li>
-<li id="cite_note-25"><span class="mw-cite-backlink"><a href="#cite_ref-25">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>; <a href="../H/Humphrey_Carpenter.md" title="Humphrey Carpenter">Humphrey Carpenter</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (eds.), <i><a href="../T/The_Letters_of_J.R.R._Tolkien.md" title="The Letters of J.R.R. Tolkien">The Letters of J.R.R. Tolkien</a></i>,  <a href="../L/Letter_168.md" title="Letter 168">Letter 168</a>, (dated <a href="../_/7_September.md" title="7 September">7 September</a> <a href="../_/1955.md" title="1955">1955</a>)</span>
-</li>
-<li id="cite_note-26"><span class="mw-cite-backlink"><a href="#cite_ref-26">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../S/Sauron_Defeated.md" title="Sauron Defeated">Sauron Defeated</a></i>, &#34;Part One: The End of the Third Age: VII. Many Partings&#34;: &#34;<i>the bards and the minstrels should give them new names...</i>&#34;</span>
-</li>
-<li id="cite_note-PJCasting-27"><span class="mw-cite-backlink"><a href="#cite_ref-PJCasting_27-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Peter_Jackson.md" title="Peter Jackson">Peter Jackson</a> (20 March 2011)</span>. <span class="cite-web-article"><a class="external text" href="http://www.facebook.com/note.php?note_id=10150168211921558" rel="noreferrer noopener" target="_blank">&#34;Production begins in New Zealand on The Hobbit&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://www.facebook.com" rel="noreferrer noopener" target="_blank">Facebook</a></span>. <span class="cite-web-accessed">Retrieved 23 December 2011</span></cite></span>
-</li>
-<li id="cite_note-28"><span class="mw-cite-backlink"><a href="#cite_ref-28">↑</a></span> <span class="reference-text"><i><a href="../T/The_Lord_of_the_Rings%253A_War_in_the_North.md" title="The Lord of the Rings: War in the North">The Lord of the Rings: War in the North</a></i>, <i>Prologue</i></span>
-</li>
-</ol></div>
+### Television
 
-<div class="tg-seq"><table class="tg-seq-table wikitable wikitable--border">
-<tbody><tr class="tg-seq-head"><td><div class="tg-seq-label">Born</div><div class="tg-seq-value"><a href="../_/22_September.md" title="22 September">22 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2968.md" title="Third Age 2968">2968</a></div></td><td><div class="tg-seq-title">Frodo Baggins</div><div class="tg-seq-label"><a class="mw-redirect" href="../B/Baggins_Family~66343.md" title="Baggins Family">Baggins Family</a></div></td><td><div class="tg-seq-label">Died</div><div class="tg-seq-value">Sailed west on <a href="../_/29_September.md" title="29 September">29 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3021.md" title="Third Age 3021">3021</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a></div></td><td width="45%"><div class="tg-seq-value"><a href="../R/Ring-bearers.md" title="Ring-bearers">Ring-bearer</a></div><div class="tg-seq-label"><a href="../_/22_September.md" title="22 September">22 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3001.md" title="Third Age 3001">3001</a> - <a href="../_/13_March.md" title="13 March">13 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></div></td><td width="27.5%"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a></div></td></tr>
-<tr><td width="27.5%"><div class="tg-seq-label">Preceded by</div><div class="tg-seq-value"><a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a></div></td><td width="45%"><div class="tg-seq-value"><a href="../R/Ring-bearers.md" title="Ring-bearers">Ring-bearer</a></div><div class="tg-seq-label"><a href="../_/14_March.md" title="14 March">14</a> - <a href="../_/25_March.md" title="25 March">25 March</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></div></td><td width="27.5%"><div class="tg-seq-label">Followed by</div><div class="tg-seq-value"><a href="../G/Gollum.md" title="Gollum">Gollum</a></div></td></tr>
-</tbody></table></div>
+**1993: *[Hobitit](/wiki/Hobitit)*:**
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)">Attendees of the <a href="../C/Council_of_Elrond.md" title="Council of Elrond">Council of Elrond</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a> · <a class="mw-selflink selflink">Frodo Baggins</a> · <a href="../B/Boromir.md" title="Boromir">Boromir</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="../E/Erestor.md" title="Erestor">Erestor</a> · <a class="mw-redirect" href="../G/Galdor_of_the_Havens.md" title="Galdor of the Havens">Galdor</a> · (<a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a>) · <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> · <a href="../G/Gimli.md" title="Gimli">Gimli</a> · <a href="../G/Glóin.md" title="Glóin">Glóin</a> · <a href="../G/Glorfindel.md" title="Glorfindel">Glorfindel</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</td></tr></tbody></table>
+:Frodo was played by Taneli Mäkelä.
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)"><b>Members of the <a href="Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a></b>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a class="mw-selflink selflink">Frodo</a> · <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a> · <a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a> · <a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a> · <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> · <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="../G/Gimli.md" title="Gimli">Gimli</a> · <a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</td></tr></tbody></table>
+### Radio series
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of the <a href="Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>
-</th></tr>
-<tr>
-<td style="margin: 0; padding: 0px;">
-<table style="margin: 0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a>, <a href="../G/Gimli.md" title="Gimli">Gimli</a> and <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../P/Paths_of_the_Dead.md" title="Paths of the Dead">Paths of the Dead</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../H/Hill_of_Erech.md" title="Hill of Erech">Hill of Erech</a> · <a href="../L/Lamedon.md" title="Lamedon">Lamedon</a> · <a href="../L/Linhir.md" title="Linhir">Linhir</a> · <a href="../L/Lebennin.md" title="Lebennin">Lebennin</a> · <a href="../P/Pelargir.md" title="Pelargir">Pelargir</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>†
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a class="mw-selflink selflink">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../D/Dead_Marshes.md" title="Dead Marshes">Dead Marshes</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../H/Henneth_Annûn.md" title="Henneth Annûn">Henneth Annûn</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../M/Morgul_Vale.md" title="Morgul Vale">Morgul Vale</a> · <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a> · <a href="../C/Cirith_Ungol.md" title="Cirith Ungol">Cirith Ungol</a> · <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> · <a href="../T/Tower_of_Cirith_Ungol.md" title="Tower of Cirith Ungol">Tower of Cirith Ungol</a> · <a href="../M/Mordor.md" title="Mordor">Mordor</a> · <a href="../M/Morgai.md" title="Morgai">Morgai</a> · <a href="../P/Plateau_of_Gorgoroth.md" title="Plateau of Gorgoroth">Plateau of Gorgoroth</a> · <a href="../M/Mount_Doom.md" title="Mount Doom">Mount Doom</a> · <a href="Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3)"><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>† · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../D/Drúadan_Forest.md" title="Drúadan Forest">Drúadan Forest</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="../M/Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../M/Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-</td></tr></tbody></table>
+**1955: [*The Lord of the Rings* (1955 radio series)](/wiki/The_Lord_of_the_Rings_(1955_radio_series)):**
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)"><b><a href="../R/Ring-bearers.md" title="Ring-bearers">Ring-bearers</a> of <a href="../T/The_One_Ring.md" title="The One Ring">the One Ring</a></b>
-</th></tr>
-<tr>
-<td style="font-size: 90%;" align="center"><a href="../S/Sauron.md" title="Sauron">Sauron</a> (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_1600.md" title="Second Age 1600">1600</a> - <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a></i>) · <a href="../I/Isildur.md" title="Isildur">Isildur</a> (<i><a href="../S/Second_Age.md" title="Second Age">S.A.</a> <a href="../S/Second_Age_3441.md" title="Second Age 3441">3441</a> - <a href="../_/25_September.md" title="25 September">25 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2.md" title="Third Age 2">2</a></i>) · <a href="../D/Déagol.md" title="Déagol">Déagol</a> (<i>c. <a href="../T/Third_Age_2463.md" title="Third Age 2463">2463</a></i>) · <a href="../G/Gollum.md" title="Gollum">Sméagol</a> (<i>c. <a href="../T/Third_Age_2463.md" title="Third Age 2463">2463</a> - <a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a></i>) · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a> (<i><a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a> - <a href="../_/22_September.md" title="22 September">22 September</a>, <a href="../T/Third_Age_3001.md" title="Third Age 3001">3001</a></i>) · <a class="mw-selflink selflink">Frodo Baggins</a> (<i><a href="../_/22_September.md" title="22 September">22 September</a>,  <a href="../T/Third_Age_3001.md" title="Third Age 3001">3001</a> - <a href="../_/13_March.md" title="13 March">13 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Samwise Gamgee</a> (<i><a href="../_/13_March.md" title="13 March">13 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../_/14_March.md" title="14 March">14 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <a class="mw-selflink selflink">Frodo Baggins</a> (<i><a href="../_/14_March.md" title="14 March">14 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a> - <a href="../_/25_March.md" title="25 March">25 March</a>, <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>) · <a href="../G/Gollum.md" title="Gollum">Gollum</a> (<i><a href="../_/25_March.md" title="25 March">25 March</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3019.md" title="Third Age 3019">3019</a></i>)
-</td></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-3);font-size: 90%;" colspan="2">Also briefly held the Ring: <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> (<i><a href="../_/13_April.md" title="13 April">13 April</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3018.md" title="Third Age 3018">3018</a></i>) · <a href="../T/Tom_Bombadil.md" title="Tom Bombadil">Tom Bombadil</a> (<i><a href="../_/27_September.md" title="27 September">27 September</a>, <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3018.md" title="Third Age 3018">3018</a></i>)
-</td></tr></tbody></table>
+:[Oliver Burt](/wiki/Oliver_Burt) provided the voice of Frodo.
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="3"><b><a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> film series</a></b>
-</th></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-4); font-size: 90%;" colspan="3">Source material: <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i> · <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Films
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey.md" title="The Hobbit: An Unexpected Journey">An Unexpected Journey</a></i> (<a href="../T/The_Hobbit%253A_An_Unexpected_Journey_(extended_edition).md" title="The Hobbit: An Unexpected Journey (extended edition)">extended edition</a>)· <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug.md" title="The Hobbit: The Desolation of Smaug">The Desolation of Smaug</a></i> (<a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_(extended_edition).md" title="The Hobbit: The Desolation of Smaug (extended edition)">extended edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies.md" title="The Hobbit: The Battle of the Five Armies">The Battle of the Five Armies</a></i> (<a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_(extended_edition).md" title="The Hobbit: The Battle of the Five Armies (extended edition)">extended edition</a>)
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Music
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack">An Unexpected Journey</a></i> (<a href="../T/The_Hobbit%253A_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: The Desolation of Smaug - Original Motion Picture Soundtrack">The Desolation of Smaug</a></i> (<a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: The Desolation of Smaug - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: The Battle of the Five Armies - Original Motion Picture Soundtrack">The Battle of the Five Armies</a></i> (<a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: The Battle of the Five Armies - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · &#34;<a href="../S/Song_of_the_Lonely_Mountain.md" title="Song of the Lonely Mountain">Song of the Lonely Mountain</a>&#34; · &#34;<a href="../I/I_See_Fire.md" title="I See Fire">I See Fire</a>&#34; · &#34;<a href="../T/The_Last_Goodbye.md" title="The Last Goodbye">The Last Goodbye</a>&#34;
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;" rowspan="4">Tie-in books
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit_Trilogy_Location_Guidebook.md" title="The Hobbit Trilogy Location Guidebook">Location Guidebook</a></i> · <i><a href="../T/The_Hobbit_Motion_Picture_Trilogy_Location_Guide%253A_Hobbiton,_the_Lonely_Mountain_and_Beyond.md" title="The Hobbit Motion Picture Trilogy Location Guide: Hobbiton, the Lonely Mountain and Beyond">Location Guide: Hobbiton, the Lonely Mountain and Beyond</a></i> · <i><a href="../T/The_Hobbit_Sketchbook.md" title="The Hobbit Sketchbook">Sketchbook</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>An Unexpected Journey</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Official_Movie_Guide.md" title="The Hobbit: An Unexpected Journey: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Visual_Companion.md" title="The Hobbit: An Unexpected Journey: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_The_Movie_Storybook.md" title="The Hobbit: An Unexpected Journey: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Annual_2013.md" title="The Hobbit: An Unexpected Journey: Annual 2013">Annual 2013</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: An Unexpected Journey: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Chronicles%253A_Creatures_&amp;_Characters.md" title="The Hobbit: An Unexpected Journey: Chronicles: Creatures &amp; Characters">Chronicles: Creatures &amp; Characters</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_The_World_of_Hobbits.md" title="The Hobbit: An Unexpected Journey: The World of Hobbits">The World of Hobbits</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Desolation of Smaug</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Official_Movie_Guide.md" title="The Hobbit: The Desolation of Smaug: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Visual_Companion.md" title="The Hobbit: The Desolation of Smaug: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_The_Movie_Storybook.md" title="The Hobbit: The Desolation of Smaug: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Annual_2014.md" title="The Hobbit: The Desolation of Smaug: Annual 2014">Annual 2014</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: The Desolation of Smaug: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Chronicles%253A_Cloaks_&amp;_Daggers.md" title="The Hobbit: The Desolation of Smaug: Chronicles: Cloaks &amp; Daggers">Chronicles: Cloaks &amp; Daggers</a></i> · <i><a href="../S/Smaug%253A_Unleashing_the_Dragon.md" title="Smaug: Unleashing the Dragon">Smaug: Unleashing the Dragon</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Activity_Book.md" title="The Hobbit: The Desolation of Smaug: Activity Book">Activity Book</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Sticker_Book.md" title="The Hobbit: The Desolation of Smaug: Sticker Book">Sticker Book</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Ultimate_Sticker_Collection.md" title="The Hobbit: The Desolation of Smaug: Ultimate Sticker Collection">Ultimate Sticker Collection</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Battle of the Five Armies</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Official_Movie_Guide.md" title="The Hobbit: The Battle of the Five Armies: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Visual_Companion.md" title="The Hobbit: The Battle of the Five Armies: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_The_Movie_Storybook.md" title="The Hobbit: The Battle of the Five Armies: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Annual_2015.md" title="The Hobbit: The Battle of the Five Armies: Annual 2015">Annual 2015</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: The Battle of the Five Armies: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Chronicles%253A_The_Art_of_War.md" title="The Hobbit: The Battle of the Five Armies: Chronicles: The Art of War">Chronicles: The Art of War</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Activity_Book.md" title="The Hobbit: The Battle of the Five Armies: Activity Book">Activity Book</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px; padding-left: 4px;">Video games
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_Kingdoms_of_Middle-earth.md" title="The Hobbit: Kingdoms of Middle-earth">Kingdoms of Middle-earth</a></i> · <i><a href="../T/The_Hobbit%253A_Armies_of_The_Third_Age.md" title="The Hobbit: Armies of The Third Age">Armies of The Third Age</a></i> · <i><a href="../L/Lego_The_Hobbit%253A_The_Video_Game.md" title="Lego The Hobbit: The Video Game">Lego The Hobbit</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Characters
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo</a> · <a href="../T/Thorin.md" title="Thorin">Thorin</a> · <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> · <a href="../B/Balin.md" title="Balin">Balin</a> · <a href="Fíli.md" title="Fíli">Fíli</a> · <a href="../K/Kíli.md" title="Kíli">Kíli</a> · <a href="../D/Dwalin.md" title="Dwalin">Dwalin</a> · <a href="../D/Dori.md" title="Dori">Dori</a> · <a href="../N/Nori.md" title="Nori">Nori</a> · <a href="../O/Ori.md" title="Ori">Ori</a> · <a href="../_/Óin.md" title="Óin">Óin</a> · <a href="../G/Glóin.md" title="Glóin">Glóin</a> · <a href="../B/Bifur.md" title="Bifur">Bifur</a> · <a href="../B/Bofur.md" title="Bofur">Bofur</a> · <a href="../B/Bombur.md" title="Bombur">Bombur</a> · <a href="../S/Smaug.md" title="Smaug">Smaug</a> · <a href="../R/Radagast.md" title="Radagast">Radagast</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="../G/Galadriel.md" title="Galadriel">Galadriel</a> · <a href="../S/Saruman.md" title="Saruman">Saruman</a> · <a href="../A/Azog.md" title="Azog">Azog</a> · <a href="../B/Bolg.md" title="Bolg">Bolg</a> · <a href="../T/Thranduil.md" title="Thranduil">Thranduil</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="../T/Tauriel.md" title="Tauriel">Tauriel</a> · <a href="../B/Bard.md" title="Bard">Bard</a> · <a href="../B/Bain.md" title="Bain">Bain</a> · <a href="../T/Tilda.md" title="Tilda">Tilda</a> · <a href="../S/Sigrid.md" title="Sigrid">Sigrid</a> · <a href="../M/Master_of_Lake-town.md" title="Master of Lake-town">Master of Lake-town</a> · <a href="../C/Councillors.md" title="Councillors">Alfrid</a> · <a href="../D/Dáin_Ironfoot.md" title="Dáin Ironfoot">Dáin Ironfoot</a> · <a href="../S/Sauron.md" title="Sauron">Necromancer</a> · <a class="mw-redirect" href="../B/Bert.md" title="Bert">Bert</a> · <a class="mw-redirect" href="../W/William.md" title="William">William</a> · <a class="mw-redirect mw-disambig" href="../T/Tom.md" title="Tom">Tom</a> · <a href="../B/Beorn.md" title="Beorn">Beorn</a> · <a href="../T/Thráin.md" title="Thráin">Thráin</a> · <a href="../T/Thrór.md" title="Thrór">Thrór</a> · <a href="../G/Great_Goblin.md" title="Great Goblin">Goblin King</a> · <a href="../G/Gollum.md" title="Gollum">Gollum</a> · <a class="mw-selflink selflink">Frodo</a>
-</td></tr></tbody></table>
+**1979: [*The Lord of the Rings* (1979 radio series)](/wiki/The_Lord_of_the_Rings_(1979_radio_series)):**
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="3"><b><a href="../T/The_Lord_of_the_Rings_(film_series).md" title="The Lord of the Rings (film series)"><i>The Lord of the Rings </i> film series</a></b>
-</th></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-4); font-size: 90%;" colspan="3">Source material: <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i> · <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Films
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring.md" title="The Lord of the Rings: The Fellowship of the Ring">The Fellowship of the Ring</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_(extended_edition).md" title="The Lord of the Rings: The Fellowship of the Ring (extended edition)">extended edition</a>)· <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers.md" title="The Lord of the Rings: The Two Towers">The Two Towers</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(extended_edition).md" title="The Lord of the Rings: The Two Towers (extended edition)">extended edition</a>) · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King.md" title="The Lord of the Rings: The Return of the King">The Return of the King</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(extended_edition).md" title="The Lord of the Rings: The Return of the King (extended edition)">extended edition</a>)
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Music
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_-_Original_Motion_Picture_Soundtrack.md" title="The Lord of the Rings: The Fellowship of the Ring - Original Motion Picture Soundtrack">The Fellowship of the Ring</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_-_The_Complete_Recordings.md" title="The Lord of the Rings: The Fellowship of the Ring - The Complete Recordings">The Complete Recordings</a>) · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_-_Original_Motion_Picture_Soundtrack.md" title="The Lord of the Rings: The Two Towers - Original Motion Picture Soundtrack">The Two Towers</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_-_The_Complete_Recordings.md" title="The Lord of the Rings: The Two Towers - The Complete Recordings">The Complete Recordings</a>) · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_-_Original_Motion_Picture_Soundtrack.md" title="The Lord of the Rings: The Return of the King - Original Motion Picture Soundtrack">The Return of the King</a></i> (<a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_-_The_Complete_Recordings.md" title="The Lord of the Rings: The Return of the King - The Complete Recordings">The Complete Recordings</a>) · &#34;<a href="../M/May_It_Be.md" title="May It Be">May It Be</a>&#34; · &#34;<a href="../G/Gollum&#39;s_Song.md" title="Gollum&#39;s Song">Gollum&#39;s Song</a>&#34; · &#34;<a href="../I/Into_the_West.md" title="Into the West">Into the West</a>&#34;
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;" rowspan="4">Tie-in books
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_Official_Movie_Guide.md" title="The Lord of the Rings: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Making_of_the_Movie_Trilogy.md" title="The Lord of the Rings: The Making of the Movie Trilogy">The Making of the Movie Trilogy</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Complete_Visual_Companion.md" title="The Lord of the Rings Complete Visual Companion">Complete Visual Companion</a></i>  · <i><a href="../T/The_Lord_of_the_Rings_Trilogy_Photo_Guide.md" title="The Lord of the Rings Trilogy Photo Guide">Photo Guide</a></i> · <i><a href="../G/Gollum%253A_How_We_Made_Movie_Magic.md" title="Gollum: How We Made Movie Magic">Gollum: How We Made Movie Magic</a></i> · <i><a href="../T/There_and_Back_Again%253A_An_Actor&#39;s_Tale.md" title="There and Back Again: An Actor&#39;s Tale">There and Back Again: An Actor&#39;s Tale</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_Weapons_and_Warfare.md" title="The Lord of the Rings: Weapons and Warfare">Weapons and Warfare</a></i> · <i><a href="../T/The_Art_of_The_Lord_of_the_Rings_(film_book).md" title="The Art of The Lord of the Rings (film book)">The Art of The Lord of the Rings</a></i> · <i><a href="../T/The_Music_of_the_Lord_of_the_Rings_Films.md" title="The Music of the Lord of the Rings Films">The Music of the Lord of the Rings Films</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Location_Guidebook.md" title="The Lord of the Rings Location Guidebook">The Lord of the Rings Location Guidebook</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Location_Guidebook%253A_Travel_Diary.md" title="The Lord of the Rings Location Guidebook: Travel Diary">Travel Diary</a></i> · <i><a href="../T/The_Lord_of_the_Rings_Sketchbook.md" title="The Lord of the Rings Sketchbook">Sketchbook</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Fellowship of the Ring</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_Visual_Companion.md" title="The Lord of the Rings: The Fellowship of the Ring Visual Companion">Visual Companion</a></i>   · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Ring_Photo_Guide.md" title="The Lord of the Rings: The Fellowship of the Ring Photo Guide">Photo Guide</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Fellowship_of_the_Rings_-_Insiders&#39;_Guide.md" title="The Lord of the Rings: The Fellowship of the Rings - Insiders&#39; Guide">Insiders&#39; Guide</a></i> · <i><a href="../T/The_Art_of_The_Fellowship_of_the_Ring.md" title="The Art of The Fellowship of the Ring">The Art of The Fellowship of the Ring</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Two Towers</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_Visual_Companion.md" title="The Lord of the Rings: The Two Towers Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_Photo_Guide.md" title="The Lord of the Rings: The Two Towers Photo Guide">Photo Guide</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_Creatures.md" title="The Lord of the Rings: The Two Towers Creatures">Creatures</a></i> · <i><a href="../T/The_Art_of_The_Two_Towers.md" title="The Art of The Two Towers">The Art of The Two Towers</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Return of the King</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_Visual_Companion.md" title="The Lord of the Rings: The Return of the King Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_Photo_Guide.md" title="The Lord of the Rings: The Return of the King Photo Guide">Photo Guide</a></i> · <i><a href="../T/The_Art_of_The_Return_of_the_King.md" title="The Art of The Return of the King">The Art of The Return of the King</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px; padding-left: 4px;">Video games
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Lord_of_the_Rings%253A_The_Two_Towers_(video_game).md" title="The Lord of the Rings: The Two Towers (video game)">The Two Towers</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Return_of_the_King_(video_game).md" title="The Lord of the Rings: The Return of the King (video game)">The Return of the King</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_The_Third_Age.md" title="The Lord of the Rings: The Third Age">The Third Age</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_Tactics.md" title="The Lord of the Rings: Tactics">Tactics</a></i> · <i><a href="../T/The_Lord_of_the_Rings%253A_Conquest.md" title="The Lord of the Rings: Conquest">Conquest</a></i> ·  <i><a href="../T/The_Lord_of_the_Rings%253A_Aragorn&#39;s_Quest.md" title="The Lord of the Rings: Aragorn&#39;s Quest">Aragorn&#39;s Quest</a></i> · <i><a href="../L/Lego_The_Lord_of_the_Rings%253A_The_Video_Game.md" title="Lego The Lord of the Rings: The Video Game">Lego The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Characters
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a class="mw-selflink selflink">Frodo</a> · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo</a> · <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a> · <a href="../M/Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a> · <a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a> · <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> · <a href="../A/Aragorn.md" title="Aragorn">Aragorn</a> · <a href="../B/Boromir.md" title="Boromir">Boromir</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="../G/Gimli.md" title="Gimli">Gimli</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="../G/Galadriel.md" title="Galadriel">Galadriel</a> · <a href="../T/Théoden.md" title="Théoden">Théoden</a> · <a href="../_/Éomer.md" title="Éomer">Éomer</a> · <a href="../_/Éowyn.md" title="Éowyn">Éowyn</a> · <a href="../S/Saruman.md" title="Saruman">Saruman</a> · <a href="../S/Sauron.md" title="Sauron">Sauron</a> · <a href="../W/Witch-king.md" title="Witch-king">Witch-king</a> · <a href="../D/Denethor.md" title="Denethor">Denethor</a> · <a href="Faramir.md" title="Faramir">Faramir</a> · <a href="../G/Gollum.md" title="Gollum">Gollum</a> · <a href="../G/Gríma.md" title="Gríma">Gríma</a> · <a href="../T/Treebeard.md" title="Treebeard">Treebeard</a> · <a href="../C/Celeborn.md" title="Celeborn">Celeborn</a> · <a href="../H/Haldir.md" title="Haldir">Haldir</a> · <a href="../L/Lurtz.md" title="Lurtz">Lurtz</a> · <a href="../S/Sharku.md" title="Sharku">Sharku</a> · <a href="../G/Grishnákh.md" title="Grishnákh">Grishnákh</a>
-</td></tr></tbody></table>
+:The voice of Frodo is provided by [James Arrington](/wiki/James_Arrington).
+
+**1981: [*The Lord of the Rings* (1981 radio series)](/wiki/The_Lord_of_the_Rings_(1981_radio_series)):**
+
+:Frodo is voiced by [Ian Holm](/wiki/Ian_Holm).
+
+**1992: [*Der Herr der Ringe* (1992 German radio series)](/wiki/Der_Herr_der_Ringe_(1992_German_radio_series)):**
+
+:Frodo is played by Matthias Haase.
+
+**1992: [*Tales from the Perilous Realm* (1992 radio series)](/wiki/Tales_from_the_Perilous_Realm_(1992_radio_series)):**
+
+:In two episodes telling of the meeting of Frodo and [Tom Bombadil](/wiki/Tom_Bombadil), [Nigel Planer](/wiki/Nigel_Planer) provided the voice of Frodo.
+
+**2001-2003: [*Pán prsteňov* (2001-2003 Slovak radio series)](/wiki/Pán_prsteňov_(2001-2003_Slovak_radio_series)):**
+
+:In the first of the three series (seasons), based on *[The Fellowship of the Ring](/wiki/The_Fellowship_of_the_Ring)*, the voice of Frodo is provided by Dušan Cinkota. Cinkota was unable to reprise his role after the first series, and the role of Frodo was recast with Ľuboš Kostelný for the second and third series (based on *[The Two Towers](/wiki/The_Two_Towers)* and *[The Return of the King](/wiki/The_Return_of_the_King)*).
+
+### Games
+
+**2002: [*The Lord of the Rings: The Fellowship of the Ring* (video game)](/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring_(video_game)):**
+
+:Frodo is one of the playable characters; his story doesn't significantly differ from the book. He is voiced by [Steve Staley](/wiki/Steve_Staley).
+
+**2003: [*The Lord of the Rings: The Return of the King* (video game)](/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King_(video_game)):**
+
+:Frodo is present in all missions from Sam's perspective: escape from [Osgiliath](/wiki/Osgiliath), Shelob's Lair, Cirith Ungol and the Crack of Doom. Completing the game allows to replay those missions from Frodo's perspective.
+
+**2004: *[The Lord of the Rings: War of the Ring](/wiki/The_Lord_of_the_Rings:_War_of_the_Ring)*:**
+
+:Frodo is a "Hero" unit of the Free People; his ability to use the Ring and turn invisible makes him ideal for scout missions.
+
+**2004: *[The Lord of the Rings: The Battle for Middle-earth](/wiki/The_Lord_of_the_Rings:_The_Battle_for_Middle-earth)*:**
+
+:Unlike most other characters, Frodo and Sam make no appearance in Skirmish battles - they only appear in the storyline campaign.
+
+**2006: *[The Lord of the Rings: The Battle for Middle-earth II](/wiki/The_Lord_of_the_Rings:_The_Battle_for_Middle-earth_II)*:**
+
+:Frodo and other Hobbits are no longer permanent units, they are now a temporary power boost available to Free People forces.
+
+**2007: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:Frodo is first met in Rivendell, preparing for departure. Later, he is found on Cerin Amroth in Lothlorien, weary from the loss of [Gandalf](/wiki/Gandalf). From [Amon Hen](/wiki/Amon_Hen) onwards, player experiences Frodo's journey in a series of Session Plays, alternatively playing as either Frodo, Sam or [Gollum](/wiki/Gollum). The player meets Frodo again at the [Field of Cormallen](/wiki/Field_of_Cormallen), he later gives a speech at [Aragorn](/wiki/Aragorn) and [Arwen](/wiki/Arwen). A Hobbit actor portrays Frodo Baggins in a Hobbit-made theater play "The Disappearance of Mad Baggins". Notably, the player is not told about Frodo's mission for a very long time, with [Elrond](/wiki/Elrond), [Gandalf](/wiki/Gandalf), [Aragorn](/wiki/Aragorn) and others only saying that it is "of great importance".
+
+**2011: *[The Lord of the Rings: War in the North](/wiki/The_Lord_of_the_Rings:_War_in_the_North)*:**
+
+:Frodo is mentioned as **"Frodo the Ringbearer"**, one of the much honored heroes of the [War of the Ring](/wiki/War_of_the_Ring), in the introduction of the game.<br>In [The Prancing Pony](/wiki/The_Prancing_Pony) [Aragorn](/wiki/Aragorn) tells that he is waiting on a [Hobbit](/wiki/Hobbits) with [an important burden](/wiki/The_One_Ring), this refers to Frodo and the One Ring.
+
+> Reference: *[The Lord of the Rings: War in the North](/wiki/The_Lord_of_the_Rings:_War_in_the_North)*, *Prologue*
+
+:Later in the game, Frodo appears in [Rivendell](/wiki/Rivendell), but interactions with him do not affect the main plot.
+
+## See also
+
+*[Timeline of Frodo Baggins](/wiki/Timeline_of_Frodo_Baggins)
+
+{{References|Notes}}
+
+{{seq-start}}
+
+{{seq-head
+
+{{seq
+
+{{seq
+
+{{seq-end}}{{councilofelrond}}
+
+{{fellowship}}{{FellowshipRoute}}
+
+{{ringbearers}}{{hobbitfilms}}
+
+{{lordoftheringsfilms}}
+
+[de:Frodo Beutlin](/wiki/de:Frodo_Beutlin)
+
+[fi:Frodo Reppuli](/wiki/fi:Frodo_Reppuli)
+
+[fr:encyclo:personnages:hobbits:bessac:frodo bessac](/wiki/fr:encyclo:personnages:hobbits:bessac:frodo_bessac)

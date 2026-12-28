@@ -2,377 +2,277 @@
 title: "Dwalin"
 page_id: 1992
 namespace: 0
-revision_id: 439082
-timestamp: "2026-06-05T00:08:43Z"
+revision_id: 449186
 source_url: "https://tolkiengateway.net/wiki/Dwalin"
-content_sha256: 176a43ed139c3a5680bea03433b9a68e2bd429abe4e9f724f2d6cdda0e0a2037
+content_sha256: 3a511bd1962dea54839effc8526b76499dea9e3494ee3dad9a4539cdd8e8464c
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-short_description: "Member of Thorin's Company"
+---
+
 categories:
   - "Characters in The Hobbit"
-  - "Dwarves"
   - "Dwarven names"
+  - "Dwarves"
   - "Fourth Age characters"
   - "Longbeards"
   - "Norse names"
   - "Third Age characters"
-hidden_categories:
-  - "Pages with short description"
-langlinks:
-  - lang: "de"
-    name: "Deutsch"
-    title: "Dwalin"
-    url: "https://www.ardapedia.org/wiki/Dwalin"
-  - lang: "fi"
-    name: "suomi"
-    title: "Dwalin"
-    url: "https://kontu.wiki/Dwalin"
-  - lang: "fr"
-    name: "français"
-    title: "encyclo:personnages:nains:3a:dwalin"
-    url: "https://www.tolkiendil.com/encyclo:personnages:nains:3a:dwalin"
-images:
-  - "Tony_Foti_-_Dwalin.jpg"
-  - "The_Hobbit_(1977_film)_-_Dwalin.jpg"
-  - "David_T._Wenzel_-_Dwalin.jpeg"
-  - "Angelo_Montanini_-_Dwalin.jpg"
-  - "The_Hobbit_(2003)_Dwalin.JPG"
-  - "The_Lord_of_the_Rings_Online_-_Dwalin.jpg"
-  - "The_Hobbit_(film_series)_-_Dwalin.jpg"
-  - "Adlpictures_-_Dwalin.jpg"
 infobox:
-  - label: "Location"
-    value: "Thorin's Halls; Lonely Mountain"
-  - label: "Affiliation"
-    value: "Thorin and Company"
-  - label: "Language"
-    value: "Khuzdul and Westron"
-  - label: "Birth"
-    value: "T.A. 2772"
-  - label: "Death"
-    value: "Fo.A. 91 (aged 340);"
-  - label: "Notable for"
-    value: "Quest of Erebor"
-  - label: "House"
-    value: "House of Durin"
-  - label: "Parentage"
-    value: "Fundin"
-  - label: "Siblings"
-    value: "Balin"
-  - label: "Gender"
-    value: "Male"
-  - label: "Hair colour"
-    value: "Blue Beard"
-  - label: "Eye colour"
-    value: "Bright eyes"
-  - label: "Clothing"
-    value: "Dark-green hood; Dark-green cloak; Golden belt"
-  - label: "Weaponry"
-    value: "Axe(s)"
-  - label: "Gallery"
-    value: "Images of Dwalin"
----
-
-<table class="tg-infobox floatright"><tbody><tr><td colspan="2" class="tg-infobox-image"><figure class="mw-halign-center" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/Tony_Foti_-_Dwalin.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/0/0f/Tony_Foti_-_Dwalin.jpg/320px-Tony_Foti_-_Dwalin.jpg" decoding="async" loading="lazy" width="320" height="287" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/0f/Tony_Foti_-_Dwalin.jpg/480px-Tony_Foti_-_Dwalin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/0f/Tony_Foti_-_Dwalin.jpg/640px-Tony_Foti_-_Dwalin.jpg 2x" data-file-width="723" data-file-height="648"/></a><figcaption>&#34;Dwalin&#34; by <a href="../../category/I/Images_by_Tony_Foti.md" title="Category:Images by Tony Foti">Tony Foti</a></figcaption></figure></td></tr><tr><td colspan="2" class="tg-infobox-subtitle"><a href="Dwarves.md" title="Dwarves">Dwarf</a></td></tr><tr><th colspan="2" class="tg-infobox-title"><span>Dwalin</span></th></tr><tr><th colspan="2" class="tg-infobox-header"><span>Biographical Information</span></th></tr><tr><th scope="row" class="tg-infobox-label">Location</th><td class="tg-infobox-data"><a class="mw-redirect" href="../T/Thorin&#39;s_Halls.md" title="Thorin&#39;s Halls">Thorin&#39;s Halls</a><br/><a href="../L/Lonely_Mountain.md" title="Lonely Mountain">Lonely Mountain</a></td></tr><tr><th scope="row" class="tg-infobox-label">Affiliation</th><td class="tg-infobox-data"><a href="../T/Thorin_and_Company.md" title="Thorin and Company">Thorin and Company</a></td></tr><tr><th scope="row" class="tg-infobox-label">Language</th><td class="tg-infobox-data"><a href="../K/Khuzdul.md" title="Khuzdul">Khuzdul</a> and <a href="../W/Westron.md" title="Westron">Westron</a></td></tr><tr><th scope="row" class="tg-infobox-label">Birth</th><td class="tg-infobox-data"><a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_2772.md" title="Third Age 2772">2772</a></td></tr><tr><th scope="row" class="tg-infobox-label">Death</th><td class="tg-infobox-data"><a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_91.md" title="Fourth Age 91">91</a> (aged 340)<br/></td></tr><tr><th scope="row" class="tg-infobox-label">Notable for</th><td class="tg-infobox-data"><a href="../Q/Quest_of_Erebor.md" title="Quest of Erebor">Quest of Erebor</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Family</span></th></tr><tr><th scope="row" class="tg-infobox-label">House</th><td class="tg-infobox-data"><a href="../H/House_of_Durin.md" title="House of Durin">House of Durin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Parentage</th><td class="tg-infobox-data"><a href="../F/Fundin.md" title="Fundin">Fundin</a></td></tr><tr><th scope="row" class="tg-infobox-label">Siblings</th><td class="tg-infobox-data"><a href="../B/Balin.md" title="Balin">Balin</a></td></tr><tr><th colspan="2" class="tg-infobox-header"><span>Physical Description</span></th></tr><tr><th scope="row" class="tg-infobox-label">Gender</th><td class="tg-infobox-data">Male<sup id="cite_ref-Party_1-0" class="reference"><a href="#cite_note-Party-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Hair colour</th><td class="tg-infobox-data">Blue Beard<sup id="cite_ref-Party_1-1" class="reference"><a href="#cite_note-Party-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Eye colour</th><td class="tg-infobox-data">Bright eyes<sup id="cite_ref-Party_1-2" class="reference"><a href="#cite_note-Party-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Clothing</th><td class="tg-infobox-data">Dark-green hood<sup id="cite_ref-Party_1-3" class="reference"><a href="#cite_note-Party-1">[1]</a></sup><br/>Dark-green cloak<sup id="cite_ref-Mutton_2-0" class="reference"><a href="#cite_note-Mutton-2">[2]</a></sup><br/>Golden belt<sup id="cite_ref-Party_1-4" class="reference"><a href="#cite_note-Party-1">[1]</a></sup></td></tr><tr><th scope="row" class="tg-infobox-label">Weaponry</th><td class="tg-infobox-data"><a href="../A/Axes.md" title="Axes">Axe(s)</a></td></tr><tr><th scope="row" class="tg-infobox-label">Gallery</th><td class="tg-infobox-data"><a href="../../category/I/Images_of_Dwalin.md" title="Category:Images of Dwalin">Images of Dwalin</a></td></tr></tbody></table>
-
-<div class="tg-quote-container"><div class="tg-section-divider"><span>”</span></div><blockquote class="tg-quote noexcerpt">
-<p>It was a dwarf with a blue beard tucked into a golden belt, and very bright eyes under his dark-green hood. As soon a the door was opened, he pushed inside, just as if he had been expected. He hung his hooded cloak on the nearest peg, and &#34;Dwalin at your service!&#34; he said with a low bow.
-</p>
-<p class="tg-quote-footer"><cite><i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/An_Unexpected_Party.md" title="An Unexpected Party">An Unexpected Party</a>&#34;</cite></p>
-</blockquote><div class="tg-section-divider"></div></div>
-
-**Dwalin** was a [Dwarf](Dwarves.md) of the [House of Durin](../H/House_of_Durin.md). He was the son of [Fundin](../F/Fundin.md) and younger brother of [Balin](../B/Balin.md). Alongside Balin, Dwalin embarked on two expeditions to reclaim his people's lost homeland, the [Lonely Mountain](../L/Lonely_Mountain.md), from the dragon [Smaug](../S/Smaug.md); first a failed one, led by King [Thráin](../T/Thráin.md), then a successful one, where he was a member of [Thorin and Company](../T/Thorin_and_Company.md). Dwalin survived the adventure and the subsequent [Battle of Five Armies](../B/Battle_of_Five_Armies.md), and lived in wealth and splendour in the Lonely Mountain well into the [Fourth Age](../F/Fourth_Age.md).
-
-## History {#History}
-
-### Early history {#Early_history}
-
-Two years before Dwalin was born, in [T.A.](../T/Third_Age.md) [2770](../T/Third_Age_2770.md), the dragon Smaug attacked the kingdom of Erebor,<sup id="cite_ref-TA_3-0" class="reference"><a href="#cite_note-TA-3">[3]</a></sup> and destroyed the settlement and the nearby city of [Dale](Dale.md), taking the gold of the mountain as his own. In the aftermath of destruction, King [Thrór](../T/Thrór.md) and a small group of his surviving kinsmen headed south while other [Dwarves of Erebor](Dwarves_of_Erebor.md) escaped to the [Iron Hills](../I/Iron_Hills.md).<sup id="cite_ref-Durin_4-0" class="reference"><a href="#cite_note-Durin-4">[4]</a></sup> Because of this, Dwalin was born in exile, possibly in [Dunland](Dunland.md) to [Fundin](../F/Fundin.md) in [T.A.](../T/Third_Age.md) [2772](../T/Third_Age_2772.md) nine years after his brother, Balin.
-
-### War of the Dwarves and Orcs {#War_of_the_Dwarves_and_Orcs}
-
-After years of living in Dunland, a despondent Thrór made a journey to Moria, where an orc cheiftan, [Azog](../A/Azog.md), slaughtered him. In retaliation, [Thráin II](../T/Thráin_II.md), now King of Durin's Folk, waged war. A 27-year-old Dwalin participated in the [Battle of Azanulbizar](../B/Battle_of_Azanulbizar.md), where, amid battle, Fundin and several other kinsman were slain. Despite this, the war was won. After the victory, Thráin was counselled by [Dáin Ironfoot](Dáin_Ironfoot.md) not to enter [Khazad-Dûm](../M/Moria.md), so, Thráin and his son [Thorin Oakenshield](../T/Thorin.md) settled in the [Ered Luin](../B/Blue_Mountains.md).<sup id="cite_ref-Line_5-0" class="reference"><a href="#cite_note-Line-5">[5]</a></sup> At some point, Dwalin and Balin joined Thráin in the Blue Mountains, along with the other survivors of the war.
-
-<h3><span id="King_Thr.C3.A1in.27s_expedition"></span><span class="mw-headline" id="King_Thráin&#39;s_expedition">King Thráin&#39;s expedition</span></h3>
-
-In [T.A.](../T/Third_Age.md) [2841](../T/Third_Age_2841.md), Dwalin, Balin and a few other dwarves accompanied Thráin when he left the Ered Luin to reclaim his lost homeland, Erebor. The small party was dogged by the emissaries of the dark lord, [Sauron](../S/Sauron.md), because Thráin carried one of the seven dwarven rings of power. In [T.A.](../T/Third_Age.md) [2845](../T/Third_Age_2845.md), Thráin and the rest of the company were separated by a black rain in the eaves of the dark forest, [Mirkwood](../M/Mirkwood.md). Unbeknonwst to Dwalin and the company, Thráin had been captured by Sauron. After a fruitless search for their leader the Dwarves gave up and returned to inform Thorin of the mision's failure, who became the new King of Durin's Folk.<sup id="cite_ref-Durin_4-1" class="reference"><a href="#cite_note-Durin-4">[4]</a></sup>
-
-### Quest for Erebor {#Quest_for_Erebor}
-
-<figure class="mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/A/Adlpictures_-_Dwalin.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/1/11/Adlpictures_-_Dwalin.jpg/200px-Adlpictures_-_Dwalin.jpg" decoding="async" loading="lazy" width="200" height="283" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/1/11/Adlpictures_-_Dwalin.jpg/300px-Adlpictures_-_Dwalin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/1/11/Adlpictures_-_Dwalin.jpg/400px-Adlpictures_-_Dwalin.jpg 2x" data-file-width="900" data-file-height="1273"/></a><figcaption><i>Dwalin</i> by Adlpictures</figcaption></figure>
-
-A century later, in [T.A.](../T/Third_Age.md) [2941](../T/Third_Age_2941.md), Dwalin and Balin joined Thorin's expedition to reclaim the Lonely Mountain. Per the instructions of the wizard, [Gandalf](../G/Gandalf.md), they were invited to a [smial](../S/Smial.md) named [Bag End](../B/Bag_End.md), which is located in the [the Shire](../T/The_Shire.md), to form their plan. Dwalin was the first dwarf to arrive, alone, when the unexpected party began at the hobbit, which was owned by [Bilbo Baggins](../B/Bilbo_Baggins.md). He was wearing a dark-green hood and walked in as if expected and hung his hood on one of Bilbo's pegs. A greatly surprised hobbit invited Dwalin to tea. Soon, Balin arrived and he and Dwalin sat talking while Bilbo kept answering the door for the arrival of more and more Dwarves. Later, when Bilbo griped aloud in his kitchen about the lack of help in setting out refreshments, Dwalin and Balin were the first dwarves to lend a hand. Later still, when Thorin called for music, Dwalin and Balin said that they forgot their instruments on the porch and are sent by Thorin to bring his instrument as well. When they returned; Dwalin and Balin brought viols as large as themselves and Thorin's harp.<sup id="cite_ref-Party_1-5" class="reference"><a href="#cite_note-Party-1">[1]</a></sup>
-
-The next day, the company met at the [Green Dragon](../G/Green_Dragon~72852.md) Inn. When Bilbo told the company that he had forgotten to bring his hat or his pocket-handkerchief, Dwalin gave him his spare dark-green hood and cloak to keep in place of a hat, but told him that he would "*have to manage without pocket-handkerchiefs, and a good many other things before the journey's end*". Soon afterward, Gandalf arrived and brought several of Bilbo's assortments.
-
-In [Eriador](../E/Eriador.md), at the [Trollshaws](../T/Trollshaws.md), Dwalin along with the entire company were captured by [Trolls](../T/Trolls.md) after Bilbo went to explore a fire. The three trolls: [William](../W/William.md), [Bert](../B/Bert.md) and <a class="mw-redirect mw-disambig" href="../T/Tom.md" title="Tom">Tom</a> soon began to argue among themselves, and Gandalf managed to save them. Shortly afterward, the company located and looted the nearby troll cave.
-
-Later on, the company arrived at [Rivendell](../R/Rivendell.md) and stayed with the [half-elven](../H/Half-elven.md) lord [Elrond](../E/Elrond.md) for about 14 days with food and something for everyone. On one night Elrond disclosed the swords Thorin and Gandalf found in the troll-hoard as [Orcrist](../O/Orcrist.md) and [Glamdring](../G/Glamdring.md). Elrond also read the moon letters of the map of Thror, which read: *"Stand by the grey stone when the thrush knocks, and the setting sun with the last light of Durin's Day will shine upon the key-hole.*"
-
-After seeking refuge from a storm in a cave which was, unbeknownst to them the [Front Porch](../F/Front_Porch.md) of [Goblin-town](../G/Goblin-town.md), they were captured by [Goblins](../G/Goblins.md). They were saved by Gandalf, and Bilbo, fleeing after his encounter with [Gollum](../G/Gollum.md), also escaped. The company were then chased by [Wargs](../W/Wargs.md) and they rushed into the trees. Dwalin and Balin managed to swarm up a tall slender fir that had few branches for sitting, and they were later then saved by the [Eagles](../E/Eagles.md) of the [Great Eagle](../G/Great_Eagle.md).<sup id="cite_ref-6" class="reference"><a href="#cite_note-6">[6]</a></sup> The next day, when the company arrived at [Beorn](../B/Beorn.md)'s hall after the eagles left them on the [Carrock](../C/Carrock.md), Dwalin and Balin were the third pair of Dwarves to appear during Gandalf's story, trying to intrigue the skin-changer. They were later served well in dinner and breakfast and were also given ponies to ride until they arrived at the forest of Mirkwood, the same place where Thráin was lost nearly 100 years before.<sup id="cite_ref-7" class="reference"><a href="#cite_note-7">[7]</a></sup>
-
-At the [Enchanted River](../E/Enchanted_River.md) in Mirkwood, Dwalin was in the last boatload to cross with [Bombur](../B/Bombur.md). He exited the boat just before a deer charged down the path and caused Bombur to fall in the water, which put him in an enchanted sleep for six days, and when he woke up, he had forgotten the whole journey. Later, after the Dwarves had been captured by the [spiders](../S/Spiders.md) and rescued by Bilbo, it was Dwalin who first realised that Thorin was missing,<sup id="cite_ref-Flies_8-0" class="reference"><a href="#cite_note-Flies-8">[8]</a></sup> for at that point, though unknown to the Dwarves, Thorin had been captured by the Wood-Elves.
-
-At the opening of the barrels after the escape from the halls of the [Elvenking](../T/Thranduil.md), Dwalin and Balin were two of the most unhappy Dwarves and did nothing to help pull out other Dwarves as they arrived in [Lake-town](../L/Lake-town.md), where they were greeted extremely fondly.<sup id="cite_ref-9" class="reference"><a href="#cite_note-9">[9]</a></sup> Afterwards, though the [Master of Lake-town](../M/Master_of_Lake-town.md) didn't believe that Thorin was truly the [King under the Mountain](../K/King_under_the_Mountain.md), they left for the mountain. When the last week of autumn arrived it was Dwalin who complained the most about Bilbo's inactivity. He felt that Bilbo, with his "invisible ring", ought to go through the [Front Gate](../F/Front_Gate.md) of Erebor and spy things out.<sup id="cite_ref-10" class="reference"><a href="#cite_note-10">[10]</a></sup>
-
-After [Smaug](../S/Smaug.md) went to destroy Lake-town, the dwarves entered and Thorin's search for the [Arkenstone](../A/Arkenstone.md) began. Dwalin later fought in and survived the [Battle of Five Armies](../B/Battle_of_Five_Armies.md) along with several others from the company (all but Thorin and Fíli and Kíli). Afterwards he received his fourteenth share and chose to live in Erebor under the rule of Thorin's cousin and new king after his death, [Dáin II](Dáin_II.md).<sup id="cite_ref-11" class="reference"><a href="#cite_note-11">[11]</a></sup>
-
-### Later life {#Later_life}
-
-Dwalin lived in great wealth in Erebor after the Battle of the Five Armies. In [T.A.](../T/Third_Age.md) [2989](../T/Third_Age_2989.md), his brother Balin set out on a quest to reclaim [Moria](../M/Moria.md) though Dáin was against it. He set out with others (such as [Óin](../_/Óin.md) and [Ori](../O/Ori.md)). For about 5 years messages came from Moria and it seemed good, until suddenly news stopped (though unknown to him, the colony was destroyed by [Orcs](../O/Orcs.md)).
-
-As Bilbo packed some oddments in [T.A.](../T/Third_Age.md) [3001](../T/Third_Age_3001.md) before departing the Shire, Bilbo brought Dwalin's green hood he had given him, though the colour had worn out. Dwalin was one of seven of the ten Dwarves of Thorin's company who were still living in Erebor when [Frodo Baggins](../F/Frodo_Baggins.md) came to [Rivendell](../R/Rivendell.md), as reported by [Glóin](../G/Glóin.md) before the [Council of Elrond](../C/Council_of_Elrond.md).<sup id="cite_ref-12" class="reference"><a href="#cite_note-12">[12]</a></sup> It is possible that he fought in the [Battle of Dale](../B/Battle_of_Dale.md) against Sauron's forces, the [Easterlings](../E/Easterlings.md), under King Dáin (though the king was slain). Dwalin lived until [Fo.A.](../F/Fourth_Age.md) [91](../F/Fourth_Age_91.md), passing at the age of 340,<sup id="cite_ref-Line_5-1" class="reference"><a href="#cite_note-Line-5">[5]</a></sup>
-
-## Etymology {#Etymology}
-
-In [Norse mythology](../N/Norse_mythology.md), *Dvalinn* is a chief Dwarf.<sup id="cite_ref-13" class="reference"><a href="#cite_note-13">[13]</a></sup> The origin of the name is uncertain; suggested etymologies are "one lying in a trance",<sup id="cite_ref-14" class="reference"><a href="#cite_note-14">[14]</a></sup> "numb" and "dawdler".<sup id="cite_ref-15" class="reference"><a href="#cite_note-15">[15]</a></sup> Both words, *dvalen* ("to sleep") *dvelja* ("to delay") derive from the same root.<sup id="cite_ref-16" class="reference"><a href="#cite_note-16">[16]</a></sup>
-
-## Genealogy {#Genealogy}
-
-<div class="tg-familytree"><table class="citizen-overflow" cellspacing="0" cellpadding="0" border="0" align="center" style="">
-<tbody><tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../N/Náin_II.md" title="Náin II">Náin II</a><br/><i><small><a href="../T/Third_Age_2338.md" title="Third Age 2338">2338</a> - <a href="../T/Third_Age_2585.md" title="Third Age 2585">2585</a></small></i></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="Dáin_I.md" title="Dáin I">Dáin I</a><br/><small><i><a href="../T/Third_Age_2440.md" title="Third Age 2440">2440</a> - <a href="../T/Third_Age_2589.md" title="Third Age 2589">2589</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Borin.md" title="Borin">Borin</a><br/><i><small><a href="../T/Third_Age_2450.md" title="Third Age 2450">2450</a> - <a href="../T/Third_Age_2711.md" title="Third Age 2711">2711</a></small></i></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../T/Thrór.md" title="Thrór">Thrór</a><br/><small><i><a href="../T/Third_Age_2542.md" title="Third Age 2542">2542</a> - <a href="../T/Third_Age_2790.md" title="Third Age 2790">2790</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Farin.md" title="Farin">Farin</a><br/><small><i><a href="../T/Third_Age_2560.md" title="Third Age 2560">2560</a> - <a href="../T/Third_Age_2803.md" title="Third Age 2803">2803</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../T/Thráin.md" title="Thráin">Thráin II</a><br/><small><i><a href="../T/Third_Age_2644.md" title="Third Age 2644">2644</a> - <a href="../T/Third_Age_2850.md" title="Third Age 2850">2850</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../F/Fundin.md" title="Fundin">Fundin</a><br/><small><i><a href="../T/Third_Age_2662.md" title="Third Age 2662">2662</a> - <a href="../T/Third_Age_2799.md" title="Third Age 2799">2799</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Gróin.md" title="Gróin">Gróin</a><br/><small><i><a href="../T/Third_Age_2671.md" title="Third Age 2671">2671</a> - <a href="../T/Third_Age_2923.md" title="Third Age 2923">2923</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td colspan="2" class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--bottom"><div style="width: 1em; height: 1em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td><td><div style="width: 1em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td colspan="2"><div style="width: 2em; height: 1em;"></div></td><td class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 1em;"></div></td></tr>
-<tr align="center"><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../T/Thorin.md" title="Thorin">Thorin</a><br/><small><i><a href="../T/Third_Age_2746.md" title="Third Age 2746">2746</a> - <a href="../T/Third_Age_2941.md" title="Third Age 2941">2941</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../B/Balin.md" title="Balin">Balin</a><br/><small><i><a href="../T/Third_Age_2763.md" title="Third Age 2763">2763</a> - <a href="../T/Third_Age_2994.md" title="Third Age 2994">2994</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><b>DWALIN</b><br/><small><i><a href="../T/Third_Age_2772.md" title="Third Age 2772">2772</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_91.md" title="Fourth Age 91">91</a></i></small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../_/Óin.md" title="Óin">Óin</a><br/><small><i><a href="../T/Third_Age_2774.md" title="Third Age 2774">2774</a> - <a href="../T/Third_Age_2994.md" title="Third Age 2994">2994</a></i>†</small></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Glóin.md" title="Glóin">Glóin</a><br/><small><i><a href="../T/Third_Age_2783.md" title="Third Age 2783">2783</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_15.md" title="Fourth Age 15">15</a></i></small></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" class="tg-familytree-connector tg-familytree-connector--right"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2"><div style="width: 1em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"></td></tr><tr align="center"></tr>
-<tr align="center"><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td rowspan="2" colspan="2"><div style="width: 2em; height: 2em;"></div></td><td class="tg-familytree-member" colspan="6" rowspan="2" style=""><a href="../G/Gimli.md" title="Gimli">Gimli</a><br/><small><i><a href="../T/Third_Age_2879.md" title="Third Age 2879">2879</a> - <a href="../F/Fourth_Age.md" title="Fourth Age">Fo.A.</a> <a href="../F/Fourth_Age_120.md" title="Fourth Age 120">120</a>+</i></small></td></tr><tr align="center"></tr>
-</tbody></table></div>
-
-## Other versions of the legendarium {#Other_versions_of_the_legendarium}
+  affiliation: "[[Thorin and Company]]"
+  birth: "{{TA|2772}}"
+  caption: "\"Dwalin\" by [[:Category:Images by Tony Foti|Tony Foti]]"
+  clothing: "Dark-green hood<ref name=\"Party\"/><br/>Dark-green cloak<ref name = \"Mutton\">{{H|Mutton}}</ref><br>Golden belt<ref name=\"Party\"/>"
+  death: "{{FoA|91}} (aged 340)"
+  eyes: "Bright eyes<ref name=\"Party\"/>"
+  gender: "Male<ref name=\"Party\">{{H|Party}}</ref>"
+  hair: "Blue Beard<ref name=\"Party\"/>"
+  house: "[[House of Durin]]"
+  image: "Tony Foti - Dwalin.jpg"
+  language: "[[Khuzdul]] and [[Westron]]"
+  location: "[[Thorin's Halls]]<br/>[[Lonely Mountain]]"
+  name: "Dwalin"
+  notablefor: "[[Quest of Erebor]]"
+  parentage: "[[Fundin]]"
+  people: "[[Dwarves|Dwarf]]"
+  siblings: "[[Balin]]"
+  weapons: "[[Axes|Axe(s)]]"
 
-In the early version of *[The Hobbit](../T/The_Hobbit.md)*, it was Dwalin rather than Balin who spotted the Trolls' fire in the woods (and it was stated that Dwalin was always the Dwarves' look-out).<sup id="cite_ref-17" class="reference"><a href="#cite_note-17">[17]</a></sup> This contradicted the fact that Balin was the Dwarf who was looking for Bilbo at the inn at the start of the adventure<sup id="cite_ref-18" class="reference"><a href="#cite_note-18">[18]</a></sup> and Tolkien eventually made Balin the permanent look-out. However, Dwalin remained the first Dwarf to arrive at Bag End<sup id="cite_ref-Party_1-6" class="reference"><a href="#cite_note-Party-1">[1]</a></sup> (what would be expected of the Company's look-out). Dwalin was also the first to notice that Thorin was missing after the battle with the spiders,<sup id="cite_ref-Flies_8-1" class="reference"><a href="#cite_note-Flies-8">[8]</a></sup> a testament to his observational abilities.
+{{short description|Member of Thorin's Company}}
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+> Reference: {{H|Party}}
 
-<ul class="gallery mw-gallery-traditional">
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(1977_film)_-_Dwalin.jpg.md" title="Dwalin in The Hobbit (1977 film)"><img alt="Dwalin in The Hobbit (1977 film)" src="https://tolkiengateway.net/w/images/9/93/The_Hobbit_%281977_film%29_-_Dwalin.jpg" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" data-file-width="200" data-file-height="150"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <a href="../T/The_Hobbit_(1977_film).md" title="The Hobbit (1977 film)"><i>The Hobbit</i> (1977 film)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/D/David_T._Wenzel_-_Dwalin.jpeg.md" title="Dwalin in The Hobbit (comic book)"><img alt="Dwalin in The Hobbit (comic book)" src="https://tolkiengateway.net/w/images/thumb/0/09/David_T._Wenzel_-_Dwalin.jpeg/87px-David_T._Wenzel_-_Dwalin.jpeg" decoding="async" loading="lazy" width="87" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/09/David_T._Wenzel_-_Dwalin.jpeg/131px-David_T._Wenzel_-_Dwalin.jpeg 1.5x, https://tolkiengateway.net/w/images/thumb/0/09/David_T._Wenzel_-_Dwalin.jpeg/174px-David_T._Wenzel_-_Dwalin.jpeg 2x" data-file-width="301" data-file-height="518"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <a href="../T/The_Hobbit_(comic_book).md" title="The Hobbit (comic book)"><i>The Hobbit</i> (comic book)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/A/Angelo_Montanini_-_Dwalin.jpg.md" title="Dwalin in Middle-earth Collectible Card Game"><img alt="Dwalin in Middle-earth Collectible Card Game" src="https://tolkiengateway.net/w/images/thumb/a/ad/Angelo_Montanini_-_Dwalin.jpg/179px-Angelo_Montanini_-_Dwalin.jpg" decoding="async" loading="lazy" width="179" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/a/ad/Angelo_Montanini_-_Dwalin.jpg/269px-Angelo_Montanini_-_Dwalin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/a/ad/Angelo_Montanini_-_Dwalin.jpg/358px-Angelo_Montanini_-_Dwalin.jpg 2x" data-file-width="665" data-file-height="557"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <i><a href="../M/Middle-earth_Collectible_Card_Game.md" title="Middle-earth Collectible Card Game">Middle-earth Collectible Card Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(2003)_Dwalin.JPG.md" title="Dwalin in The Hobbit (2003 video game)"><img alt="Dwalin in The Hobbit (2003 video game)" src="https://tolkiengateway.net/w/images/thumb/6/63/The_Hobbit_%282003%29_Dwalin.JPG/200px-The_Hobbit_%282003%29_Dwalin.JPG" decoding="async" loading="lazy" width="200" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/6/63/The_Hobbit_%282003%29_Dwalin.JPG/300px-The_Hobbit_%282003%29_Dwalin.JPG 1.5x, https://tolkiengateway.net/w/images/thumb/6/63/The_Hobbit_%282003%29_Dwalin.JPG/400px-The_Hobbit_%282003%29_Dwalin.JPG 2x" data-file-width="640" data-file-height="480"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <a href="../T/The_Hobbit_(2003_video_game).md" title="The Hobbit (2003 video game)"><i>The Hobbit</i> (2003 video game)</a>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Dwalin.jpg.md" title="Dwalin in The Lord of the Rings Online"><img alt="Dwalin in The Lord of the Rings Online" src="https://tolkiengateway.net/w/images/thumb/5/53/The_Lord_of_the_Rings_Online_-_Dwalin.jpg/88px-The_Lord_of_the_Rings_Online_-_Dwalin.jpg" decoding="async" loading="lazy" width="88" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/5/53/The_Lord_of_the_Rings_Online_-_Dwalin.jpg/132px-The_Lord_of_the_Rings_Online_-_Dwalin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/5/53/The_Lord_of_the_Rings_Online_-_Dwalin.jpg/176px-The_Lord_of_the_Rings_Online_-_Dwalin.jpg 2x" data-file-width="600" data-file-height="1020"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/Tony_Foti_-_Dwalin.jpg.md" title="Dwalin in The Lord of the Rings: The Card Game"><img alt="Dwalin in The Lord of the Rings: The Card Game" src="https://tolkiengateway.net/w/images/thumb/0/0f/Tony_Foti_-_Dwalin.jpg/167px-Tony_Foti_-_Dwalin.jpg" decoding="async" loading="lazy" width="167" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/0f/Tony_Foti_-_Dwalin.jpg/251px-Tony_Foti_-_Dwalin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/0f/Tony_Foti_-_Dwalin.jpg/335px-Tony_Foti_-_Dwalin.jpg 2x" data-file-width="723" data-file-height="648"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <i><a href="../T/The_Lord_of_the_Rings%253A_The_Card_Game.md" title="The Lord of the Rings: The Card Game">The Lord of the Rings: The Card Game</a></i>
-</p>
-			</div>
-		</li>
-		<li class="gallerybox" style="width: 235px">
-			<div class="thumb" style="width: 230px; height: 180px;"><span typeof="mw:File"><a class="mw-file-description" href="../../file/T/The_Hobbit_(film_series)_-_Dwalin.jpg.md" title="Dwalin in The Hobbit (film series)"><img alt="Dwalin in The Hobbit (film series)" src="https://tolkiengateway.net/w/images/thumb/9/94/The_Hobbit_%28film_series%29_-_Dwalin.jpg/102px-The_Hobbit_%28film_series%29_-_Dwalin.jpg" decoding="async" loading="lazy" width="102" height="150" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/9/94/The_Hobbit_%28film_series%29_-_Dwalin.jpg/154px-The_Hobbit_%28film_series%29_-_Dwalin.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/9/94/The_Hobbit_%28film_series%29_-_Dwalin.jpg/205px-The_Hobbit_%28film_series%29_-_Dwalin.jpg 2x" data-file-width="1313" data-file-height="1920"/></a></span></div>
-			<div class="gallerytext">
-<p>Dwalin in <a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> (film series)</a>
-</p>
-			</div>
-		</li>
-</ul>
-
-### Films {#Films}
-
-<b>1967: <a href="../T/The_Hobbit_(1967_film).md" title="The Hobbit (1967 film)"><i>The Hobbit</i> (1967 film)</a>:</b>
-
-<dl><dd>Dwalin is omitted. <a href="../T/Thorin.md" title="Thorin">Thorin Oakenshield</a> only travels with an unnamed guard and the princess of Dale.<sup id="cite_ref-Deitch_19-0" class="reference"><a href="#cite_note-Deitch-19">[19]</a></sup></dd></dl>
-
-<b>1977: <a href="../T/The_Hobbit_(1977_film).md" title="The Hobbit (1977 film)"><i>The Hobbit</i> (1977 film)</a>:</b>
-
-<dl><dd>Dwalin does not have a blue beard, but a white one with a long nose and a green hood (looking as Balin, though he wears a red hood and glasses). He speaks only one line on his own (by <a href="../P/Paul_Frees.md" title="Paul Frees">Paul Frees</a>), when the Dwarves are in front of the <a href="../B/Back_Door.md" title="Back Door">Back Door</a> saying&#34; &#34;Well, what now?&#34;; otherwise, he only speaks in unison with the rest of the Company though it is unknown whether he survived the Battle of the Five Armies, as seven dwarves passed away during the battle.</dd></dl>
-
-<b>2012-14: <a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> (film series)</a>:</b>
-
-<dl><dd>Dwalin is played by <a href="../G/Graham_McTavish.md" title="Graham McTavish">Graham McTavish</a>.<sup id="cite_ref-PJCasting_20-0" class="reference"><a href="#cite_note-PJCasting-20">[20]</a></sup> A description of Dwalin in <i>The Hobbit</i> films was released by the studio:</dd></dl>
-
-<dl><dd><blockquote class="tg-quote noexcerpt"></blockquote></dd></dl>
-
-Renowned as a great Warrior, Dwalin speaks his mind plainly and is not one to suffer fools lightly. Fiercely loyal, he is Thorin Oakenshield’s staunchest supporter with an unshakeable belief in his friend’s leadership. A powerful and bruising fighter, Dwalin has a natural tendency to distrust anyone who is not a Dwarf and is particularly suspicious of Elves. Proud, brave and one of the tallest of the Dwarves, Dwalin will bow to none but those who have earned his respect.
-
-<p class="tg-quote-footer"><cite><a href="../W/Warner_Bros..md" title="Warner Bros.">Warner Bros.</a><sup id="cite_ref-HobbitApp_21-0" class="reference"><a href="#cite_note-HobbitApp-21">[21]</a></sup></cite></p>
-
-### Radio series {#Radio_series}
-
-<b>1968: <a href="../T/The_Hobbit_(1968_radio_series).md" title="The Hobbit (1968 radio series)"><i>The Hobbit</i> (1968 radio series)</a>:</b>
-
-<dl><dd><a href="../L/Lockwood_West.md" title="Lockwood West">Lockwood West</a> plays the role of Dwalin.</dd></dl>
-
-<b>1979: <i>The Hobbit</i> (<a href="../J/Jackanory.md" title="Jackanory">Jackanory</a> series):</b>
-
-<dl><dd>No actor is specified for the role of Dwalin. Dwalin takes Balin&#39;s place as spokesmen for the Dwarves when they are brought before Thranduil.</dd></dl>
-
-<b>1980: <a href="Der_Hobbit_(1980_German_radio_series).md" title="Der Hobbit (1980 German radio series)"><i>Der Hobbit</i> (1980 German radio series)</a>:</b>
-
-<dl><dd>Dwalin is played by Friedrich W. Bauschulle.</dd></dl>
-
-<b>1989: <a href="../H/Hobit_(1989_Slovak_radio_series).md" title="Hobit (1989 Slovak radio series)"><i>Hobit</i> (1989 Slovak radio series)</a>:</b>
-
-<dl><dd>Dwalin is present, but no actor is specified for the role of Dwalin.</dd></dl>
-
-### Games {#Games}
-
-<b>1982: <a href="../T/The_Hobbit_(1982_video_game).md" title="The Hobbit (1982 video game)"><i>The Hobbit</i> (1982 video game)</a>:</b>
-
-<dl><dd>Dwalin is omitted; Thorin is the only companion of the player, <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a>.<sup id="cite_ref-22" class="reference"><a href="#cite_note-22">[22]</a></sup></dd></dl>
-
-<b>2003: <a href="../T/The_Hobbit_(2003_video_game).md" title="The Hobbit (2003 video game)"><i>The Hobbit</i> (2003 video game)</a>:</b>
-
-<dl><dd>Dwalin is a blue-bearded Dwarf, who is not seen in the game (other than cut-scenes) until <a href="../L/Lake-town.md" title="Lake-town">Lake-town</a>.</dd></dl>
-
-<b>2007: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
-
-<dl><dd>In <a href="../T/Third_Age.md" title="Third Age">T.A.</a> <a href="../T/Third_Age_3016.md" title="Third Age 3016">3016</a>, during the default introduction for new Dwarf and Elf player characters, Dwalin leads a party of dwarves from the <a href="../L/Lonely_Mountain.md" title="Lonely Mountain">Lonely Mountain</a> to <a class="mw-redirect" href="../T/Thorin&#39;s_Halls.md" title="Thorin&#39;s Halls">Thorin&#39;s Hall</a> to investigate why the Steward appointed by Thorin, Gormr Doursmith of the <a href="Dourhands.md" title="Dourhands">Dourhands</a>, has ceased sending tribute to <a class="mw-redirect" href="../E/Erebor.md" title="Erebor">Erebor</a>. After the Dourhands&#39; treachery is revealed and they are expelled, Dwalin becomes the new Steward of Thorin&#39;s Hall and maintains this position through the <a href="../W/War_of_the_Ring.md" title="War of the Ring">War of the Ring</a>.</dd></dl>
-
-<dl><dd>Following the <a class="mw-redirect" href="../S/Siege_of_Erebor.md" title="Siege of Erebor">Siege of Erebor</a>, Dwalin travels to Erebor to pay respect to the new king <a href="../T/Thorin_Stonehelm.md" title="Thorin Stonehelm">Thorin Stonehelm</a> and, along with the other surviving dwarves of the <a href="../T/Thorin_and_Company.md" title="Thorin and Company">Company</a>, visits the tomb of <a class="mw-redirect" href="../T/Thorin_Oakenshield.md" title="Thorin Oakenshield">Thorin Oakenshield</a>.</dd></dl>
-
-<b>2021: <i><a href="../T/The_Lord_of_the_Rings%253A_Rise_to_War.md" title="The Lord of the Rings: Rise to War">The Lord of the Rings: Rise to War</a></i>:</b>
-
-<dl><dd>If the player chooses the Erebor faction at the start of the game, Dwalin will be received as part of the game&#39;s tutorial.</dd></dl>
-
-<span></span>
-
-## References {#References}
-
-<div class="mw-references-wrap mw-references-columns"><ol class="references">
-<li id="cite_note-Party-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Party_1-0">1.0</a></sup> <sup><a href="#cite_ref-Party_1-1">1.1</a></sup> <sup><a href="#cite_ref-Party_1-2">1.2</a></sup> <sup><a href="#cite_ref-Party_1-3">1.3</a></sup> <sup><a href="#cite_ref-Party_1-4">1.4</a></sup> <sup><a href="#cite_ref-Party_1-5">1.5</a></sup> <sup><a href="#cite_ref-Party_1-6">1.6</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/An_Unexpected_Party.md" title="An Unexpected Party">An Unexpected Party</a>&#34;</span>
-</li>
-<li id="cite_note-Mutton-2"><span class="mw-cite-backlink"><a href="#cite_ref-Mutton_2-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../R/Roast_Mutton.md" title="Roast Mutton">Roast Mutton</a>&#34;</span>
-</li>
-<li id="cite_note-TA-3"><span class="mw-cite-backlink"><a href="#cite_ref-TA_3-0">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_B.md" title="Appendix B">Appendix B</a>, &#34;The Third Age&#34;</span>
-</li>
-<li id="cite_note-Durin-4"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Durin_4-0">4.0</a></sup> <sup><a href="#cite_ref-Durin_4-1">4.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;Durin&#39;s Folk&#34;</span>
-</li>
-<li id="cite_note-Line-5"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Line_5-0">5.0</a></sup> <sup><a href="#cite_ref-Line_5-1">5.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <a href="../A/Appendix_A.md" title="Appendix A">Appendix A</a>, &#34;Durin&#39;s Folk&#34;, The Line of the Dwarves of Erebor</span>
-</li>
-<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../O/Out_of_the_Frying-Pan_into_the_Fire.md" title="Out of the Frying-Pan into the Fire">Out of the Frying-Pan into the Fire</a>&#34;</span>
-</li>
-<li id="cite_note-7"><span class="mw-cite-backlink"><a href="#cite_ref-7">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../Q/Queer_Lodgings.md" title="Queer Lodgings">Queer Lodgings</a>&#34;</span>
-</li>
-<li id="cite_note-Flies-8"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Flies_8-0">8.0</a></sup> <sup><a href="#cite_ref-Flies_8-1">8.1</a></sup></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../F/Flies_and_Spiders.md" title="Flies and Spiders">Flies and Spiders</a>&#34;</span>
-</li>
-<li id="cite_note-9"><span class="mw-cite-backlink"><a href="#cite_ref-9">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../A/A_Warm_Welcome.md" title="A Warm Welcome">A Warm Welcome</a>&#34;</span>
-</li>
-<li id="cite_note-10"><span class="mw-cite-backlink"><a href="#cite_ref-10">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../O/On_the_Doorstep.md" title="On the Doorstep">On the Doorstep</a>&#34;</span>
-</li>
-<li id="cite_note-11"><span class="mw-cite-backlink"><a href="#cite_ref-11">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i>, &#34;<a href="../T/The_Return_Journey.md" title="The Return Journey">The Return Journey</a>&#34;</span>
-</li>
-<li id="cite_note-12"><span class="mw-cite-backlink"><a href="#cite_ref-12">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Fellowship_of_the_Ring.md" title="The Fellowship of the Ring">The Fellowship of the Ring</a></i>, &#34;<a href="../M/Many_Meetings.md" title="Many Meetings">Many Meetings</a>&#34;</span>
-</li>
-<li id="cite_note-13"><span class="mw-cite-backlink"><a href="#cite_ref-13">↑</a></span> <span class="reference-text">Snorri Sturlusson, <i>Prose Edda</i>, &#34;<a class="extiw" href="http://en.wikipedia.org/wiki/Skaldskaparmal" title="wikipedia:Skaldskaparmal">Skaldskaparmal</a>&#34;</span>
-</li>
-<li id="cite_note-14"><span class="mw-cite-backlink"><a href="#cite_ref-14">↑</a></span> <span class="reference-text"><a href="../R/Ruth_S._Noel.md" title="Ruth S. Noel">Ruth S. Noel</a>, <i><a href="../T/The_Languages_of_Tolkien&#39;s_Middle-earth.md" title="The Languages of Tolkien&#39;s Middle-earth">The Languages of Tolkien&#39;s Middle-earth</a></i>, p. 32</span>
-</li>
-<li id="cite_note-15"><span class="mw-cite-backlink"><a href="#cite_ref-15">↑</a></span> <span class="reference-text">Henry A. Bellows (ed.), <i>Völuspá</i>, &#34;<a class="external text" href="http://cybersamurai.net/Mythology/nordic_gods/LegendsSagas/Edda/PoeticEdda/Voluspo.htm" rel="noreferrer noopener" target="_blank">Poetic Edda</a>&#34;</span>
-</li>
-<li id="cite_note-16"><span class="mw-cite-backlink"><a href="#cite_ref-16">↑</a></span> <span class="reference-text">Chester Nathan Gould, &#34;Dwarf-Names: A Study in Old Icelandic Religion&#34;, published in <i>Publications of the Modern Language Association of America</i>, Vol 44 (1929), issue #4, pp. 939-967</span>
-</li>
-<li id="cite_note-17"><span class="mw-cite-backlink"><a href="#cite_ref-17">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../J/John_D._Rateliff.md" title="John D. Rateliff">John D. Rateliff</a> (ed.), “The Second Phase: Trolls,” in <i><a href="../T/The_History_of_The_Hobbit.md" title="The History of The Hobbit">The History of The Hobbit: Mr. Baggins</a></i> (2007), p. 91</span>
-</li>
-<li id="cite_note-18"><span class="mw-cite-backlink"><a href="#cite_ref-18">↑</a></span> <span class="reference-text">
-<a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../J/John_D._Rateliff.md" title="John D. Rateliff">John D. Rateliff</a> (ed.), “The Second Phase: Trolls,” in <i><a href="../T/The_History_of_The_Hobbit.md" title="The History of The Hobbit">The History of The Hobbit: Mr. Baggins</a></i> (2007), p. 89</span>
-</li>
-<li id="cite_note-Deitch-19"><span class="mw-cite-backlink"><a href="#cite_ref-Deitch_19-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-article"><a class="external text" href="http://www.youtube.com/watch?feature=player_detailpage&amp;v=UBnVL1Y2src" rel="noreferrer noopener" target="_blank">&#34;The Hobbit.mp4&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://www.youtube.com" rel="noreferrer noopener" target="_blank">YouTube</a></span>. <span class="cite-web-accessed">Retrieved 10 January 2012</span></cite></span>
-</li>
-<li id="cite_note-PJCasting-20"><span class="mw-cite-backlink"><a href="#cite_ref-PJCasting_20-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../P/Peter_Jackson.md" title="Peter Jackson">Peter Jackson</a> (20 March 2011)</span>. <span class="cite-web-article"><a class="external text" href="http://www.facebook.com/note.php?note_id=10150168211921558" rel="noreferrer noopener" target="_blank">&#34;Production begins in New Zealand on The Hobbit&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://www.facebook.com" rel="noreferrer noopener" target="_blank">Facebook</a></span>. <span class="cite-web-accessed">Retrieved 23 December 2011</span></cite></span>
-</li>
-<li id="cite_note-HobbitApp-21"><span class="mw-cite-backlink"><a href="#cite_ref-HobbitApp_21-0">↑</a></span> <span class="reference-text"><cite class="citation cite-web"><span class="cite-web-author"><a href="../W/Warner_Bros..md" title="Warner Bros.">Warner Bros.</a> (7 September 2012)</span>. <span class="cite-web-article"><a class="external text" href="http://itunes.apple.com/us/app/hobbit-movies/id545808528" rel="noreferrer noopener" target="_blank">&#34;Hobbit Movies&#34;</a></span>. <span class="cite-web-website"><a class="external text" href="http://itunes.apple.com/" rel="noreferrer noopener" target="_blank">Apple iPhone/iPad App</a></span>. <span class="cite-web-accessed">Retrieved 19 September 2012</span></cite></span>
-</li>
-<li id="cite_note-22"><span class="mw-cite-backlink"><a href="#cite_ref-22">↑</a></span> <span class="reference-text"><i><a class="external text" href="http://www.worldofspectrum.org/showmag.cgi?mag=ZXComputing/Issue8304/Pages/ZXComputing830400076.jpg" rel="noreferrer noopener" target="_blank">ZX Computing</a></i>, 8304 (April/May 1983), p. 76, accessed <a href="../_/24_April.md" title="24 April">April 24</a> <a href="../_/2011.md" title="2011">2011</a></span>
-</li>
-</ol></div>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background:var(--tg-color-surface-5)"><b>Members of <a href="../T/Thorin_and_Company.md" title="Thorin and Company">Thorin and Company</a></b>
-</th></tr>
-<tr>
-<td style="font-size: 90%" align="center"><a href="../T/Thorin.md" title="Thorin">Thorin</a> · <a href="../B/Balin.md" title="Balin">Balin</a> · <a class="mw-selflink selflink">Dwalin</a> · <a href="../F/Fíli.md" title="Fíli">Fíli</a> · <a href="../K/Kíli.md" title="Kíli">Kíli</a> · <a href="Dori.md" title="Dori">Dori</a> · <a href="../N/Nori.md" title="Nori">Nori</a> · <a href="../O/Ori.md" title="Ori">Ori</a> · <a href="../_/Óin.md" title="Óin">Óin</a> · <a href="../G/Glóin.md" title="Glóin">Glóin</a> · <a href="../B/Bifur.md" title="Bifur">Bifur</a> · <a href="../B/Bofur.md" title="Bofur">Bofur</a> · <a href="../B/Bombur.md" title="Bombur">Bombur</a> · <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> · <a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo Baggins</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of <a href="../T/Thorin_and_Company.md" title="Thorin and Company">Thorin and Company</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../B/Bag_End.md" title="Bag End">Bag End</a> · <a class="mw-redirect" href="../G/Green_Dragon~72852.md" title="Green Dragon">Green Dragon</a> · <a href="../T/The_Shire.md" title="The Shire">The Shire</a> · <a href="../L/Lone-lands.md" title="Lone-lands">Lone-lands</a> · <a href="../L/Last_Bridge.md" title="Last Bridge">Last Bridge</a> · <a href="../T/Trollshaws.md" title="Trollshaws">Trollshaws</a> · <a href="../T/Trolls&#39;_lair.md" title="Trolls&#39; lair">Trolls&#39; lair</a> · <a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../H/High_Pass.md" title="High Pass">High Pass</a> · <a href="../F/Front_Porch.md" title="Front Porch">Front Porch</a> · <a href="../G/Goblin-town.md" title="Goblin-town">Goblin-town</a> · <a href="../G/Goblin-gate.md" title="Goblin-gate">Goblin-gate</a> · <a href="../E/Eagle&#39;s_Eyrie.md" title="Eagle&#39;s Eyrie">Eagle&#39;s Eyrie</a> · <a href="../C/Carrock.md" title="Carrock">Carrock</a> · <a href="../B/Beorn&#39;s_Hall.md" title="Beorn&#39;s Hall">Beorn&#39;s Hall</a> · <a href="../R/Rhovanion.md" title="Rhovanion">Wilderland</a> · <a href="../F/Forest_Gate.md" title="Forest Gate">Forest Gate</a> · <a href="../E/Elf-path.md" title="Elf-path">Elf-path</a> · <a href="../M/Mirkwood.md" title="Mirkwood">Mirkwood</a> · <a href="../E/Elvenking&#39;s_Halls.md" title="Elvenking&#39;s Halls">Elvenking&#39;s Halls</a> · <a href="../F/Forest_River.md" title="Forest River">Forest River</a> · <a href="../L/Lake-town.md" title="Lake-town">Lake-town</a> · <a href="../L/Long_Lake.md" title="Long Lake">Long Lake</a> · <a href="../R/River_Running.md" title="River Running">River Running</a> · <a href="Desolation_of_the_Dragon.md" title="Desolation of the Dragon">Desolation of the Dragon</a> · <a href="../R/Ravenhill.md" title="Ravenhill">Ravenhill</a> · <a href="../B/Back_Door.md" title="Back Door">Back Door</a> · <a href="../L/Lonely_Mountain.md" title="Lonely Mountain">Lonely Mountain</a> · <a href="../G/Great_Hall_of_Thráin.md" title="Great Hall of Thráin">Great Hall of Thráin</a>
-</td></tr></tbody></table>
-
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th align="center" style="background:var(--tg-color-surface-5)" colspan="3"><b><a href="../T/The_Hobbit_(film_series).md" title="The Hobbit (film series)"><i>The Hobbit</i> film series</a></b>
-</th></tr>
-<tr>
-<td align="center" style="background:var(--tg-color-surface-4); font-size: 90%;" colspan="3">Source material: <i><a href="../T/The_Hobbit.md" title="The Hobbit">The Hobbit</a></i> · <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Films
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey.md" title="The Hobbit: An Unexpected Journey">An Unexpected Journey</a></i> (<a href="../T/The_Hobbit%253A_An_Unexpected_Journey_(extended_edition).md" title="The Hobbit: An Unexpected Journey (extended edition)">extended edition</a>)· <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug.md" title="The Hobbit: The Desolation of Smaug">The Desolation of Smaug</a></i> (<a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_(extended_edition).md" title="The Hobbit: The Desolation of Smaug (extended edition)">extended edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies.md" title="The Hobbit: The Battle of the Five Armies">The Battle of the Five Armies</a></i> (<a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_(extended_edition).md" title="The Hobbit: The Battle of the Five Armies (extended edition)">extended edition</a>)
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Music
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack">An Unexpected Journey</a></i> (<a href="../T/The_Hobbit%253A_An_Unexpected_Journey_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: An Unexpected Journey - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: The Desolation of Smaug - Original Motion Picture Soundtrack">The Desolation of Smaug</a></i> (<a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: The Desolation of Smaug - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack.md" title="The Hobbit: The Battle of the Five Armies - Original Motion Picture Soundtrack">The Battle of the Five Armies</a></i> (<a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies_-_Original_Motion_Picture_Soundtrack_-_Special_Edition.md" title="The Hobbit: The Battle of the Five Armies - Original Motion Picture Soundtrack - Special Edition">Special Edition</a>) · &#34;<a href="../S/Song_of_the_Lonely_Mountain.md" title="Song of the Lonely Mountain">Song of the Lonely Mountain</a>&#34; · &#34;<a href="../I/I_See_Fire.md" title="I See Fire">I See Fire</a>&#34; · &#34;<a href="../T/The_Last_Goodbye.md" title="The Last Goodbye">The Last Goodbye</a>&#34;
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;" rowspan="4">Tie-in books
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit_Trilogy_Location_Guidebook.md" title="The Hobbit Trilogy Location Guidebook">Location Guidebook</a></i> · <i><a href="../T/The_Hobbit_Motion_Picture_Trilogy_Location_Guide%253A_Hobbiton,_the_Lonely_Mountain_and_Beyond.md" title="The Hobbit Motion Picture Trilogy Location Guide: Hobbiton, the Lonely Mountain and Beyond">Location Guide: Hobbiton, the Lonely Mountain and Beyond</a></i> · <i><a href="../T/The_Hobbit_Sketchbook.md" title="The Hobbit Sketchbook">Sketchbook</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>An Unexpected Journey</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Official_Movie_Guide.md" title="The Hobbit: An Unexpected Journey: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Visual_Companion.md" title="The Hobbit: An Unexpected Journey: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_The_Movie_Storybook.md" title="The Hobbit: An Unexpected Journey: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Annual_2013.md" title="The Hobbit: An Unexpected Journey: Annual 2013">Annual 2013</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: An Unexpected Journey: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_Chronicles%253A_Creatures_&amp;_Characters.md" title="The Hobbit: An Unexpected Journey: Chronicles: Creatures &amp; Characters">Chronicles: Creatures &amp; Characters</a></i> · <i><a href="../T/The_Hobbit%253A_An_Unexpected_Journey%253A_The_World_of_Hobbits.md" title="The Hobbit: An Unexpected Journey: The World of Hobbits">The World of Hobbits</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Desolation of Smaug</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Official_Movie_Guide.md" title="The Hobbit: The Desolation of Smaug: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Visual_Companion.md" title="The Hobbit: The Desolation of Smaug: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_The_Movie_Storybook.md" title="The Hobbit: The Desolation of Smaug: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Annual_2014.md" title="The Hobbit: The Desolation of Smaug: Annual 2014">Annual 2014</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: The Desolation of Smaug: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Chronicles%253A_Cloaks_&amp;_Daggers.md" title="The Hobbit: The Desolation of Smaug: Chronicles: Cloaks &amp; Daggers">Chronicles: Cloaks &amp; Daggers</a></i> · <i><a href="../S/Smaug%253A_Unleashing_the_Dragon.md" title="Smaug: Unleashing the Dragon">Smaug: Unleashing the Dragon</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Activity_Book.md" title="The Hobbit: The Desolation of Smaug: Activity Book">Activity Book</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Sticker_Book.md" title="The Hobbit: The Desolation of Smaug: Sticker Book">Sticker Book</a></i> · <i><a href="../T/The_Hobbit%253A_The_Desolation_of_Smaug%253A_Ultimate_Sticker_Collection.md" title="The Hobbit: The Desolation of Smaug: Ultimate Sticker Collection">Ultimate Sticker Collection</a></i>
-</td></tr>
-<tr>
-<th align="right" style="font-size: 90%; background:var(--tg-color-surface-3); padding-left: 4px; padding-right: 4px;"><i>The Battle of the Five Armies</i>
-</th>
-<td style="font-size: 90%; padding-left: 4px;"><i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Official_Movie_Guide.md" title="The Hobbit: The Battle of the Five Armies: Official Movie Guide">Official Movie Guide</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Visual_Companion.md" title="The Hobbit: The Battle of the Five Armies: Visual Companion">Visual Companion</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_The_Movie_Storybook.md" title="The Hobbit: The Battle of the Five Armies: The Movie Storybook">Movie Storybook</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Annual_2015.md" title="The Hobbit: The Battle of the Five Armies: Annual 2015">Annual 2015</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Chronicles%253A_Art_&amp;_Design.md" title="The Hobbit: The Battle of the Five Armies: Chronicles: Art &amp; Design">Chronicles: Art &amp; Design</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Chronicles%253A_The_Art_of_War.md" title="The Hobbit: The Battle of the Five Armies: Chronicles: The Art of War">Chronicles: The Art of War</a></i> · <i><a href="../T/The_Hobbit%253A_The_Battle_of_the_Five_Armies%253A_Activity_Book.md" title="The Hobbit: The Battle of the Five Armies: Activity Book">Activity Book</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px; padding-left: 4px;">Video games
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><i><a href="../T/The_Hobbit%253A_Kingdoms_of_Middle-earth.md" title="The Hobbit: Kingdoms of Middle-earth">Kingdoms of Middle-earth</a></i> · <i><a href="../T/The_Hobbit%253A_Armies_of_The_Third_Age.md" title="The Hobbit: Armies of The Third Age">Armies of The Third Age</a></i> · <i><a href="../L/Lego_The_Hobbit%253A_The_Video_Game.md" title="Lego The Hobbit: The Video Game">Lego The Hobbit</a></i>
-</td></tr>
-<tr>
-<th align="right" style="background:var(--tg-color-surface-4); padding-right: 4px;">Characters
-</th>
-<td style="font-size: 90%; padding-left: 4px;" colspan="2"><a href="../B/Bilbo_Baggins.md" title="Bilbo Baggins">Bilbo</a> · <a href="../T/Thorin.md" title="Thorin">Thorin</a> · <a href="../G/Gandalf.md" title="Gandalf">Gandalf</a> · <a href="../B/Balin.md" title="Balin">Balin</a> · <a href="../F/Fíli.md" title="Fíli">Fíli</a> · <a href="../K/Kíli.md" title="Kíli">Kíli</a> · <a class="mw-selflink selflink">Dwalin</a> · <a href="Dori.md" title="Dori">Dori</a> · <a href="../N/Nori.md" title="Nori">Nori</a> · <a href="../O/Ori.md" title="Ori">Ori</a> · <a href="../_/Óin.md" title="Óin">Óin</a> · <a href="../G/Glóin.md" title="Glóin">Glóin</a> · <a href="../B/Bifur.md" title="Bifur">Bifur</a> · <a href="../B/Bofur.md" title="Bofur">Bofur</a> · <a href="../B/Bombur.md" title="Bombur">Bombur</a> · <a href="../S/Smaug.md" title="Smaug">Smaug</a> · <a href="../R/Radagast.md" title="Radagast">Radagast</a> · <a href="../E/Elrond.md" title="Elrond">Elrond</a> · <a href="../G/Galadriel.md" title="Galadriel">Galadriel</a> · <a href="../S/Saruman.md" title="Saruman">Saruman</a> · <a href="../A/Azog.md" title="Azog">Azog</a> · <a href="../B/Bolg.md" title="Bolg">Bolg</a> · <a href="../T/Thranduil.md" title="Thranduil">Thranduil</a> · <a href="../L/Legolas.md" title="Legolas">Legolas</a> · <a href="../T/Tauriel.md" title="Tauriel">Tauriel</a> · <a href="../B/Bard.md" title="Bard">Bard</a> · <a href="../B/Bain.md" title="Bain">Bain</a> · <a href="../T/Tilda.md" title="Tilda">Tilda</a> · <a href="../S/Sigrid.md" title="Sigrid">Sigrid</a> · <a href="../M/Master_of_Lake-town.md" title="Master of Lake-town">Master of Lake-town</a> · <a href="../C/Councillors.md" title="Councillors">Alfrid</a> · <a href="Dáin_Ironfoot.md" title="Dáin Ironfoot">Dáin Ironfoot</a> · <a href="../S/Sauron.md" title="Sauron">Necromancer</a> · <a class="mw-redirect" href="../B/Bert.md" title="Bert">Bert</a> · <a class="mw-redirect" href="../W/William.md" title="William">William</a> · <a class="mw-redirect mw-disambig" href="../T/Tom.md" title="Tom">Tom</a> · <a href="../B/Beorn.md" title="Beorn">Beorn</a> · <a href="../T/Thráin.md" title="Thráin">Thráin</a> · <a href="../T/Thrór.md" title="Thrór">Thrór</a> · <a href="../G/Great_Goblin.md" title="Great Goblin">Goblin King</a> · <a href="../G/Gollum.md" title="Gollum">Gollum</a> · <a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a>
-</td></tr></tbody></table>
+> Reference: | eyes=Bright eyes<ref name="Party"/>
+
+<br>Golden belt
+
+> Reference: | weapons= [Axe(s)](/wiki/Axes)
+
+{{quote|It was a dwarf with a blue beard tucked into a golden belt, and very bright eyes under his dark-green hood. As soon a the door was opened, he pushed inside, just as if he had been expected. He hung his hooded cloak on the nearest peg, and "Dwalin at your service!" he said with a low bow.|*[The Hobbit](/wiki/The_Hobbit)*, "[An Unexpected Party](/wiki/An_Unexpected_Party)"}}
+
+**Dwalin** was a [Dwarf](/wiki/Dwarves) of the [House of Durin](/wiki/House_of_Durin). He was the son of [Fundin](/wiki/Fundin) and younger brother of [Balin](/wiki/Balin). Alongside Balin, Dwalin embarked on two expeditions to reclaim his people's lost homeland, the [Lonely Mountain](/wiki/Lonely_Mountain), from the dragon [Smaug](/wiki/Smaug); first a failed one, led by King [Thráin](/wiki/Thráin), then a successful one, where he was a member of [Thorin and Company](/wiki/Thorin_and_Company). Dwalin survived the adventure and the subsequent [Battle of Five Armies](/wiki/Battle_of_Five_Armies), and lived in wealth and splendour in the Lonely Mountain well into the [Fourth Age](/wiki/Fourth_Age).
+
+## History
+
+### Early history
+
+Two years before Dwalin was born, in {{TA|2770}}, the dragon Smaug attacked the kingdom of Erebor,<ref name="TA">{{App|TA}}
+
+and destroyed the settlement and the nearby city of [Dale](/wiki/Dale), taking the gold of the mountain as his own. In the aftermath of destruction, King [Thrór](/wiki/Thrór) and a small group of his surviving kinsmen headed south while other [Dwarves of Erebor](/wiki/Dwarves_of_Erebor) escaped to the [Iron Hills](/wiki/Iron_Hills).
+
+> Reference: {{App|Durin}}
+
+Because of this, Dwalin was born in exile, possibly in [Dunland](/wiki/Dunland) to [Fundin](/wiki/Fundin) in {{TA|2772}} nine years after his brother, Balin.
+
+### War of the Dwarves and Orcs
+
+After years of living in Dunland, a despondent Thrór made a journey to Moria, where an orc cheiftan, [Azog](/wiki/Azog), slaughtered him. In retaliation, [Thráin II](/wiki/Thráin_II), now [King of Durin's Folk](/wiki/Kings_of_Durin's_Folk), waged war. A 27-year-old Dwalin participated in the [Battle of Azanulbizar](/wiki/Battle_of_Azanulbizar), where, amid battle, Fundin and several other kinsman were slain. Despite this, the war was won. After the victory, Thráin was counselled by [Dáin Ironfoot](/wiki/Dáin_Ironfoot) not to enter [Khazad-Dûm](/wiki/Moria), so, Thráin and his son [Thorin Oakenshield](/wiki/Thorin) settled in the [Ered Luin](/wiki/Blue_Mountains).
+
+> Reference: {{App|Durin}}, The Line of the Dwarves of Erebor
+
+At some point, Dwalin and Balin joined Thráin in the Blue Mountains, along with the other survivors of the war.
+
+### King Thráin's expedition
+
+In {{TA|2841}}, Dwalin, Balin and a few other dwarves accompanied Thráin when he left the Ered Luin to reclaim his lost homeland, Erebor. The small party was dogged by the emissaries of the dark lord, [Sauron](/wiki/Sauron), because Thráin carried one of the seven dwarven rings of power. In {{TA|2845}}, Thráin and the rest of the company were separated by a black rain in the eaves of the dark forest, [Mirkwood](/wiki/Mirkwood). Unbeknonwst to Dwalin and the company, Thráin had been captured by Sauron. After a fruitless search for their leader the Dwarves gave up and returned to inform Thorin of the mission's failure, who became the new King of Durin's Folk.
+
+> Reference: ===Quest for Erebor===
+
+[left|200px|thumb|*Dwalin* by Adlpictures](/wiki/File:Adlpictures_-_Dwalin.jpg)
+
+A century later, in {{TA|2941}}, Dwalin and Balin joined Thorin's expedition to reclaim the Lonely Mountain. Per the instructions of the wizard, [Gandalf](/wiki/Gandalf), they were invited to a [smial](/wiki/smial) named [Bag End](/wiki/Bag_End), which is located in [the Shire](/wiki/the_Shire), to form their plan. Dwalin was the first dwarf to arrive, alone, when the unexpected party began at the hobbit, which was owned by [Bilbo Baggins](/wiki/Bilbo_Baggins). He was wearing a dark-green hood and walked in as if expected and hung his hood on one of Bilbo's pegs. A greatly surprised hobbit invited Dwalin to tea. Soon, Balin arrived and he and Dwalin sat talking while Bilbo kept answering the door for the arrival of more and more Dwarves. Later, when Bilbo griped aloud in his kitchen about the lack of help in setting out refreshments, Dwalin and Balin were the first dwarves to lend a hand. Later still, when Thorin called for music, Dwalin and Balin said that they forgot their instruments on the porch and are sent by Thorin to bring his instrument as well. When they returned; Dwalin and Balin brought viols as large as themselves and Thorin's harp.<ref name="Party">{{H|Party}}
+
+The next day, the company met at the [Green Dragon](/wiki/Green_Dragon) Inn. When Bilbo told the company that he had forgotten to bring his hat or his pocket-handkerchief, Dwalin gave him his spare dark-green hood and cloak to keep in place of a hat, but told him that he would "*have to manage without pocket-handkerchiefs, and a good many other things before the journey's end*". Soon afterward, Gandalf arrived and brought several of Bilbo's assortments.
+
+In [Eriador](/wiki/Eriador), at the [Trollshaws](/wiki/Trollshaws), Dwalin along with the entire company were captured by [Trolls](/wiki/Trolls) after Bilbo went to explore a fire. The three trolls: [William](/wiki/William), [Bert](/wiki/Bert) and [Tom](/wiki/Tom) soon began to argue among themselves, and Gandalf managed to save them. Shortly afterward, the company located and looted the nearby troll cave.
+
+Later on, the company arrived at [Rivendell](/wiki/Rivendell) and stayed with the [half-elven](/wiki/half-elven) lord [Elrond](/wiki/Elrond) for about 14 days with food and something for everyone. On one night Elrond disclosed the swords Thorin and Gandalf found in the troll-hoard as [Orcrist](/wiki/Orcrist) and [Glamdring](/wiki/Glamdring). Elrond also read the moon letters of the map of Thror, which read: *"Stand by the grey stone when the thrush knocks, and the setting sun with the last light of Durin's Day will shine upon the key-hole.*"
+
+After seeking refuge from a storm in a cave which was, unbeknownst to them the [Front Porch](/wiki/Front_Porch) of [Goblin-town](/wiki/Goblin-town), they were captured by [Goblins](/wiki/Goblins). They were saved by Gandalf, and Bilbo, fleeing after his encounter with [Gollum](/wiki/Gollum), also escaped. The company were then chased by [Wargs](/wiki/Wargs) and they rushed into the trees. Dwalin and Balin managed to swarm up a tall slender fir that had few branches for sitting, and they were later then saved by the [Eagles](/wiki/Eagles) of the [Great Eagle](/wiki/Great_Eagle).
+
+> Reference: {{H|Pan}}
+
+The next day, when the company arrived at [Beorn](/wiki/Beorn)'s hall after the eagles left them on the [Carrock](/wiki/Carrock), Dwalin and Balin were the third pair of Dwarves to appear during Gandalf's story, trying to intrigue the skin-changer. They were later served well in dinner and breakfast and were also given ponies to ride until they arrived at the forest of Mirkwood, the same place where Thráin was lost nearly 100 years before.
+
+> Reference: {{H|Queer}}
+
+At the [Enchanted River](/wiki/Enchanted_River) in Mirkwood, Dwalin was in the last boatload to cross with [Bombur](/wiki/Bombur).  He exited the boat just before a deer charged down the path and caused Bombur to fall in the water, which put him in an enchanted sleep for six days, and when he woke up, he had forgotten the whole journey.  Later, after the Dwarves had been captured by the [spiders](/wiki/spiders) and rescued by Bilbo, it was Dwalin who first realised that Thorin was missing,
+
+> Reference: {{H|Flies}}
+
+for at that point, though unknown to the Dwarves, Thorin had been captured by the Wood-Elves.
+
+At the opening of the barrels after the escape from the halls of the [Elvenking](/wiki/Thranduil), Dwalin and Balin were two of the most unhappy Dwarves and did nothing to help pull out other Dwarves as they arrived in [Lake-town](/wiki/Lake-town), where they were greeted extremely fondly.
+
+> Reference: {{H|Welcome}}
+
+Afterwards, though the [Master of Lake-town](/wiki/Master_of_Lake-town) didn't believe that Thorin was truly the [King under the Mountain](/wiki/King_under_the_Mountain), they left for the mountain. When the last week of autumn arrived it was Dwalin who complained the most about Bilbo's inactivity.  He felt that Bilbo, with his "invisible ring", ought to go through the [Front Gate](/wiki/Front_Gate) of Erebor and spy things out.
+
+> Reference: {{H|Doorstep}}
+
+After [Smaug](/wiki/Smaug) went to destroy Lake-town, the dwarves entered and Thorin's search for the [Arkenstone](/wiki/Arkenstone) began. Dwalin later fought in and survived the [Battle of Five Armies](/wiki/Battle_of_Five_Armies) along with several others from the company (all but Thorin and Fíli and Kíli).  Afterwards he received his fourteenth share and chose to live in Erebor under the rule of Thorin's cousin and new king after his death, [Dáin II](/wiki/Dáin_II).
+
+> Reference: {{H|Return}}
+
+### Later life
+
+Dwalin lived in great wealth in Erebor after the Battle of the Five Armies. In {{TA|2989}}, his brother Balin set out on a quest to reclaim [Moria](/wiki/Moria) though Dáin was against it. He set out with others (such as [Óin](/wiki/Óin) and [Ori](/wiki/Ori)). For about 5 years messages came from Moria and it seemed good, until suddenly news stopped (though unknown to him, the colony was destroyed by [Orcs](/wiki/Orcs)).
+
+As Bilbo packed some oddments in {{TA|3001}} before departing the Shire, Bilbo brought Dwalin's green hood he had given him, though the colour had worn out. Dwalin was one of seven of the ten Dwarves of Thorin's company who were still living in Erebor when [Frodo Baggins](/wiki/Frodo_Baggins) came to [Rivendell](/wiki/Rivendell), as reported by [Glóin](/wiki/Glóin) before the [Council of Elrond](/wiki/Council_of_Elrond).
+
+> Reference: {{FR|II1}}
+
+It is possible that he fought in the [Battle of Dale](/wiki/Battle_of_Dale) against Sauron's forces, the [Easterlings](/wiki/Easterlings), under King Dáin (though the king was slain). Dwalin lived until {{FoA|91}}, passing at the age of 340,
+
+> Reference: ==Etymology==
+
+In [Norse mythology](/wiki/Norse_mythology), *Dvalinn* is a chief Dwarf.<ref>Snorri Sturlusson, *Prose Edda*, "[Skaldskaparmal](/wiki/wikipedia:Skaldskaparmal)"
+
+The origin of the name is uncertain; suggested etymologies are "one lying in a trance",
+
+> Reference: [Ruth S. Noel](/wiki/Ruth_S._Noel), *[The Languages of Tolkien's Middle-earth](/wiki/The_Languages_of_Tolkien's_Middle-earth)*, p. 32
+
+"numb" and "dawdler".
+
+> Reference: Henry A. Bellows (ed.), *Völuspá*, "[http://cybersamurai.net/Mythology/nordic_gods/LegendsSagas/Edda/PoeticEdda/Voluspo.htm Poetic Edda]"
+
+Both words, *dvalen* ("to sleep") *dvelja* ("to delay") derive from the same root.
+
+> Reference: Chester Nathan Gould, "Dwarf-Names: A Study in Old Icelandic Religion", published in *Publications of the Modern Language Association of America*, Vol 44 (1929), issue #4, pp. 939-967
+
+## Genealogy
+
+{{familytree/start}}
+
+{{familytree| | | | | | NAI | | | | | | | | | | | |NAI=[Náin II](/wiki/Náin_II)<br/>*<small>{{TA|2338|n}} - {{TA|2585|n}}</small>*}}
+
+{{familytree| |,|-|-|-|-|^|-|-|-|-|.| | | | | | | |}}
+
+{{familytree| DAI | | | | | | | | BOR | | | | | | |DAI=[Dáin I](/wiki/Dáin_I)<br/><small>*{{TA|2440|n}} - {{TA|2589|n}}*†</small>|BOR=[Borin](/wiki/Borin)<br/>*<small>{{TA|2450|n}} - {{TA|2711|n}}</small>*}}
+
+{{familytree| |!| | | | | | | | | |!| | | | | | | |}}
+
+{{familytree| THR | | | | | | | | FAR | | | | | | |THR=[Thrór](/wiki/Thrór)<br/><small>*{{TA|2542|n}} - {{TA|2790|n}}*†</small>|FAR=[Farin](/wiki/Farin)<br/><small>*{{TA|2560|n}} - {{TA|2803|n}}*</small>}}
+
+{{familytree| |!| | | | | |,|-|-|-|^|-|-|-|.| | | |}}
+
+{{familytree| THR | | | | FUN | | | | | | GRO | | |THR=[Thráin II](/wiki/Thráin)<br/><small>*{{TA|2644|n}} - {{TA|2850|n}}*†</small>|FUN=[Fundin](/wiki/Fundin)<br/><small>*{{TA|2662|n}} - {{TA|2799|n}}*†</small>|GRO=[Gróin](/wiki/Gróin)<br/><small>*{{TA|2671|n}} - {{TA|2923|n}}*</small>}}
+
+{{familytree| |!| | | |,|-|^|-|.| | | |,|-|^|-|.| |}}
+
+{{familytree| THO | | BAL | | DWA | | OIN | | GLO |THO=[Thorin](/wiki/Thorin)<br/><small>*{{TA|2746|n}} - {{TA|2941|n}}*†</small>|BAL=[Balin](/wiki/Balin)<br/><small>*{{TA|2763|n}} - {{TA|2994|n}}*†</small>|DWA=**DWALIN**<br/><small>*{{TA|2772|n}} - {{FoA|91}}*</small>|OIN=[Óin](/wiki/Óin)<br/><small>*{{TA|2774|n}} - {{TA|2994|n}}*†</small>|GLO=[Glóin](/wiki/Glóin)<br/><small>*{{TA|2783|n}} - {{FoA|15}}*</small>}}
+
+{{familytree| | | | | | | | | | | | | | | | | |!| |}}
+
+{{familytree| | | | | | | | | | | | | | | | | GIM |GIM=[Gimli](/wiki/Gimli)<br/><small>*{{TA|2879|n}} - {{FoA|120}}+*}}
+
+{{familytree/end}}
+
+## Other versions of the legendarium
+
+In the early version of *[The Hobbit](/wiki/The_Hobbit)*, it was Dwalin rather than Balin who spotted the Trolls' fire in the woods (and it was stated that Dwalin was always the Dwarves' look-out).
+
+> Reference: {{HH|Trolls}}, p. 91
+
+This contradicted the fact that Balin was the Dwarf who was looking for Bilbo at the inn at the start of the adventure
+
+> Reference: {{HH|Trolls}}, p. 89
+
+and Tolkien eventually made Balin the permanent look-out. However, Dwalin remained the first Dwarf to arrive at Bag End
+
+> Reference: (what would be expected of the Company's look-out). Dwalin was also the first to notice that Thorin was missing after the battle with the spiders,<ref name="Flies" /> a testament to his observational abilities.
+
+## Portrayal in adaptations
+
+<gallery mode="traditional" widths="200px" heights="150px">
+
+File:The Hobbit (1977 film) - Dwalin.jpg|Dwalin in [*The Hobbit* (1977 film)](/wiki/The_Hobbit_(1977_film))
+
+File:David T. Wenzel - Dwalin.jpeg|Dwalin in [*The Hobbit* (comic book)](/wiki/The_Hobbit_(comic_book))
+
+File:Angelo Montanini - Dwalin.jpg|Dwalin in *[Middle-earth Collectible Card Game](/wiki/Middle-earth_Collectible_Card_Game)*
+
+File:The Hobbit (2003) Dwalin.JPG|Dwalin in [*The Hobbit* (2003 video game)](/wiki/The_Hobbit_(2003_video_game))
+
+File:The Lord of the Rings Online - Dwalin.jpg|Dwalin in *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*
+
+File:Tony Foti - Dwalin.jpg|Dwalin in *[The Lord of the Rings: The Card Game](/wiki/The_Lord_of_the_Rings:_The_Card_Game)*
+
+File:The Hobbit (film series) - Dwalin.jpg|Dwalin in [*The Hobbit* (film series)](/wiki/The_Hobbit_(film_series))
+
+</gallery>
+
+### Films
+
+**1967: [*The Hobbit* (1967 film)](/wiki/The_Hobbit_(1967_film)):**
+
+:Dwalin is omitted. [Thorin Oakenshield](/wiki/Thorin) only travels with an unnamed guard and the princess of Dale.<ref name="Deitch">{{webcite|articleurl=http://www.youtube.com/watch?feature=player_detailpage&v=UBnVL1Y2src|articlename=The Hobbit.mp4|dated=5 January 2012|website=YouTube|accessed=10 January 2012}}
+
+**1977: [*The Hobbit* (1977 film)](/wiki/The_Hobbit_(1977_film)):**
+
+:Dwalin does not have a blue beard, but a white one with a long nose and a green hood (looking as Balin, though he wears a red hood and glasses). He speaks only one line on his own (by [Paul Frees](/wiki/Paul_Frees)), when the Dwarves are in front of the [Back Door](/wiki/Back_Door) saying" "Well, what now?"; otherwise, he only speaks in unison with the rest of the Company though it is unknown whether he survived the Battle of the Five Armies, as seven dwarves passed away during the battle.
+
+**2012-14: [*The Hobbit* (film series)](/wiki/The_Hobbit_(film_series)):**
+
+:Dwalin is played by [Graham McTavish](/wiki/Graham_McTavish).
+
+> Reference: {{webcite|author=[Peter Jackson](/wiki/Peter_Jackson)|articleurl=http://www.facebook.com/note.php?note_id=10150168211921558|articlename=Production begins in New Zealand on The Hobbit|dated=20-March-2011|website=[http://www.facebook.com/ Facebook]|accessed=23-Dec-2011}}
+
+A description of Dwalin in *The Hobbit* films was released by the studio:
+
+:{{Blockquote|Renowned as a great Warrior, Dwalin speaks his mind plainly and is not one to suffer fools lightly. Fiercely loyal, he is Thorin Oakenshield’s staunchest supporter with an unshakeable belief in his friend’s leadership. A powerful and bruising fighter, Dwalin has a natural tendency to distrust anyone who is not a Dwarf and is particularly suspicious of Elves. Proud, brave and one of the tallest of the Dwarves, Dwalin will bow to none but those who have earned his respect.|[Warner Bros.](/wiki/Warner_Bros.)
+
+> Reference: {{webcite|author=[Warner Bros.](/wiki/Warner_Bros.)|articleurl=http://itunes.apple.com/us/app/hobbit-movies/id545808528|articlename=Hobbit Movies|dated=7-September-2012|website=[http://itunes.apple.com/ Apple iPhone/iPad App]|accessed=19-September-2012}}
+
+### Radio series
+
+**1968: [*The Hobbit* (1968 radio series)](/wiki/The_Hobbit_(1968_radio_series)):**
+
+:[Lockwood West](/wiki/Lockwood_West) plays the role of Dwalin.
+
+**1979: *The Hobbit* ([Jackanory](/wiki/Jackanory) series):**
+
+:No actor is specified for the role of Dwalin. Dwalin takes Balin's place as spokesmen for the Dwarves when they are brought before Thranduil.
+
+**1980: [*Der Hobbit* (1980 German radio series)](/wiki/Der_Hobbit_(1980_German_radio_series)):**
+
+:Dwalin is played by Friedrich W. Bauschulle.
+
+**1989: [*Hobit* (1989 Slovak radio series)](/wiki/Hobit_(1989_Slovak_radio_series)):**
+
+:Dwalin is present, but no actor is specified for the role of Dwalin.
+
+### Games
+
+**1982: [*The Hobbit* (1982 video game)](/wiki/The_Hobbit_(1982_video_game)):**
+
+:Dwalin is omitted; Thorin is the only companion of the player, [Bilbo Baggins](/wiki/Bilbo_Baggins).
+
+> Reference: *[http://www.worldofspectrum.org/showmag.cgi?mag=ZXComputing/Issue8304/Pages/ZXComputing830400076.jpg ZX Computing]*, 8304 (April/May 1983), p. 76, accessed [April 24](/wiki/24_April) [2011](/wiki/2011)
+
+**2003: [*The Hobbit* (2003 video game)](/wiki/The_Hobbit_(2003_video_game)):**
+
+:Dwalin is a blue-bearded Dwarf, who is not seen in the game (other than cut-scenes) until [Lake-town](/wiki/Lake-town).
+
+**2007: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+:In {{TA|3016}}, during the default introduction for new Dwarf and Elf player characters, Dwalin leads a party of dwarves from the [Lonely Mountain](/wiki/Lonely_Mountain) to [Thorin's Hall](/wiki/Thorin's_Halls) to investigate why the Steward appointed by Thorin, Gormr Doursmith of the [Dourhands](/wiki/Dourhands), has ceased sending tribute to [Erebor](/wiki/Erebor). After the Dourhands' treachery is revealed and they are expelled, Dwalin becomes the new Steward of Thorin's Hall and maintains this position through the [War of the Ring](/wiki/War_of_the_Ring).
+
+:Following the [Siege of Erebor](/wiki/Siege_of_Erebor), Dwalin travels to Erebor to pay respect to the new king [Thorin Stonehelm](/wiki/Thorin_Stonehelm) and, along with the other surviving dwarves of the [Company](/wiki/Thorin_and_Company), visits the tomb of [Thorin Oakenshield](/wiki/Thorin_Oakenshield).
+
+**2021: *[The Lord of the Rings: Rise to War](/wiki/The_Lord_of_the_Rings:_Rise_to_War)*:**
+
+:If the player chooses the Erebor faction at the start of the game, Dwalin will be received as part of the game's tutorial.
+
+{{References}}
+
+{{Thorin and Company}}
+
+{{companyroute}}
+
+{{hobbitfilms}}
+
+[de:Dwalin](/wiki/de:Dwalin)
+
+[fi:Dwalin](/wiki/fi:Dwalin)
+
+[fr:encyclo:personnages:nains:3a:dwalin](/wiki/fr:encyclo:personnages:nains:3a:dwalin)

@@ -2,100 +2,51 @@
 title: "Morgul Vale"
 page_id: 3989
 namespace: 0
-revision_id: 431714
-timestamp: "2026-01-25T23:42:57Z"
+revision_id: 449467
 source_url: "https://tolkiengateway.net/wiki/Morgul_Vale"
-content_sha256: e73199c62beb957f2eb1f551c1dd24c5a27b3dc5670aa1c31153e68b7808981f
+content_sha256: c9816543f18371cc8c0b3014168e9bc7920590c0fde2b30f8c9b65aacc48a16a
 license: CC BY-SA 4.0
 source: Tolkien Gateway
-short_description: "Valley of the Morgulduin"
-categories:
-  - "Valleys"
-  - "Mordor"
-hidden_categories:
-  - "Pages with short description"
-images:
-  - "Soni_Alcorn-Hender_-_Morgul_Vale.jpg"
-  - "The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg"
 ---
 
-<figure class="mw-default-size" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/S/Soni_Alcorn-Hender_-_Morgul_Vale.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/c/c4/Soni_Alcorn-Hender_-_Morgul_Vale.jpg/300px-Soni_Alcorn-Hender_-_Morgul_Vale.jpg" decoding="async" loading="lazy" width="300" height="450" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/c/c4/Soni_Alcorn-Hender_-_Morgul_Vale.jpg 1.5x" data-file-width="415" data-file-height="622"/></a><figcaption><i>Morgul Vale</i> by <a href="../S/Soni_Alcorn-Hender.md" title="Soni Alcorn-Hender">Soni Alcorn-Hender</a></figcaption></figure>
+categories:
+  - "Mordor"
+  - "Valleys"
 
-**Morgul Vale** (<i><b>Imlad Morgul</b></i> in [Sindarin](../S/Sindarin.md)<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>), was the valley of the [Morgulduin](Morgulduin.md) in the western [Mountains of Shadow](../E/Ephel_Dúath.md). At its outflow into [Ithilien](../I/Ithilien.md) stood the fortress of [Minas Morgul](Minas_Morgul.md) ("Tower of Dark Sorcery"). The name was only used in the later [Third Age](../T/Third_Age.md), after the [Nazgûl](../N/Nazgûl.md) [captured](../S/Second_Fall_of_Minas_Ithil.md) the fortress of [Minas Ithil](Minas_Ithil.md) and turned it into the Tower of Dark Sorcery. The only vegetation in the valley were the [Poisoned Meads](../P/Poisoned_Meads.md)<sup id="cite_ref-chronology_2-0" class="reference"><a href="#cite_note-chronology-2">[2]</a></sup> along the river.
+{{short description|Valley of the Morgulduin}}
 
-[Frodo](../F/Frodo_Baggins.md), [Sam](../S/Samwise_Gamgee.md), and [Gollum](../G/Gollum.md) entered the western end of the valley in order to reach the [stairway](../S/Stairs_of_Cirith_Ungol.md) to [Cirith Ungol](../C/Cirith_Ungol.md). As the three passed the white bridge Frodo was dazed by the noxious fumes and began running towards the city, but was stopped by Sam and Gollum. As they climbed the stairs they left the reek behind them on the floor of the valley.<sup id="cite_ref-3" class="reference"><a href="#cite_note-3">[3]</a></sup> Later, when the <a class="mw-redirect mw-disambig" href="../H/Host_of_the_West.md" title="Host of the West">Host of the West</a> came to and passed the [Cross-roads](../C/Cross-roads.md), a vanguard led by [Aragorn](../A/Aragorn.md) and [Gandalf](../G/Gandalf.md) rode to Morgul Vale and there destroyed the bridge and set fire to the Poisoned Meads<sup id="cite_ref-chronology_2-1" class="reference"><a href="#cite_note-chronology-2">[2]</a></sup>.<sup id="cite_ref-4" class="reference"><a href="#cite_note-4">[4]</a></sup> After the war was over, [Aragorn](../A/Aragorn.md) as King Elessar ordered that Minas Morgul be utterly destroyed.<sup id="cite_ref-5" class="reference"><a href="#cite_note-5">[5]</a></sup>
+{{location infobox
 
-## Portrayal in adaptations {#Portrayal_in_adaptations}
+**Morgul Vale** (***Imlad Morgul*** in [Sindarin](/wiki/Sindarin)
 
-<figure class="mw-default-size mw-halign-left" typeof="mw:File/Thumb"><a class="mw-file-description" href="../../file/T/The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg.md"><img src="https://tolkiengateway.net/w/images/thumb/0/07/The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg/300px-The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg" decoding="async" loading="lazy" width="300" height="225" class="mw-file-element" srcset="https://tolkiengateway.net/w/images/thumb/0/07/The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg/450px-The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg 1.5x, https://tolkiengateway.net/w/images/thumb/0/07/The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg/600px-The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg 2x" data-file-width="1024" data-file-height="768"/></a><figcaption>Map of the Morgul Vale in<i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i></figcaption></figure>
+> Reference: {{S|Appendix}}, *lad*
 
-<b>2019: <i><a href="../T/The_Lord_of_the_Rings_Online.md" title="The Lord of the Rings Online">The Lord of the Rings Online</a></i>:</b>
+), was the valley of the [Morgulduin](/wiki/Morgulduin) in the western [Mountains of Shadow](/wiki/Ephel_Dúath). At its outflow into [Ithilien](/wiki/Ithilien) stood the fortress of [Minas Morgul](/wiki/Minas_Morgul) ("Tower of Dark Sorcery"). The name was only used in the later [Third Age](/wiki/Third_Age), after the [Nazgûl](/wiki/Nazgûl) [captured](/wiki/Second_Fall_of_Minas_Ithil) the fortress of [Minas Ithil](/wiki/Minas_Ithil) and turned it into the Tower of Dark Sorcery. The only vegetation in the valley were the [Poisoned Meads](/wiki/Poisoned_Meads)
 
-<dl><dd>Added in the <i><a href="../T/The_Lord_of_the_Rings_Online%253A_Minas_Morgul.md" title="The Lord of the Rings Online: Minas Morgul">Minas Morgul</a></i> expansion, the Morgul Vale contains the <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a>, <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> (Torech Ungol), <a href="Minas_Morgul.md" title="Minas Morgul">Minas Morgul</a>, the <a href="../E/Ered_Gorgoroth.md" title="Ered Gorgoroth">Ered Gorgoroth</a> peak of <i>Achathras</i> under which the dead city is located, and the hidden valley of <i>Thuringwath</i>.</dd></dl>
+> Reference: J.R.R. Tolkien (editor: William Cloud Hicklin), *[The Chronology of The Lord of the Rings](/wiki/The_Chronology_of_The_Lord_of_the_Rings)*, p. 76
 
-<span></span>
+along the river.
 
-## References {#References}
+[Frodo](/wiki/Frodo_Baggins), [Sam](/wiki/Samwise_Gamgee), and [Gollum](/wiki/Gollum) entered the western end of the valley in order to reach the [stairway](/wiki/Stairs_of_Cirith_Ungol) to [Cirith Ungol](/wiki/Cirith_Ungol). As the three passed the white bridge Frodo was dazed by the noxious fumes and began running towards the city, but was stopped by Sam and Gollum. As they climbed the stairs they left the reek behind them on the floor of the valley.
 
-<div class="mw-references-wrap"><ol class="references">
-<li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <a href="../C/Christopher_Tolkien.md" title="Christopher Tolkien">Christopher Tolkien</a> (ed.), <i><a href="../T/The_Silmarillion.md" title="The Silmarillion">The Silmarillion</a></i>, &#34;Appendix: Elements in Quenya and Sindarin Names&#34;, <i>lad</i></span>
-</li>
-<li id="cite_note-chronology-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-chronology_2-0">2.0</a></sup> <sup><a href="#cite_ref-chronology_2-1">2.1</a></sup></span> <span class="reference-text">J.R.R. Tolkien (editor: William Cloud Hicklin), <i><a href="../T/The_Chronology_of_The_Lord_of_the_Rings.md" title="The Chronology of The Lord of the Rings">The Chronology of The Lord of the Rings</a></i>, p. 76</span>
-</li>
-<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Two_Towers.md" title="The Two Towers">The Two Towers</a></i>, &#34;<a href="../T/The_Stairs_of_Cirith_Ungol.md" title="The Stairs of Cirith Ungol">The Stairs of Cirith Ungol</a>&#34;</span>
-</li>
-<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Black_Gate_Opens.md" title="The Black Gate Opens">The Black Gate Opens</a>&#34;</span>
-</li>
-<li id="cite_note-5"><span class="mw-cite-backlink"><a href="#cite_ref-5">↑</a></span> <span class="reference-text"><a href="../J/J.R.R._Tolkien.md" title="J.R.R. Tolkien">J.R.R. Tolkien</a>, <i><a href="../T/The_Lord_of_the_Rings.md" title="The Lord of the Rings">The Lord of the Rings</a></i>, <i><a href="../T/The_Return_of_the_King.md" title="The Return of the King">The Return of the King</a></i>, &#34;<a href="../T/The_Steward_and_the_King.md" title="The Steward and the King">The Steward and the King</a>&#34;</span>
-</li>
-</ol></div>
+> Reference: {{TT|IV8}}
 
-<table style="margin:0 auto;" class="mw-collapsible mw-collapsed toccolours" width="100%" align="center">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-5);">Route of the <a href="../F/Fellowship_of_the_Ring.md" title="Fellowship of the Ring">Fellowship of the Ring</a>
-</th></tr>
-<tr>
-<td style="margin: 0; padding: 0px;">
-<table style="margin: 0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../A/Aragorn.md" title="Aragorn">Aragorn</a>, <a href="../G/Gimli.md" title="Gimli">Gimli</a> and <a href="../L/Legolas.md" title="Legolas">Legolas</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../P/Paths_of_the_Dead.md" title="Paths of the Dead">Paths of the Dead</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../H/Hill_of_Erech.md" title="Hill of Erech">Hill of Erech</a> · <a href="../L/Lamedon.md" title="Lamedon">Lamedon</a> · <a href="../L/Linhir.md" title="Linhir">Linhir</a> · <a href="../L/Lebennin.md" title="Lebennin">Lebennin</a> · <a href="../P/Pelargir.md" title="Pelargir">Pelargir</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../B/Boromir.md" title="Boromir">Boromir</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a>†
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../F/Frodo_Baggins.md" title="Frodo Baggins">Frodo</a> and <a href="../S/Samwise_Gamgee.md" title="Samwise Gamgee">Sam</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../D/Dead_Marshes.md" title="Dead Marshes">Dead Marshes</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../H/Henneth_Annûn.md" title="Henneth Annûn">Henneth Annûn</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a class="mw-selflink selflink">Morgul Vale</a> · <a href="../S/Stairs_of_Cirith_Ungol.md" title="Stairs of Cirith Ungol">Stairs of Cirith Ungol</a> · <a href="../C/Cirith_Ungol.md" title="Cirith Ungol">Cirith Ungol</a> · <a href="../S/Shelob&#39;s_Lair.md" title="Shelob&#39;s Lair">Shelob&#39;s Lair</a> · <a href="../T/Tower_of_Cirith_Ungol.md" title="Tower of Cirith Ungol">Tower of Cirith Ungol</a> · <a href="Mordor.md" title="Mordor">Mordor</a> · <a href="Morgai.md" title="Morgai">Morgai</a> · <a href="../P/Plateau_of_Gorgoroth.md" title="Plateau of Gorgoroth">Plateau of Gorgoroth</a> · <a href="Mount_Doom.md" title="Mount Doom">Mount Doom</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3)"><a href="../G/Gandalf.md" title="Gandalf">Gandalf</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="Moria.md" title="Moria">Moria</a> · <a href="../C/Celebdil.md" title="Celebdil">Celebdil</a>† · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; border-bottom: 0px; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="Meriadoc_Brandybuck.md" title="Meriadoc Brandybuck">Merry</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../H/Hornburg.md" title="Hornburg">Hornburg</a> · <a href="../D/Dunharrow.md" title="Dunharrow">Dunharrow</a> · <a href="../D/Drúadan_Forest.md" title="Drúadan Forest">Drúadan Forest</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-<table style="margin:0 auto; border: #aaaaaa 1px solid; padding: 1px;" class="mw-collapsible mw-collapsed" width="100%">
-<tbody><tr>
-<th style="background: var(--tg-color-surface-3);"><a href="../P/Peregrin_Took.md" title="Peregrin Took">Pippin</a>
-</th></tr>
-<tr>
-<td style="font-size: 90%; text-align: center; padding: 3px;"><a href="../R/Rivendell.md" title="Rivendell">Rivendell</a> · <a href="../E/Eregion.md" title="Eregion">Eregion</a> · <a href="../C/Caradhras.md" title="Caradhras">Caradhras</a> · <a href="Moria.md" title="Moria">Moria</a> · <a href="../L/Lothlórien.md" title="Lothlórien">Lothlórien</a> · <a href="../C/Caras_Galadhon.md" title="Caras Galadhon">Caras Galadhon</a> · <a href="../A/Anduin.md" title="Anduin">Anduin</a> · <a href="../A/Amon_Hen.md" title="Amon Hen">Amon Hen</a> · <a href="../P/Parth_Galen.md" title="Parth Galen">Parth Galen</a> · <a href="../E/Emyn_Muil.md" title="Emyn Muil">Emyn Muil</a> · <a href="../E/Eastemnet.md" title="Eastemnet">Eastemnet</a> · <a href="../F/Fangorn_Forest.md" title="Fangorn Forest">Fangorn Forest</a> · <a href="../W/Wellinghall.md" title="Wellinghall">Wellinghall</a> · <a href="../D/Derndingle.md" title="Derndingle">Derndingle</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../O/Osgiliath.md" title="Osgiliath">Osgiliath</a> · <a href="../C/Cross-roads.md" title="Cross-roads">Cross-roads</a> · <a href="../I/Ithilien.md" title="Ithilien">Ithilien</a> · <a href="../D/Dagorlad.md" title="Dagorlad">Dagorlad</a> · <a href="../B/Black_Gate.md" title="Black Gate">Black Gate</a> · <a href="../F/Field_of_Cormallen.md" title="Field of Cormallen">Field of Cormallen</a> · <a href="../G/Gondor.md" title="Gondor">Gondor</a> · <a href="../C/Cair_Andros.md" title="Cair Andros">Cair Andros</a> · <a href="Minas_Tirith.md" title="Minas Tirith">Minas Tirith</a> · <a href="../A/Anórien.md" title="Anórien">Anórien</a> · <a href="../R/Rohan.md" title="Rohan">Rohan</a> · <a href="../E/Edoras.md" title="Edoras">Edoras</a> · <a href="../I/Isengard.md" title="Isengard">Isengard</a>
-</td></tr></tbody></table>
-</td></tr></tbody></table>
+Later, when the [Host of the West](/wiki/Host_of_the_West) came to and passed the [Cross-roads](/wiki/Cross-roads), a vanguard led by [Aragorn](/wiki/Aragorn) and [Gandalf](/wiki/Gandalf) rode to Morgul Vale and there destroyed the bridge and set fire to the Poisoned Meads
+
+> Reference: .<ref>{{RK|V10}}
+
+After the war was over, [Aragorn](/wiki/Aragorn) as King Elessar ordered that Minas Morgul be utterly destroyed.
+
+> Reference: {{RK|VI5}}
+
+## Portrayal in adaptations
+
+[thumb|left|Map of the Morgul Vale in*[[The Lord of the Rings Online](/wiki/File:The_Lord_of_the_Rings_Online_-_Morgul_Vale_map.jpg)*]]
+
+**2019: *[The Lord of the Rings Online](/wiki/The_Lord_of_the_Rings_Online)*:**
+
+: Added in the *[Minas Morgul](/wiki/The_Lord_of_the_Rings_Online:_Minas_Morgul)* expansion, the Morgul Vale contains the [Stairs of Cirith Ungol](/wiki/Stairs_of_Cirith_Ungol), [Shelob's Lair](/wiki/Shelob's_Lair) (Torech Ungol), [Minas Morgul](/wiki/Minas_Morgul), the [Ered Gorgoroth](/wiki/Ered_Gorgoroth) peak of *Achathras* under which the dead city is located, and the hidden valley of *Thuringwath*.
+
+{{references}}
+
+{{FellowshipRoute}}
